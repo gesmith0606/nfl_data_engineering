@@ -1,6 +1,6 @@
 {
   "source": "ftn",
-  "fetched_at": "2026-11-26T12:17:34.306355+00:00",
+  "fetched_at": "2026-11-29T12:15:07.506553+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -2014,7 +2014,7 @@
     {
       "player_name": "Tua Tagovailoa",
       "position": "QB",
-      "team": "ATL",
+      "team": "FA",
       "external_rank": 307,
       "rank": 288
     },

@@ -1,0 +1,109 @@
+{
+  "fetch_run_id": "56d762ec-fb8f-46a5-a40e-6a4a6f0a1c09",
+  "source": "rotowire",
+  "fetched_at": "2026-11-29T12:14:52.072878+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl650311",
+      "url": "https://www.rotowire.com//football/player/jk-dobbins-14418",
+      "permalink": "",
+      "title": "J.K. Dobbins: Has suspension lifted",
+      "body_text": "The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-28T02:10:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Broncos",
+        "Parker Gabriel",
+        "The Denver"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "nfl650304",
+      "url": "https://www.rotowire.com//football/player/aj-brown-13432",
+      "permalink": "",
+      "title": "A.J. Brown: Placed on injured reserve",
+      "body_text": "The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-28T01:13:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Patriots",
+        "Mike Reiss"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "nfl650296",
+      "url": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
+      "permalink": "",
+      "title": "Tua Tagovailoa: Cut loose by Atlanta",
+      "body_text": "The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-28T10:35:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tua Tagovailoa",
+        "Atlanta The",
+        "Jonathan Jones",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0036212",
+        "00-0032580"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "nfl650295",
+      "url": "https://www.rotowire.com//football/player/colston-loveland-18460",
+      "permalink": "",
+      "title": "Colston Loveland: Avoids IR for now",
+      "body_text": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-28T10:19:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Colston Loveland",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0040126"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl650292",
+      "url": "https://www.rotowire.com//football/player/tetairoa-mcmillan-18547",
+      "permalink": "",
+      "title": "Tetairoa McMillan: Will play Monday night",
+      "body_text": "McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-28T09:32:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tampa Bay",
+        "Joe Person",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

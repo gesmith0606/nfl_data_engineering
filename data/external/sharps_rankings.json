@@ -1,6 +1,6 @@
 {
   "source": "sharps",
-  "fetched_at": "2026-11-26T12:17:35.526492+00:00",
+  "fetched_at": "2026-11-29T12:15:09.008561+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -1923,7 +1923,7 @@
     {
       "player_name": "Tua Tagovailoa",
       "position": "QB",
-      "team": "ATL",
+      "team": "FA",
       "external_rank": 297,
       "rank": 275
     },

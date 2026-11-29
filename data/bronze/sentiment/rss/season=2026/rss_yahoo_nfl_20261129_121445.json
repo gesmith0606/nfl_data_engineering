@@ -1,0 +1,786 @@
+{
+  "fetch_run_id": "b844b06b-62da-4c3c-b38e-e4be325367a2",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-11-29T12:14:45.565601+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "4ef9a6e6-b46a-3528-ba98-2050d99bbaf2",
+      "url": "https://sports.yahoo.com/nfl/articles/dj-uiagalelei-chargers-starting-quarterback-120821162.html",
+      "title": "Who is DJ Uiagalelei? The Chargers starting quarterback with Justin Herbert out",
+      "body_text": "The Los Angeles Chargers have officially ruled out quarterback Justin Herbert due to a concussion, leaving the door open for DJ Uiagalelei to start.",
+      "author": "",
+      "published_at": "2026-11-29T12:08:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Chargers",
+        "Justin Herbert",
+        "The Los",
+        "Angeles Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "39a69b89-c01f-36ef-a891-498c8853cacd",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-vs-dolphins-preview-prediction-120000533.html",
+      "title": "Jets vs. Dolphins: Preview, prediction, what to watch for in Week 12",
+      "body_text": "An inside look at Sunday's Jets-Dolphins matchup in Miami:",
+      "author": "",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "8b84e425-1b16-30a9-8907-fac36686539f",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-joey-porter-jr-120000519.html",
+      "title": "Cowboys news: Joey Porter Jr. speaks his mind on defensive struggles",
+      "body_text": "Here’s today’s Cowboys news.",
+      "author": "",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joey Porter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039167"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a78df177-24b8-367d-a2a5-c30e156ae237",
+      "url": "https://sports.yahoo.com/college-football/articles/2-winners-5-losers-ohio-120000151.html",
+      "title": "2 winners, 5 losers after Ohio State shuts out Michigan Football",
+      "body_text": "Michigan Football suffered its most embarrassing loss in program history on Saturday. Here are 2 winners and 5 losers after the shutout loss to Ohio State:",
+      "author": "",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ohio State",
+        "Michigan Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ef62f895-2735-3bec-9299-ad2cab6274ef",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-flight-connections-11-120000751.html",
+      "title": "New York Jets Flight Connections 11/29/26",
+      "body_text": "Happy game day, Jets fans! The Jets take the field in a few hours against the Miami Dolphins hoping to win their second straight game. A victory gives this team some measure of revenge after Miami’s victory in the first meeting between these teams. It will also give the Jets their first winning streak of […]",
+      "author": "",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets Flight",
+        "The Jets",
+        "Miami Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "fdd2ed39-c890-3b8a-9767-06c43e4e6e91",
+      "url": "https://sports.yahoo.com/betting/articles/nfl-betting-advice-giants-colts-120000529.html",
+      "title": "NFL Betting Advice: Giants-Colts picks and props",
+      "body_text": "Giants-Colts wagers to consider as you fill out your tickets",
+      "author": "",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Betting Advice"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "cdb7608a-f9ee-30dc-ab4a-21380aab94ee",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-time-write-113000038.html",
+      "title": "Cleveland Browns news: Time to write their own Sunday night history",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the November 29 edition of the Sunday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-11-29T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Sunday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "460ad3c9-f39f-3d14-a767-2289fb173975",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-saints-news-pregame-111000629.html",
+      "title": "Bengals vs. Saints News and Pregame Discussion",
+      "body_text": "The Bengals made a move to bolster their offense on Saturday.",
+      "author": "",
+      "published_at": "2026-11-29T11:10:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saints News",
+        "Pregame Discussion",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "8cf1306f-d670-3b65-a6d4-f0ae592122c0",
+      "url": "https://sports.yahoo.com/nfl/articles/why-isnt-brock-purdy-playing-110723816.html",
+      "title": "Why isn't Brock Purdy playing today? Injury update on 49ers QB",
+      "body_text": "San Francisco 49ers quarterback Brock Purdy is ruled out against Seattle Seahawks. Here's what happened.",
+      "author": "",
+      "published_at": "2026-11-29T11:07:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brock Purdy",
+        "San Francisco",
+        "Seattle Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "fc808a55-3fc4-377e-a2c4-3c7a0094e5a0",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-game-tv-area-today-110521120.html",
+      "title": "What NFL game is on TV in your area today? Week 12 coverage map",
+      "body_text": "Find the NFL Week 12 games airing in your area Sunday with FOX and CBS coverage maps, broadcast information and TV assignments.",
+      "author": "",
+      "published_at": "2026-11-29T11:05:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7f44daf3-1196-398b-ba96-cc2df1b4765e",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-12-110514422.html",
+      "title": "What NFL games are on today? Week 12 TV channels, Sunday schedule, results",
+      "body_text": "The NFL Week 12 schedule rolls on after Thanksgiving and Black Friday with nine more games on Sunday, Nov. 29. Here's how to watch every matchup.",
+      "author": "",
+      "published_at": "2026-11-29T11:05:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Black Friday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "e8c4cf58-f3bc-3021-bad3-a1b61d4084cd",
+      "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-playing-tonight-injury-045420645.html",
+      "title": "Is Brock Bowers playing tonight? Injury update for Raiders TE",
+      "body_text": "Brock Bowers injured his ankle in Week 10. Here is the status of the Las Vegas Raiders tight end for the Week 12 SNF matchup against the Cleveland Browns.",
+      "author": "",
+      "published_at": "2026-11-29T11:04:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Brock",
+        "Brock Bowers",
+        "Las Vegas",
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "3aa3729f-9674-31e0-ae5c-0f009704ab0e",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-face-defining-stretch-getting-110000614.html",
+      "title": "Broncos face a defining stretch after getting humbled by the Steelers",
+      "body_text": "Denver’s six-game winning streak came to an abrupt halt in Pittsburgh, leaving the Broncos looking to regroup.",
+      "author": "",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Steelers Denver"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "68a776d0-8496-3240-b759-57fa849b440f",
+      "url": "https://sports.yahoo.com/nfl/articles/las-vegas-raiders-vs-cleveland-110000927.html",
+      "title": "Las Vegas Raiders vs. Cleveland Browns: How to watch, TV schedule, history, betting odds and more",
+      "body_text": "Which cities get to watch the game on TV? What uniforms will the Browns wear? And a little bit of history between the two teams.",
+      "author": "",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Las Vegas",
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "5c918522-6fb1-3a68-bfc2-9a1995c46fd4",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-fans-see-youth-development-103000076.html",
+      "title": "Patriots fans see youth development, not playoff push, as top priority the rest of the season",
+      "body_text": "The Patriots sit at 5-5 coming out of their bye week.",
+      "author": "",
+      "published_at": "2026-11-29T10:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "12c3fd71-85bf-3c94-82aa-fd4344c1562d",
+      "url": "https://sports.yahoo.com/nfl/articles/three-years-nfl-hip-drop-100000653.html",
+      "title": "Three years in, the NFL’s hip-drop tackle ban is finally working—just not on Sundays",
+      "body_text": "Bengals cornerback Dax Hill’s Week 11 fine against Washington is the latest reminder that while the NFL’s revised disciplinary rules are curbing repeat offenders, officials still refuse to throw flags in real time",
+      "author": "",
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sundays Bengals",
+        "Dax Hill"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "e87b68e1-0d05-3c1e-8210-58b174d95ae1",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-aaron-glenn-chance-end-075244041.html",
+      "title": "Jets, Aaron Glenn have chance to end some frustrating milestones",
+      "body_text": "The Jets will try to do something Sunday they have not done in a calendar year: Win two games in a row.",
+      "author": "",
+      "published_at": "2026-11-29T07:52:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "The Jets"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://sports.yahoo.com/video/harold-fannin-top-5-tight-070000728.html",
+      "url": "https://sports.yahoo.com/video/harold-fannin-top-5-tight-070000728.html",
+      "title": "",
+      "body_text": "",
+      "author": "",
+      "published_at": "2026-11-29T12:10:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://sports.yahoo.com/video/much-fantasy-playoff-matchups-change-070000129.html",
+      "url": "https://sports.yahoo.com/video/much-fantasy-playoff-matchups-change-070000129.html",
+      "title": "",
+      "body_text": "",
+      "author": "",
+      "published_at": "2026-11-29T12:10:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "03e9ea38-a576-38d5-a2d5-6ad90f2727bc",
+      "url": "https://sports.yahoo.com/nfl/articles/historic-comebacks-much-more-weeks-070000012.html",
+      "title": "Historic comebacks and much more in this week's Roob's Eagles Stats",
+      "body_text": "The Eagles' comeback from 21 points down was the fourth-largest in franchise history.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Stats",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "06b8d3a2-4260-343e-bdc7-dfb1da7085d4",
+      "url": "https://sports.yahoo.com/nfl/articles/inside-tape-joe-milton-makes-120517172.html",
+      "title": "Inside the Tape: Joe Milton makes the impossible look routine against Dallas",
+      "body_text": "Joe Milton finished 21-for-31 for 331 yards and three touchdown passes.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Dallas Joe"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "164b4f16-a8b1-33a7-8329-430df0aeb149",
+      "url": "https://sports.yahoo.com/nfl/articles/jake-elliott-proves-again-hes-103906297.html",
+      "title": "Jake Elliott proves again he's one of the great long-distance kickers in history",
+      "body_text": "Elliot is the second kicker in NFL history with two last-minute 59-yard game winners while trailing.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jake Elliott"
+      ],
+      "resolved_player_ids": [
+        "00-0033787"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "19644dc9-1fdd-3126-9e8a-40c2736ea557",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-joe-milton-leads-140935543.html",
+      "title": "Roob's Observations as Joe Milton leads Eagles' miraculous comeback over Cowboys",
+      "body_text": "The Eagles pulled off the largest Thanksgiving comeback in NFL history, beating the Cowboys 39-38 after trailing 31-10 in the third quarter.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Cowboys The"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "1dc646dd-6bd6-35f6-9452-51d805083359",
+      "url": "https://sports.yahoo.com/nfl/articles/ty-robinson-plays-role-unlikely-070000793.html",
+      "title": "Ty Robinson plays role of unlikely hero in Eagles' Thanksgiving win",
+      "body_text": "Ty Robinson played the role of unlikely hero in the Eagles' 39-38 comeback win on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ty Robinson"
+      ],
+      "resolved_player_ids": [
+        "00-0040662"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "1dc92030-711b-3a3e-8747-9cdd94aa16be",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-ready-ride-joe-miltons-070000598.html",
+      "title": "Eagles ready to ride Joe Milton's confidence (and arm) as far as it takes them",
+      "body_text": "Joe Milton has a strong right arm and a ton of confidence; the Eagles are ready to rally behind him for a run.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2de07562-9548-35f3-b82a-a75dd9002e40",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-grades-position-wild-comeback-001000424.html",
+      "title": "Eagles grades by position after wild comeback over Cowboys on Thanksgiving",
+      "body_text": "Here's a look at the report card after the Eagles' thrilling 39-38 win over the Cowboys on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thanksgiving Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3e5f5acd-d8d9-33dd-8a69-189e6ac4efbc",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-miltons-magical-performance-leads-070000836.html",
+      "title": "Joe Milton's magical performance leads Eagles to historic comeback vs. Cowboys",
+      "body_text": "He joined the Eagles 41 days ago. This was his third career start. And he did this?",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "54327a9a-b63f-305c-9099-f39a02c63b22",
+      "url": "https://sports.yahoo.com/nfl/articles/waiting-10-remarkable-joe-milton-130336242.html",
+      "title": "Waiting for 10 remarkable Joe Milton stats? Here they are!",
+      "body_text": "Weeks after joining the Eagles, Milton completed 21 of 31 attempts for 331 yards and added a 15-yard rushing touchdown on Thursday.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "7b2c20c9-a1f6-3a70-857b-39b5b26dcef0",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-pondering-joe-070000624.html",
+      "title": "Roob's Eagles Observations: Pondering Joe Milton's future after Cowboys comeback",
+      "body_text": "What's next for Milton after his Thanskgiving heroics? Where does the Eagles' comeback against the Cowboys rank in franchise history?",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Observations",
+        "Pondering Joe"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "7e2c48f3-31d3-38e3-a54c-1199c8503cce",
+      "url": "https://sports.yahoo.com/articles/playing-nfl-week-12-heres-133639710.html",
+      "title": "Who is playing in NFL Week 12? Here's the full schedule",
+      "body_text": "Chiefs-Bills, Seahawks-49ers and Bears-Lions highlight the upcoming slate.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "9f55d87f-3c4b-374e-9706-a419da0b5e65",
+      "url": "https://sports.yahoo.com/nfl/articles/inspired-steelers-move-rodgers-exit-180731845.html",
+      "title": "Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos",
+      "body_text": "Two days after cutting quarterback Aaron Rodgers, his former teammates picked up the pieces with an impassioned performance.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Inspired Steelers",
+        "Broncos Two",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a9202d50-87e8-3e9e-be24-d546d6af1f0c",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-could-barely-walk-070000324.html",
+      "title": "DeVonta Smith could barely walk but he still finished off crazy win",
+      "body_text": "DeVonta Smith had a career game on Thanksgiving and proved he's just as tough as he is talented.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c21f0644-4145-31c7-a087-be0e50d30828",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-dallas-goedert-questionable-140935504.html",
+      "title": "Eagles injury update: Dallas Goedert ruled out vs. Cowboys",
+      "body_text": "After Cooper DeJean went down in the first quarter, another Eagle has an injury status early in the game.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Goedert",
+        "Cowboys After"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "c926bb58-2946-39e7-9ef3-056696bdab43",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-uniforms-helmets-190000483.html",
+      "title": "NFL Week 12 uniforms: Here are the helmets, jerseys and pants for every team",
+      "body_text": "Five alternate looks, including a new uniform and a Thanksgiving classic, will be on display.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "cffd5cd3-29ea-32c1-9171-8f7c07abd8e7",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-snap-counts-adjusting-dallas-070000271.html",
+      "title": "Eagles snap counts: Adjusting after Dallas Goedert left Thanksgiving game",
+      "body_text": "Here's a complete look at Eagles' snap counts from their 39-38 win over the Cowboys on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Goedert"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "642fefcd-f0f5-3656-8566-8d19bafbfd6d",
+      "url": "https://sports.yahoo.com/nfl/articles/mason-taylor-revenge-torching-dolphins-055853741.html",
+      "title": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
+      "body_text": "The last time the Jets played the Dolphins, Mason Taylor took a starring role.",
+      "author": "",
+      "published_at": "2026-11-29T05:58:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Taylor"
+      ],
+      "resolved_player_ids": [
+        "00-0040736"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "0c13339c-f946-3c9b-bc59-e22282d913fa",
+      "url": "https://sports.yahoo.com/college-football/articles/dugger-cougs-run-past-san-055437770.html",
+      "title": "Dugger, Cougs Run Past San Diego State to Close Season",
+      "body_text": "The Washington State Cougars ended their underwhelming 2026 season on a high note, defeating the San Diego State Aztecs 20-14. They did it in a way that would make the great late Mike Leach roll in his grave, with just seven total passing attempts. WSU (3-9, 1-6 in Pac-12) quarterback Owen Eshelman suffered an injury […]",
+      "author": "",
+      "published_at": "2026-11-29T05:54:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cougs Run",
+        "Past San",
+        "Diego State",
+        "Close Season",
+        "The Washington",
+        "State Cougars",
+        "San Diego",
+        "State Aztecs",
+        "Mike Leach",
+        "Owen Eshelman"
+      ],
+      "resolved_player_ids": [
+        "00-0019435"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "eb5eef6b-dd01-38e1-9158-01b287b4def9",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-gearing-face-underwhelming-anthony-054949921.html",
+      "title": "Giants gearing up to face underwhelming Anthony Richardson in Colts matchup",
+      "body_text": "Anthony Richardson was the No. 4 overall pick in the 2023 draft, and it is premature to call him a bust just yet.",
+      "author": "",
+      "published_at": "2026-11-29T05:49:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "10038d5f-160e-3025-ad3c-2f3f81459223",
+      "url": "https://sports.yahoo.com/betting/articles/nfl-predictions-patriots-vs-chargers-051654243.html",
+      "title": "NFL predictions: Patriots vs. Chargers in Week 12",
+      "body_text": "The Los Angeles Chargers are taking on the New England Patriots for their Week 12 matchup.",
+      "author": "",
+      "published_at": "2026-11-29T05:16:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Los",
+        "Angeles Chargers",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "9cbab7b9-fed9-3f3a-8690-95a7fe373e97",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-activate-run-stuffing-033225103.html",
+      "title": "New York Jets activate run stuffing defensive lineman ahead of Miami Dolphins game",
+      "body_text": "T’Vondre Sweat returns after a month on the injured reserve list",
+      "author": "",
+      "published_at": "2026-11-29T03:32:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Miami Dolphins",
+        "Vondre Sweat"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "f5256234-1493-47c7-976d-ac0550ebbcad",
+      "url": "https://sports.yahoo.com/betting/sportsbooks/article/best-nfl-betting-apps-sites-150000037.html",
+      "title": "Best NFL Betting Apps, Sites & Sportsbooks - November 2026",
+      "body_text": "Compare NFL betting apps, sites and sportsbooks for November 2026, including FanDuel's $250 offer, player props, app ratings and reward schedules.",
+      "author": "Alec Cunningham",
+      "published_at": "2026-10-11T15:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Betting Apps"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "288f9160-5a3b-3a0f-b604-71758c625b7f",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-comments-sparked-game-023249863.html",
+      "title": "Aaron Rodgers comments sparked game-changing Steelers meeting that ‘humbled’ Mike McCarthy",
+      "body_text": "Steelers coach Mike McCarthy met with team leaders to air grievances following Aaron Rodgers' harsh interview, sparking a 27-5 win over Denver.",
+      "author": "",
+      "published_at": "2026-11-29T02:32:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "743947a2-aae4-3cd8-932b-ca015b8caace",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-still-everything-front-them-020724590.html",
+      "title": "Giants still have everything in front of them after years of 10-game juncture being low point",
+      "body_text": "Ten games seems to be the threshold.",
+      "author": "",
+      "published_at": "2026-11-29T02:07:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "cbd0e77e-e59a-3afa-8d8a-5fe3b2338231",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-lifted-suspension-rb-jk-014755753.html",
+      "title": "Broncos have lifted the suspension of RB JK Dobbins and waived RB Cody Schrader",
+      "body_text": "According to 9NEWS Denver’s Mike Klis, the Denver Broncos have lifted the suspension of veteran running back JK Dobbins and waived running back Cody Schrader. Dobbins was serving a one-game suspension due to conduct detrimental to the team and will now rejoin the team ahead of their home game vs. the Miami Dolphins. Dobbins re-signed […]",
+      "author": "",
+      "published_at": "2026-11-29T01:47:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cody Schrader",
+        "Mike Klis",
+        "Denver Broncos",
+        "Miami Dolphins"
+      ],
+      "resolved_player_ids": [
+        "00-0039703"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "9aa988be-7da0-36ce-a36e-b6d91dc053b6",
+      "url": "https://sports.yahoo.com/nfl/articles/alijah-vera-tucker-activation-placing-010114382.html",
+      "title": "What Alijah Vera-Tucker activation, placing A.J. Brown on IR means for the Patriots",
+      "body_text": "Analyzing the Patriots’ roster moves ahead of their Week 12 game against the Chargers.",
+      "author": "",
+      "published_at": "2026-11-29T01:01:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Alijah",
+        "Patriots Analyzing"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e24257bd-2d43-33c1-91cb-a9f070d116c8",
+      "url": "https://sports.yahoo.com/general/articles/miami-dolphins-fans-week-12-010000224.html",
+      "title": "Miami Dolphins Fans: Your Week 12 Game Vs NY Jets Predictions",
+      "body_text": "Miami Dolphins fans share their predictions for tomorrows showdown against the hated New York Jets.",
+      "author": "",
+      "published_at": "2026-11-29T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Your Week",
+        "Jets Predictions",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "3c1e87cf-5ad1-3b85-9a6c-56487587a1ad",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-release-wr-marquez-valdes-004251029.html",
+      "title": "Steelers release WR Marquez Valdes-Scantling from practice squad",
+      "body_text": "With quarterback Aaron Rodgers gone from the Steelers, one of the players brought to Pittsburgh due to his relationship with Rodgers is gone, too.",
+      "author": "",
+      "published_at": "2026-11-29T00:42:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Marquez Valdes",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "31c0b5ab-886a-3972-b11e-921500054472",
+      "url": "https://sports.yahoo.com/nfl/articles/chargers-starting-dj-uiagalelei-provides-003824242.html",
+      "title": "Chargers starting DJ Uiagalelei provides glimmer of hope",
+      "body_text": "The Los Angeles Chargers are starting DJ Uiagalelei for the first time in his career.",
+      "author": "",
+      "published_at": "2026-11-29T00:38:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Los",
+        "Angeles Chargers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "de6f5868-bdb9-3c12-bc76-c2e288779898",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-player-fined-unnecessary-roughness-001458912.html",
+      "title": "Colts player fined for unnecessary roughness in Week 11 vs. Texans",
+      "body_text": "One Texans player was also fined following their Week 11 win over the Colts.",
+      "author": "",
+      "published_at": "2026-11-29T00:14:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Texans One"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "bf0262c2-4ffb-3212-b348-b7ae08734036",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cowboys-film-review-joe-233300542.html",
+      "title": "Eagles-Cowboys Film Review: Joe Milton was sensational",
+      "body_text": "All-22 analysis from Philadelphia’s Week 12 win!",
+      "author": "",
+      "published_at": "2026-11-28T23:33:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cowboys Film",
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    }
+  ]
+}
