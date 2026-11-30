@@ -1,0 +1,802 @@
+{
+  "fetch_run_id": "503cc1be-3d69-403a-906f-bf7552b0c419",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-11-30T12:16:37.910226+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "baae1a44-dd38-3de3-8806-ea0d27a533df",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-qb-deshaun-watson-suffers-120500431.html",
+      "title": "Browns QB Deshaun Watson suffers injury vs. Raiders",
+      "body_text": "The Browns’ miracle season took a hit on Sunday night with an apparent serious injury to Deshaun Watson.",
+      "author": "",
+      "published_at": "2026-11-30T12:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "Raiders The"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "ff6bcae4-43a4-3332-8faf-d785c1ce6f5d",
+      "url": "https://sports.yahoo.com/nfl/articles/c-j-stroud-playoff-push-120320373.html",
+      "title": "C.J. Stroud on playoff push: We've been here before, we know we can do it",
+      "body_text": "The Texans' playoff hopes looked like they might be on life support a couple of times during Sunday's game against the Ravens, but they were resuscitated by the time the final whistle blew in Houston.",
+      "author": "",
+      "published_at": "2026-11-30T12:03:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "c51d0000-f558-35f7-b6ce-fc721a6d55ec",
+      "url": "https://sports.yahoo.com/nfl/articles/where-lions-fit-nfc-playoff-220639324.html",
+      "title": "Here is where the Lions fit in the NFC playoff picture after Sunday",
+      "body_text": "Where do the Detroit Lions fit in the NFC playoff picture and the NFC North standings?",
+      "author": "",
+      "published_at": "2026-11-30T12:03:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Where",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e728f940-3e47-3344-aa4a-04aa0041eba9",
+      "url": "https://sports.yahoo.com/nfl/articles/denver-broncos-crossroads-season-120129993.html",
+      "title": "Are the Denver Broncos at a crossroads for this season?",
+      "body_text": "Friday’s level of play opened a lot of eyes.",
+      "author": "",
+      "published_at": "2026-11-30T12:01:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "09c7e4fd-6ee9-3ee1-9460-d0cf77bcee2c",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-winners-losers-week-12-120000492.html",
+      "title": "NFL winners and losers from Week 12: Sesame St. and Waiting all week for Sunday night",
+      "body_text": "Well, that was a week of football. Let’s dive in.",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7d2c5b08-b6d4-3ca1-8d61-e2fdfc75444a",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-giants-win-makes-120000306.html",
+      "title": "Cowboys news: Giants win makes Dallas’ division bid extreme longshot",
+      "body_text": "Here is today’s Cowboys news",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8a33c00b-de98-3f95-bfbc-2e9854a6aa7a",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-nyj-now-120000522.html",
+      "title": "New York Jets News: NYJ now has a Flicker of Hope for the Playoffs: Buckle Your Seatbelts",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Buckle Your",
+        "Seatbelts Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "8ed29da5-5bea-3818-83c6-e9eb17d451b5",
+      "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-showed-real-growth-120000333.html",
+      "title": "Anthony Richardson showed real growth against the Giants, but the toughest tests are still ahead",
+      "body_text": "Richardson's running ability and improved decision-making gave the Colts a spark, but 5 games will determine his future.",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "da8fb430-d9d3-3210-9fae-3f7514b09680",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-week-12-120000920.html",
+      "title": "Tennessee Titans news: Week 12 loss vs. Jaguars hits different",
+      "body_text": "The Tennessee Titans have another loss on their hands against the Jacksonville Jaguars.",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "The Tennessee",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "ffdbf34d-df63-30ae-a912-fd088856acf3",
+      "url": "https://sports.yahoo.com/nfl/articles/playoff-seed-detroit-lions-finish-120000603.html",
+      "title": "Which playoff seed will the Detroit Lions finish with?",
+      "body_text": "Which playoff seed do you think the Detroit Lions will end up with?",
+      "author": "",
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "af3e72b0-a2fc-3a60-8d89-7389087b6f2d",
+      "url": "https://sports.yahoo.com/betting/articles/joe-burrow-strengthens-mvp-position-113906397.html",
+      "title": "Joe Burrow strengthens MVP position despite subpar day (and Jahmyr Gibbs is lurking)",
+      "body_text": "The fumes of Joe Burrow's five-game heater continue to fuel his case for MVP.",
+      "author": "",
+      "published_at": "2026-11-30T11:39:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "a4ab7eb7-ed81-3557-906e-f4e2d9afe3a8",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-wr-xavier-gipson-first-113552976.html",
+      "title": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
+      "body_text": "The Giants were trailing by three when they forced a punt with around seven minutes left to play in Indianapolis on Sunday and they didn't need their offense to take the field to finish off their comeback win.",
+      "author": "",
+      "published_at": "2026-11-30T11:35:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Xavier Gipson",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0038496"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "7114154d-9b9a-33e7-841d-29b97ad1172a",
+      "url": "https://sports.yahoo.com/nfl/articles/dax-hill-career-game-bengals-113000250.html",
+      "title": "Dax Hill has career game in Bengals’ rainy win vs. Saints",
+      "body_text": "Despite an up-and-down day, the Bengals corner showed up in big moments.",
+      "author": "",
+      "published_at": "2026-11-30T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dax Hill",
+        "Saints Despite"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "038819dc-a5b1-3a03-b12d-ccf823029dbb",
+      "url": "https://sports.yahoo.com/nfl/articles/chris-rodriguez-jr-honors-mother-111500627.html",
+      "title": "Chris Rodriguez Jr. honors late mother in Jaguars’ win vs. Titans",
+      "body_text": "Rodriguez honored his mother, Stephanie Thornton, who passed away in 2023 from Lupus.",
+      "author": "",
+      "published_at": "2026-11-30T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chris Rodriguez Jr",
+        "Titans Rodriguez",
+        "Stephanie Thornton"
+      ],
+      "resolved_player_ids": [
+        "00-0038611"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "8527a6a7-1727-3055-81b7-52804aa2e120",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-enter-bye-3-9-111319800.html",
+      "title": "Colts enter bye at 3-9, and there's no reason to think Shane Steichen will be fired",
+      "body_text": "On one hand, the Colts blew a 10-point lead at home against the Giants on Sunday — the same as they had six weeks earlier against the Titans.",
+      "author": "",
+      "published_at": "2026-11-30T11:13:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Shane Steichen"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "f8d74bfa-4541-30c1-bdef-d2a597aa1b1a",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-qb-options-deshaun-watson-110723450.html",
+      "title": "Browns QB options after Deshaun Watson suffers 'significant' knee injury",
+      "body_text": "The Browns lost QB Deshaun Watson to a &quot;significant&quot; injury. How will they replace him? Shedeur Sanders and Aaron Rodgers are the top options.",
+      "author": "",
+      "published_at": "2026-11-30T11:07:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "The Browns",
+        "Shedeur Sanders",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0033537",
+        "00-0040668",
+        "00-0023459"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "a39a4e85-27f0-3338-853f-c42eb889d08a",
+      "url": "https://sports.yahoo.com/nfl/articles/deshaun-watsons-injury-jeopardizes-browns-110703114.html",
+      "title": "Deshaun Watson's injury jeopardizes Browns' season ... and creates opportunity | Opinion",
+      "body_text": "Deshaun Watson's &quot;significant&quot; knee injury puts the Browns' trajectory in question, but don't count Cleveland out just yet.",
+      "author": "",
+      "published_at": "2026-11-30T11:07:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "Opinion Deshaun"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "8b888d6d-2607-32a6-9db0-dcd8fe47a356",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-winners-losers-110647214.html",
+      "title": "NFL Week 12 winners and losers: Sam Darnold is sinking Seahawks",
+      "body_text": "The Seahawks' Super Bowl title defense is nearing life support, and Sam Darnold bears plenty of responsibility for the team's downturn.",
+      "author": "",
+      "published_at": "2026-11-30T11:06:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sam Darnold",
+        "Seahawks The",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "2a7c7dfb-4143-36a9-be64-c66f13e58f7c",
+      "url": "https://sports.yahoo.com/nfl/articles/10-things-learned-patriots-vs-110319076.html",
+      "title": "10 things we learned from Patriots vs. Chargers",
+      "body_text": "Takeaways from the Patriots’ Week 12 win.",
+      "author": "",
+      "published_at": "2026-11-30T11:03:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chargers Takeaways"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "39d7ba1a-e83c-3c47-aea7-1944f92cdfa7",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-opportunity-possibly-110000799.html",
+      "title": "Cleveland Browns news: An opportunity, and possibly a QB, are lost",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the November 30 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "63490506-65e4-3004-ae1c-5fb302d35b27",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-andy-reid-dave-110000583.html",
+      "title": "Chiefs News: Andy Reid on Dave Toub’s job security: ‘He’s okay’",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Andy Reid",
+        "Dave Toub"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "eb5cf7b2-7708-36ef-a7a9-dc553a7eba83",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-look-towards-110000699.html",
+      "title": "The Bear’s Den: Bears look towards Jacksonville Jaguars challenge this week",
+      "body_text": "The Bears had the weekend off (more or less), and only the Minnesota Vikings kept pace in the NFCN race.﻿",
+      "author": "",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Jacksonville Jaguars",
+        "The Bears",
+        "Minnesota Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "324a8fb7-b001-3971-bb65-d056ea821967",
+      "url": "https://sports.yahoo.com/betting/articles/texans-betting-favorites-earn-seventh-104322871.html",
+      "title": "Texans are the betting favorites to earn the seventh and final AFC playoff berth",
+      "body_text": "Right now, the Texans are on the outside looking in at the NFL playoff race.",
+      "author": "",
+      "published_at": "2026-11-30T10:43:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "4905ccb8-c7a9-3f18-b987-2216f9c8a1f0",
+      "url": "https://sports.yahoo.com/nfl/articles/things-think-giants-winning-really-100000192.html",
+      "title": "‘Things I think’: The Giants are winning, that’s all that really matters",
+      "body_text": "It doesn’t always look good, but it doesn’t have to.",
+      "author": "",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "7af46dfd-fb2a-3aa8-bc61-b353f05ba746",
+      "url": "https://sports.yahoo.com/nfl/articles/7-winners-losers-patriots-win-100000262.html",
+      "title": "7 winners and losers from the Patriots’ win over the Chargers",
+      "body_text": "Rhamondre Stevenson, Hunter Henry, and other noteworthy players from Week 12.",
+      "author": "",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chargers Rhamondre",
+        "Hunter Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0033090"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e66a3b47-4d56-3713-af63-a61682eb2deb",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-victory-monday-real-100000755.html",
+      "title": "Golden Nuggets: This Victory Monday is real. Let’s party",
+      "body_text": "Your daily San Francisco 49ers news for Monday, November 30th, 2026",
+      "author": "",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "This Victory",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "4e98f343-8753-305d-bc67-44830123bb7f",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-tua-tagovailoa-daniel-095824839.html",
+      "title": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
+      "body_text": "With Browns quarterback Deshaun Watson likely out for the season, Cleveland may look to add a quarterback.",
+      "author": "",
+      "published_at": "2026-11-30T09:58:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Tua Tagovailoa",
+        "Daniel Jones",
+        "Browns With",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0023459",
+        "00-0036212",
+        "00-0035710",
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "44fff84d-8207-322a-9415-e6a61951c936",
+      "url": "https://sports.yahoo.com/betting/articles/patriots-vs-bills-opening-odds-095510918.html",
+      "title": "Patriots vs. Bills opening odds: Pats massive underdogs in AFC East clash",
+      "body_text": "Spread, money line and over/under for Patriots vs. Bills in Week 13.",
+      "author": "",
+      "published_at": "2026-11-30T09:55:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ef74fb02-f1e6-332b-add7-496bab9fc621",
+      "url": "https://sports.yahoo.com/nfl/articles/report-deshaun-watson-hospitalized-browns-093407617.html",
+      "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
+      "body_text": "Watson is expected to miss the rest of the season after injuring his knee in Sunday night's loss to the Raiders.",
+      "author": "",
+      "published_at": "2026-11-30T09:34:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "a76ca6df-5cc0-3a72-984e-8a35a898a423",
+      "url": "https://sports.yahoo.com/nfl/articles/why-kyle-shanahan-greatest-offensive-083032675.html",
+      "title": "Why Kyle Shanahan is the greatest offensive architect of his era",
+      "body_text": "The San Francisco 49ers are 10-1 and their brilliant head coach already looks like he belongs in the Hall of Fame",
+      "author": "",
+      "published_at": "2026-11-30T08:30:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Why Kyle",
+        "The San"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "86bd869e-525a-432e-8694-fa0e304b0c99",
+      "url": "https://sports.yahoo.com/nfl/article/browns-qb-deshaun-watson-carted-off-with-significant-leg-injury-in-loss-to-raiders-045420997.html",
+      "title": "Browns QB Deshaun Watson carted off with 'significant' leg injury in loss to Raiders",
+      "body_text": "Watson took some contact from the Las Vegas defense near the sideline in the final minutes of the game.",
+      "author": "Kari Anderson",
+      "published_at": "2026-11-30T04:22:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "Raiders Watson",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "e6b61d2a-2778-4b35-92be-9b9e2fef672a",
+      "url": "https://sports.yahoo.com/nfl/article/6-instant-takeaways-from-nfl-week-12-should-seahawks-bench-sam-darnold--bears-lions--joe-milton-thanksgiving-thrillers-070343690.html",
+      "title": "6 INSTANT takeaways from NFL Week 12: should Seahawks BENCH Sam Darnold? + Bears-Lions & Joe Milton Thanksgiving thrillers",
+      "body_text": "Nate Tice & Hayden Winks give their instant takeaways from Week 12 of NFL action.",
+      "author": "Nate Tice,Hayden Winks",
+      "published_at": "2026-11-30T07:03:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sam Darnold",
+        "Joe Milton",
+        "Nate Tice",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [
+        "00-0034869",
+        "00-0039398"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "5b42aae1-c79c-3534-9794-a589b4d936df",
+      "url": "https://sports.yahoo.com/nfl/articles/deshaun-watson-suffers-significant-leg-065826847.html",
+      "title": "Deshaun Watson suffers significant leg injury late in Week 12 loss",
+      "body_text": "Deshaun Watson passed for 270 yards and a TD but sustained a significant leg injury late in the team's Week 12 loss to Las Vegas.",
+      "author": "",
+      "published_at": "2026-11-30T06:58:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "db9bd2be-a69e-39c8-a33f-0bb2944daf3e",
+      "url": "https://sports.yahoo.com/nfl/articles/statement-49ers-win-puts-seahawks-065139422.html",
+      "title": "Statement 49ers win puts Seahawks in trouble - NFL week 12",
+      "body_text": "The San Francisco 49ers produced a fine comeback to beat the Seattle Seahawks in week 12 and leave the Super Bowl champions in danger of missing the play-offs.",
+      "author": "",
+      "published_at": "2026-11-30T06:51:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The San",
+        "Seattle Seahawks",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "03e9ea38-a576-38d5-a2d5-6ad90f2727bc",
+      "url": "https://sports.yahoo.com/nfl/articles/historic-comebacks-much-more-weeks-070000012.html",
+      "title": "Historic comebacks and much more in this week's Roob's Eagles Stats",
+      "body_text": "The Eagles' comeback from 21 points down was the fourth-largest in franchise history.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Stats",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "06b8d3a2-4260-343e-bdc7-dfb1da7085d4",
+      "url": "https://sports.yahoo.com/nfl/articles/inside-tape-joe-milton-makes-120517172.html",
+      "title": "Inside the Tape: Joe Milton makes the impossible look routine against Dallas",
+      "body_text": "Joe Milton finished 21-for-31 for 331 yards and three touchdown passes.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Dallas Joe"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "164b4f16-a8b1-33a7-8329-430df0aeb149",
+      "url": "https://sports.yahoo.com/nfl/articles/jake-elliott-proves-again-hes-103906297.html",
+      "title": "Jake Elliott proves again he's one of the great long-distance kickers in history",
+      "body_text": "Elliot is the second kicker in NFL history with two last-minute 59-yard game winners while trailing.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jake Elliott"
+      ],
+      "resolved_player_ids": [
+        "00-0033787"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "19644dc9-1fdd-3126-9e8a-40c2736ea557",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-joe-milton-leads-140935543.html",
+      "title": "Roob's Observations as Joe Milton leads Eagles' miraculous comeback over Cowboys",
+      "body_text": "The Eagles pulled off the largest Thanksgiving comeback in NFL history, beating the Cowboys 39-38 after trailing 31-10 in the third quarter.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Cowboys The"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "1dc646dd-6bd6-35f6-9452-51d805083359",
+      "url": "https://sports.yahoo.com/nfl/articles/ty-robinson-plays-role-unlikely-070000793.html",
+      "title": "Ty Robinson plays role of unlikely hero in Eagles' Thanksgiving win",
+      "body_text": "Ty Robinson played the role of unlikely hero in the Eagles' 39-38 comeback win on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ty Robinson"
+      ],
+      "resolved_player_ids": [
+        "00-0040662"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "1dc92030-711b-3a3e-8747-9cdd94aa16be",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-ready-ride-joe-miltons-070000598.html",
+      "title": "Eagles ready to ride Joe Milton's confidence (and arm) as far as it takes them",
+      "body_text": "Joe Milton has a strong right arm and a ton of confidence; the Eagles are ready to rally behind him for a run.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2a5ff106-b087-3348-ace4-b07c329c5795",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-winners-losers-164051325.html",
+      "title": "NFL Week 12 winners and losers: 49ers stun Seahawks, Giants survive Colts",
+      "body_text": "Here are the best and worst performers from Sunday's Week 12 games.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Colts Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "2de07562-9548-35f3-b82a-a75dd9002e40",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-grades-position-wild-comeback-001000424.html",
+      "title": "Eagles grades by position after wild comeback over Cowboys on Thanksgiving",
+      "body_text": "Here's a look at the report card after the Eagles' thrilling 39-38 win over the Cowboys on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thanksgiving Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3e5f5acd-d8d9-33dd-8a69-189e6ac4efbc",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-miltons-magical-performance-leads-070000836.html",
+      "title": "Joe Milton's magical performance leads Eagles to historic comeback vs. Cowboys",
+      "body_text": "He joined the Eagles 41 days ago. This was his third career start. And he did this?",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "54327a9a-b63f-305c-9099-f39a02c63b22",
+      "url": "https://sports.yahoo.com/nfl/articles/waiting-10-remarkable-joe-milton-130336242.html",
+      "title": "Waiting for 10 remarkable Joe Milton stats? Here they are!",
+      "body_text": "Weeks after joining the Eagles, Milton completed 21 of 31 attempts for 331 yards and added a 15-yard rushing touchdown on Thursday.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "7b2c20c9-a1f6-3a70-857b-39b5b26dcef0",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-pondering-joe-070000624.html",
+      "title": "Roob's Eagles Observations: Pondering Joe Milton's future after Cowboys comeback",
+      "body_text": "What's next for Milton after his Thanksgiving heroics? Where does the Eagles' comeback against the Cowboys rank in franchise history?",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Observations",
+        "Pondering Joe"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a9202d50-87e8-3e9e-be24-d546d6af1f0c",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-could-barely-walk-070000324.html",
+      "title": "DeVonta Smith could barely walk but he still finished off crazy win",
+      "body_text": "DeVonta Smith had a career game on Thanksgiving and proved he's just as tough as he is talented.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c21f0644-4145-31c7-a087-be0e50d30828",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-dallas-goedert-questionable-140935504.html",
+      "title": "Eagles injury update: Dallas Goedert ruled out vs. Cowboys",
+      "body_text": "After Cooper DeJean went down in the first quarter, another Eagle has an injury status early in the game.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Goedert",
+        "Cowboys After"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "cffd5cd3-29ea-32c1-9171-8f7c07abd8e7",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-snap-counts-adjusting-dallas-070000271.html",
+      "title": "Eagles snap counts: Adjusting after Dallas Goedert left Thanksgiving game",
+      "body_text": "Here's a complete look at Eagles' snap counts from their 39-38 win over the Cowboys on Thanksgiving.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Goedert"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "f982cd8c-1db4-3611-a291-569c7c414b22",
+      "url": "https://sports.yahoo.com/nfl/articles/takeaways-fernando-mendoza-raiders-beat-233150106.html",
+      "title": "Takeaways as Fernando Mendoza, Raiders beat Browns on Sunday Night Football",
+      "body_text": "Deshaun Watson couldn't control the game in the second half as Mendoza earned his first NFL win.",
+      "author": "",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fernando Mendoza",
+        "Sunday Night",
+        "Football Deshaun"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "1766655e-4b0d-3e72-a3e0-d99003642a90",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-raiders-still-054955776.html",
+      "title": "AFC Playoff Picture: Raiders are still alive heading into the bye week",
+      "body_text": "The Las Vegas Raiders are alive for a playoff run heading into December after huge road win vs the Browns",
+      "author": "",
+      "published_at": "2026-11-30T05:49:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Las",
+        "Vegas Raiders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    }
+  ]
+}

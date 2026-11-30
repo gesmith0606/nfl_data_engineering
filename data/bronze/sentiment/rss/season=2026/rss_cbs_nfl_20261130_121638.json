@@ -1,0 +1,576 @@
+{
+  "fetch_run_id": "503cc1be-3d69-403a-906f-bf7552b0c419",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-11-30T12:16:38.431915+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "2b9dc171-970d-4ffb-a083-309c4ed8cd0b",
+      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+      "title": "Deshaun Watson injury: Browns quarterback suffered 'significant' knee injury",
+      "body_text": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Cleveland Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
+      "author": "Zachary Pereles",
+      "published_at": "2026-11-30T12:09:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Deshaun Watson",
+        "Cleveland Browns",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "9d49421c-ba83-4a1f-b533-b46d8e5c7d98",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+      "title": "NFL Week 12 grades: 49ers earn high marks for stunning comeback, Giants get 'C+' for wild win",
+      "body_text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty",
+      "author": "John Breech",
+      "published_at": "2026-11-30T04:57:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1cd46e3e-0247-487f-8b1e-824f82013a8c",
+      "url": "https://www.cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife/",
+      "title": "49ers' Kyle Juszczyk says Nick Emmanwori 'crossed the line' with comments about his wife",
+      "body_text": "Juszczyk alleged that Emmanwori made vulgar remarks about his wife during a postgame confrontation",
+      "author": "Jordan Dajani",
+      "published_at": "2026-11-30T02:43:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kyle Juszczyk",
+        "Nick Emmanwori"
+      ],
+      "resolved_player_ids": [
+        "00-0029892",
+        "00-0040733"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "950a0d81-ac02-4aac-9b3c-9a68f77d4260",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-overreactions-joe-milton-anthony-richardson-broncos-playoffs/",
+      "title": "NFL Week 12 overreactions: Joe Milton, Anthony Richardson to start in 2027? Sam Darnold should be benched?",
+      "body_text": "With a record 57 starting quarterbacks already used this season, Joe Milton, Anthony Richardson Sr. and several emerging stars headline this week's biggest NFL overreactions and reality checks",
+      "author": "Zachary Pereles",
+      "published_at": "2026-11-30T02:37:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Anthony Richardson",
+        "Sam Darnold",
+        "Anthony Richardson Sr"
+      ],
+      "resolved_player_ids": [
+        "00-0039398",
+        "00-0039164",
+        "00-0034869"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "3048b565-e14f-42fb-bf73-a227c444719f",
+      "url": "https://www.cbssports.com/nfl/news/mike-macdonald-wont-reveal-seahawks-replace-sam-darnold-drew-lock-loss/",
+      "title": "Mike Macdonald won't reveal if Seahawks will replace Sam Darnold with Drew Lock after loss: 'Need to evaluate'",
+      "body_text": "Darnold threw two interceptions as the Seahawks blew a 14-point lead in the second half",
+      "author": "Zachary Pereles",
+      "published_at": "2026-11-30T01:56:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Macdonald",
+        "Sam Darnold",
+        "Drew Lock"
+      ],
+      "resolved_player_ids": [
+        "00-0034869",
+        "00-0035704"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "c7a08c1a-5214-4e79-9bb4-a15f9d6c1d00",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
+      "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+      "body_text": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 13",
+      "author": "Kevin Steimle",
+      "published_at": "2026-11-30T01:54:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "b84ad5a8-ff04-4fde-b069-f362d63940e2",
+      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
+      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
+      "body_text": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
+      "author": "Dustin Baker",
+      "published_at": "2026-11-30T01:02:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "eb9d29d1-5ff0-4a69-be6e-7363eee11b1c",
+      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-todays-games/",
+      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for today's games",
+      "body_text": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Ryan Wooden",
+      "published_at": "2026-11-30T01:00:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Top Week",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c42dd198-284b-42c9-971f-ca6c61d48c75",
+      "url": "https://www.cbssports.com/prediction/news/raiders-vs-browns-odds-picks-use-kalshi-promo-code-cbssports55-for-55-bonus-sunday-night-football/",
+      "title": "Raiders vs. Browns odds, picks: Use Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday Night Football",
+      "body_text": "Here's a closer look at the top trading markets available at Kalshi for Las Vegas vs. Cleveland on Sunday Night Football in Week 12",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-11-30T00:54:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Kalshi",
+        "Sunday Night",
+        "Football Here",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "77caa484-4990-4620-86b7-867d23b83b7d",
+      "url": "https://www.cbssports.com/betting/news/raiders-vs-browns-prediction-odds-betting-preview-prediction-sunday-night-football-picks-best-bets/",
+      "title": "Raiders vs. Browns prediction, odds, betting preview, prediction: Sunday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Raiders vs. Browns on Sunday Night Football",
+      "author": "Blake Von Hagen",
+      "published_at": "2026-11-30T00:53:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0be2f616-2170-464f-9485-3a42edd76f25",
+      "url": "https://www.cbssports.com/prediction/news/nfl-week-12-raiders-vs-browns-odds-best-sunday-night-football-first-touchdown-scorer-picks-nfl-predictions/",
+      "title": "NFL Week 12 Raiders vs. Browns odds: Best Sunday Night Football first touchdown scorer picks, NFL predictions",
+      "body_text": "Here are our top picks for first touchdown prediction markets on Week 12's Cleveland Browns vs. Las Vegas Raiders matchup",
+      "author": "Nick Stellini",
+      "published_at": "2026-11-30T00:50:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Sunday",
+        "Night Football",
+        "Cleveland Browns",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "7a9b0cc2-67bc-4e9a-a8a0-77be4dfda42d",
+      "url": "https://www.cbssports.com/prediction/news/raiders-vs-browns-odds-nfl-week-12-predictions-use-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Raiders vs. Browns odds, NFL Week 12 predictions: Use Polymarket promo code CBSSPORTS to get a $25 bonus",
+      "body_text": "Use the latest Polymarket promo code to make Raiders vs. Browns predictions in NFL Week 12",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-11-30T00:50:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "dd4ef9a4-3c03-4e2c-95d7-d02de76f0733",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-raiders-vs-browns-sunday-night-football-nfl-week-12/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Raiders vs. Browns Sunday Night Football, NFL Week 12",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFL Week 12 Raiders vs. Browns SNF matchup",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-11-30T00:47:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Browns Sunday",
+        "Night Football",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "2149d399-7806-4d38-970e-b7a371fb5fca",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-score-55-bonus-for-browns-raiders-nfl-sunday-night-football-picks/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Browns vs. Raiders, NFL Sunday Night Football picks",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on all of Sunday's NFL Week 12 action",
+      "author": "Ryan Wooden",
+      "published_at": "2026-11-30T00:44:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "2381f708-8459-4cb2-bdd6-a8b5b8f92612",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-winners-and-losers-giants-survive-nfc-east-lead-ravens-wild-card-crumble/",
+      "title": "NFL Week 12 winners and losers: Sam Darnold costs Seahawks in rivalry loss, Giants survive scare atop NFC East",
+      "body_text": "The Giants' path to the postseason is straightforward, but the Seahawks have work to do after blowing a two-score lead in a divisional rivalry game",
+      "author": "Carter Bahns",
+      "published_at": "2026-11-30T00:53:29+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sam Darnold",
+        "East The"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "706742b7-4ace-49a9-9235-27cdca7858ca",
+      "url": "https://www.cbssports.com/betting/news/raiders-vs-browns-picks-nfl-week-12-predictions-player-props-brinsons-best-bets-for-sunday-night-football/",
+      "title": "Raiders vs. Browns picks, NFL Week 12 predictions, player props: Brinson's best bets for Sunday Night Football",
+      "body_text": "Cleveland laying six points in wet, windy weather headlines the best bets, along with rushing props for Quinshon Judkins and Fernando Mendoza",
+      "author": "Will Brinson",
+      "published_at": "2026-11-29T23:30:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Cleveland",
+        "Quinshon Judkins",
+        "Fernando Mendoza"
+      ],
+      "resolved_player_ids": [
+        "00-0040784"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "b1f40e93-11a7-4d7f-8481-a9ce0e68286c",
+      "url": "https://www.cbssports.com/nfl/news/jets-david-bailey-defensive-player-of-the-year-campaign-dominant-rookie-season/",
+      "title": "Jets' David Bailey has eyes set on Defensive Player of the Year campaign in dominant rookie season",
+      "body_text": "Bailey's two sacks in Week 12 placed him in rare company.",
+      "author": "Carter Bahns",
+      "published_at": "2026-11-29T22:57:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "David Bailey",
+        "Defensive Player"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "0aa78635-a926-45a8-9140-1a899a7b90f4",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-bets-free-nba-league-pass-browns-raiders-sunday-night-football/",
+      "title": "Use DraftKings promo code to get $200 bonus bets, free NBA League Pass, Browns-Raiders, Sunday Night Football",
+      "body_text": "DraftKings offers $200 in bonus bets and three free months of NBA League Pass after your first $5 wager for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-11-29T22:15:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "League Pass",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "d1b9b19f-170f-48f5-9f02-062d1aceac01",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-browns-raiders-sunday-night-football-betting/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Browns vs. Raiders, Sunday Night Football betting",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-11-29T22:13:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "9bcd32a8-e0d4-4414-8888-fa8e280762bc",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-250-bonus-bets-browns-raiders-nfl-sunday-night-football-picks/",
+      "title": "Use FanDuel promo code to get $250 bonus bets for Browns vs. Raiders, NFL Sunday Night Football picks",
+      "body_text": "Sign up to wager on Sunday NFL Week 12 games with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-11-29T22:04:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "38417f8f-a335-48d6-b8c1-49c3f5667ce7",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-raiders-browns-nfl-sunday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Raiders vs. Browns, NFL Sunday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-11-29T21:56:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "f5f5d352-9ecd-4e01-856d-cc53af6f3717",
+      "url": "https://www.cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens/",
+      "title": "Texans lose key defensive star: Will Anderson Jr. ruled out for remainder of game vs. Ravens",
+      "body_text": "Anderson is among the Defensive Player of the Year favorites",
+      "author": "Zachary Pereles",
+      "published_at": "2026-11-29T20:11:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Anderson Jr",
+        "Ravens Anderson",
+        "Defensive Player"
+      ],
+      "resolved_player_ids": [
+        "00-0039108"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "46b3f004-b6f7-4c28-93e4-53a7f1209537",
+      "url": "https://www.cbssports.com/prediction/news/seahawks-vs-49ers-odds-nfl-week-12-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-sunday/",
+      "title": "Seahawks vs. 49ers odds, NFL Week 12 picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday",
+      "body_text": "We'll look at the prediction markets available for Seahawks vs. 49ers in NFL Week 12 action on Kalshi",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-11-29T19:50:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "68fad247-57ef-4b46-9987-6ceb3b2047c4",
+      "url": "https://www.cbssports.com/betting/news/commanders-vs-cardinals-odds-picks-prediction-spread-nfl-week-12-betting-preview-best-bets/",
+      "title": "Commanders vs. Cardinals odds, picks, prediction, spread: NFL Week 12 betting preview, best bets",
+      "body_text": "Here's everything bettors need to know for Commanders vs. Cardinals in NFL Week 12",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-11-29T19:50:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "cd4d8170-78bd-4666-a120-48b2749e922d",
+      "url": "https://www.cbssports.com/prediction/news/patriots-vs-chargers-odds-nfl-week-12-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-on-sunday/",
+      "title": "Patriots vs. Chargers odds, NFL Week 12 picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus on Sunday",
+      "body_text": "Here's a closer look at the top trading markets available at Kalshi for New England vs. Los Angeles as part of NFL Week 12 on  Sunday",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-11-29T19:40:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here",
+        "New England",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "10ed52bc-11d5-40c7-a72f-736f7317c256",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-bench-harrison-butker-disastrous-start-justin-tucker-week-13/",
+      "title": "Chiefs bench Harrison Butker after disastrous start: Justin Tucker will handle kicking duties in Week 13",
+      "body_text": "The Kansas City kicker is having by far the worst season of his 10-year career.",
+      "author": "John Breech",
+      "published_at": "2026-11-29T18:25:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Harrison Butker",
+        "Justin Tucker",
+        "The Kansas"
+      ],
+      "resolved_player_ids": [
+        "00-0033303",
+        "00-0029597"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7a15b57d-372b-4317-8d6c-7271f028cf77",
+      "url": "https://www.cbssports.com/nfl/news/eagles-joe-milton-resisted-leaving-cowboys-thanksgiving-comeback/",
+      "title": "Joe Milton resisted leaving Cowboys after being signed by Eagles but may have found a home in Philly",
+      "body_text": "The former Dallas practice squad quarterback initially resisted joining Philadelphia, only to engineer a historic 21-point Thanksgiving comeback against his old team",
+      "author": "Jordan Dajani",
+      "published_at": "2026-11-29T18:18:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Philly The"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ff2b5bc8-c195-4b03-8f97-b63c9940e572",
+      "url": "https://www.cbssports.com/nfl/news/bill-cowher-on-steelers-decision-move-on-aaron-rodgers-no-man-bigger-team/",
+      "title": "Bill Cowher on Steelers' decision to move on from Aaron Rodgers: 'No man is bigger than the team'",
+      "body_text": "Cowher praised Pittsburgh's leadership for their handling of what was a difficult situation",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-11-29T21:02:01+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bill Cowher",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "d7d5e64e-e50c-4107-a6aa-4b26410a3718",
+      "url": "https://www.cbssports.com/nfl/news/a-j-brown-injured-reserve-patriots-pro-bowl-wr-latest-whiff-aging-receiver-bad-trade/",
+      "title": "A.J. Brown to injured reserve again: Patriots join list of bad trades for aging receivers",
+      "body_text": "The three-time Pro Bowl receiver is set to post career lows in receiving, joining a long list of regrettable WR trades.",
+      "author": "Garrett Podell",
+      "published_at": "2026-11-29T18:16:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "4ffe2c4d-7fa0-4191-8046-28b72d396fd6",
+      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-predictions-best-bets-player-props-for-nov-29/",
+      "title": "NFL picks against the spread, Week 12 2026: Expert ATS picks, predictions, best bets, player props for Nov. 29",
+      "body_text": "The SportsLine experts have locked in their top Week 12 picks from this week's NFL schedule, see who they are backing and fading here",
+      "author": "Owen OBrien",
+      "published_at": "2026-11-29T17:44:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0c60b7f5-f91a-4b25-aaee-d6591b3f8f8d",
+      "url": "https://www.cbssports.com/betting/news/2026-week-12-nfl-player-props-picks-odds-best-bets-for-sunday-games-include-derrick-henry-trevor-lawrence/",
+      "title": "2026 Week 12 NFL player props, picks, odds, best bets for Sunday games include Derrick Henry, Trevor Lawrence",
+      "body_text": "Bet on Week 12 NFL player props at NFL sportsbooks like DraftKings, FanDuel and BetMGM",
+      "author": "Ryan Wooden",
+      "published_at": "2026-11-29T17:43:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Derrick Henry",
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0036971"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "80dfaeca-187a-426b-b9a1-141e35455a76",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-12-matchups/",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups",
+      "body_text": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
+      "author": "Will Brinson",
+      "published_at": "2026-11-29T17:37:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kirk Cousins",
+        "Quinshon Judkins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604",
+        "00-0040784"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "f50c0e59-130c-48d5-a05f-0a644c6bbaaf",
+      "url": "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/",
+      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video, inactive for Week 12 game",
+      "body_text": "The team says it is gathering more information on the situation",
+      "author": "Jordan Dajani",
+      "published_at": "2026-11-29T16:49:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Blake Fisher"
+      ],
+      "resolved_player_ids": [
+        "00-0039857"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "35df2cf5-0f0d-4771-8b98-2cbc46d55eb0",
+      "url": "https://www.cbssports.com/prediction/news/titans-vs-jaguars-odds-nfl-week-12-picks-predictions-kalshi-promo-code-cbssports55-55-bonus-sunday/",
+      "title": "Titans vs. Jaguars odds, NFL Week 12 picks, predictions: Kalshi promo code CBSSPORTS55 for $55 bonus on Sunday",
+      "body_text": "Here's a look at the top trading markets available at Kalshi for Sunday's NFL Week 12 game between Tennessee and Jacksonville",
+      "author": "James Holliman",
+      "published_at": "2026-11-29T16:43:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "2820521a-dbb2-4a97-88e0-42fe35a0fdf9",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-bets-today-for-week-12-2026/",
+      "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-11-29T16:36:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "3b964af0-32bb-49e2-8712-3281dcf155f0",
+      "url": "https://www.cbssports.com/prediction/news/falcons-vs-vikings-odds-picks-use-best-kalshi-promo-code-cbssports55-55-bonus-sunday-nfl-week-12/",
+      "title": "Falcons vs. Vikings odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus on Sunday in NFL Week 12",
+      "body_text": "The Falcons meet the Vikings in Week 12 and here's how you can trade on the game with Kalshi",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-11-29T16:43:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Falcons"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    }
+  ]
+}

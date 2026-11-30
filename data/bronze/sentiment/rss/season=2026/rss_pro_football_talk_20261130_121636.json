@@ -1,0 +1,483 @@
+{
+  "fetch_run_id": "503cc1be-3d69-403a-906f-bf7552b0c419",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-11-30T12:16:36.466488+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-stroud-on-playoff-push-weve-been-here-before-we-know-we-can-do-it",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-stroud-on-playoff-push-weve-been-here-before-we-know-we-can-do-it",
+      "title": "C.J. Stroud on playoff push: We've been here before, we know we can do it",
+      "body_text": "The Texans' playoff hopes looked like they might be on life support a couple of times during Sunday's game against the Ravens, but they were resuscitated by the time the final whistle blew in Houston.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T12:03:20+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-didnt-surprise-myself-i-know-what-im-capable-of",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-didnt-surprise-myself-i-know-what-im-capable-of",
+      "title": "Anthony Richardson: I didn't surprise myself, I know what I'm capable of",
+      "body_text": "Anthony Richardson's first start since the 2024 season ended with a loss, but nothing about his or the overall offensive performance suggested the Colts were wrong to elevate him to the No. 1 quarterback spot on their depth chart.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T11:47:09+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-strengthens-mvp-position-despite-subpar-day-and-jahmyr-gibbs-is-lurking",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-strengthens-mvp-position-despite-subpar-day-and-jahmyr-gibbs-is-lurking",
+      "title": "Joe Burrow strengthens MVP position despite subpar day (and Jahmyr Gibbs is lurking)",
+      "body_text": "The fumes of Joe Burrow's five-game heater continue to fuel his case for MVP.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T11:39:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-wr-xavier-gipson-first-player-with-punt-return-rushing-tds-in-same-game-since-2015",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-wr-xavier-gipson-first-player-with-punt-return-rushing-tds-in-same-game-since-2015",
+      "title": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
+      "body_text": "The Giants were trailing by three when they forced a punt with around seven minutes left to play in Indianapolis on Sunday and they didn't need their offense to take the field to finish off their comeback win.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T11:35:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Xavier Gipson",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0038496"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-i-think-deebo-samuels-the-greatest-gadget-player-of-all-time",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-i-think-deebo-samuels-the-greatest-gadget-player-of-all-time",
+      "title": "Kyle Shanahan: I think Deebo Samuel's the greatest gadget player of all time",
+      "body_text": "The 49ers needed their best players to lead them back from a 14-point deficit in the second half against the Seahawks and they came through on both sides of the ball.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T11:24:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyle Shanahan",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-enter-bye-at-3-9-and-theres-no-reason-to-think-shane-steichen-will-be-fired",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-enter-bye-at-3-9-and-theres-no-reason-to-think-shane-steichen-will-be-fired",
+      "title": "Colts enter bye at 3-9, and there's no reason to think Shane Steichen will be fired",
+      "body_text": "On one hand, the Colts blew a 10-point lead at home against the Giants on Sunday — the same as they had six weeks earlier against the Titans.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T11:13:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Shane Steichen"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-the-betting-favorites-to-earn-the-seventh-and-final-afc-playoff-berth",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-the-betting-favorites-to-earn-the-seventh-and-final-afc-playoff-berth",
+      "title": "Texans are the betting favorites to earn the seventh and final AFC playoff berth",
+      "body_text": "Right now, the Texans are on the outside looking in at the NFL playoff race.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T10:43:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-tua-tagovailoa-daniel-jones-among-qbs-available-for-browns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-tua-tagovailoa-daniel-jones-among-qbs-available-for-browns",
+      "title": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
+      "body_text": "With Browns quarterback Deshaun Watson likely out for the season, Cleveland may look to add a quarterback.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T09:58:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Tua Tagovailoa",
+        "Daniel Jones",
+        "Browns With",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0023459",
+        "00-0036212",
+        "00-0035710",
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee",
+      "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
+      "body_text": "Watson is expected to miss the rest of the season after injuring his knee in Sunday night's loss to the Raiders.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T09:34:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
+      "body_text": "The Browns looked poised to make the playoffs — until Sunday night, when they lost a game, and lost Deshaun Watson.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T05:45:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Browns",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-on-seattle-insults-thats-every-week-for-me",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-on-seattle-insults-thats-every-week-for-me",
+      "title": "Christian McCaffrey on Seattle insults: \"That's every week for me\"",
+      "body_text": "After Sunday's game against the Seahawks, 49ers fullback Kyle Juszczyk explained that Seattle safety Nick Emmanwori hurled some insults regarding Juszczyk's wife.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T05:25:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "After Sunday",
+        "Kyle Juszczyk",
+        "Nick Emmanwori"
+      ],
+      "resolved_player_ids": [
+        "00-0029892",
+        "00-0040733"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-deshaun-watson-injury-it-does-not-look-good",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-deshaun-watson-injury-it-does-not-look-good",
+      "title": "Todd Monken on Deshaun Watson injury: It does not look good",
+      "body_text": "Monken told reporters postgame that Watson suffered a \"significant\" injury.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T04:57:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Todd Monken",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-4-24-cam-ward-has-most-qb-losses-in-first-two-seasons-since-1950",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-4-24-cam-ward-has-most-qb-losses-in-first-two-seasons-since-1950",
+      "title": "At 4-24, Cam Ward has most QB losses in first two seasons since 1950",
+      "body_text": "The Titans lost again on Sunday, falling to 1-10 for the second straight season.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T04:45:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cam Ward",
+        "The Titans"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-fernando-mendoza-gets-first-win-raiders-defeat-browns-16-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-fernando-mendoza-gets-first-win-raiders-defeat-browns-16-13",
+      "title": "Sunday Night Football: Fernando Mendoza gets first win, Raiders defeat Browns 16-13",
+      "body_text": "Fernando Mendoza has win No. 1.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T04:37:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sunday Night",
+        "Fernando Mendoza"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watson-carted-off-the-field-with-apparent-leg-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watson-carted-off-the-field-with-apparent-leg-injury",
+      "title": "Deshaun Watson carted off the field with apparent leg injury",
+      "body_text": "Watson suffered the injury late in the fourth quarter of the contest.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T04:22:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-tosses-td-after-browns-fumble-second-half-kickoff",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-tosses-td-after-browns-fumble-second-half-kickoff",
+      "title": "Fernando Mendoza tosses TD after Browns fumble second-half kickoff",
+      "body_text": "Mendoza connected with Michael Mayer in the end zone to tie the game at 10-10.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T03:11:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Fernando Mendoza",
+        "Michael Mayer"
+      ],
+      "resolved_player_ids": [
+        "00-0039066"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
+      "title": "Judge in Jon Gruden's case against NFL believes he's being \"gaslit\" by Gruden",
+      "body_text": "Former NFL coach Jon Gruden fought to have his case against the league and Commissioner Roger Goodell resolved in open court.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T03:01:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jon Gruden",
+        "Gruden Former",
+        "Commissioner Roger"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jerry-jeudy-td-gives-browns-10-3-halftime-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jerry-jeudy-td-gives-browns-10-3-halftime-lead",
+      "title": "Sunday Night Football: Jerry Jeudy TD gives Browns 10-3 halftime lead",
+      "body_text": "Once again, Cleveland's offense came alive with a two-minute drive in the second quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T02:56:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sunday Night",
+        "Jerry Jeudy"
+      ],
+      "resolved_player_ids": [
+        "00-0036407"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-questionable-to-return-with-hip-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-questionable-to-return-with-hip-injury",
+      "title": "Treylon Burks questionable to return with hip injury",
+      "body_text": "Commanders receiver Treylon Burks was carted to the locker room from the sideline and is officially questionable to return with a hip injury.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-29T21:58:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Treylon Burks"
+      ],
+      "resolved_player_ids": [
+        "00-0037742"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-have-three-ints-off-josh-johnson-but-are-tied-with-cardinals-7-7-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-have-three-ints-off-josh-johnson-but-are-tied-with-cardinals-7-7-at-halftime",
+      "title": "Commanders have three INTs off Josh Johnson, but are tied with Cardinals 7-7 at halftime",
+      "body_text": "The Commanders have intercepted three passes off of quarterback Josh Johnson.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-29T22:48:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Johnson",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [
+        "00-0026300"
+      ],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-win-27-17-hand-cardinals-12th-consecutive-home-loss",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-win-27-17-hand-cardinals-12th-consecutive-home-loss",
+      "title": "Commanders win 27-17, hand Cardinals 12th consecutive home loss",
+      "body_text": "Arizona has not won a game at home since Sept. 14, 2025.",
+      "author": "Myles Simmons",
+      "published_at": "2026-11-30T00:26:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-a-j-brown-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-a-j-brown-on-injured-reserve",
+      "title": "Patriots place A.J. Brown on injured reserve",
+      "body_text": "Brown will miss at least the next four games with a hamstring injury.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-28T21:21:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-qb-dj-uiagalelei-loses-two-fumbles-rhamondre-stevenson-scores-two-patriots-tds",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-qb-dj-uiagalelei-loses-two-fumbles-rhamondre-stevenson-scores-two-patriots-tds",
+      "title": "Chargers QB DJ Uiagalelei loses two fumbles, Rhamondre Stevenson scores two Patriots TDs",
+      "body_text": "Chargers quarterback DJ Uiagalelei is not having a good first start.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-29T22:04:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Rhamondre Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-scores-four-touchdowns-as-patriots-blow-out-chargers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-scores-four-touchdowns-as-patriots-blow-out-chargers",
+      "title": "Rhamondre Stevenson scores four touchdowns as Patriots blow out Chargers",
+      "body_text": "The Patriots' backup quarterback, Tommy DeVito, played well. The Chargers' backup quarterback, DJ Uiagalelei, did not",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T00:07:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Rhamondre Stevenson",
+        "Chargers The",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/reportl-cal-g-m-ron-rivera-is-the-favorite-to-become-the-next-cal-coach",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/reportl-cal-g-m-ron-rivera-is-the-favorite-to-become-the-next-cal-coach",
+      "title": "Report: Cal G.M. Ron Rivera is the favorite to become the next Cal coach",
+      "body_text": "Ron Rivera, a two-time NFL coach of the year who coached the Panthers for nine seasons and the Commanders for four, is currently the G.M. of the Cal football program.",
+      "author": "Mike Florio",
+      "published_at": "2026-11-30T02:18:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ron Rivera"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-questionable-with-shoulder-injury-seahawks-up-7-3",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-questionable-with-shoulder-injury-seahawks-up-7-3",
+      "title": "Zach Charbonnet returns after hurting shoulder, Seahawks up 7-3",
+      "body_text": "The Seahawks have their first points of the day, but their offense has taken an injury hit.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-29T22:05:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zach Charbonnet",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deforest-buckner-goes-to-locker-room-with-upper-body-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deforest-buckner-goes-to-locker-room-with-upper-body-injury",
+      "title": "DeForest Buckner goes to locker room with upper body injury",
+      "body_text": "The 49ers lost a defensive starter to an injury in the second quarter of Sunday's game against the Seahawks.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-29T22:34:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-11th-touchdown-of-2026-puts-seahawks-up-14-3",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-11th-touchdown-of-2026-puts-seahawks-up-14-3",
+      "title": "Jaxon Smith-Njigba's 11th touchdown of 2026 puts Seahawks up 14-3",
+      "body_text": "Everyone facing the Seahawks knows that they want to get the ball to wide receiver Jaxon Smith-Njigba and everyone facing the Seahawks tries to stop that from happening, but no one is having much success.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-29T22:40:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-stretch-lead-to-17-3-before-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-stretch-lead-to-17-3-before-halftime",
+      "title": "Seahawks stretch lead to 17-3 before halftime",
+      "body_text": "The first half of Sunday's game at Levi's Stadium has gone about as well as the Seahawks' trip to the stadium for the Super Bowl in February.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-29T22:57:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cut-seahawks-lead-to-17-10-before-end-of-third-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cut-seahawks-lead-to-17-10-before-end-of-third-quarter",
+      "title": "49ers cut Seahawks lead to 17-10 before end of third quarter",
+      "body_text": "The 49ers came into the second half down 14 points, but their defense has kept the Seahawks from tacking on any points and their offense is showing some life late in the third quarter.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-29T23:42:53+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    }
+  ]
+}
