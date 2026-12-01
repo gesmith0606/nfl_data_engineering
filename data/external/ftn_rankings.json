@@ -1,6 +1,6 @@
 {
   "source": "ftn",
-  "fetched_at": "2026-11-29T12:15:07.506553+00:00",
+  "fetched_at": "2026-12-01T12:22:39.389510+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -957,7 +957,7 @@
     {
       "player_name": "Daniel Jones",
       "position": "QB",
-      "team": "FA",
+      "team": "ATL",
       "external_rank": 137,
       "rank": 137
     },
@@ -1279,7 +1279,7 @@
     {
       "player_name": "Jauan Jennings",
       "position": "WR",
-      "team": "MIN",
+      "team": "FA",
       "external_rank": 195,
       "rank": 183
     },
@@ -2007,7 +2007,7 @@
     {
       "player_name": "AJ Dillon",
       "position": "RB",
-      "team": "CAR",
+      "team": "FA",
       "external_rank": 306,
       "rank": 287
     },

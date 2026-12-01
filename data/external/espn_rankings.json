@@ -1,6 +1,6 @@
 {
   "source": "espn",
-  "fetched_at": "2026-11-30T12:17:01.556474+00:00",
+  "fetched_at": "2026-12-01T12:22:36.428840+00:00",
   "players": [
     {
       "rank": 1,
@@ -11,10 +11,24 @@
     },
     {
       "rank": 4,
+      "player_name": "Bijan Robinson",
+      "position": "RB",
+      "team": "1",
+      "external_rank": 4
+    },
+    {
+      "rank": 6,
+      "player_name": "Trey McBride",
+      "position": "WR",
+      "team": "22",
+      "external_rank": 6
+    },
+    {
+      "rank": 7,
       "player_name": "Christian McCaffrey",
       "position": "RB",
       "team": "25",
-      "external_rank": 4
+      "external_rank": 7
     },
     {
       "rank": 8,
@@ -24,25 +38,11 @@
       "external_rank": 8
     },
     {
-      "rank": 9,
-      "player_name": "Bijan Robinson",
-      "position": "RB",
-      "team": "1",
-      "external_rank": 9
-    },
-    {
       "rank": 10,
-      "player_name": "Trey McBride",
-      "position": "WR",
-      "team": "22",
-      "external_rank": 10
-    },
-    {
-      "rank": 12,
       "player_name": "Kenneth Walker III",
       "position": "RB",
       "team": "12",
-      "external_rank": 12
+      "external_rank": 10
     },
     {
       "rank": 13,
@@ -52,24 +52,24 @@
       "external_rank": 13
     },
     {
-      "rank": 16,
+      "rank": 15,
       "player_name": "Javonte Williams",
       "position": "RB",
       "team": "6",
-      "external_rank": 16
+      "external_rank": 15
     },
     {
       "rank": 17,
-      "player_name": "Derrick Henry",
+      "player_name": "Jonathan Taylor",
       "position": "RB",
-      "team": "33",
+      "team": "11",
       "external_rank": 17
     },
     {
       "rank": 18,
-      "player_name": "Jonathan Taylor",
+      "player_name": "Derrick Henry",
       "position": "RB",
-      "team": "11",
+      "team": "33",
       "external_rank": 18
     },
     {
@@ -157,11 +157,11 @@
       "external_rank": 44
     },
     {
-      "rank": 46,
+      "rank": 48,
       "player_name": "Breece Hall",
       "position": "RB",
       "team": "20",
-      "external_rank": 46
+      "external_rank": 48
     },
     {
       "rank": 50,
@@ -185,11 +185,11 @@
       "external_rank": 52
     },
     {
-      "rank": 55,
+      "rank": 56,
       "player_name": "Quinshon Judkins",
       "position": "RB",
       "team": "5",
-      "external_rank": 55
+      "external_rank": 56
     },
     {
       "rank": 58,
@@ -242,16 +242,16 @@
     },
     {
       "rank": 69,
-      "player_name": "Ollie Gordon II",
+      "player_name": "Rhamondre Stevenson",
       "position": "RB",
-      "team": "15",
+      "team": "17",
       "external_rank": 69
     },
     {
       "rank": 70,
-      "player_name": "Rhamondre Stevenson",
+      "player_name": "Ollie Gordon II",
       "position": "RB",
-      "team": "17",
+      "team": "15",
       "external_rank": 70
     },
     {
@@ -486,11 +486,11 @@
       "external_rank": 153
     },
     {
-      "rank": 156,
+      "rank": 155,
       "player_name": "Justice Hill",
       "position": "RB",
       "team": "33",
-      "external_rank": 156
+      "external_rank": 155
     },
     {
       "rank": 158,
@@ -521,11 +521,11 @@
       "external_rank": 161
     },
     {
-      "rank": 163,
+      "rank": 162,
       "player_name": "Dalton Schultz",
       "position": "WR",
       "team": "34",
-      "external_rank": 163
+      "external_rank": 162
     },
     {
       "rank": 164,
@@ -703,18 +703,18 @@
       "external_rank": 225
     },
     {
-      "rank": 227,
+      "rank": 228,
       "player_name": "Emari Demercado",
       "position": "RB",
       "team": "34",
-      "external_rank": 227
+      "external_rank": 228
     },
     {
-      "rank": 231,
+      "rank": 232,
       "player_name": "Kendre Miller",
       "position": "RB",
       "team": "0",
-      "external_rank": 231
+      "external_rank": 232
     },
     {
       "rank": 234,
@@ -878,11 +878,11 @@
       "external_rank": 277
     },
     {
-      "rank": 283,
+      "rank": 282,
       "player_name": "David Njoku",
       "position": "WR",
       "team": "24",
-      "external_rank": 283
+      "external_rank": 282
     },
     {
       "rank": 287,

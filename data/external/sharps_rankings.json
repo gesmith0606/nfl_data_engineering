@@ -1,6 +1,6 @@
 {
   "source": "sharps",
-  "fetched_at": "2026-11-29T12:15:09.008561+00:00",
+  "fetched_at": "2026-12-01T12:22:40.575674+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -1013,7 +1013,7 @@
     {
       "player_name": "Daniel Jones",
       "position": "QB",
-      "team": "FA",
+      "team": "ATL",
       "external_rank": 145,
       "rank": 145
     },
@@ -1237,7 +1237,7 @@
     {
       "player_name": "Jauan Jennings",
       "position": "WR",
-      "team": "MIN",
+      "team": "FA",
       "external_rank": 186,
       "rank": 177
     },

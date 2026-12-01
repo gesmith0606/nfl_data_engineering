@@ -1,6 +1,6 @@
 {
   "source": "sleeper",
-  "fetched_at": "2026-11-30T12:16:56.809627+00:00",
+  "fetched_at": "2026-12-01T12:22:31.802526+00:00",
   "players": [
     {
       "player_name": "Bijan Robinson",
@@ -187,12 +187,20 @@
       "rank": 23
     },
     {
+      "player_name": "Jayden Daniels",
+      "position": "QB",
+      "team": "WAS",
+      "external_rank": 20,
+      "sleeper_id": "11566",
+      "rank": 24
+    },
+    {
       "player_name": "Trey McBride",
       "position": "TE",
       "team": "ARI",
       "external_rank": 22,
       "sleeper_id": "8130",
-      "rank": 24
+      "rank": 25
     },
     {
       "player_name": "Caleb Williams",
@@ -200,14 +208,6 @@
       "team": "CHI",
       "external_rank": 22,
       "sleeper_id": "11560",
-      "rank": 25
-    },
-    {
-      "player_name": "Jayden Daniels",
-      "position": "QB",
-      "team": "WAS",
-      "external_rank": 22,
-      "sleeper_id": "11566",
       "rank": 26
     },
     {
@@ -462,7 +462,7 @@
       "player_name": "Tyler Warren",
       "position": "TE",
       "team": "IND",
-      "external_rank": 48,
+      "external_rank": 49,
       "sleeper_id": "12518",
       "rank": 58
     },
@@ -563,28 +563,12 @@
       "rank": 70
     },
     {
-      "player_name": "Rome Odunze",
-      "position": "WR",
-      "team": "CHI",
-      "external_rank": 63,
-      "sleeper_id": "11620",
-      "rank": 71
-    },
-    {
-      "player_name": "Tucker Kraft",
-      "position": "TE",
-      "team": "GB",
-      "external_rank": 63,
-      "sleeper_id": "9484",
-      "rank": 72
-    },
-    {
       "player_name": "Tony Pollard",
       "position": "RB",
       "team": "TEN",
       "external_rank": 63,
       "sleeper_id": "5967",
-      "rank": 73
+      "rank": 71
     },
     {
       "player_name": "Harold Fannin Jr.",
@@ -592,7 +576,7 @@
       "team": "CLE",
       "external_rank": 63,
       "sleeper_id": "12506",
-      "rank": 74
+      "rank": 72
     },
     {
       "player_name": "Christian Watson",
@@ -600,7 +584,7 @@
       "team": "GB",
       "external_rank": 64,
       "sleeper_id": "8167",
-      "rank": 75
+      "rank": 73
     },
     {
       "player_name": "Matthew Stafford",
@@ -608,7 +592,15 @@
       "team": "LAR",
       "external_rank": 65,
       "sleeper_id": "421",
-      "rank": 76
+      "rank": 74
+    },
+    {
+      "player_name": "Rome Odunze",
+      "position": "WR",
+      "team": "CHI",
+      "external_rank": 65,
+      "sleeper_id": "11620",
+      "rank": 75
     },
     {
       "player_name": "Rico Dowdle",
@@ -616,6 +608,14 @@
       "team": "PIT",
       "external_rank": 65,
       "sleeper_id": "7021",
+      "rank": 76
+    },
+    {
+      "player_name": "Tucker Kraft",
+      "position": "TE",
+      "team": "GB",
+      "external_rank": 65,
+      "sleeper_id": "9484",
       "rank": 77
     },
     {
@@ -763,20 +763,12 @@
       "rank": 95
     },
     {
-      "player_name": "Kyler Murray",
-      "position": "QB",
-      "team": "MIN",
-      "external_rank": 87,
-      "sleeper_id": "5849",
-      "rank": 96
-    },
-    {
       "player_name": "Chris Godwin Jr.",
       "position": "WR",
       "team": "TB",
       "external_rank": 88,
       "sleeper_id": "4037",
-      "rank": 97
+      "rank": 96
     },
     {
       "player_name": "Tyler Shough",
@@ -784,7 +776,7 @@
       "team": "NO",
       "external_rank": 88,
       "sleeper_id": "12545",
-      "rank": 98
+      "rank": 97
     },
     {
       "player_name": "Tyler Allgeier",
@@ -792,7 +784,7 @@
       "team": "ARI",
       "external_rank": 89,
       "sleeper_id": "8132",
-      "rank": 99
+      "rank": 98
     },
     {
       "player_name": "Antonio Brown",
@@ -800,7 +792,7 @@
       "team": null,
       "external_rank": 89,
       "sleeper_id": "536",
-      "rank": 100
+      "rank": 99
     },
     {
       "player_name": "Travis Kelce",
@@ -808,6 +800,14 @@
       "team": "KC",
       "external_rank": 89,
       "sleeper_id": "1466",
+      "rank": 100
+    },
+    {
+      "player_name": "Kyler Murray",
+      "position": "QB",
+      "team": "MIN",
+      "external_rank": 89,
+      "sleeper_id": "5849",
       "rank": 101
     },
     {
@@ -947,20 +947,12 @@
       "rank": 118
     },
     {
-      "player_name": "Stefon Diggs",
-      "position": "WR",
-      "team": "WAS",
-      "external_rank": 104,
-      "sleeper_id": "2449",
-      "rank": 119
-    },
-    {
       "player_name": "Quentin Johnston",
       "position": "WR",
       "team": "LAC",
       "external_rank": 104,
       "sleeper_id": "9754",
-      "rank": 120
+      "rank": 119
     },
     {
       "player_name": "Isaiah Likely",
@@ -968,7 +960,7 @@
       "team": "NYG",
       "external_rank": 105,
       "sleeper_id": "8131",
-      "rank": 121
+      "rank": 120
     },
     {
       "player_name": "Woody Marks",
@@ -976,6 +968,14 @@
       "team": "HOU",
       "external_rank": 105,
       "sleeper_id": "12474",
+      "rank": 121
+    },
+    {
+      "player_name": "Stefon Diggs",
+      "position": "WR",
+      "team": "WAS",
+      "external_rank": 105,
+      "sleeper_id": "2449",
       "rank": 122
     },
     {
@@ -1147,12 +1147,20 @@
       "rank": 143
     },
     {
+      "player_name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "external_rank": 125,
+      "sleeper_id": "10219",
+      "rank": 144
+    },
+    {
       "player_name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
       "external_rank": 126,
       "sleeper_id": "11603",
-      "rank": 144
+      "rank": 145
     },
     {
       "player_name": "Damien Harris",
@@ -1160,14 +1168,6 @@
       "team": null,
       "external_rank": 126,
       "sleeper_id": "5890",
-      "rank": 145
-    },
-    {
-      "player_name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "external_rank": 127,
-      "sleeper_id": "10219",
       "rank": 146
     },
     {
@@ -1229,7 +1229,7 @@
     {
       "player_name": "Daniel Jones",
       "position": "QB",
-      "team": null,
+      "team": "ATL",
       "external_rank": 132,
       "sleeper_id": "5870",
       "rank": 154
@@ -1371,12 +1371,20 @@
       "rank": 171
     },
     {
+      "player_name": "Evan McPherson",
+      "position": "K",
+      "team": "CIN",
+      "external_rank": 153,
+      "sleeper_id": "7839",
+      "rank": 172
+    },
+    {
       "player_name": "Gunnar Helm",
       "position": "TE",
       "team": "TEN",
       "external_rank": 153,
       "sleeper_id": "12502",
-      "rank": 172
+      "rank": 173
     },
     {
       "player_name": "Denzel Boston",
@@ -1384,7 +1392,7 @@
       "team": "CLE",
       "external_rank": 153,
       "sleeper_id": "13346",
-      "rank": 173
+      "rank": 174
     },
     {
       "player_name": "Harrison Mevis",
@@ -1392,7 +1400,7 @@
       "team": null,
       "external_rank": 154,
       "sleeper_id": "12015",
-      "rank": 174
+      "rank": 175
     },
     {
       "player_name": "Harrison Butker",
@@ -1400,14 +1408,6 @@
       "team": "KC",
       "external_rank": 155,
       "sleeper_id": "4227",
-      "rank": 175
-    },
-    {
-      "player_name": "Evan McPherson",
-      "position": "K",
-      "team": "CIN",
-      "external_rank": 155,
-      "sleeper_id": "7839",
       "rank": 176
     },
     {
@@ -1459,19 +1459,19 @@
       "rank": 182
     },
     {
+      "player_name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "external_rank": 161,
+      "sleeper_id": "13414",
+      "rank": 183
+    },
+    {
       "player_name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
       "external_rank": 161,
       "sleeper_id": "11435",
-      "rank": 183
-    },
-    {
-      "player_name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
-      "external_rank": 162,
-      "sleeper_id": "13414",
       "rank": 184
     },
     {
@@ -1611,19 +1611,19 @@
       "rank": 201
     },
     {
-      "player_name": "Malik Washington",
-      "position": "WR",
-      "team": "MIA",
-      "external_rank": 176,
-      "sleeper_id": "11610",
-      "rank": 202
-    },
-    {
       "player_name": "Ben Roethlisberger",
       "position": "QB",
       "team": "PIT",
       "external_rank": 176,
       "sleeper_id": "138",
+      "rank": 202
+    },
+    {
+      "player_name": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "external_rank": 177,
+      "sleeper_id": "11610",
       "rank": 203
     },
     {
@@ -1867,20 +1867,12 @@
       "rank": 233
     },
     {
-      "player_name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "external_rank": 199,
-      "sleeper_id": "13285",
-      "rank": 234
-    },
-    {
       "player_name": "Tory Horton",
       "position": "WR",
       "team": "SEA",
       "external_rank": 199,
       "sleeper_id": "12497",
-      "rank": 235
+      "rank": 234
     },
     {
       "player_name": "Ryan Flournoy",
@@ -1888,7 +1880,7 @@
       "team": "DAL",
       "external_rank": 199,
       "sleeper_id": "11783",
-      "rank": 236
+      "rank": 235
     },
     {
       "player_name": "Chris Carson",
@@ -1896,7 +1888,7 @@
       "team": null,
       "external_rank": 200,
       "sleeper_id": "4273",
-      "rank": 237
+      "rank": 236
     },
     {
       "player_name": "Elijah Sarratt",
@@ -1904,6 +1896,14 @@
       "team": "BAL",
       "external_rank": 201,
       "sleeper_id": "13268",
+      "rank": 237
+    },
+    {
+      "player_name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "external_rank": 201,
+      "sleeper_id": "13285",
       "rank": 238
     },
     {

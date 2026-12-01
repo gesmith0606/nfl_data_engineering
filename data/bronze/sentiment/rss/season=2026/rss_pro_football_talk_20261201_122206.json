@@ -1,0 +1,510 @@
+{
+  "fetch_run_id": "c27d9f48-e25d-4f93-9d66-f8ead7c1bda1",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-01T12:22:06.419773+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-decosta-results-are-disappointing-but-jesse-minter-is-right-person-to-lead-ravens",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-decosta-results-are-disappointing-but-jesse-minter-is-right-person-to-lead-ravens",
+      "title": "Eric DeCosta: Results are disappointing, but Jesse Minter is right person to lead Ravens",
+      "body_text": "The Ravens entered their bye week on a seven-game losing streak and that's not where anyone in the organization hoped to be 12 games into Jesse Minter's first season as their head coach.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-01T12:13:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jesse Minter",
+        "Ravens The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-monday-night-was-big-for-what-were-trying-to-build",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-monday-night-was-big-for-what-were-trying-to-build",
+      "title": "Chuba Hubbard: Monday night was big for what we're trying to build",
+      "body_text": "The Panthers have separated themselves from the pack in the NFC South over the last three games and running back Chuba Hubbard has played a leading role in that effort.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-01T12:01:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chuba Hubbard",
+        "The Panthers"
+      ],
+      "resolved_player_ids": [
+        "00-0036555"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/behind-the-same-offensive-line-fernando-mendoza-gets-sacked-5x-as-often-as-kirk-cousins",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/behind-the-same-offensive-line-fernando-mendoza-gets-sacked-5x-as-often-as-kirk-cousins",
+      "title": "Behind the same offensive line, Fernando Mendoza gets sacked 5x as often as Kirk Cousins",
+      "body_text": "Raiders rookie quarterback Fernando Mendoza is struggling to see the pass rush like no other quarterback in the NFL this season.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-01T10:52:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Fernando Mendoza",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-reach-double-digit-wins-for-the-eighth-consecutive-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-reach-double-digit-wins-for-the-eighth-consecutive-season",
+      "title": "Bills reach double-digit wins for the eighth consecutive season",
+      "body_text": "The Bills' win over the Chiefs on Thanksgiving improved Buffalo's record to 10-1 and clinched an eighth consecutive season with double-digit wins.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-01T10:05:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night",
+      "title": "Baker Mayfield: The field was horrible, I wasn't able to get great footing on Monday night",
+      "body_text": "Mayfield was asked what is going wrong with the Bucs' passing game, and the first thing he mentioned was the Raymond James Stadium playing surface.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-01T08:37:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Baker Mayfield",
+        "Raymond James"
+      ],
+      "resolved_player_ids": [
+        "00-0034855"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-12",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 12",
+      "body_text": "The Panthers are in control in the NFC South after beating the Buccaneers on Monday night, and six of the NFL's eight divisions have clear favorites, while only the AFC West and NFC North are still close races.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-01T05:45:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
+      "title": "Lawyer says Jim Mora is considering legal action against Colorado State",
+      "body_text": "Colorado State coach Jim Mora won't go on leave quietly.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-01T04:36:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jim Mora",
+        "Colorado State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20",
+      "title": "Monday Night Football: Panthers crush Bucs 38-20",
+      "body_text": "Bryce Young, Jalen Coker and Chuba Hubbard had huge nights as the Panthers gained 494 yards.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T04:22:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Bryce Young",
+        "Jalen Coker",
+        "Chuba Hubbard"
+      ],
+      "resolved_player_ids": [
+        "00-0039150",
+        "00-0039491",
+        "00-0036555"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-has-162-yards-and-his-td-gives-panthers-31-14-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-has-162-yards-and-his-td-gives-panthers-31-14-lead",
+      "title": "Jalen Coker has 162 yards, and his TD gives Panthers 31-14 lead",
+      "body_text": "Jalen Coker has set a career-high in yards, and it's only the third quarter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T03:31:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jalen Coker"
+      ],
+      "resolved_player_ids": [
+        "00-0039491"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-are-stunned-and-heartbroken-by-haloti-ngatas-sudden-passing",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-are-stunned-and-heartbroken-by-haloti-ngatas-sudden-passing",
+      "title": "Ravens are \"stunned and heartbroken\" by Haloti Ngata's \"sudden passing\"",
+      "body_text": "The Ravens have issued a statement in response to the news that former All-Pro defensive tackle Haloti Ngata has died at the age of 42.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-01T03:28:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Haloti Ngata",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0024227"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-chuba-hubbard-answer-for-panthers-who-now-lead-24-14",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-chuba-hubbard-answer-for-panthers-who-now-lead-24-14",
+      "title": "Jalen Coker, Chuba Hubbard answer for Panthers, who now lead 24-14",
+      "body_text": "The Panthers lost the momentum briefly, allowing touchdowns on back-to-back plays to close the first half and open the second half.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T03:20:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jalen Coker",
+        "Chuba Hubbard",
+        "The Panthers"
+      ],
+      "resolved_player_ids": [
+        "00-0039491",
+        "00-0036555"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-opens-second-half-with-69-yard-touchdown-run",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-opens-second-half-with-69-yard-touchdown-run",
+      "title": "Bucky Irving opens second half with 69-yard touchdown run",
+      "body_text": "The Panthers led the Buccaneers 17-0 with fewer than 30 seconds remaining in the first half.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T03:05:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bucky Irving",
+        "The Panthers"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-run-past-bucs-in-first-half-lead-17-7-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-run-past-bucs-in-first-half-lead-17-7-at-halftime",
+      "title": "Monday Night Football: Panthers run past Bucs in first half, lead 17-7 at halftime",
+      "body_text": "Panthers running back Chuba Hubbard had 97 yards and a touchdown on 13 carries in the first half.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T02:54:16+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Chuba Hubbard"
+      ],
+      "resolved_player_ids": [
+        "00-0036555"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/missing-text-messages-from-troy-vincent-jonathan-beane-becomes-an-issue-in-the-brian-flores-case",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/missing-text-messages-from-troy-vincent-jonathan-beane-becomes-an-issue-in-the-brian-flores-case",
+      "title": "Missing text messages from Troy Vincent, Jonathan Beane becomes an issue in the Brian Flores case",
+      "body_text": "As another hiring cycle approaches, many assume that Vikings defensive coordinator Brian Flores will finally get another head-coaching job.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-01T02:51:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Troy Vincent",
+        "Jonathan Beane",
+        "Brian Flores"
+      ],
+      "resolved_player_ids": [
+        "00-0016924"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-great-haloti-ngata-dies-at-42",
+      "title": "Ravens great Haloti Ngata dies at 42",
+      "body_text": "Haloti Ngata, an All-Pro defensive lineman and one of the stalwarts of a Super Bowl-winning Ravens defense, has died at the age of 42.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-01T01:56:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Haloti Ngata",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0024227"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-gives-panthers-10-0-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-gives-panthers-10-0-lead",
+      "title": "Chuba Hubbard gives Panthers 10-0 lead",
+      "body_text": "Chuba Hubbard has the Buccaneers in a hole.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T02:05:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chuba Hubbard"
+      ],
+      "resolved_player_ids": [
+        "00-0036555"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-te-tyler-higbee-a-limited-practice-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-te-tyler-higbee-a-limited-practice-participant",
+      "title": "Rams TE Tyler Higbee a limited practice participant",
+      "body_text": "Rams tight end Tyler Higbee bruised a lung in last Wednesday's win over the Packers.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T01:50:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Higbee"
+      ],
+      "resolved_player_ids": [
+        "00-0033110"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-rb-jonathon-brooks-is-active-bucs-lb-sirvocea-dennis-is-inactive",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-rb-jonathon-brooks-is-active-bucs-lb-sirvocea-dennis-is-inactive",
+      "title": "Monday Night Football: Bucs LB SirVocea Dennis is inactive",
+      "body_text": "Panthers tight end Feleipe Franks (wrist) and outside linebacker Thomas Incoom (calf) are dressed for Monday Night Football.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T00:16:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Feleipe Franks",
+        "Thomas Incoom"
+      ],
+      "resolved_player_ids": [
+        "00-0036825",
+        "00-0038791"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-puts-coach-jim-mora-others-on-leave",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-puts-coach-jim-mora-others-on-leave",
+      "title": "Colorado State puts coach Jim Mora, others on leave",
+      "body_text": "Former Seahawks and Falcons coach Jim Mora currently serves as the head coach at Colorado State.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-01T01:39:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Colorado State",
+        "Jim Mora",
+        "Former Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rookie-de-david-bailey-avoided-serious-injury-to-his-knee",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rookie-de-david-bailey-avoided-serious-injury-to-his-knee",
+      "title": "Jets rookie DE David Bailey avoided serious injury to his knee",
+      "body_text": "Jets defensive end David Bailey received good news Monday, as an MRI confirmed no serious injury to his right knee, Ian Rapoport of NFL Media reports.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T01:12:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "David Bailey",
+        "Ian Rapoport"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ron-rivera-is-expected-to-become-the-next-coach-at-cal",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ron-rivera-is-expected-to-become-the-next-coach-at-cal",
+      "title": "Ron Rivera is expected to become the next coach at Cal",
+      "body_text": "Cal didn't have to look far for its next head coach.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-01T01:11:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ron Rivera",
+        "Cal Cal"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-ol-jackson-powers-johnson-will-undergo-season-ending-achilles-surgery",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-ol-jackson-powers-johnson-will-undergo-season-ending-achilles-surgery",
+      "title": "Raiders OL Jackson Powers-Johnson will undergo season-ending Achilles surgery",
+      "body_text": "Raiders offensive lineman Jackson Powers-Johnson tore his Achilles during Friday's practice, coach Klint Kubiak confirmed Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T00:58:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jackson Powers",
+        "Klint Kubiak"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rb-kimani-vidal-will-miss-a-couple-weeks-with-sprained-knee",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rb-kimani-vidal-will-miss-a-couple-weeks-with-sprained-knee",
+      "title": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
+      "body_text": "Chargers running back Kimani Vidal will miss multiple weeks with a knee injury.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-01T00:24:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kimani Vidal"
+      ],
+      "resolved_player_ids": [
+        "00-0039391"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-sticking-with-sam-darnold-as-their-starter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-sticking-with-sam-darnold-as-their-starter",
+      "title": "Seahawks sticking with Sam Darnold as their starter",
+      "body_text": "The quarterback ranks 22nd in passer rating at 80.3 and has thrown 12 touchdowns and 11 interceptions.",
+      "author": "Charean Williams",
+      "published_at": "2026-11-30T23:23:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-lb-tatum-bethune-off-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-lb-tatum-bethune-off-waivers",
+      "title": "Titans claim LB Tatum Bethune off waivers",
+      "body_text": "Titans head coach Robert Saleh is bringing in one of his players from San Francisco in hopes of helping a defense that's been overrun in recent weeks.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T23:11:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tatum Bethune",
+        "Robert Saleh",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [
+        "00-0039435"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-jaleel-mclaughlin-off-waivers-suspend-cb-isas-waxter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-jaleel-mclaughlin-off-waivers-suspend-cb-isas-waxter",
+      "title": "Chargers claim RB Jaleel McLaughlin off waivers, suspend CB Isas Waxter",
+      "body_text": "The Chargers claimed running back Jaleel McLaughlin off waivers on Monday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-11-30T23:06:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Isas Waxter",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0040065"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-wont-speed-up-brandon-aiyuks-timeline-due-to-antonio-williams-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-wont-speed-up-brandon-aiyuks-timeline-due-to-antonio-williams-injury",
+      "title": "Commanders won't speed up Brandon Aiyuk's timeline due to Antonio Williams injury",
+      "body_text": "The Commanders signed Brandon Aiyuk to the practice squad last week with the hope that he can help their offense at some point this season and their need for him to contribute went up a bit on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T23:05:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brandon Aiyuk",
+        "Antonio Williams",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [
+        "00-0036261",
+        "00-0036188"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-testing-positive-on-will-anderson-optimistic-about-this-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-testing-positive-on-will-anderson-optimistic-about-this-week",
+      "title": "DeMeco Ryans: Testing positive on Will Anderson, optimistic about this week",
+      "body_text": "The Texans played without defensive end Will Anderson for most of Sunday's win over the Ravens, but they are hopeful that he'll be back in action for Week 13's Sunday night game against the Steelers.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T22:48:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Will Anderson",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0039108"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-waive-wr-jauan-jennings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-waive-wr-jauan-jennings",
+      "title": "Vikings waive WR Jauan Jennings",
+      "body_text": "The Vikings are moving on from wide receiver Jauan Jennings.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T22:38:34+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jauan Jennings",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0036259"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-clears-waivers-becomes-a-free-agent",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-clears-waivers-becomes-a-free-agent",
+      "title": "Tua Tagovailoa clears waivers, becomes a free agent",
+      "body_text": "Tua Tagovailoa is officially a free agent.",
+      "author": "Michael David Smith",
+      "published_at": "2026-11-30T22:30:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tua Tagovailoa"
+      ],
+      "resolved_player_ids": [
+        "00-0036212"
+      ],
+      "team_hint": null
+    }
+  ]
+}

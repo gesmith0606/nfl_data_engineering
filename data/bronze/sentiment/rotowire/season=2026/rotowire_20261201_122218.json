@@ -1,0 +1,101 @@
+{
+  "fetch_run_id": "6c8f14fb-701c-4b73-9ea5-3675914ef0fd",
+  "source": "rotowire",
+  "fetched_at": "2026-12-01T12:22:18.154752+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl650856",
+      "url": "https://www.rotowire.com//football/player/chris-godwin-11718",
+      "permalink": "",
+      "title": "Chris Godwin: Five catches in Week 12 loss",
+      "body_text": "Godwin brought in five of eight targets for 39 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-30T09:30:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Godwin"
+      ],
+      "resolved_player_ids": [
+        "00-0033921"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "nfl650855",
+      "url": "https://www.rotowire.com//football/player/emeka-egbuka-18549",
+      "permalink": "",
+      "title": "Emeka Egbuka: Gets into end zone in loss",
+      "body_text": "Egbuka brought in seven of nine targets for 74 yards and a touchdown in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-30T09:27:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Emeka Egbuka"
+      ],
+      "resolved_player_ids": [
+        "00-0040129"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "nfl650851",
+      "url": "https://www.rotowire.com//football/player/baker-mayfield-12619",
+      "permalink": "",
+      "title": "Baker Mayfield: Strong numbers in losing effort",
+      "body_text": "Mayfield completed 31 of 46 passes for 323 yards with one touchdown and two interceptions while adding two rushes for 20 yards in the Buccaneers' 38-20 loss to the Panthers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-30T09:22:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Baker Mayfield"
+      ],
+      "resolved_player_ids": [
+        "00-0034855"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "nfl650849",
+      "url": "https://www.rotowire.com//football/player/bryce-young-16807",
+      "permalink": "",
+      "title": "Bryce Young: Eclipses 300 yards in win",
+      "body_text": "Young completed 22 of 29 passes for 304 yards with two touchdowns and no interceptions in the Panthers' 38-20 win over the Buccaneers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-30T09:13:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0039150"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "nfl650845",
+      "url": "https://www.rotowire.com//football/player/tetairoa-mcmillan-18547",
+      "permalink": "",
+      "title": "Tetairoa McMillan: Solid performance in Week 12 win",
+      "body_text": "McMillan secured all six targets for 77 yards and committed a fumble recovered by Carolina in the Panthers' 38-20 win over the Buccaneers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-11-30T08:51:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    }
+  ]
+}

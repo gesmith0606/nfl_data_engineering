@@ -1,6 +1,6 @@
 {
   "source": "fantasypros",
-  "fetched_at": "2026-11-29T12:15:01.362203+00:00",
+  "fetched_at": "2026-12-01T12:22:33.198646+00:00",
   "players": [
     {
       "player_name": "Jahmyr Gibbs",
@@ -1006,7 +1006,7 @@
     {
       "player_name": "Daniel Jones",
       "position": "QB",
-      "team": "FA",
+      "team": "ATL",
       "external_rank": 144,
       "rank": 144
     },
@@ -1216,7 +1216,7 @@
     {
       "player_name": "Jauan Jennings",
       "position": "WR",
-      "team": "MIN",
+      "team": "FA",
       "external_rank": 174,
       "rank": 174
     },
@@ -2056,7 +2056,7 @@
     {
       "player_name": "Jaleel McLaughlin",
       "position": "RB",
-      "team": "FA",
+      "team": "LAC",
       "external_rank": 314,
       "rank": 294
     },
