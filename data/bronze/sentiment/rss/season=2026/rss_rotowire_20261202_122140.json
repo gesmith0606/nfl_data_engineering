@@ -1,0 +1,100 @@
+{
+  "fetch_run_id": "05324192-f5d0-4066-b975-042c64b88cac",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-02T12:21:40.747048+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl650931",
+      "url": "https://www.rotowire.com//football/player/drew-lock-13736",
+      "title": "Drew Lock: Lands on IR due to elbow issue",
+      "body_text": "The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-01T02:09:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Drew Lock",
+        "The Seahawks",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [
+        "00-0035704"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl650903",
+      "url": "https://www.rotowire.com//football/player/kenneth-walker-15909",
+      "title": "Kenneth Walker: Ready for Thursday after full practice",
+      "body_text": "Chiefs head coach Andy Reid confirmed that Walker (groin) is on track to play Thursday against the Rams after practicing fully Tuesday, Nate Taylor of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-01T12:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kenneth Walker",
+        "Andy Reid",
+        "Nate Taylor"
+      ],
+      "resolved_player_ids": [
+        "00-0038134"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl650900",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "title": "Kyren Williams: Remains limited, but on track for Thursday",
+      "body_text": "Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-01T11:52:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kyren Williams",
+        "Thursday Head",
+        "Stu Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl650898",
+      "url": "https://www.rotowire.com//football/player/tyler-shough-17037",
+      "title": "Tyler Shough: Could be done for season",
+      "body_text": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-01T11:45:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tyler Shough",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0040743"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl650896",
+      "url": "https://www.rotowire.com//football/player/spencer-rattler-17782",
+      "title": "Spencer Rattler: Set to replace injured Shough as starter",
+      "body_text": "Rattler is in line to serve as the Saints' starting quarterback in Sunday's game against the Packers with Tyler Shough (shoulder) considered out indefinitely after sustaining a \"significant AC joint injury\" in Week 12, Tom Pelissero of Netflix reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-01T11:18:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Spencer Rattler",
+        "Tyler Shough",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0039376",
+        "00-0040743"
+      ],
+      "team_hint": "GB"
+    }
+  ]
+}

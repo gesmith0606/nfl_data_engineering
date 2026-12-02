@@ -1,0 +1,568 @@
+{
+  "fetch_run_id": "05324192-f5d0-4066-b975-042c64b88cac",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-02T12:21:40.566933+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "e0a0cb5c-6150-4140-b32d-f5285dd917a5",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/",
+      "title": "Prisco's Week 13 NFL picks: Chiefs top Rams on 'TNF,' Bears over Jaguars in thriller",
+      "body_text": "Pete Prisco reveals all of his Week 13 picks, including the Steelers to edge the Texans",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-02T11:00:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "2edba030-13ba-4d84-a824-3e4613c8790f",
+      "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/",
+      "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
+      "body_text": "Lock must miss at least four games after landing on injured reserve with an elbow issue, temporarily ending any push to replace Darnold as Seattle's starter",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-01T22:31:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Drew Lock",
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0035704",
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "a7d2bd15-f03f-4a75-84bb-80d1f910d14a",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-13-2026/",
+      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-01T22:37:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "b20b9f68-4e78-4644-bdaf-931cc0ebea04",
+      "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-waive-veteran-von-miller-as-defensive-struggles-continue/",
+      "title": "Dallas defensive woes: Cowboys waives veteran pass rusher Von Miller as struggles continue",
+      "body_text": "The former Super Bowl MVP played just 12 games in Dallas after signing with the Cowboys this past offseason",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-01T21:23:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Von Miller",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0027940"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "7e48174c-f7cb-40bf-854c-7ff000d69552",
+      "url": "https://www.cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys/",
+      "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+      "body_text": "McCarthy is one of several coaches who are under the microscope",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-01T19:26:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Is Mike",
+        "Are Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "514611b3-9876-451d-a643-7ee7f2654022",
+      "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
+      "title": "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start",
+      "body_text": "Shough sustained a significant AC joint injury in his throwing shoulder, leaving Rattler to take over for the 3-8 Saints",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-01T19:21:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyler Shough",
+        "Spencer Rattler"
+      ],
+      "resolved_player_ids": [
+        "00-0040743",
+        "00-0039376"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "b9564f78-a1d6-4733-9e7a-d998edfb75d1",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+      "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
+      "body_text": "Patrick Mahomes and Joe Burrow will now face off at 1 p.m. ET as the NFL reshuffles a crowded Fox late-afternoon schedule in Week 14",
+      "author": "John Breech",
+      "published_at": "2026-12-01T18:26:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0036442"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "2d2583fb-ccee-406d-a4c3-6ba5b6e423bf",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-knicks-vs-bulls-syracuse-vs-oklahoma-tuesday/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Knicks vs Bulls, Syracuse vs Oklahoma on Tuesday",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NBA, college basketball, NFL betting on Tuesday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-01T17:57:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tuesday Use"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "873a3993-bb19-4a08-8548-97a1c3ae66c8",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-knicks-vs-bulls-duke-vs-florida-nba-betting-tuesday/",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Knicks vs. Bulls, Duke vs. Florida, NBA betting Tuesday",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NBA, college basketball, NFL betting on Tuesday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-01T17:52:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f110d358-3459-4173-ba19-1ef19433048c",
+      "url": "https://www.cbssports.com/nfl/news/nfl-2026-award-show-changes/",
+      "title": "NFL makes three massive changes to 'NFL Honors' awards show, tabs Academy Award winner to host",
+      "body_text": "The NFL's annual awards show will move to Saturday, stream exclusively on Netflix and welcome ticketed fans for the first time, with Jamie Foxx serving as host",
+      "author": "John Breech",
+      "published_at": "2026-12-01T17:01:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Academy Award",
+        "Jamie Foxx"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "21b848b2-1edb-4c4f-a5be-421c730238a4",
+      "url": "https://www.cbssports.com/nfl/news/best-under-the-radar-offseason-addition-nfl-contender-deebo-samuel/",
+      "title": "Best under-the-radar offseason addition for every NFL contender: Deebo Samuel shines in reunion",
+      "body_text": "Plus, one undrafted rookie makes the list",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-01T16:38:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "432aaab8-6eb9-443d-812f-cfc4833b2acc",
+      "url": "https://www.cbssports.com/nfl/news/breech-nfl-week-13-picks-score-predictions-rams-chiefs-steelers/",
+      "title": "NFL Week 13 picks, score predictions: Rams shock Chiefs on 'TNF,' Steelers finally lose at home",
+      "body_text": "Here's your weekly dose of John Breech's NFL picks",
+      "author": "John Breech",
+      "published_at": "2026-12-01T16:05:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Breech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "359b4dc8-0767-4ee8-9149-117b2a4c8915",
+      "url": "https://www.cbssports.com/nfl/news/bucs-todd-bowles-to-keep-baker-mayfield-as-star-jalon-daniels/",
+      "title": "Will Bucs stick with Baker Mayfield as starter? QB cites field conditions for 'MNF' struggles",
+      "body_text": "Mayfield has been one of the NFL's worst starters this season but will remain in the role",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-01T14:56:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Bucs",
+        "Baker Mayfield"
+      ],
+      "resolved_player_ids": [
+        "00-0034855"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "95760ec9-fc3e-451b-b8c9-13689d51dd78",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-ranking-nfc-contenders-seahawks-rams-lions/",
+      "title": "2026 NFL playoff picture: Ranking NFC wild card contenders, from roaring Lions to sliding Seahawks",
+      "body_text": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-01T16:27:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Seahawks Which"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0a298dd4-e128-4914-8709-3c1aeb0bb40b",
+      "url": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
+      "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
+      "body_text": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-01T13:56:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "934c40a8-08cd-4fbc-a363-1d5b237670bb",
+      "url": "https://www.cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens/",
+      "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
+      "body_text": "Where these standouts land will define the free agency cycle",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-01T12:48:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Puka Nacua",
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0039075",
+        "00-0037247"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "7a30d1f0-951d-4e7f-8074-da783eca871d",
+      "url": "https://www.cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt/",
+      "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
+      "body_text": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-01T15:44:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "b632db8c-65a8-4dab-b4ca-be7cc369ed4f",
+      "url": "https://www.cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars/",
+      "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
+      "body_text": "The Bills have put some distance between themselves and the rest of the pack",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-01T14:56:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "b778fc42-a737-40ef-85c3-2a489be1c518",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
+      "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
+      "body_text": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-01T15:34:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "c7a08c1a-5214-4e79-9bb4-a15f9d6c1d00",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
+      "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+      "body_text": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-01T04:39:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "9d49421c-ba83-4a1f-b533-b46d8e5c7d98",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+      "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+      "body_text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
+      "author": "John Breech",
+      "published_at": "2026-12-01T04:27:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "7d24cc26-9a58-431f-845d-1be069bb15b8",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card/",
+      "title": "2026 NFL playoff picture, standings: Bills, 49ers reach 10 wins; Panthers have firm grip on NFC South",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-01T04:18:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "c2088e43-911a-4661-8108-ca9d02a80fb9",
+      "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
+      "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
+      "body_text": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-01T23:46:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Haloti Ngata",
+        "Former Ravens",
+        "Super Bowl",
+        "Baltimore Ngata"
+      ],
+      "resolved_player_ids": [
+        "00-0024227"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "491ebfc0-df4c-49cd-a408-7b321e1bd870",
+      "url": "https://www.cbssports.com/prediction/news/panthers-vs-buccaneers-odds-monday-night-football-first-touchdown-scorer-picks-predictions-for-nfl-week-12/",
+      "title": "Panthers vs. Buccaneers odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 12",
+      "body_text": "Here are our top picks for first touchdown prediction markets on Panthers vs. Buccaneers in NFL Week 11 on Monday Night Football",
+      "author": "James Holliman",
+      "published_at": "2026-11-30T23:48:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "f7246768-655c-4588-a53d-6ef79aded312",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-panthers-vs-buccaneers-monday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Panthers vs. Buccaneers on Monday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on the Panthers vs. Bucs MNF matchup in NFL Week 12",
+      "author": "James Holliman",
+      "published_at": "2026-11-30T23:44:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "b6b822a5-a8d3-43a7-8694-48c9dd6854b8",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
+      "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
+      "body_text": "Macdonald deflected blame to himself and said he needed to talk to quarterback Sam Darnold before deciding on any type of QB switch",
+      "author": "Garrett Podell",
+      "published_at": "2026-11-30T23:42:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Macdonald",
+        "Brian Fleury",
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "8d50424a-e69d-48c3-90ad-c4e4062bf9f9",
+      "url": "https://www.cbssports.com/prediction/news/buccaneers-panthers-odds-predictions-use-polymarket-promo-code-cbssports-to-get-25-bonus-nfl-mnf-picks/",
+      "title": "Buccaneers-Panthers odds, predictions: Use Polymarket promo code CBSSPORTS to get $25 bonus for MNF, NFL picks",
+      "body_text": "Make Monday Night Football predictions for Carolina vs. Tampa Bay in NFL Week 12",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-11-30T23:32:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football",
+        "Tampa Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "5834a1b3-6d77-412a-8faa-0c62d3a5615d",
+      "url": "https://www.cbssports.com/betting/news/panthers-vs-buccaneers-odds-picks-player-props-experts-best-bets-for-monday-night-football-in-nfl-week-12/",
+      "title": "Panthers vs. Buccaneers odds, picks, player props: Expert's best bets for Monday Night Football in NFL Week 12",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 12",
+      "author": "Will Brinson",
+      "published_at": "2026-11-30T23:30:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "512eaa92-1915-40b9-b407-998b38768ff6",
+      "url": "https://www.cbssports.com/betting/news/buccaneers-panthers-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Buccaneers vs. Panthers odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Panthers vs. Buccaneers on Monday Night Football",
+      "author": "Ryan Wooden",
+      "published_at": "2026-11-30T23:24:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "54ece852-e316-4a47-a30a-eb612859647b",
+      "url": "https://www.cbssports.com/nfl/news/buccaneers-panthers-how-to-watch-prediction-odds-spread-nfc-south/",
+      "title": "Buccaneers vs. Panthers prediction: How Tampa Bay can cut into Carolina's NFC South lead on 'MNF'",
+      "body_text": "How to watch, what to know and a prediction for the Monday night contest in Tampa Bay",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-01T00:15:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Tampa",
+        "Tampa Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "e94f8778-4f7c-4708-bbf6-0a86f8f1c4c6",
+      "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/",
+      "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
+      "body_text": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-01T13:35:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jamar Cain"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "2369bf21-c14f-4b41-9f1b-a8b6c57bacaf",
+      "url": "https://www.cbssports.com/nfl/news/lions-lb-jack-campbell-still-improving-dan-campbell-improvement-encouraging-neck-injury/",
+      "title": "Lions LB Jack Campbell 'is still improving'; Dan Campbell calls improvement 'encouraging' after neck injury",
+      "body_text": "Detroit's 2025 first-team All-Pro linebacker suffered a scary neck injury in Week 8 vs. the Minnesota Vikings and is working his way back",
+      "author": "Garrett Podell",
+      "published_at": "2026-11-30T21:32:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jack Campbell",
+        "Dan Campbell",
+        "Minnesota Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0039018",
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "70f99702-a553-4f9e-9321-532522511ac1",
+      "url": "https://www.cbssports.com/nfl/news/when-will-daniel-jones-start-falcons-qb-could-make-atlanta-debut-week-13-signing/",
+      "title": "When will Daniel Jones start for Falcons? Why QB could make Atlanta debut shortly after Week 13 signing",
+      "body_text": "Any hopes of a late-season push for the NFC South title might hinge on the newest addition to the Falcons' quarterback group",
+      "author": "Carter Bahns",
+      "published_at": "2026-11-30T21:07:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "7708688b-5327-444f-8d2e-adaf11e72c5e",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-panthers-vs-buccaneers-on-mnf-pelicans-vs-kings-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Panthers vs. Buccaneers on MNF, Pelicans vs. Kings and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-11-30T20:30:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "da263419-6b69-47a6-8276-3964a9480b59",
+      "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/",
+      "title": "Cover 32: Michael Penix's poor play forces Falcons' hand, plus Week 12 game balls, biggest gaffes",
+      "body_text": "Tyler Sullivan dives into all of the biggest items from Week 12 in the NFL, including Rhamondre Stevenson's four-touchdown explosion and David Bailey's DROY pursuit",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-11-30T19:44:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Penix",
+        "Tyler Sullivan",
+        "Rhamondre Stevenson",
+        "David Bailey"
+      ],
+      "resolved_player_ids": [
+        "00-0039917",
+        "00-0036875"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "c3a074bd-e7d0-420d-bd7b-805ca611b2a6",
+      "url": "https://www.cbssports.com/nfl/news/what-we-missed-bo-nix-michael-penix-jr-plus-qb-class-2027-nfl-draft/",
+      "title": "What we missed about Bo Nix, Michael Penix Jr., plus what it means for QB class of 2027 NFL Draft",
+      "body_text": "A look at made Nix and Penix Jr. successful in college, what's gone wrong in the NFL and what it means for the next QB class",
+      "author": "Ryan Wilson",
+      "published_at": "2026-11-30T19:42:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bo Nix",
+        "Michael Penix Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039732",
+        "00-0039917"
+      ],
+      "team_hint": null
+    }
+  ]
+}
