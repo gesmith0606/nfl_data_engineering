@@ -1,0 +1,485 @@
+{
+  "fetch_run_id": "29971b05-36bc-4064-81ba-f582ffa8af78",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-03T12:22:01.250186+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-no-thoughts-about-future-but-great-that-j-j-mccarthys-under-contract-in-2027",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-no-thoughts-about-future-but-great-that-j-j-mccarthys-under-contract-in-2027",
+      "title": "John Harbaugh: No thoughts about future, but great that J.J. McCarthy's under contract in 2027",
+      "body_text": "There may be a quarterback decision to make with the Giants at some point, but there's no question about who the No. 1 player is on the depth chart right now and head coach John Harbaugh isn't trying to have hypothetical conversations about what might happen in the future.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T12:14:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-say-whether-he-paid-1-1-million-for-no-11",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-say-whether-he-paid-1-1-million-for-no-11",
+      "title": "Brandon Aiyuk won't say whether he paid $1.1 million for No. 11",
+      "body_text": "Receiver Brandon Aiyuk is back in the NFL.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T11:35:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brandon Aiyuk",
+        "Receiver Brandon"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/desean-jackson-is-expected-to-leave-delaware-state-for-bethune-cookman",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/desean-jackson-is-expected-to-leave-delaware-state-for-bethune-cookman",
+      "title": "DeSean Jackson is expected to leave Delaware State for Bethune-Cookman",
+      "body_text": "Another former NFL player is rising through the college coaching ranks.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T11:04:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Delaware State",
+        "Cookman Another"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy",
+      "title": "Ex-Packer Equanimeous St. Brown believes Aaron Rodgers about Mike McCarthy",
+      "body_text": "Former NFL wide receiver Equanimeous St.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-03T11:02:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Packer Equanimeous",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfls-arbitration-clause-takes-another-hit-in-new-jersey",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfls-arbitration-clause-takes-another-hit-in-new-jersey",
+      "title": "NFL's arbitration clause takes another hit, in New Jersey case against the Jets",
+      "body_text": "The 32 independent businesses that make up the NFL have at least one specific business practice in common.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T10:43:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "New Jersey",
+        "Jets The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-tiptoes-around-tampa-field-condition-talk",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-young-tiptoes-around-tampa-field-condition-talk",
+      "title": "Bryce Young tiptoes around Tampa field condition talk",
+      "body_text": "Buccaneers quarterback Baker Mayfield said after Monday's loss to the Panthers, and again on Wednesday, that the field conditions at Raymond James Stadium were \"horrible.\"",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T09:52:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bryce Young",
+        "Baker Mayfield",
+        "Raymond James"
+      ],
+      "resolved_player_ids": [
+        "00-0039150",
+        "00-0034855"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-on-talk-that-hes-lost-a-step-i-know-who-i-am-as-a-player",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-on-talk-that-hes-lost-a-step-i-know-who-i-am-as-a-player",
+      "title": "Justin Jefferson on talk that he's lost a step: \"I know who I am as a player\"",
+      "body_text": "Vikings receiver Justin Jefferson has had a down year in 2026.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T09:23:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treveyon-henderson-is-back-with-the-patriots-as-he-recovers-from-neurological-symptoms",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treveyon-henderson-is-back-with-the-patriots-as-he-recovers-from-neurological-symptoms",
+      "title": "TreVeyon Henderson is back with the Patriots as he recovers from neurological symptoms",
+      "body_text": "Henderson remains on injured reserve but is eligible to return to play in two weeks.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-03T08:43:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joey-porter-jr-asks-cowboys-to-let-him-travel-with-jaxon-smith-njigba",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joey-porter-jr-asks-cowboys-to-let-him-travel-with-jaxon-smith-njigba",
+      "title": "Joey Porter Jr. asks Cowboys to let him travel with Jaxon Smith-Njigba",
+      "body_text": "No one has stopped Jaxon Smith-Njigba this season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T03:39:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joey Porter Jr",
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0039167"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-on-jauan-jennings-were-good-with-our-group-that-weve-got-right-now",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-on-jauan-jennings-were-good-with-our-group-that-weve-got-right-now",
+      "title": "Kyle Shanahan on Jauan Jennings: \"We're good with our group that we've got right now\"",
+      "body_text": "Earlier this season, receiver Jauan Jennings had an opportunity to be traded by the Vikings back to the 49ers, where Jennings spent his first five NFL seasons.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T03:24:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyle Shanahan",
+        "Jauan Jennings"
+      ],
+      "resolved_player_ids": [
+        "00-0036259"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-remains-limited-in-practice-but-could-return-this-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-remains-limited-in-practice-but-could-return-this-week",
+      "title": "Josh Jacobs remains limited in practice but could return this week",
+      "body_text": "Packers running back Josh Jacobs had surgery on his broken ring finger two weeks ago.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T03:16:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Jacobs"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-qb-carter-bradley-to-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-qb-carter-bradley-to-practice-squad",
+      "title": "Jaguars sign QB Carter Bradley to practice squad",
+      "body_text": "The Jaguars signed quarterback Carter Bradley to their practice squad Wednesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T02:29:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Carter Bradley",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0039534"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-on-the-steelers-i-feel-good-about-where-we-are",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-on-the-steelers-i-feel-good-about-where-we-are",
+      "title": "Art Rooney II on the Steelers: \"I feel good about where we are\"",
+      "body_text": "Last Thursday, Steelers owner Art Rooney II expressed support for coach Mike McCarthy in an interview with the Pittsburgh Post-Gazette.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T02:28:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Art Rooney II",
+        "Last Thursday",
+        "Pittsburgh Post"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-de-will-anderson-limited-in-practice-will-wear-visor-to-protect-his-eye",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-de-will-anderson-limited-in-practice-will-wear-visor-to-protect-his-eye",
+      "title": "Texans DE Will Anderson limited in practice, will wear visor to protect his eye",
+      "body_text": "Texans defensive end Will Anderson was a limited participant in Wednesday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T01:58:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Will Anderson"
+      ],
+      "resolved_player_ids": [
+        "00-0039108"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-vikings-rb-oscar-reed-dies-at-82",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-vikings-rb-oscar-reed-dies-at-82",
+      "title": "Former Vikings RB Oscar Reed dies at 82",
+      "body_text": "Former Vikings running back Oscar Reed, a member of the franchise's first three Super Bowl teams, has died.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T01:52:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Former Vikings",
+        "Oscar Reed",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-honor-jamar-cain-by-bringing-his-antique-chevelle-to-the-practice-field",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-honor-jamar-cain-by-bringing-his-antique-chevelle-to-the-practice-field",
+      "title": "Broncos honor Jamar Cain by bringing his antique Chevelle to the practice field",
+      "body_text": "Broncos defensive line coach Jamar Cain died suddenly on Monday, at the age of 46.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T01:11:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jamar Cain"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-rb-rj-harvey-a-full-participant-in-his-return-to-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-rb-rj-harvey-a-full-participant-in-his-return-to-practice",
+      "title": "Broncos RB RJ Harvey a full participant in his return to practice",
+      "body_text": "Broncos running back RJ Harvey was a full participant in his return to practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T00:55:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-will-extend-acrisure-stadium-lease-through-2045",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-will-extend-acrisure-stadium-lease-through-2045",
+      "title": "Steelers will extend Acrisure Stadium lease through 2045",
+      "body_text": "At a time of significant instability within the football operation, the Steelers are poised to secure long-term stability as to their residence in Pittsburgh.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T00:48:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Acrisure Stadium"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-heyward-on-aaron-rodgers-i-wish-the-situation-did-not-happen",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-heyward-on-aaron-rodgers-i-wish-the-situation-did-not-happen",
+      "title": "Cam Heyward on Aaron Rodgers: \"I wish the situation did not happen\"",
+      "body_text": "As the Steelers pick up the pieces on one of the strangest weeks for any NFL team in recent years if not ever, defensive lineman and team leader Cam Heyward has addressed the situation a couple of times this week — both with Rich Eisen and on Heyward's own podcast, Not Just Football.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-02T23:55:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cam Heyward",
+        "Aaron Rodgers",
+        "Rich Eisen",
+        "Not Just"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-returns-to-practice-as-a-limited-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-returns-to-practice-as-a-limited-participant",
+      "title": "Justin Herbert returns to practice as a limited participant",
+      "body_text": "Chargers quarterback Justin Herbert is moving closer to clearing the concussion protocol.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T23:32:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Herbert"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-wont-get-a-ton-of-reps-with-falcons-wants-to-learn-and-grow",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-wont-get-a-ton-of-reps-with-falcons-wants-to-learn-and-grow",
+      "title": "Daniel Jones won't get \"a ton of reps\" with Falcons, wants to \"learn and grow\"",
+      "body_text": "Daniel Jones is now a member of the Falcons, but his arrival in Atlanta won't lead to an immediate change to the team's practice routine.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T23:18:53+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-missed-practice-on-wednesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-missed-practice-on-wednesday",
+      "title": "DeVonta Smith missed practice on Wednesday",
+      "body_text": "Eagles wide receiver DeVonta Smith had a career game on Thanksgiving, but he wasn't able to get on the practice field Wednesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T23:08:09+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Wednesday Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-not-going-on-ir-but-hes-unsure-if-hell-return-in-2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-not-going-on-ir-but-hes-unsure-if-hell-return-in-2026",
+      "title": "Tyler Shough not going on IR, but he's unsure if he'll return in 2026",
+      "body_text": "Saints quarterback Tyler Shough will miss at least a few weeks with the AC joint injury he suffered during Sunday's loss to the Bengals.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-02T22:07:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Shough"
+      ],
+      "resolved_player_ids": [
+        "00-0040743"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-claim-von-miller-off-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-claim-von-miller-off-waivers",
+      "title": "Giants claim Von Miller off waivers",
+      "body_text": "Miller, the veteran pass rusher, is a Giant today, after he was cut by the Cowboys yesterday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-02T22:07:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Von Miller"
+      ],
+      "resolved_player_ids": [
+        "00-0027940"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kc-concepcion-jerry-jeudy-were-limited-participants-at-browns-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kc-concepcion-jerry-jeudy-were-limited-participants-at-browns-practice",
+      "title": "KC Concepcion, Jerry Jeudy were limited participants at Browns practice",
+      "body_text": "The Browns had all three of their top wide receivers on Wednesday's injury report.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T22:01:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jerry Jeudy",
+        "The Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0036407"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-rb-salvon-ahmed-to-53-man-roster",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-rb-salvon-ahmed-to-53-man-roster",
+      "title": "Bears sign RB Salvon Ahmed to 53-man roster",
+      "body_text": "Running back Salvon Ahmed has turned in some big plays for the Bears over the last few weeks as a temporary practice squad elevation and he'll get a chance to keep making them as a member of the active roster.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T21:51:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Salvon Ahmed"
+      ],
+      "resolved_player_ids": [
+        "00-0036020"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-in-uncharted-territory-with-53-of-seahawks-receiving-yards",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-in-uncharted-territory-with-53-of-seahawks-receiving-yards",
+      "title": "Jaxon Smith-Njigba in uncharted territory with 53% of Seahawks' receiving yards",
+      "body_text": "Jaxon Smith-Njigba has more receiving yards this season than everyone else on the Seahawks combined, an achievement unlike any in living memory for a wide receiver.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-02T21:42:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-listed-as-limited-in-practice-expects-to-feel-great-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-listed-as-limited-in-practice-expects-to-feel-great-sunday",
+      "title": "Joe Burrow listed as limited in practice, expects to feel great Sunday",
+      "body_text": "Bengals quarterback Joe Burrow was listed as a limited participant in practice on Wednesday, but there's no sign of concern about his ankle injury impacting his readiness for Sunday's game against the Browns.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-02T21:41:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Sunday Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-reiterates-that-the-field-conditions-were-horrible-on-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-reiterates-that-the-field-conditions-were-horrible-on-monday-night",
+      "title": "Baker Mayfield reiterates that the field conditions were \"horrible\" on Monday night",
+      "body_text": "After Monday night's loss to the Panthers, Buccaneers quarterback Baker Mayfield said \"the field was horrible\" (while also saying he wasn't blaming the conditions for his performance).",
+      "author": "Mike Florio",
+      "published_at": "2026-12-02T21:26:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Baker Mayfield",
+        "After Monday"
+      ],
+      "resolved_player_ids": [
+        "00-0034855"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-kenneth-gainwell-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-place-kenneth-gainwell-on-ir",
+      "title": "Buccaneers place Kenneth Gainwell on IR",
+      "body_text": "The Buccaneers will be without one of their key offensive contributors for at least the next four weeks.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-02T21:23:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kenneth Gainwell",
+        "The Buccaneers"
+      ],
+      "resolved_player_ids": [
+        "00-0036919"
+      ],
+      "team_hint": "TB"
+    }
+  ]
+}

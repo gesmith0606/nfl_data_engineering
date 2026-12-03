@@ -1,6 +1,6 @@
 {
   "source": "ftn",
-  "fetched_at": "2026-12-02T12:22:11.289374+00:00",
+  "fetched_at": "2026-12-03T12:22:27.420171+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -803,7 +803,7 @@
     {
       "player_name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN",
+      "team": "FA",
       "external_rank": 115,
       "rank": 115
     },
@@ -2007,7 +2007,7 @@
     {
       "player_name": "AJ Dillon",
       "position": "RB",
-      "team": "FA",
+      "team": "PHI",
       "external_rank": 306,
       "rank": 287
     },

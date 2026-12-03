@@ -1,6 +1,6 @@
 {
   "source": "sharps",
-  "fetched_at": "2026-12-01T12:22:40.575674+00:00",
+  "fetched_at": "2026-12-03T12:22:28.929151+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -649,7 +649,7 @@
     {
       "player_name": "J.K. Dobbins",
       "position": "RB",
-      "team": "DEN",
+      "team": "FA",
       "external_rank": 93,
       "rank": 93
     },

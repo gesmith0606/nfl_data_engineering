@@ -1,0 +1,103 @@
+{
+  "fetch_run_id": "5bbc9cf6-858c-4af1-9a69-b56fdd56db21",
+  "source": "rotowire",
+  "fetched_at": "2026-12-03T12:22:09.843143+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl651085",
+      "url": "https://www.rotowire.com//football/player/rj-harvey-18522",
+      "permalink": "",
+      "title": "RJ Harvey: Logs full practice Wednesday",
+      "body_text": "Harvey (knee) practiced fully Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-02T03:50:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Wednesday Harvey"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl651080",
+      "url": "https://www.rotowire.com//football/player/ollie-gordon-18450",
+      "permalink": "",
+      "title": "Ollie Gordon: Limited in Wednesday's practice",
+      "body_text": "Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-02T03:17:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ollie Gordon",
+        "David Furones",
+        "South Florida",
+        "Sun Sentinel"
+      ],
+      "resolved_player_ids": [
+        "00-0040198"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl651078",
+      "url": "https://www.rotowire.com//football/player/devonta-smith-15406",
+      "permalink": "",
+      "title": "DeVonta Smith: Misses Wednesday's practice",
+      "body_text": "Smith (glute/elbow) was listed as a non-participant on Wednesday's injury report for the Eagles. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-02T03:07:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Misses Wednesday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "nfl651079",
+      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "permalink": "",
+      "title": "Denzel Boston: Sidelined for Wednesday's practice",
+      "body_text": "The Browns listed Boston (quadriceps) as a non-participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-02T03:07:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Denzel Boston",
+        "The Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "nfl651077",
+      "url": "https://www.rotowire.com//football/player/david-montgomery-13556",
+      "permalink": "",
+      "title": "David Montgomery: Limited at Wednesday's practice",
+      "body_text": "Montgomery (foot) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-02T03:04:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "David Montgomery"
+      ],
+      "resolved_player_ids": [
+        "00-0035685"
+      ],
+      "team_hint": null
+    }
+  ]
+}
