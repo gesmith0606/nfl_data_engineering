@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:16:31.065246+00:00",
+  "generated_at": "2026-12-04T18:13:55.528028+00:00",
   "repo": "gesmith0606/nfl_data_engineering",
   "workflows": [
     {
@@ -35,15 +35,15 @@
       "schedule": "Daily 12:00 UTC",
       "purpose": "News ingestion + rankings refresh + archive",
       "last_run": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "started_at": "2026-12-04T12:15:13Z",
-        "duration_seconds": null,
+        "duration_seconds": 144,
         "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47332518564",
         "event": "schedule"
       },
       "recent": [
-        "in_progress",
+        "success",
         "success",
         "success",
         "success",
@@ -64,9 +64,9 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "started_at": "2026-12-03T22:03:11Z",
-        "duration_seconds": 130,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47213245006",
+        "started_at": "2026-12-04T13:08:18Z",
+        "duration_seconds": 100,
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47340818622",
         "event": "schedule"
       },
       "recent": [
@@ -145,9 +145,9 @@
       "last_run": {
         "status": "in_progress",
         "conclusion": null,
-        "started_at": "2026-12-04T12:16:10Z",
+        "started_at": "2026-12-04T18:13:35Z",
         "duration_seconds": null,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47332670327",
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47395425784",
         "event": "schedule"
       },
       "recent": [
@@ -172,9 +172,9 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "started_at": "2026-12-03T14:42:28Z",
-        "duration_seconds": 329,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47129764767",
+        "started_at": "2026-12-04T14:34:55Z",
+        "duration_seconds": 332,
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/47355462919",
         "event": "schedule"
       },
       "recent": [
