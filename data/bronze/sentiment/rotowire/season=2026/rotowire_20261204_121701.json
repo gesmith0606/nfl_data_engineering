@@ -1,0 +1,108 @@
+{
+  "fetch_run_id": "d34e917e-879e-4b5e-bf77-c2ee9847784f",
+  "source": "rotowire",
+  "fetched_at": "2026-12-04T12:17:01.673105+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl651314",
+      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "permalink": "",
+      "title": "Matthew Stafford: Appears headed for imaging",
+      "body_text": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-03T09:05:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Matthew Stafford",
+        "Adam Grosbard",
+        "The Orange",
+        "County Register"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "nfl651312",
+      "url": "https://www.rotowire.com//football/player/travis-kelce-8783",
+      "permalink": "",
+      "title": "Travis Kelce: Modest production on three catches",
+      "body_text": "Kelce secured three of seven targets for 14 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-03T08:59:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Travis Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "nfl651311",
+      "url": "https://www.rotowire.com//football/player/josh-downs-16689",
+      "permalink": "",
+      "title": "Josh Downs: Season-best performance in win",
+      "body_text": "Downs secured eight of 10 targets for 86 yards and returned two punts for 23 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-03T08:55:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Josh Downs"
+      ],
+      "resolved_player_ids": [
+        "00-0038997"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "nfl651310",
+      "url": "https://www.rotowire.com//football/player/rashee-rice-16963",
+      "permalink": "",
+      "title": "Rashee Rice: Four catches in Week 13 win",
+      "body_text": "Rice secured four of seven targets for 52 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-03T08:51:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rashee Rice"
+      ],
+      "resolved_player_ids": [
+        "00-0039067"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "nfl651309",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "permalink": "",
+      "title": "Kyren Williams: Limited to five touches in loss",
+      "body_text": "Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-03T08:44:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyren Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "KC"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "fetch_run_id": "93f24981-92e3-4a92-a2c4-36548b363cfc",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-04T12:16:49.901248+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-oc-davis-webb-bo-nix-has-to-try-to-chase-down-players-who-intercept-him",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-oc-davis-webb-bo-nix-has-to-try-to-chase-down-players-who-intercept-him",
+      "title": "Broncos OC Davis Webb: Bo Nix has to try to chase down players who intercept him",
+      "body_text": "Broncos quarterback Bo Nix made a major error with a throw late in the first half of last Friday's loss to the Steelers and he compounded it with his response.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T11:58:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Davis Webb",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0033550",
+        "00-0039732"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-tucker-glad-to-contribute-to-a-win-understand-i-have-to-improve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-tucker-glad-to-contribute-to-a-win-understand-i-have-to-improve",
+      "title": "Justin Tucker: Glad to contribute to a win, understand I have to improve",
+      "body_text": "Justin Tucker returned to the NFL as a member of the Chiefs on Thursday night.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T11:44:32+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Tucker"
+      ],
+      "resolved_player_ids": [
+        "00-0029597"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-justin-tucker-did-a-respectable-job-in-chiefs-debut",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-justin-tucker-did-a-respectable-job-in-chiefs-debut",
+      "title": "Andy Reid: Justin Tucker \"did a respectable job\" in Chiefs debut",
+      "body_text": "Justin Tucker played in an NFL game on Thursday night for the first time since the league suspended him for sexual misconduct with massage therapists, and afterward Chiefs coach Andy Reid expressed support for his new kicker.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-04T11:26:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Andy Reid",
+        "Justin Tucker"
+      ],
+      "resolved_player_ids": [
+        "00-0029597"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-wasnt-part-of-the-read-on-the-two-point-chiefs-two-point-conversion",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-wasnt-part-of-the-read-on-the-two-point-chiefs-two-point-conversion",
+      "title": "Travis Kelce wasn't part of the read on the two-point Chiefs' two-point conversion",
+      "body_text": "When the Chiefs finally scored a touchdown on Thursday night, after three field goals (and a miss), they went for two in an effort to extend their 15-10 lead to 17-10.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T11:16:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Travis Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-steelers-on-black-friday-averages-15-63-million-down-from-the-2025-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-steelers-on-black-friday-averages-15-63-million-down-from-the-2025-game",
+      "title": "Broncos-Steelers on Black Friday averaged 15.63 million, down from the 2025 game",
+      "body_text": "Drama sells.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T10:56:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Black Friday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-04T10:38:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ill-be-on-the-field-when-it-matters-next-week-vs-49ers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ill-be-on-the-field-when-it-matters-next-week-vs-49ers",
+      "title": "Myles Garrett: I'll be on the field when it matters next week vs. 49ers",
+      "body_text": "Garrett injured both hamstrings during Thursday night's loss to the Chiefs.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-04T09:36:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-downplays-apparent-arm-injury-suffered-in-first-half-on-thursday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-downplays-apparent-arm-injury-suffered-in-first-half-on-thursday-night",
+      "title": "Matthew Stafford downplays apparent arm injury suffered in first half on Thursday night",
+      "body_text": "Late in the first half of Thursday night's 17-10 loss to the Chiefs, Rams quarterback Matthew Stafford took a sack that seemed to injure his throwing arm.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T05:04:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chiefs-stymie-rams-17-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chiefs-stymie-rams-17-10",
+      "title": "Thursday Night Football: Chiefs stymie Rams 17-10",
+      "body_text": "The Chiefs were the better team, outgaining the Rams 399 to 238.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T04:19:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-gives-lukewarm-asessment-of-mason-rudolph",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-gives-lukewarm-asessment-of-mason-rudolph",
+      "title": "DK Metcalf gives lukewarm asessment of Mason Rudolph",
+      "body_text": "Aaron Rodgers is out, Mason Rudolph is in.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T04:29:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mason Rudolph",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0034771",
+        "00-0023459"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-lead-rams-17-10-in-fourth-quarter-on-kenneth-walkers-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-lead-rams-17-10-in-fourth-quarter-on-kenneth-walkers-td",
+      "title": "Chiefs lead Rams 17-10 in fourth quarter on Kenneth Walker's TD",
+      "body_text": "The Chiefs are in the end zone for the first time.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T03:47:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kenneth Walker",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0038134"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-justin-tuckers-three-fgs-has-chiefs-up-9-7-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-justin-tuckers-three-fgs-has-chiefs-up-9-7-at-halftime",
+      "title": "Thursday Night Football: Justin Tucker's three FGs has Chiefs up 9-7 at halftime",
+      "body_text": "Tucker, who had not kicked in a game since the 2024 playoffs, made field goals of 49, 34 and 32 yards.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T02:53:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Justin Tucker"
+      ],
+      "resolved_player_ids": [
+        "00-0029597"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-murray-accepts-his-benching-by-pointing-to-his-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-murray-accepts-his-benching-by-pointing-to-his-injury",
+      "title": "Kyler Murray accepts his benching, by pointing to his injury",
+      "body_text": "Quarterback Kyler Murray's second act in Minnesota hasn't gone as planned.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T02:28:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyler Murray",
+        "Quarterback Kyler"
+      ],
+      "resolved_player_ids": [
+        "00-0035228"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/max-klares-first-career-catch-gives-rams-7-3-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/max-klares-first-career-catch-gives-rams-7-3-lead",
+      "title": "Max Klare's first career catch gives Rams 7-3 lead",
+      "body_text": "Max Klare had played 73 snaps in eight games before Thursday night.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T02:18:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Max Klare"
+      ],
+      "resolved_player_ids": [
+        "00-0041510"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/von-miller-ive-got-some-gas-left-in-the-tank",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/von-miller-ive-got-some-gas-left-in-the-tank",
+      "title": "Von Miller: I've got some gas left in the tank",
+      "body_text": "Von Miller didn't ask the Cowboys for his release and was surprised when they did Tuesday, but it worked out for the edge rusher.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T01:51:09+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Von Miller"
+      ],
+      "resolved_player_ids": [
+        "00-0027940"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-illinois-stadium-bill-passed-bears-keep-door-open-to-indiana",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-illinois-stadium-bill-passed-bears-keep-door-open-to-indiana",
+      "title": "With Illinois stadium bill passed, Bears keep door open to Indiana",
+      "body_text": "The Illinois legislature passed on Thursday a measure that would pave the way for a new Bears stadium.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T01:47:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "With Illinois",
+        "Indiana The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-remains-out-of-practice-jeremiyah-love-limited-in-his-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-remains-out-of-practice-jeremiyah-love-limited-in-his-return",
+      "title": "Carson Beck remains out of practice; Jeremiyah Love limited in his return",
+      "body_text": "Cardinals running back Jeremiyah Love practiced for the first time on Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T01:04:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Carson Beck",
+        "Jeremiyah Love"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-dt-peter-woods-ot-josh-ezeudu-inactive-for-chiefs-vs-rams",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-dt-peter-woods-ot-josh-ezeudu-inactive-for-chiefs-vs-rams",
+      "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+      "body_text": "The Chiefs won't have offensive tackle Josh Ezeudu or defensive tackle Peter Woods for Thursday Night Football against the Rams.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T00:09:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Peter Woods",
+        "Josh Ezeudu",
+        "Rams The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deforest-buckner-returns-to-49ers-practice-brock-purdy-limited-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deforest-buckner-returns-to-49ers-practice-brock-purdy-limited-again",
+      "title": "DeForest Buckner returns to 49ers practice, Brock Purdy limited again",
+      "body_text": "49ers defensive tackle DeForest Buckner was able to get on the field Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:58:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-returns-to-practice-as-a-limited-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smith-returns-to-practice-as-a-limited-participant",
+      "title": "DeVonta Smith returns to practice as a limited participant",
+      "body_text": "The Eagles had their top wide receiver back on the practice field on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:50:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-returner-myles-price-downgraded-to-out-of-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-returner-myles-price-downgraded-to-out-of-practice",
+      "title": "Vikings returner Myles Price downgraded to out of practice",
+      "body_text": "Vikings wide receiver Myles Price, who earned NFC special teams player of the month for November, did not practice Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T22:46:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Price"
+      ],
+      "resolved_player_ids": [
+        "00-0040506"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-missed-thursdays-practice-with-an-illness",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-missed-thursdays-practice-with-an-illness",
+      "title": "James Cook missed Thursday's practice with an illness",
+      "body_text": "Bills running back James Cook was not at practice on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:36:32+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "James Cook"
+      ],
+      "resolved_player_ids": [
+        "00-0037248"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-dk-metcalf-limited-in-thursdays-practice-by-a-groin-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-dk-metcalf-limited-in-thursdays-practice-by-a-groin-injury",
+      "title": "WR DK Metcalf limited in Thursday's practice by a groin injury",
+      "body_text": "The Steelers added wide receiver DK Metcalf to the injury report Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T22:36:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-trying-out-protective-glove-working-to-try-to-be-able-to-play-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-trying-out-protective-glove-working-to-try-to-be-able-to-play-sunday",
+      "title": "Josh Jacobs trying out protective glove, \"working to try to be able to play\" Sunday",
+      "body_text": "Packers running back Josh Jacobs is trying out something new in practice this week with the hope that he can return to the lineup against the Saints this weekend.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:28:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Jacobs",
+        "Sunday Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-upgraded-to-full-participant-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-upgraded-to-full-participant-thursday",
+      "title": "Justin Herbert upgraded to full participant Thursday",
+      "body_text": "Chargers quarterback Justin Herbert returned to full participation in Thursday's practice, moving him a step closer to clearing concussion protocol.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T22:20:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Herbert",
+        "Thursday Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-will-leave-espn-after-super-bowl-lxi-if-he-lasts-that-long",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-will-leave-espn-after-super-bowl-lxi-if-he-lasts-that-long",
+      "title": "Troy Aikman will leave ESPN after Super Bowl LXI (if he lasts that long)",
+      "body_text": "Will Aikman and Buck make it to Valentine's Day?",
+      "author": "Mike Florio",
+      "published_at": "2026-12-03T22:19:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Troy Aikman",
+        "Super Bowl",
+        "Will Aikman"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-practiced-without-malik-nabers-abdul-carter-cam-skattebo-again-on-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-practiced-without-malik-nabers-abdul-carter-cam-skattebo-again-on-thursday",
+      "title": "Giants practiced without Malik Nabers, Abdul Carter, Cam Skattebo again on Thursday",
+      "body_text": "There was no change in status for three Giants stars on Thursday's injury report.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:18:16+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malik Nabers",
+        "Abdul Carter",
+        "Cam Skattebo",
+        "Thursday There"
+      ],
+      "resolved_player_ids": [
+        "00-0039337",
+        "00-0040677",
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-campbell-returns-to-patriots-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-campbell-returns-to-patriots-practice",
+      "title": "Will Campbell returns to Patriots practice",
+      "body_text": "Patriots left tackle Will Campbell saw an uptick in his practice work on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-03T22:09:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Will Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0040699"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/de-will-anderson-jr-returns-to-full-participation-wr-marvin-harrison-jr-sits-out-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/de-will-anderson-jr-returns-to-full-participation-wr-marvin-harrison-jr-sits-out-thursday",
+      "title": "DE Will Anderson Jr. returns to full participation; WR Marvin Harrison Jr. sits out Thursday",
+      "body_text": "Texans defensive end Will Anderson returned to full participation at Thursday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-03T21:59:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Will Anderson Jr",
+        "Marvin Harrison Jr",
+        "Thursday Texans",
+        "Will Anderson"
+      ],
+      "resolved_player_ids": [
+        "00-0039108",
+        "00-0039849"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-upgraded-to-full-participant-tee-higgins-limited-on-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-upgraded-to-full-participant-tee-higgins-limited-on-thursday",
+      "title": "Joe Burrow upgraded to full participant, Tee Higgins limited on Thursday",
+      "body_text": "Both quarterback Joe Burrow and receiver Tee Higgins are trending in a positive direction on the Bengals' injury report.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-03T21:55:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Tee Higgins",
+        "Thursday Both"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0036410"
+      ],
+      "team_hint": "CIN"
+    }
+  ]
+}
