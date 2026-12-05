@@ -1,0 +1,92 @@
+{
+  "fetch_run_id": "b0721fde-1b8c-49e3-86e2-4fe9c4318d47",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-05T12:14:41.734395+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651462",
+      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "title": "Jeremiyah Love: 'Looked good' in return to practice",
+      "body_text": "Head coach Mike LaFleur said Friday that Love \"looked good\" in his return to practice this week, Josh Weinfuss of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-04T04:46:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jeremiyah Love",
+        "Josh Weinfuss"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651440",
+      "url": "https://www.rotowire.com//football/player/jadarian-price-19299",
+      "title": "Jadarian Price: No practice Friday",
+      "body_text": "Price (knee) didn't participate in Friday's practice, John Boyle of the Seahawks' official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-04T04:18:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jadarian Price",
+        "Friday Price",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651434",
+      "url": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "title": "Brock Purdy: Now questionable for Sunday",
+      "body_text": "Purdy won't travel with the 49ers ahead of Sunday's game at the Giants and now is listed as questionable for that matchup due to personal reasons, Matt Barrows of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-04T04:09:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Brock Purdy",
+        "Sunday Purdy",
+        "Matt Barrows",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651416",
+      "url": "https://www.rotowire.com//football/player/tank-dell-16935",
+      "title": "Tank Dell: Late addition to injury report",
+      "body_text": "Dell (shoulder) was added to Houston's injury report Friday, as he's listed as questionable for Sunday's game at Pittsburgh after logging a limited practice.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-04T02:28:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tank Dell"
+      ],
+      "resolved_player_ids": [
+        "00-0038977"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651414",
+      "url": "https://www.rotowire.com//football/player/david-montgomery-13556",
+      "title": "David Montgomery: Cleared for Sunday night",
+      "body_text": "Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-04T02:25:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "David Montgomery"
+      ],
+      "resolved_player_ids": [
+        "00-0035685"
+      ],
+      "team_hint": "PIT"
+    }
+  ]
+}

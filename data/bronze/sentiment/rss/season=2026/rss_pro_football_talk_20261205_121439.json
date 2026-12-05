@@ -1,0 +1,510 @@
+{
+  "fetch_run_id": "b0721fde-1b8c-49e3-86e2-4fe9c4318d47",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-05T12:14:39.946218+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-are-16-5-point-underdogs-for-the-second-time-two-biggest-lines-this-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-are-16-5-point-underdogs-for-the-second-time-two-biggest-lines-this-season",
+      "title": "Dolphins are 16.5-point underdogs for the second time, two biggest lines this season",
+      "body_text": "The sports books are working hard to get anyone to bet on the Dolphins this season.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-05T11:08:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
+      "title": "49ers could finish this season with the best red zone touchdown rate ever",
+      "body_text": "The 49ers have scored touchdowns on 81.8 percent of their red zone possessions, the highest rate on record.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-05T09:15:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-is-on-track-for-most-starting-quarterbacks-through-13-weeks-of-a-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-is-on-track-for-most-starting-quarterbacks-through-13-weeks-of-a-season",
+      "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
+      "body_text": "The NFL has a quarterback issue in 2026.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T03:51:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chip-kelly-returns-to-oregon-as-the-offensive-coordinator",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chip-kelly-returns-to-oregon-as-the-offensive-coordinator",
+      "title": "Chip Kelly returns to Oregon, as the offensive coordinator",
+      "body_text": "Fourteen years after he left to become the head coach of the Eagles, Chip Kelly is returning to Oregon.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T02:08:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chip Kelly"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
+      "title": "Jim Mora sues Colorado State",
+      "body_text": "Former Colorado State coach Jim Mora, fired this week for cause, has fired back.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T00:42:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jim Mora",
+        "Colorado State",
+        "Former Colorado"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
+      "title": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
+      "body_text": "Purdy and his wife reportedly are expecting their second child.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T00:10:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-did-not-require-imaging-on-his-throwing-arm-friday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-did-not-require-imaging-on-his-throwing-arm-friday",
+      "title": "Matthew Stafford did not require imaging on his throwing arm Friday",
+      "body_text": "The Rams received good news on quarterback Matthew Stafford's throwing arm on Friday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T23:11:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Friday The"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
+      "title": "Myles Garrett week-to-week with a hamstring strain",
+      "body_text": "Garrett was injured in Thursday night's loss to the Chiefs.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T22:56:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tom-arth-says-last-week-was-the-most-challenging-of-his-professional-life",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tom-arth-says-last-week-was-the-most-challenging-of-his-professional-life",
+      "title": "Tom Arth says last week was \"the most challenging\" of his \"professional life\"",
+      "body_text": "Caught recently between the Scylla narcissist and the chocolate chip Charybdis was Steelers quarterback coach Tom Arth.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T22:20:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tom Arth"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-returns-to-practice-friday-set-to-play-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-returns-to-practice-friday-set-to-play-sunday",
+      "title": "James Cook returns to practice Friday, set to play Sunday",
+      "body_text": "Bills running back James Cook was out of practice with an illness on Thursday, but it won't be an issue for his availability against the Patriots on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T22:03:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "James Cook",
+        "Sunday Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0037248"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-wr-mike-evans-is-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-wr-mike-evans-is-questionable",
+      "title": "49ers WR Mike Evans is questionable",
+      "body_text": "The 49ers will have quarterback Brock Purdy (ankle) for Sunday's game against the Giants.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T22:02:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Evans",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-opts-out-of-bowl-game-likely-ending-jeremiah-smiths-college-career",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-opts-out-of-bowl-game-likely-ending-jeremiah-smiths-college-career",
+      "title": "Ohio State opts out of bowl game, likely ending Jeremiah Smith's college career",
+      "body_text": "The hay is officially in the barn for the 2026 Ohio State football season.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T21:25:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ohio State",
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-de-danielle-hunter-wr-kayshon-boutte",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-de-danielle-hunter-wr-kayshon-boutte",
+      "title": "Texans rule out DE Danielle Hunter, WR Kayshon Boutte",
+      "body_text": "The Texans have three wide receivers with injury designations for Sunday's game against the Steelers.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T21:45:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Danielle Hunter",
+        "Kayshon Boutte",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0031565",
+        "00-0038608"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-pittman-nothing-really-different-between-mason-rudolph-and-aaron-rodgers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-pittman-nothing-really-different-between-mason-rudolph-and-aaron-rodgers",
+      "title": "Michael Pittman: Nothing really different between Mason Rudolph and Aaron Rodgers",
+      "body_text": "Steelers wide receiver Michael Pittman says not much has changed with the offense since Aaron Rodgers was cut and Mason Rudolph was promoted to starting quarterback.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-04T19:54:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Michael Pittman",
+        "Mason Rudolph",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0036252",
+        "00-0034771",
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-olb-malachi-lawrence-has-full-participation-friday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-olb-malachi-lawrence-has-full-participation-friday",
+      "title": "Cowboys OLB Malachi Lawrence has full participation Friday",
+      "body_text": "Cowboys outside linebacker Malachi Lawrence (ankle) took another step toward a return, with a full practice on Friday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T21:36:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malachi Lawrence",
+        "Friday Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-christian-watson-matthew-golden-among-10-questionable-packers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-christian-watson-matthew-golden-among-10-questionable-packers",
+      "title": "Josh Jacobs, Christian Watson, Matthew Golden among 10 questionable Packers",
+      "body_text": "The Packers have 10 players listed as questionable for Sunday’s game against the Saints.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T21:31:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Jacobs",
+        "Christian Watson",
+        "Matthew Golden",
+        "Packers The"
+      ],
+      "resolved_player_ids": [
+        "00-0035700",
+        "00-0038124",
+        "00-0040667"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-out-bhayshul-tuten-parker-washington",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-out-bhayshul-tuten-parker-washington",
+      "title": "Jaguars rule out Bhayshul Tuten, Parker Washington",
+      "body_text": "The Jaguars will play without running back Bhayshul Tuten and wide receiver Parker Washington again this week.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T21:16:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bhayshul Tuten",
+        "Parker Washington",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0040719",
+        "00-0038606"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-malik-nabers-listed-as-questionable-after-missing-practice-all-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-malik-nabers-listed-as-questionable-after-missing-practice-all-week",
+      "title": "Abdul Carter, Malik Nabers listed as questionable after missing practice all week",
+      "body_text": "Linebacker Abdul Carter and wide receiver Malik Nabers did not practice at all this week, but the Giants are leaving the door open for them to play against the 49ers on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T21:09:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Abdul Carter",
+        "Malik Nabers",
+        "Linebacker Abdul"
+      ],
+      "resolved_player_ids": [
+        "00-0040677",
+        "00-0039337"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-wr-devonta-smith-is-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-wr-devonta-smith-is-questionable",
+      "title": "Eagles WR DeVonta Smith is questionable",
+      "body_text": "Eagles wide receiver DeVonta Smith is questionable to play in Sunday's game against the Cardinals.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T21:04:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-browns-averages-20-485-million-on-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-browns-averages-20-485-million-on-sunday-night",
+      "title": "Raiders-Browns averaged 20.485 million on Sunday night",
+      "body_text": "Thanksgiving week included, after Wednesday, Thursday, and Friday, the usual weekend NFL windows.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T20:58:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-set-to-return-sunday-vs-giants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-set-to-return-sunday-vs-giants",
+      "title": "Brock Purdy set to return Sunday vs. Giants",
+      "body_text": "After a one-game absence due to an ankle injury, San Francisco's QB has no game status and will play against New York.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T20:58:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy",
+        "Giants After",
+        "San Francisco",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-officially-rule-out-tyler-shough-spencer-rattler-will-start",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-officially-rule-out-tyler-shough-spencer-rattler-will-start",
+      "title": "Saints officially rule out Tyler Shough; Spencer Rattler will start",
+      "body_text": "The Saints officially ruled out quarterback Tyler Shough for Sunday's game against the Packers.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-04T20:50:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Shough",
+        "Spencer Rattler",
+        "The Saints"
+      ],
+      "resolved_player_ids": [
+        "00-0040743",
+        "00-0039376"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-on-gayle-benson-we-talk-throughout-this-process-focused-on-football-right-now",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-on-gayle-benson-we-talk-throughout-this-process-focused-on-football-right-now",
+      "title": "Kellen Moore on Gayle Benson: We talk throughout this process, focused on football right now",
+      "body_text": "Saints owner Gayle Benson said this week that she is not going to make any major decisions about the future of the franchise until the end of the season, but she made it clear what she was looking for earlier this season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T20:49:10+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kellen Moore",
+        "Gayle Benson"
+      ],
+      "resolved_player_ids": [
+        "00-0029234"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-branch-isiah-pacheco-among-lions-questionable-for-week-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-branch-isiah-pacheco-among-lions-questionable-for-week-13",
+      "title": "Brian Branch, Isiah Pacheco among Lions questionable for Week 13",
+      "body_text": "The Lions have several players listed as questionable on their final injury report of the week in advance of their matchup with the Falcons.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T20:42:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brian Branch",
+        "Isiah Pacheco",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0039141",
+        "00-0037197"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-darnell-wright-listed-as-questionable-for-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-gordon-darnell-wright-listed-as-questionable-for-bears",
+      "title": "Kyler Gordon, Darnell Wright listed as questionable for Bears",
+      "body_text": "Bears cornerback Kyler Gordon returned to practice earlier this week, but the team is holding off on making a call about his status for Sunday's game against the Jaguars.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T20:30:34+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyler Gordon",
+        "Darnell Wright",
+        "Bears Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0038111",
+        "00-0038932"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-list-joe-burrow-tee-higgins-as-questionable-for-sunday-vs-browns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-list-joe-burrow-tee-higgins-as-questionable-for-sunday-vs-browns",
+      "title": "Bengals list Joe Burrow, Tee Higgins as questionable for Sunday vs. Browns",
+      "body_text": "Burrow was a limited participant in Friday's practice while Higgins was full.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T20:24:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Tee Higgins",
+        "Browns Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0036410"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-lock-to-undergo-season-ending-elbow-surgery",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-lock-to-undergo-season-ending-elbow-surgery",
+      "title": "Drew Lock to undergo season-ending elbow surgery",
+      "body_text": "For several weeks, there was some question as to whether or not the Seahawks would bench Sam Darnold for backup quarterback Drew Lock.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T19:52:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Drew Lock",
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0035704",
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-listed-as-questionable-after-another-full-practice-friday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-listed-as-questionable-after-another-full-practice-friday",
+      "title": "Justin Herbert listed as questionable after another full practice Friday",
+      "body_text": "Chargers quarterback Justin Herbert hasn't received final clearance from the concussion protocol, but signs point to him getting there before Sunday's game against the Buccaneers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T19:52:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Herbert",
+        "Friday Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-addison-christian-darrisaw-questionable-to-play-for-vikings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-addison-christian-darrisaw-questionable-to-play-for-vikings",
+      "title": "Jordan Addison, Christian Darrisaw questionable to play for Vikings",
+      "body_text": "Wide receiver Jordan Addison could make his return to the Vikings lineup on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-04T19:24:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jordan Addison",
+        "Christian Darrisaw",
+        "Vikings Wide"
+      ],
+      "resolved_player_ids": [
+        "00-0038994",
+        "00-0036616"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-questionable-for-sunday-with-back-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-questionable-for-sunday-with-back-injury",
+      "title": "Michael Penix Jr. questionable for Sunday with back injury",
+      "body_text": "Andy Dalton will start for Atlanta against Detroit if Penix cannot play. He's set to undergo an MRI on Friday afternoon.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-04T18:58:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Michael Penix Jr",
+        "Andy Dalton"
+      ],
+      "resolved_player_ids": [
+        "00-0039917",
+        "00-0027973"
+      ],
+      "team_hint": null
+    }
+  ]
+}

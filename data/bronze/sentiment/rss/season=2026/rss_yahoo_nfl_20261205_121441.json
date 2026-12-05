@@ -1,0 +1,806 @@
+{
+  "fetch_run_id": "b0721fde-1b8c-49e3-86e2-4fe9c4318d47",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-05T12:14:41.135152+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "0062fefc-4266-3ff1-a02e-1566148e2c1d",
+      "url": "https://sports.yahoo.com/nfl/articles/ja-quan-mcmillian-nfl-journey-120000245.html",
+      "title": "Ja’Quan McMillian’s NFL journey has been remarkable",
+      "body_text": "From going undrafted to becoming one of the NFL’s premier nickel cornerbacks, Ja’Quan McMillian’s NFL journey has been special.",
+      "author": "",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "6d097139-1742-3e7a-8661-37f1aa38fa29",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-tyler-booker-trending-120000665.html",
+      "title": "Cowboys news: Tyler Booker trending to play vs. Seahawks",
+      "body_text": "Here is today's Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tyler Booker",
+        "Seahawks Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0040007"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "9fa2a205-c76b-3477-a2be-1e840ee6cf11",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-unlock-bengals-running-120000817.html",
+      "title": "What if…Joe Burrow can unlock the Bengals’ running game?",
+      "body_text": "This is a sneaky part of Joe Burrow’s game, and the offense could strike gold by tapping into it.",
+      "author": "",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "b0695478-e6df-3d7f-b890-57b90632b60f",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-flight-connections-12-120000599.html",
+      "title": "New York Jets Flight Connections 12/05/26",
+      "body_text": "Happy Saturday, Jets fans! The Jets are in their bye week. Here are your Saturday links as we enter the one weekend of the regular season that will not feature a Jets game. 5 Questions Facing the Jets the Final 5 Weeks – Eric Allen/NY Jets Does it matter if NY Jets don’t land the […]",
+      "author": "",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets Flight",
+        "Happy Saturday",
+        "The Jets",
+        "Questions Facing",
+        "Eric Allen",
+        "Jets Does"
+      ],
+      "resolved_player_ids": [
+        "00-0000204"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "67aade75-e012-3839-aae4-00be5640cf5f",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-flailing-again-could-troy-114544207.html",
+      "title": "The Cowboys are flailing again. Could Troy Aikman help after ESPN split?",
+      "body_text": "The sinking Cowboys still have five games left in this train wreck of a season, writes NFL columnist Jarrett Bell. But it's clear changes are needed.",
+      "author": "",
+      "published_at": "2026-12-05T11:45:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cowboys",
+        "Could Troy",
+        "Jarrett Bell"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "bfc59ff4-3da5-364e-ad04-322479176b9b",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-week-13-113033563.html",
+      "title": "NFL playoff bracket Week 13: Updated look at AFC, NFC playoff pictures",
+      "body_text": "The San Francisco 49ers will have a chance to be the first NFL team to clinch a playoff berth in 2026. Here's a current look at the playoff bracket.",
+      "author": "",
+      "published_at": "2026-12-05T11:30:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The San"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "cbee8890-ba47-3cd0-9e9d-4f8a8596ced5",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-defensively-113000245.html",
+      "title": "The Bengals have what they need defensively",
+      "body_text": "They have what they need",
+      "author": "",
+      "published_at": "2026-12-05T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "789977a6-a4be-3bb8-ab49-08b253a3abe4",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-double-standard-could-112400660.html",
+      "title": "Bengals News: Double Standard could hurt Joe Burrow in NFL MVP race",
+      "body_text": "The Bengals face the Browns in Cleveland this week, but some injuries are at the forefront of headlines.",
+      "author": "",
+      "published_at": "2026-12-05T11:24:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Double Standard",
+        "Joe Burrow",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0e9ba5bd-83e7-3884-b94d-99e0a2e6d99f",
+      "url": "https://sports.yahoo.com/betting/articles/patriots-vs-bills-predictions-don-112345055.html",
+      "title": "Patriots vs. Bills predictions: Don’t count on an upset",
+      "body_text": "The Patriots are heavy underdogs on Sunday.",
+      "author": "",
+      "published_at": "2026-12-05T11:23:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ed18217c-ed34-3108-96d9-96faec0d90d0",
+      "url": "https://sports.yahoo.com/betting/articles/dolphins-16-5-point-underdogs-110857632.html",
+      "title": "Dolphins are 16.5-point underdogs for the second time, two biggest lines this season",
+      "body_text": "The sports books are working hard to get anyone to bet on the Dolphins this season.",
+      "author": "",
+      "published_at": "2026-12-05T11:08:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "2a9dac79-0937-344d-bdcd-4caf07e12570",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-mahomes-kelce-connection-110000336.html",
+      "title": "Chiefs News: Mahomes-Kelce connection was clutch in Los Angeles",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-05T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "8bd9f734-d1c0-3e04-b043-a48761791ef1",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-cam-skattebo-110000073.html",
+      "title": "NY Giants news: Cam Skattebo out Sunday, Malik Nabers and Abdul Carter questionable, more",
+      "body_text": "New York Giants headlines for Saturday.",
+      "author": "",
+      "published_at": "2026-12-05T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "Malik Nabers",
+        "Abdul Carter",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040715",
+        "00-0039337",
+        "00-0040677"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "b26df48d-d10a-3252-a130-6bc16c0a369c",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-world-getting-purdy-100000060.html",
+      "title": "Golden Nuggets: The world is getting Purdy-ier",
+      "body_text": "Your daily San Francisco 49ers news for Saturday, December 5th, 2026",
+      "author": "",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "e62976a7-8e8a-3594-802f-bbfda4ac7cbb",
+      "url": "https://sports.yahoo.com/nfl/articles/fans-aren-t-thrilled-washington-100000899.html",
+      "title": "Fans aren’t thrilled with how Washington beat the Cardinals, and that might actually be a good sign - poll results",
+      "body_text": "Confidence dipped from 80% to 63% after a sluggish victory in Arizona, setting clear bar for Sunday’s trip to Nashville",
+      "author": "",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "111da1c0-45fe-3a12-bc88-58c76d6fa2f3",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-milton-named-nfc-offensive-133510819.html",
+      "title": "Joe Milton named NFC Offensive Player of the Week after Dallas masterpiece",
+      "body_text": "Milton beat out intense competition in the NFC.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton",
+        "Offensive Player"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "20e13b7c-b519-3169-b8b1-934edb5f402a",
+      "url": "https://sports.yahoo.com/nfl/articles/why-tank-bigsby-couldnt-stop-070000106.html",
+      "title": "Why Tank Bigsby couldn't stop smiling all day at practice",
+      "body_text": "Eagles running back Tank Bigsby returned to the practice field on Wednesday and couldn't stop smiling.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Why Tank",
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5c682c2c-1021-3c42-9a83-80b27094d515",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-devonta-smith-returns-150314749.html",
+      "title": "Eagles injury update: DeVonta Smith returns to practice",
+      "body_text": "Here's the latest injury report as the Eagles were back on the practice field Thursday afternoon.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "65e824ff-d023-3062-b173-fad767e170e5",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-milton-dawg-him-spreading-070000789.html",
+      "title": "Joe Milton has ‘that dawg' in him – it's spreading in Eagles locker room",
+      "body_text": "Joe Milton has been showing confidence and it's spreading inside the Eagles' locker room.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "6944b421-4f25-3a74-bce5-165ae7f059c0",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-predictions-week-13-070000152.html",
+      "title": "Eagles at Cardinals predictions for Week 13 of 2026 NFL season",
+      "body_text": "Here are our predictions for Eagles-Cardinals in Week 13 of the 2026 NFL season.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "70bc41a5-6252-340e-8001-edf6798f8351",
+      "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-080358369.html",
+      "title": "Updating Eagles' 2027 draft pick after Week 12",
+      "body_text": "Here's an updated look at the Eagles' draft stock after Week 12's games.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Updating Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "72153553-4f93-3095-92dd-13b55f154cad",
+      "url": "https://sports.yahoo.com/betting/articles/eagles-vs-cardinals-betting-guide-151847261.html",
+      "title": "Eagles vs Cardinals betting guide: Odds, props and picks",
+      "body_text": "The Eagles are suddenly streaking, and Joe Milton ride his hot streak in to Arizona for a bird battle.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles",
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "822c1ba8-6f31-3fb9-ad1c-4498e601e033",
+      "url": "https://sports.yahoo.com/nfl/articles/td-vs-cowboys-erased-lot-070000299.html",
+      "title": "TD vs. Cowboys erased a lot of disappointment and frustration for Kenny Moore",
+      "body_text": "Moore’s sixth-career touchdown trimmed the Cowboys’ lead to seven at 31-24.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kenny Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0033393"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8a30ac3d-3ba3-30b5-b5fa-1fb290b3eb41",
+      "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-five-quarterbacks-070000673.html",
+      "title": "Future Eagles Fits: Five quarterbacks to know in the 2027 NFL Draft",
+      "body_text": "Five signal-callers to become familiar with throughout the 2027 NFL Draft process.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Future Eagles",
+        "Draft Five"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9dd5e7d8-1b99-3873-aded-5baa489ca362",
+      "url": "https://sports.yahoo.com/nfl/articles/two-snaps-nfl-career-cole-070000738.html",
+      "title": "Two snaps into his NFL career, Cole Wisniewski had already made a huge impact",
+      "body_text": "The Eagles rookie 7th-round pick had a slow start to the season but showed promise against the Cowboys.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cole Wisniewski",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ce695e95-6808-3f89-8bd8-ed2643821ed4",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-had-miserable-morning-070000780.html",
+      "title": "DeVonta Smith had a ‘miserable' morning after painful injury",
+      "body_text": "Eagles receiver DeVonta Smith explained the pain after Thanksgiving and adjusting to Joe Milton.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d145f82d-4ef6-36c3-8207-7e466a669fca",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-matchups-watch-week-070000706.html",
+      "title": "Eagles-Cardinals matchups to watch in Week 13",
+      "body_text": "Here are some key matchups to watch as the Eagles play the Cardinals on Sunday afternoon.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e37a0965-f97a-342c-9013-66c37c2b1ddf",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-game-statuses-140844855.html",
+      "title": "Eagles injury report: Game statuses for DeVonta Smith, Tank Bigsby",
+      "body_text": "Here's the Eagles final injury report of the week ahead of their game against the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e9f33782-30a7-3dfe-9c71-cfb7cdd5d55d",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-why-sean-070000109.html",
+      "title": "In Roob's Eagles Observations: Why Sean Mannion could be back in 2027",
+      "body_text": "Sean Mannion's future, Saquon Barkley's struggles and more in Roob's 10 Random Eagles Observations.",
+      "author": "",
+      "published_at": "2026-12-05T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "In Roob",
+        "Eagles Observations",
+        "Why Sean",
+        "Sean Mannion",
+        "Saquon Barkley",
+        "Random Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0032245",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "08cea227-1a00-3c62-8057-1ba2791dbbc5",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-watch-listen-040000197.html",
+      "title": "Bears vs. Jaguars: How to Watch and Listen, Odds, Previews, and More",
+      "body_text": "Here’s everything you need to know about the Bears-Jaguars game!",
+      "author": "",
+      "published_at": "2026-12-05T04:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "More Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "00123d7b-2cf0-3ee4-ab5a-6b27eb82017f",
+      "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-playing-week-chargers-035755831.html",
+      "title": "Is Justin Herbert playing this week? Chargers QB's status for NFL Week 13",
+      "body_text": "Quarterback Justin Herbert is working toward a return to the field for the Los Angeles Chargers this weekend.",
+      "author": "",
+      "published_at": "2026-12-05T03:57:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Justin",
+        "Quarterback Justin",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "8fa8cf78-2bce-349e-8c22-af3f34b62c90",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-track-most-starting-quarterbacks-035144296.html",
+      "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
+      "body_text": "The NFL has a quarterback issue in 2026.",
+      "author": "",
+      "published_at": "2026-12-05T03:51:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ed65eb3a-c8bf-3b52-bae6-a72a864342d6",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxson-dart-already-ramping-giants-031135814.html",
+      "title": "Jaxson Dart already ramping up for Giants — two months removed from MCL surgery",
+      "body_text": "Jaxson Dart has not conducted any media interviews since he was injured in Week 2, preferring not to draw attention away from his teammates.",
+      "author": "",
+      "published_at": "2026-12-05T03:11:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxson Dart"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "8641abbe-b5a7-377f-a8b9-993cd73e3f33",
+      "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-chargers-final-injury-023205987.html",
+      "title": "Buccaneers vs. Chargers: Final injury report for Week 13",
+      "body_text": "The Tampa Bay Buccaneers and Los Angeles Chargers released their final injury reports Friday ahead of their Week 13 matchup at Raymond James Stadium. For Tampa Bay, safety Antoine Winfield Jr. (ankle) and cornerback Josh Hayes (knee) have officially been ruled out. Winfield did not participate in practice all week, while Hayes, despite being a […]",
+      "author": "",
+      "published_at": "2026-12-05T02:32:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Tampa",
+        "Bay Buccaneers",
+        "Los Angeles",
+        "Raymond James",
+        "For Tampa",
+        "Antoine Winfield Jr",
+        "Josh Hayes"
+      ],
+      "resolved_player_ids": [
+        "00-0036411",
+        "00-0039051"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "277a21fa-91dd-3cc4-8664-017ac0ac2e80",
+      "url": "https://sports.yahoo.com/nfl/articles/cooper-kupp-unable-practice-friday-013646696.html",
+      "title": "Cooper Kupp unable to practice Friday",
+      "body_text": "Seattle Seahawks WR Cooper Kupp sidelined by hip injury",
+      "author": "",
+      "published_at": "2026-12-05T01:36:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cooper Kupp",
+        "Friday Seattle"
+      ],
+      "resolved_player_ids": [
+        "00-0033908"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "be585a3c-f005-300c-942a-b17974fd6127",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-waiver-wire-lookahead-013313391.html",
+      "title": "Fantasy football waiver wire lookahead: 5 players to stash now",
+      "body_text": "Which players should you look to grab and stash now before Sunday's NFL games get underway?",
+      "author": "",
+      "published_at": "2026-12-05T01:33:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "5b5cfc8e-440c-3d03-837c-3037e771e121",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-offensive-line-review-011500801.html",
+      "title": "Miami Dolphins offensive line review: Tracking the guards in Week 12",
+      "body_text": "A weekly scorecard tracking the development of Dolphin guards Kadyn Proctor and Jonah Savaiinaea.",
+      "author": "",
+      "published_at": "2026-12-05T01:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Kadyn Proctor",
+        "Jonah Savaiinaea"
+      ],
+      "resolved_player_ids": [
+        "00-0040742"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "62b9d5b4-f906-3eab-b776-c077d1f76464",
+      "url": "https://sports.yahoo.com/nfl/articles/finally-time-chicago-bears-feed-010000732.html",
+      "title": "Is It Finally Time for the Chicago Bears to Feed Rome Odunze?",
+      "body_text": "Benchmarking Da Bears: @TJStarman is Assessing Caleb Williams, Rome Odunze, and the Chicago Bears Offense After Thanksgiving",
+      "author": "",
+      "published_at": "2026-12-05T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "It Finally",
+        "Chicago Bears",
+        "Feed Rome",
+        "Da Bears",
+        "Assessing Caleb",
+        "Rome Odunze",
+        "Offense After"
+      ],
+      "resolved_player_ids": [
+        "00-0039919"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "b54fdb80-1680-3651-94b8-ab6433bf5688",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-cowboys-injury-report-good-003514664.html",
+      "title": "Seahawks-Cowboys injury report: Good news on Quenton Nelson, bad news on Cooper Kupp",
+      "body_text": "Seattle’s left guard looks on course to return to the lineup, but there are injuries at other positions that are worrisome.",
+      "author": "",
+      "published_at": "2026-12-05T00:35:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Quenton Nelson",
+        "Cooper Kupp"
+      ],
+      "resolved_player_ids": [
+        "00-0034342",
+        "00-0033908"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "60a88c04-be49-39f8-9bfa-39411b145140",
+      "url": "https://sports.yahoo.com/nfl/articles/injuries-offense-not-issue-grant-003000840.html",
+      "title": "Injuries On Offense Not An Issue For Grant Udinski, But A ‘Unique Opportunity’",
+      "body_text": "Jaguars offensive coordinator Grant Udinski not dismayed by rash of injuries ahead of Sunday’s game.",
+      "author": "",
+      "published_at": "2026-12-05T00:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "On Offense",
+        "An Issue",
+        "For Grant",
+        "Unique Opportunity",
+        "Grant Udinski"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "c59122c3-37eb-342a-be39-d8b093b7f9d8",
+      "url": "https://sports.yahoo.com/nfl/articles/hello-old-friend-former-miami-003000704.html",
+      "title": "Hello, old friend — How former Miami Dolphins WR Jaylen Waddle has fared with Denver",
+      "body_text": "Miami will square off against their ex-mate when they battle the Broncos on Sunday.",
+      "author": "",
+      "published_at": "2026-12-05T00:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Jaylen Waddle",
+        "Denver Miami"
+      ],
+      "resolved_player_ids": [
+        "00-0036613"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "f689163a-5539-3bc9-8ca9-b2b9752972a0",
+      "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-results-saints-beat-000816744.html",
+      "title": "CSC Reacts Results: Will the Saints beat the Packers the Sunday?",
+      "body_text": "CSC readers give their thoughts how the Saints will do Sunday",
+      "author": "",
+      "published_at": "2026-12-05T00:08:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Reacts Results"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "9b38bc56-fb66-3626-bd7c-d11eba150eff",
+      "url": "https://sports.yahoo.com/nfl/articles/5-things-think-think-miami-000630143.html",
+      "title": "5 Things I Think I Think About the Miami Dolphins After Week 12",
+      "body_text": "The record may be ugly, but the long-term picture is starting to take shape.",
+      "author": "",
+      "published_at": "2026-12-05T00:06:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Think About",
+        "Miami Dolphins",
+        "After Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "468857d8-0b14-35eb-928e-0860161f0e67",
+      "url": "https://sports.yahoo.com/nfl/articles/bo-nix-regressed-three-cause-000000615.html",
+      "title": "Bo Nix has regressed in year three, but is a cause for concern?",
+      "body_text": "I spent a good deal of time arguing with a user over Bo Nix. I think he thought I believed Nix was the second coming and I think he thought Nix was a bum who should be cut next week. We were both off target and ended up on opposite sides of the Bo Nix […]",
+      "author": "",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "d176788e-1a7f-357a-b490-5b249e0b2966",
+      "url": "https://sports.yahoo.com/college-football/articles/2027-nfl-draft-prospects-ny-000000030.html",
+      "title": "2027 NFL Draft prospects for the NY Giants in Championship Weekend",
+      "body_text": "Which 2027 NFL Draft prospects should we be watching for the NY Giants in the college conference championships?",
+      "author": "",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Championship Weekend"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "016a9d84-b591-3581-a342-b9a55735e1ed",
+      "url": "https://sports.yahoo.com/nfl/articles/confidence-rams-latest-loss-235900925.html",
+      "title": "What is your confidence in Rams after latest loss?",
+      "body_text": "Fan confidence was high after the Rams had won five in a row, what is it now?",
+      "author": "",
+      "published_at": "2026-12-04T23:59:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "0ca4d610-8513-3e67-b66b-f9b2e1c342a5",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-could-lose-another-key-234419485.html",
+      "title": "Rams could lose another key player to injury",
+      "body_text": "Ethan Evans is the lone bright spot on Rams special teams",
+      "author": "",
+      "published_at": "2026-12-04T23:44:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ethan Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0039059"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "508a9889-273f-3fea-b16c-4a10f62edeb2",
+      "url": "https://sports.yahoo.com/nfl/articles/young-raiders-play-evaluated-final-234300538.html",
+      "title": "The young Raiders that need to play and be evaluated in final 5 games",
+      "body_text": "Beyond Jermod McCoy, Hezekiah Masses, getting Dalton Johnson and Charles Grant live snaps key to development, evaluation",
+      "author": "",
+      "published_at": "2026-12-04T23:43:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Beyond Jermod",
+        "Hezekiah Masses",
+        "Dalton Johnson",
+        "Charles Grant"
+      ],
+      "resolved_player_ids": [
+        "00-0040883",
+        "00-0040151"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "866f009e-45e5-34d7-9f19-3f3a96a56023",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-star-myles-garrett-considered-233716459.html",
+      "title": "Rams star Myles Garrett considered week-to-week with hamstring strain",
+      "body_text": "Myles Garrett's upcoming availability for the Los Angeles Rams remains uncertain. Here's the latest.",
+      "author": "",
+      "published_at": "2026-12-04T23:37:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "965f31db-055f-3af6-9435-9f6ff0f08cd7",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-could-face-shorthanded-texans-233109863.html",
+      "title": "Steelers could face shorthanded Texans WR room on Sunday Night Football",
+      "body_text": "Houston has substantial injuries at both wide receiver, linebacker, ahead of Steelers matchup.",
+      "author": "",
+      "published_at": "2026-12-04T23:31:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Houston"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "07810cdd-6ff9-3138-88d6-dce7d8b7c666",
+      "url": "https://sports.yahoo.com/nfl/articles/friday-night-happy-hour-throwback-233000814.html",
+      "title": "Friday Night Happy Hour: Throwback edition",
+      "body_text": "Welcome to the weekend.",
+      "author": "",
+      "published_at": "2026-12-04T23:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Friday Night",
+        "Happy Hour"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}
