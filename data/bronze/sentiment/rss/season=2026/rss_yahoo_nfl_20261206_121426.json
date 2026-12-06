@@ -1,0 +1,766 @@
+{
+  "fetch_run_id": "d9f498cf-bb34-425f-93dd-be7185dbee56",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-06T12:14:26.718860+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "de934aeb-7ec3-305f-8eaf-aee4d3d63aad",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-playing-today-nfl-week-120138957.html",
+      "title": "Are the Ravens playing today? NFL Week 13 schedule, next game, AFC North standings",
+      "body_text": "The Ravens have struggled all season. Will they be in action in this week? Here's what to know about Week 13.",
+      "author": "",
+      "published_at": "2026-12-06T12:01:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Ravens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "412e7d09-f5c6-359b-9b14-14ad1b0b8373",
+      "url": "https://sports.yahoo.com/nfl/articles/sunday-patriots-notes-run-defense-120019123.html",
+      "title": "Sunday Patriots Notes: Run defense faces critical test vs. Bills",
+      "body_text": "Notes and thoughts on the Patriots’ challenges, the playoff outlook, and more.",
+      "author": "",
+      "published_at": "2026-12-06T12:00:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Patriots",
+        "Bills Notes"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "5bee9736-e774-4354-81da-e5be3ac642f5",
+      "url": "https://sports.yahoo.com/nfl/article/buffalo-bills-vs-new-england-patriots-how-to-watch-the-nfl-game-today-start-time-where-to-stream-and-more-120000045.html",
+      "title": "Buffalo Bills vs. New England Patriots: How to watch the NFL game today, start time, where to stream and more",
+      "body_text": "Find out how to watch the Bills vs. Patriots game this Sunday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "5e19fd7e-690d-3732-a0c7-ad876d7cd38d",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-watch-game-120000853.html",
+      "title": "Broncos vs. Dolphins: How to watch, game time, TV schedule, game preview and more",
+      "body_text": "Here’s how to watch today’s game between the Denver Broncos and Miami Dolphins in Week 13.",
+      "author": "",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "Miami Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "79ddcd81-9fb1-360f-aea6-a898e144c172",
+      "url": "https://sports.yahoo.com/nfl/articles/discussion-acceptable-result-panthers-against-120000106.html",
+      "title": "Discussion: What is an acceptable result for the Panthers against the Vikings?",
+      "body_text": "Is there such a thing as a moral vivtory in today’s game if the Panthers don’t get an actual victory?",
+      "author": "",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "9658203b-645d-3bf1-a6f8-2f65012f21ec",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-flight-connections-12-120000196.html",
+      "title": "New York Jets Flight Connections 12/06/26",
+      "body_text": "Happy Sunday, Jets fans! We have reached the one Sunday during the 2026 NFL regular season where the Jets do not have a game. This is the Jets’ bye week so you can kick back and enjoy the football action today without worrying about the Jets losing. Before we get to that, here are your […]",
+      "author": "",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets Flight",
+        "Happy Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "aef0edb5-f0c3-3c14-aace-c6dcc5cf4eee",
+      "url": "https://sports.yahoo.com/nfl/articles/game-day-commanders-aim-1st-120000446.html",
+      "title": "Game Day! Commanders aim for 1st winning record of ’26 season in Tennessee with thunderstorms in forecast - Daily Slop",
+      "body_text": "Among the 18 teams at .500 or better this season, Washington has the best strength of victory (.509) and is the only one of those teams with an SOV above .500",
+      "author": "",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Game Day",
+        "Daily Slop"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "d5e81361-ea4b-3aaf-ac83-567c51058522",
+      "url": "https://sports.yahoo.com/nfl/articles/catch-bills-patriots-rematch-week-120000954.html",
+      "title": "Here’s how to catch Bills at Patriots rematch in Week 13",
+      "body_text": "All the ways to catch the action live when the Buffalo Bills take on the New England Patriots in Week 13",
+      "author": "",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "51d61211-1fd2-3e5e-a754-b25590901a68",
+      "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-updated-depth-chart-114500704.html",
+      "title": "Detroit Lions updated depth chart: Week 13 at Falcons",
+      "body_text": "An updated look at the 2026 Detroit Lions’ depth chart ahead of their Week 13 game vs. the Atlanta Falcons.",
+      "author": "",
+      "published_at": "2026-12-06T11:45:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Atlanta Falcons"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "5d64b710-492f-3754-b0e3-2ccb77c1517b",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-week-13-fan-rooting-114500747.html",
+      "title": "Bengals Week 13 fan rooting guide for Sunday games",
+      "body_text": "Here’s a guide of who Bengals fans should root for in Week 13.",
+      "author": "",
+      "published_at": "2026-12-06T11:45:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "eea0c040-3de6-4692-ad01-277db245b340",
+      "url": "https://sports.yahoo.com/nfl/article/cincinnati-bengals-vs-cleveland-browns-how-to-watch-the-nfl-game-today-start-time-where-to-stream-and-more-113000744.html",
+      "title": "Cincinnati Bengals vs. Cleveland Browns: How to watch the NFL game today, start time, where to stream and more",
+      "body_text": "Find out how to watch the Bengals vs. Browns game this Sunday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-06T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cincinnati Bengals",
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "f867a792-488a-350f-8a5d-b3de3da7f0f0",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-time-legendary-113000072.html",
+      "title": "Cleveland Browns news: Is it time to be legendary?",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 6 edition of the Sunday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-06T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Sunday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "e2b351ea-cce9-410a-9665-556e40d15c6a",
+      "url": "https://sports.yahoo.com/nfl/article/sunday-night-football-how-to-watch-the-houston-texans-vs-pittsburgh-steelers-game-tonight-112000794.html",
+      "title": "Sunday Night Football: How to watch the Houston Texans vs. Pittsburgh Steelers game tonight",
+      "body_text": "Here's how to tune into Sunday Night Football tonight without cable.",
+      "author": "Danica Creahan",
+      "published_at": "2026-12-06T11:20:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Houston Texans",
+        "Pittsburgh Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "0784375c-c925-40b9-9e50-e07e2acaaf42",
+      "url": "https://sports.yahoo.com/nfl/article/jacksonville-jaguars-vs-chicago-bears-how-to-watch-the-nfl-week-13-game-channel-streaming-info-and-more-111500466.html",
+      "title": "Jacksonville Jaguars vs. Chicago Bears: How to watch the NFL Week 13 game, channel, streaming info and more",
+      "body_text": "How to watch the Jacksonville Jaguars vs. Chicago Bears game this Sunday.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-06T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jacksonville Jaguars",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "d8343d8f-8cb5-332b-a05d-17576fbb28a7",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-browns-pregame-discussion-111300095.html",
+      "title": "Bengals News and Browns pregame discussion",
+      "body_text": "Cincinnati can start sewing up the AFC North crown with a win over Cleveland on Sunday.",
+      "author": "",
+      "published_at": "2026-12-06T11:13:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "7c749009-54f4-308f-8d92-20d16c1edd09",
+      "url": "https://sports.yahoo.com/nfl/articles/saquon-barkley-playing-today-injury-110623473.html",
+      "title": "Is Saquon Barkley playing today? Injury update for Eagles RB",
+      "body_text": "Saquon Barkley suffered a neck injury in the Philadelphia Eagles' Week 12 comeback win over the Dallas Cowboys. Here's his status for the Week 13 game against the Arizona Cardinals.",
+      "author": "",
+      "published_at": "2026-12-06T11:06:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Saquon",
+        "Saquon Barkley",
+        "Philadelphia Eagles",
+        "Dallas Cowboys",
+        "Arizona Cardinals"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "8bdf2764-6152-3fca-88d7-79d0c7c7b907",
+      "url": "https://sports.yahoo.com/nfl/articles/justin-herbert-playing-today-chargers-110521655.html",
+      "title": "Is Justin Herbert playing today? Chargers QB concussion update",
+      "body_text": "Justin Herbert is back after missing one game with a concussion. Here's the latest on the Chargers quarterback and the depth chart behind him.",
+      "author": "",
+      "published_at": "2026-12-06T11:05:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Justin",
+        "Justin Herbert"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "f95665a0-6ec6-32e6-9f44-021b83ec1dd2",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-game-tv-area-today-110510946.html",
+      "title": "What NFL game is on TV in your area today? Week 13 coverage map",
+      "body_text": "Find the NFL Week 13 games airing in your area Sunday with FOX and CBS coverage maps, broadcast information and TV assignments.",
+      "author": "",
+      "published_at": "2026-12-06T11:05:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "bdcb8704-d5bd-34a7-9115-c9aafbd35d93",
+      "url": "https://sports.yahoo.com/nfl/articles/dk-metcalfs-strange-comments-mason-110451171.html",
+      "title": "DK Metcalf's strange comments about Mason Rudolph put focus on their connection",
+      "body_text": "Pittsburgh's defense will also be a point of focus this week as it looks to slow a Texans running game that dominated it in the playoffs back in January.",
+      "author": "",
+      "published_at": "2026-12-06T11:04:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "a92f50d4-3224-34f0-bcd2-1451ff98a6bc",
+      "url": "https://sports.yahoo.com/nfl/articles/michael-penix-playing-today-andy-110449996.html",
+      "title": "Is Michael Penix playing today? Andy Dalton may step in for Falcons QB",
+      "body_text": "The Falcons have had one of the more shuffled quarterback rooms of the 2026 season. Here's how Daniel Jones, Andy Dalton and others have played into it.",
+      "author": "",
+      "published_at": "2026-12-06T11:04:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Michael",
+        "Andy Dalton",
+        "The Falcons",
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0027973",
+        "00-0035710"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "a5d50dfa-f06d-370d-82ad-587808c8782e",
+      "url": "https://sports.yahoo.com/nfl/articles/long-drake-maye-latest-injury-110442278.html",
+      "title": "How long is Drake Maye out? Latest injury update for Patriots QB",
+      "body_text": "The Patriots QB suffered a leg injury in Week 10. However, he hasn't been ruled out for the season yet. Here's what to know.",
+      "author": "",
+      "published_at": "2026-12-06T11:04:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Drake Maye",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "628918a2-8bd3-3865-bbbc-4381f269b67c",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-playing-today-nfl-week-110318332.html",
+      "title": "Are the Cowboys playing today? NFL Week 13 schedule, next game, NFC East standings",
+      "body_text": "The Cowboys remain in the NFC playoff picture entering December but have little room for error. Here's what's on deck for the team in Week 13.",
+      "author": "",
+      "published_at": "2026-12-06T11:03:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4cb67102-42bf-3f54-b4bd-4e0a30a06189",
+      "url": "https://sports.yahoo.com/nfl/articles/watch-lions-vs-falcons-tv-110000681.html",
+      "title": "How to watch Lions vs. Falcons: TV, streaming, radio, more",
+      "body_text": "TV, online streaming, announcer, and kickoff time information for Detroit Lions vs. Atlanta Falcons.",
+      "author": "",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Atlanta Falcons"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "6cd9edc1-6d43-31cd-afc8-fd448afd6722",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-vs-saints-week-13-110000234.html",
+      "title": "Packers vs. Saints, Week 13 Primer: Game time, how to watch, odds, & more",
+      "body_text": "Get ready for today’s Packers game with the primer on how and when to tune in.",
+      "author": "",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "9fb1834d-5f09-3a09-a048-10cb34c04df0",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-determined-honor-jamar-cain-110000952.html",
+      "title": "Broncos determined to honor Jamar Cain through their play",
+      "body_text": "The Broncos are finding motivation in Jamar Cain’s passing, wanting to honor their coach and friend on the field and off.",
+      "author": "",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jamar Cain",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a59ab89c-9bd2-389f-9d91-3e701271287d",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-2026-watch-110000901.html",
+      "title": "Falcons vs. Lions 2026: How to watch, start time, TV, and odds for Week 13",
+      "body_text": "The 3-8 Falcons are hoping to shock the 8-3 Lions.",
+      "author": "",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e0b40e1e-069b-3904-9293-25f100c3c6a2",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-browns-watch-game-110000866.html",
+      "title": "Bengals vs. Browns: How to watch, game time, TV info, online stream, and more",
+      "body_text": "Here is how to watch the Bengals try and put the Browns elf on the shelf.",
+      "author": "",
+      "published_at": "2026-12-06T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "9578cf40-5be9-3713-9192-bc2863573093",
+      "url": "https://sports.yahoo.com/nfl/articles/know-mike-mccarthy-aaron-rodgers-105508923.html",
+      "title": "What to know about Mike McCarthy after Aaron Rodgers, Steelers drama",
+      "body_text": "What to know about Mike McCarthy as the Steelers prepare for their second game without Aaron Rodgers on &quot;Sunday Night Football.&quot;",
+      "author": "",
+      "published_at": "2026-12-06T10:55:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c955b76e-a9e4-45a5-b43b-b858cc86b66b",
+      "url": "https://sports.yahoo.com/nfl/article/san-francisco-49ers-vs-new-york-giants-how-to-watch-the-nfl-game-today-channel-streaming-info-and-more-105500683.html",
+      "title": "San Francisco 49ers vs. New York Giants: How to watch the NFL game today, channel, streaming info and more",
+      "body_text": "How to watch the 49ers vs. Giants game this Sunday.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-06T10:55:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "San Francisco",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "48ab5c46-6a2d-32a0-9834-ccab35f3cf37",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-elevate-former-cowboys-first-104430143.html",
+      "title": "Packers elevate former Cowboys first-round pick Mazi Smith to active roster",
+      "body_text": "Mazi Smith is set to make his debut for the Packers today.",
+      "author": "",
+      "published_at": "2026-12-06T10:44:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mazi Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0038545"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "48ab5c46-6a2d-32a0-9834-ccab35f3cf37",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-elevate-former-cowboys-first-104430143.html",
+      "title": "Packers elevate former Cowboys first-round pick Mazi Smith to active roster",
+      "body_text": "Mazi Smith is set to make his debut for the Packers today.",
+      "author": "",
+      "published_at": "2026-12-06T10:44:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mazi Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0038545"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "2853f4ce-e0cf-3fc6-94c3-462045e82849",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-playing-today-nfl-week-103030729.html",
+      "title": "Are the Colts playing today? NFL Week 13 schedule, next game, AFC South standings",
+      "body_text": "It has been a season to forget for the Colts. Will they be in action in this week? Here's what to know about Week 13.",
+      "author": "",
+      "published_at": "2026-12-06T10:30:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "ab122f8a-4de1-3724-8f24-9c8555e9b1d9",
+      "url": "https://sports.yahoo.com/betting/articles/49ers-vs-giants-watch-game-103000377.html",
+      "title": "49ers vs. Giants: How to watch, game time, and betting odds",
+      "body_text": "The NFC West is within the 49ers grasp. But first a couple games to take care of. First up: the Giants",
+      "author": "",
+      "published_at": "2026-12-06T10:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1728761f-d1df-32a7-863e-6b330d860bbf",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-vs-eagles-week-13-100000879.html",
+      "title": "Cardinals vs. Eagles Week 13 TV Map",
+      "body_text": "The season is just plugging along",
+      "author": "",
+      "published_at": "2026-12-06T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Week",
+        "Map The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a8752ba3-98f1-3522-9dec-20a832e7518e",
+      "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-first-player-ever-093325038.html",
+      "title": "Jahmyr Gibbs can be the first player ever with 2,000 scrimmage yards through 12 games",
+      "body_text": "Gibbs, who has topped 250 scrimmage yards in two of his last three games, needs 246 on Sunday to reach 2,000 for the season.",
+      "author": "",
+      "published_at": "2026-12-06T09:33:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "b3aba2e8-cf18-3e9b-9950-a35787c24a6c",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-103806636.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "",
+      "published_at": "2026-12-06T08:38:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "20e13b7c-b519-3169-b8b1-934edb5f402a",
+      "url": "https://sports.yahoo.com/nfl/articles/why-tank-bigsby-couldnt-stop-070000106.html",
+      "title": "Why Tank Bigsby couldn't stop smiling all day at practice",
+      "body_text": "Eagles running back Tank Bigsby returned to the practice field on Wednesday and couldn't stop smiling.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Why Tank",
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "216eccd8-1767-34ad-b702-dcbde7936fe7",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-elevate-j-dillon-cardinals-171500183.html",
+      "title": "Eagles elevate A.J. Dillon for Cardinals game, rule out Tank Bigsby",
+      "body_text": "Dillon is set to be the Eagles' third running back against the Cardinals after he played in seven games for the team in 2025.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5c682c2c-1021-3c42-9a83-80b27094d515",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-devonta-smith-returns-150314749.html",
+      "title": "Eagles injury update: DeVonta Smith returns to practice",
+      "body_text": "Here's the latest injury report as the Eagles were back on the practice field Thursday afternoon.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "65e824ff-d023-3062-b173-fad767e170e5",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-milton-dawg-him-spreading-070000789.html",
+      "title": "Joe Milton has ‘that dawg' in him – it's spreading in Eagles locker room",
+      "body_text": "Joe Milton has been showing confidence and it's spreading inside the Eagles' locker room.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "70bc41a5-6252-340e-8001-edf6798f8351",
+      "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-080358369.html",
+      "title": "Updating Eagles' 2027 draft pick after Week 12",
+      "body_text": "Here's an updated look at the Eagles' draft stock after Week 12's games.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Updating Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "72153553-4f93-3095-92dd-13b55f154cad",
+      "url": "https://sports.yahoo.com/betting/articles/eagles-vs-cardinals-betting-guide-151847261.html",
+      "title": "Eagles vs Cardinals betting guide: Odds, props and picks",
+      "body_text": "The Eagles are suddenly streaking, and Joe Milton ride his hot streak in to Arizona for a bird battle.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles",
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "822c1ba8-6f31-3fb9-ad1c-4498e601e033",
+      "url": "https://sports.yahoo.com/nfl/articles/td-vs-cowboys-erased-lot-070000299.html",
+      "title": "TD vs. Cowboys erased a lot of disappointment and frustration for Kenny Moore",
+      "body_text": "Moore’s sixth-career touchdown trimmed the Cowboys’ lead to seven at 31-24.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kenny Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0033393"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8a30ac3d-3ba3-30b5-b5fa-1fb290b3eb41",
+      "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-five-quarterbacks-070000673.html",
+      "title": "Future Eagles Fits: Five quarterbacks to know in the 2027 NFL Draft",
+      "body_text": "Five signal-callers to become familiar with throughout the 2027 NFL Draft process.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Future Eagles",
+        "Draft Five"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9dd5e7d8-1b99-3873-aded-5baa489ca362",
+      "url": "https://sports.yahoo.com/nfl/articles/two-snaps-nfl-career-cole-070000738.html",
+      "title": "Two snaps into his NFL career, Cole Wisniewski had already made a huge impact",
+      "body_text": "The Eagles rookie 7th-round pick had a slow start to the season but showed promise against the Cowboys.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cole Wisniewski",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b6edb1e5-0a8a-3604-8814-d74295a53fcf",
+      "url": "https://sports.yahoo.com/nfl/articles/nobody-knows-better-eagles-fans-070000007.html",
+      "title": "Nobody knows better than Eagles fans what a backup QB can bring to a lost season",
+      "body_text": "Joe Milton is the latest Eagles quarterback to restore hope in the city.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ce695e95-6808-3f89-8bd8-ed2643821ed4",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-had-miserable-morning-070000780.html",
+      "title": "DeVonta Smith had a ‘miserable' morning after painful injury",
+      "body_text": "Eagles receiver DeVonta Smith explained the pain after Thanksgiving and adjusting to Joe Milton.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d145f82d-4ef6-36c3-8207-7e466a669fca",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-matchups-watch-week-070000706.html",
+      "title": "Eagles-Cardinals matchups to watch in Week 13",
+      "body_text": "Here are some key matchups to watch as the Eagles play the Cardinals on Sunday afternoon.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e37a0965-f97a-342c-9013-66c37c2b1ddf",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-game-statuses-140844855.html",
+      "title": "Eagles injury report: Game statuses for DeVonta Smith, Tank Bigsby",
+      "body_text": "Here's the Eagles final injury report of the week ahead of their game against the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e9f33782-30a7-3dfe-9c71-cfb7cdd5d55d",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-why-sean-070000109.html",
+      "title": "In Roob's Eagles Observations: Why Sean Mannion could be back in 2027",
+      "body_text": "Sean Mannion's future, Saquon Barkley's struggles and more in Roob's 10 Random Eagles Observations.",
+      "author": "",
+      "published_at": "2026-12-06T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "In Roob",
+        "Eagles Observations",
+        "Why Sean",
+        "Sean Mannion",
+        "Saquon Barkley",
+        "Random Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0032245",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    }
+  ]
+}

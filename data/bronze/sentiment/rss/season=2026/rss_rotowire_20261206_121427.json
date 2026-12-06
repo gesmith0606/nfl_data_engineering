@@ -1,0 +1,99 @@
+{
+  "fetch_run_id": "d9f498cf-bb34-425f-93dd-be7185dbee56",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-06T12:14:27.361591+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651623",
+      "url": "https://www.rotowire.com//football/player/jonathon-brooks-17747",
+      "title": "Jonathon Brooks: Remains on track to return",
+      "body_text": "Brooks (groin) is \"expected to return\" Sunday against the Vikings, Adam Schefter of ESPN reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T03:38:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jonathon Brooks",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0039344"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651622",
+      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
+      "title": "Josh Jacobs: Expected to play Sunday",
+      "body_text": "Jacobs (finger) \"is slated to return\" Sunday against the Saints, Adam Schefter of ESPN reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T03:25:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Josh Jacobs",
+        "Sunday Jacobs",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651621",
+      "url": "https://www.rotowire.com//football/player/matthew-golden-18500",
+      "title": "Matthew Golden: 'Good to go' for Week 13",
+      "body_text": "Golden (ankle) \"is good to go\" for Sunday's game against the Saints, Tom Pelissero of Netflix reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T03:19:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Matthew Golden",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0040667"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651587",
+      "url": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "title": "Brock Purdy: Joins team in New Jersey, playing Sunday",
+      "body_text": "Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-05T04:13:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Brock Purdy",
+        "New Jersey",
+        "Sunday Purdy",
+        "Dianna Russini"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651582",
+      "url": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "title": "Romeo Doubs: Officially activated from IR",
+      "body_text": "The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-05T01:43:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Romeo Doubs",
+        "The Patriots",
+        "Mike Reiss"
+      ],
+      "resolved_player_ids": [
+        "00-0037816"
+      ],
+      "team_hint": "NE"
+    }
+  ]
+}

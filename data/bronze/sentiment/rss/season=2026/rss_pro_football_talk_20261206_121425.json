@@ -1,0 +1,510 @@
+{
+  "fetch_run_id": "d9f498cf-bb34-425f-93dd-be7185dbee56",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-06T12:14:25.667074+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-06T08:38:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-elevate-former-cowboys-first-round-pick-mazi-smith-to-active-roster",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-elevate-former-cowboys-first-round-pick-mazi-smith-to-active-roster",
+      "title": "Packers elevate former Cowboys first-round pick Mazi Smith to active roster",
+      "body_text": "Mazi Smith is set to make his debut for the Packers today.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-06T10:44:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mazi Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0038545"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
+      "title": "Jahmyr Gibbs can be the first player ever with 2,000 scrimmage yards through 12 games",
+      "body_text": "Gibbs, who has topped 250 scrimmage yards in two of his last three games, needs 246 on Sunday to reach 2,000 for the season.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-06T09:33:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-monday-night-loss-to-49ers-commanders-have-surged",
+      "title": "Since Week 6 loss to 49ers, Commanders have surged",
+      "body_text": "In the marathon of a football season, some teams get worse — and some teams get better.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-06T03:57:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Since Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-opts-out-of-bowl-game-likely-ending-jeremiah-smiths-college-career",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-opts-out-of-bowl-game-likely-ending-jeremiah-smiths-college-career",
+      "title": "Ohio State opts out of bowl game, likely ending Jeremiah Smith's college career",
+      "body_text": "The hay is officially in the barn for the 2026 Ohio State football season.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-04T21:25:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ohio State",
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-a-window-open-for-bill-belichick-in-the-nfl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-a-window-open-for-bill-belichick-in-the-nfl",
+      "title": "Could a window open for Bill Belichick in the NFL?",
+      "body_text": "The coaching carousel will commence in only 37 days, if not sooner.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T19:36:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bill Belichick"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-ceo-ed-policy-loss-to-rams-was-very-disappointing",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-ceo-ed-policy-loss-to-rams-was-very-disappointing",
+      "title": "Packers CEO Ed Policy: Loss to Rams was \"very disappointing\"",
+      "body_text": "After the 2025 season, Packers CEO Ed Policy decided to give coach Matt LaFleur and G.M.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-06T00:42:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ed Policy"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-arrives-in-new-jersey-is-upgraded-from-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-arrives-in-new-jersey-is-upgraded-from-questionable",
+      "title": "Brock Purdy arrives in New Jersey, is upgraded from questionable",
+      "body_text": "Purdy flew separately from San Francisco.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-06T00:16:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy",
+        "New Jersey",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hunter-luepke-is-fined-13-888-for-jumping-into-salvation-army-kettle",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hunter-luepke-is-fined-13-888-for-jumping-into-salvation-army-kettle",
+      "title": "Hunter Luepke is fined $13,888 for jumping into Salvation Army kettle",
+      "body_text": "Every year, the Cowboys park a giant Salvation Army kettle behind one of the end zones at AT&amp;T Stadium.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T21:57:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Hunter Luepke",
+        "Salvation Army"
+      ],
+      "resolved_player_ids": [
+        "00-0038738"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rule-out-five-players-for-monday-night-football",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rule-out-five-players-for-monday-night-football",
+      "title": "Cowboys rule out five players for Monday Night Football",
+      "body_text": "The Cowboys ruled out five players for Monday Night Football.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:59:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Football The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-elevate-wr-phillip-dorsett",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-elevate-wr-phillip-dorsett",
+      "title": "Cardinals elevate WR Phillip Dorsett",
+      "body_text": "Cardinals wide receiver Zay Jones, who is on the practice squad, is out of elevations.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:47:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Phillip Dorsett",
+        "Zay Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0032208",
+        "00-0033891"
+      ],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-confirms-jadarian-price-is-out-for-season-anthony-bradford-to-have-knee-surgery-as-well",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-confirms-jadarian-price-is-out-for-season-anthony-bradford-to-have-knee-surgery-as-well",
+      "title": "Mike Macdonald confirms Jadarian Price is out for season; Anthony Bradford to have knee surgery as well",
+      "body_text": "Seahawks head coach Mike Macdonald confirmed Saturday's report about running back Jadarian Price's knee injury.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T21:46:20+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Macdonald",
+        "Jadarian Price",
+        "Anthony Bradford"
+      ],
+      "resolved_player_ids": [
+        "00-0039020"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-fined-47-762-for-his-third-use-of-the-helmet-violation-of-the-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-fined-47-762-for-his-third-use-of-the-helmet-violation-of-the-season",
+      "title": "Cam Skattebo fined $47,762 for his third use of the helmet violation of the season",
+      "body_text": "Giants running back Cam Skattebo keeps lowering his helmet into defenders, and the NFL keeps fining him for it.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-05T21:44:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-put-malcolm-rodriguez-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-put-malcolm-rodriguez-on-injured-reserve",
+      "title": "Lions put Malcolm Rodriguez on injured reserve",
+      "body_text": "The Lions have placed another defensive starter on injured reserve.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T21:36:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malcolm Rodriguez",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0037289"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-waive-ol-greg-van-roten-to-make-room-for-wr-romeo-doubs-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-waive-ol-greg-van-roten-to-make-room-for-wr-romeo-doubs-return",
+      "title": "Patriots waive OL Greg Van Roten to make room for WR Romeo Doubs' return",
+      "body_text": "The Patriots officially activated wide receiver Romeo Doubs (shoulder) from injured reserve ahead of Sunday's game against the Bills.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:33:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Greg Van",
+        "Romeo Doubs",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [
+        "00-0037816"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-350-000-fine-imposed-on-saints-total-price-for-tyler-shough-incident-reached-550-000",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-350-000-fine-imposed-on-saints-total-price-for-tyler-shough-incident-reached-550-000",
+      "title": "With $350,000 fine imposed on Saints, total price for Tyler Shough incident reaches $550,000",
+      "body_text": "Identical amounts were levied in 2023 against the Saints, for an incident involving Cam Jordan.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T21:29:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Shough",
+        "Cam Jordan"
+      ],
+      "resolved_player_ids": [
+        "00-0040743"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-qb-sean-clifford-with-joe-burrow-listed-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-qb-sean-clifford-with-joe-burrow-listed-as-questionable",
+      "title": "Bengals elevate QB Sean Clifford with Joe Burrow listed as questionable",
+      "body_text": "The Bengals added another quarterback to the roster ahead of Sunday's game against the Browns.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T21:24:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sean Clifford",
+        "Joe Burrow",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0038391",
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-lb-divine-deablo-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-lb-divine-deablo-on-injured-reserve",
+      "title": "Falcons place LB Divine Deablo on injured reserve",
+      "body_text": "The Falcons placed veteran linebacker Divine Deablo on injured reserve Saturday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:16:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Divine Deablo",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0036990"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-activate-wr-dyami-brown-from-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-activate-wr-dyami-brown-from-ir",
+      "title": "Commanders activate WR Dyami Brown from IR",
+      "body_text": "The Commanders will not have wide receiver Brandon Aiyuk in the lineup against the Titans on Sunday, but they will have Dyami Brown.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T21:07:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Dyami Brown",
+        "The Commanders",
+        "Brandon Aiyuk"
+      ],
+      "resolved_player_ids": [
+        "00-0036626",
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir",
+      "title": "Steelers activate OG Gennings Dunker off IR",
+      "body_text": "The Steelers made two roster moves ahead of Sunday night's game against the Texans.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:05:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gennings Dunker",
+        "The Steelers"
+      ],
+      "resolved_player_ids": [
+        "00-0041396"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-lb-demetrius-knight-did-not-travel-to-cleveland-will-not-play-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-lb-demetrius-knight-did-not-travel-to-cleveland-will-not-play-sunday",
+      "title": "Bengals LB Demetrius Knight did not travel to Cleveland, will not play Sunday",
+      "body_text": "Linebacker Demetrius Knight has started every game for the Bengals this season, but that streak will come to an end on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T21:00:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Demetrius Knight",
+        "Sunday Linebacker"
+      ],
+      "resolved_player_ids": [
+        "00-0040738"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-brock-purdy-is-on-his-way-to-new-jersey-will-play-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-brock-purdy-is-on-his-way-to-new-jersey-will-play-sunday",
+      "title": "Report: Brock Purdy is on his way to New Jersey, will play Sunday",
+      "body_text": "49ers quarterback Brock Purdy is on his way to Newark, New Jersey, and will play Sunday, Cam Inman of Bay Area News Group reports.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T20:52:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy",
+        "New Jersey",
+        "Cam Inman",
+        "Bay Area",
+        "News Group"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-also-fined-kellen-moore-100-000-and-doug-nussmeier-50-000-for-tyler-shough-incident",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-also-fined-kellen-moore-100-000-and-doug-nussmeier-50-000-for-tyler-shough-incident",
+      "title": "NFL also fined Kellen Moore $100,000 and Doug Nussmeier $50,000 for Tyler Shough incident",
+      "body_text": "If the coaches told Shough to take a knee, why was Shough fined?",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T20:42:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kellen Moore",
+        "Doug Nussmeier",
+        "Tyler Shough"
+      ],
+      "resolved_player_ids": [
+        "00-0029234",
+        "00-0040743"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jadarian-price-out-for-season-with-torn-acl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jadarian-price-out-for-season-with-torn-acl",
+      "title": "Report: Jadarian Price out for season with torn ACL",
+      "body_text": "Price was injured in practice this week.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T20:20:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jadarian Price"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-pushes-back-against-50-000-fine-for-tyler-shough-delaying-game-by-taking-knee-when-injured",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-pushes-back-against-50-000-fine-for-tyler-shough-delaying-game-by-taking-knee-when-injured",
+      "title": "NFLPA pushes back against $50,000 fine for Tyler Shough delaying game by taking knee when injured",
+      "body_text": "Shough dropped to a knee while exiting field in third quarter.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-05T20:17:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Shough"
+      ],
+      "resolved_player_ids": [
+        "00-0040743"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-ravens-dc-wink-martindale-the-ravens-stink-because-of-guys-like-trey-hendrickson",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-ravens-dc-wink-martindale-the-ravens-stink-because-of-guys-like-trey-hendrickson",
+      "title": "Ex-Ravens DC Wink Martindale: The Ravens stink because of guys like Trey Hendrickson",
+      "body_text": "Longtime former Ravens defensive assistant coach Don \"Wink\" Martindale ripped defensive end Trey Hendrickson in assessing what has gone wrong in Baltimore this year.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-05T19:46:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Wink Martindale",
+        "The Ravens",
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-clears-concussion-protocol-will-play-vs-bengals",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-clears-concussion-protocol-will-play-vs-bengals",
+      "title": "Harold Fannin clears concussion protocol, will play vs. Bengals",
+      "body_text": "Browns quarterback Shedeur Sanders will have one of Cleveland's best weapons when the team faces Cincinnati on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-05T18:22:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Harold Fannin",
+        "Bengals Browns",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040663",
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-lb-chad-muma-to-active-roster",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-lb-chad-muma-to-active-roster",
+      "title": "Texans sign LB Chad Muma to active roster",
+      "body_text": "The Texans announced a handful of roster moves ahead of Sunday night's game against the Steelers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-05T18:21:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chad Muma",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0037811"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-to-activate-wr-jalen-mcmillan-for-week-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-to-activate-wr-jalen-mcmillan-for-week-13",
+      "title": "Bucs to activate WR Jalen McMillan for Week 13",
+      "body_text": "The Buccaneers will get an offensive player back for Sunday’s game against the Chargers.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-05T18:14:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Buccaneers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints",
+      "title": "Report: Christian Watson clears concussion protocol, set to play vs. Saints",
+      "body_text": "The Packers will have one of their best players available for Sunday's game against the Saints.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-05T18:03:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Christian Watson",
+        "Saints The"
+      ],
+      "resolved_player_ids": [
+        "00-0038124"
+      ],
+      "team_hint": "GB"
+    }
+  ]
+}
