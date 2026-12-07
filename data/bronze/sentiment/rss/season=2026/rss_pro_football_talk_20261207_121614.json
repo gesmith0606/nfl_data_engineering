@@ -1,0 +1,489 @@
+{
+  "fetch_run_id": "5f538032-25c8-48eb-86f4-50fd22a1f73c",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-07T12:16:14.718380+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-allen-says-broncos-wanted-to-have-a-special-day-in-honor-of-jamar-cain",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-allen-says-broncos-wanted-to-have-a-special-day-in-honor-of-jamar-cain",
+      "title": "Zach Allen says Broncos wanted to have a \"special day\" in honor of Jamar Cain",
+      "body_text": "The Broncos took the field on Sunday for the first time since the sudden death of defensive line coach Jamar Cain and memorials to Cain were all around them in Denver.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T12:04:09+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zach Allen",
+        "Jamar Cain",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [
+        "00-0035248"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-knew-they-needed-to-be-the-best-defense-in-the-stadium-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-knew-they-needed-to-be-the-best-defense-in-the-stadium-sunday-night",
+      "title": "Steelers knew they needed to be \"the best defense in the stadium\" Sunday night",
+      "body_text": "Sunday night's game in Pittsburgh opened in rainy conditions and it remained a defensive struggle until Steelers kicker Chris Boswell's field goal sailed through the uprights for a 13-10 win at the final whistle.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T11:49:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chris Boswell"
+      ],
+      "resolved_player_ids": [
+        "00-0031136"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-high-stepping-wasnt-predetermined-but-hope-it-made-my-dad-smile",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-high-stepping-wasnt-predetermined-but-hope-it-made-my-dad-smile",
+      "title": "Shedeur Sanders: High stepping wasn't predetermined, but hope it made my Dad smile",
+      "body_text": "Browns quarterback Shedeur Sanders did a lot of positive things during Sunday's 27-10 win over the Bengals, including a 27-yard scramble up the right sideline in the second quarter.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T11:33:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-breaks-randy-mosss-record-for-receiving-yards-before-age-28",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-breaks-randy-mosss-record-for-receiving-yards-before-age-28",
+      "title": "Justin Jefferson breaks Randy Moss's record for receiving yards before age 28",
+      "body_text": "Vikings wide receiver Justin Jefferson gained 219 receiving yards on Sunday, and in doing so he broke an NFL record previously held by another Vikings wide receiver who dominated early in his career.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-07T11:26:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "Randy Moss"
+      ],
+      "resolved_player_ids": [
+        "00-0036322",
+        "00-0011754"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-ward-commanders-have-some-dirty-players",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-ward-commanders-have-some-dirty-players",
+      "title": "Cam Ward: Commanders have \"some dirty players\"",
+      "body_text": "Titans quarterback Cam Ward emerged from Sunday's game against the Commanders with a victory and some animosity for the team he beat.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T01:41:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-a-combined-28-6-against-the-rest-of-the-nfl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-a-combined-28-6-against-the-rest-of-the-nfl",
+      "title": "NFC North teams are a combined 28-6 against the rest of the NFL",
+      "body_text": "The Bears, Lions, Vikings and Packers all won on Sunday, as the NFC North continues to dominate the rest of the league.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-07T09:47:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-mason-rudolph-is-a-hell-of-a-quarterback-this-is-his-opportunity",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-mason-rudolph-is-a-hell-of-a-quarterback-this-is-his-opportunity",
+      "title": "Mike McCarthy: Mason Rudolph is a hell of a quarterback, this is his opportunity",
+      "body_text": "\"He's waited nine years for this, and I'm excited for what he was able to get done tonight,\" McCarthy said after the Steelers beat the Texans.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-07T08:50:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-13",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-07T06:00:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-steelers-beat-texans-take-over-first-place-in-afc-north",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-steelers-beat-texans-take-over-first-place-in-afc-north",
+      "title": "Sunday Night Football: Steelers beat Texans, take over first place in AFC North",
+      "body_text": "Pittsburgh got a walk-off, 32-yard field goal to beat Houston for the club's eighth victory of the season.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-07T04:24:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sunday Night",
+        "North Pittsburgh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-loses-offensive-coordinator-bobby-petrino-to-utep",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-loses-offensive-coordinator-bobby-petrino-to-utep",
+      "title": "Bill Belichick loses offensive coordinator Bobby Petrino to UTEP",
+      "body_text": "If Bill Belichick stays at North Carolina, he'll need another new offensive coordinator.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-07T03:56:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bill Belichick",
+        "Bobby Petrino",
+        "If Bill",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-connecting-with-young-players-my-middle-name-is-fun",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-connecting-with-young-players-my-middle-name-is-fun",
+      "title": "Todd Monken on connecting with young players: \"My middle name is Fun\"",
+      "body_text": "Browns coach Todd Monken is having fun in his first head-coaching job.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-07T03:40:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Todd Monken"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-after-219-yard-game-i-feel-like-myself-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-after-219-yard-game-i-feel-like-myself-again",
+      "title": "Justin Jefferson after 219-yard game: \"I feel like myself again\"",
+      "body_text": "If Vikings receiver Justin Jefferson had lost a step, he's found it.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-07T02:27:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "If Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-on-the-5-6-1-commanders-i-aint-never-been-on-no-sh-t-like-this",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-on-the-5-6-1-commanders-i-aint-never-been-on-no-sh-t-like-this",
+      "title": "Stefon Diggs on the 5-6-1 Commanders: \"I ain't never been on no sh-t like this\"",
+      "body_text": "Veteran receiver Stefon Diggs managed to get out of Minnesota when he wasn't happy.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-07T03:19:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Stefon Diggs"
+      ],
+      "resolved_player_ids": [
+        "00-0031588"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/keon-coleman-is-inactive-for-bills-due-to-coaching-decision",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/keon-coleman-is-inactive-for-bills-due-to-coaching-decision",
+      "title": "Keon Coleman is inactive for Bills due to \"coaching decision\"",
+      "body_text": "Wide receiver Keon Coleman was not on the Bills' injury report this week, but he will not be playing against the Patriots on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-06T20:02:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Keon Coleman"
+      ],
+      "resolved_player_ids": [
+        "00-0039901"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-tie-patriots-7-7-on-khalil-shakir-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-tie-patriots-7-7-on-khalil-shakir-td",
+      "title": "Bills tie Patriots 7-7 on Khalil Shakir TD",
+      "body_text": "The Patriots and Bills have traded big plays and touchdowns early in Sunday's game at Gillette Stadium.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-06T21:45:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Khalil Shakir",
+        "The Patriots",
+        "Gillette Stadium"
+      ],
+      "resolved_player_ids": [
+        "00-0037261"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-20-10-lead-over-bills-into-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-20-10-lead-over-bills-into-halftime",
+      "title": "Patriots take 20-10 lead over Bills into halftime",
+      "body_text": "The Patriots won without Drake Maye last week and they're up by double digits halfway through this week's contest.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-06T22:58:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Patriots",
+        "Drake Maye"
+      ],
+      "resolved_player_ids": [
+        "00-0039851"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-close-within-23-17-after-penalty-wipes-out-josh-allen-interception",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-close-within-23-17-after-penalty-wipes-out-josh-allen-interception",
+      "title": "Bills close within 23-17 after penalty wipes out Josh Allen interception",
+      "body_text": "Bills quarterback Josh Allen threw his 12th interception of the season in the first half of Sunday's game in New England and it looked like he threw another one in the third quarter.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-06T23:35:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Allen",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-take-24-23-lead-early-in-fourth-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-take-24-23-lead-early-in-fourth-quarter",
+      "title": "Bills take 24-23 lead early in fourth quarter",
+      "body_text": "During an interview at halftime of Sunday's game against the Bills, Patriots head coach Mike Vrabel was asked about his team being up 10 points and he pointed out that the Bills came back to beat the Patriots after being down by 17 points in Week 15 last season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T00:00:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Vrabel"
+      ],
+      "resolved_player_ids": [
+        "00-0016960"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-stuff-josh-allen-at-the-goal-line-beat-bills-26-24",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-stuff-josh-allen-at-the-goal-line-beat-bills-26-24",
+      "title": "Patriots stuff Josh Allen at the goal line, beat Bills 26-24",
+      "body_text": "A goal-line stand to remember gave the Patriots a season sweep of the Bills.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T00:41:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-brady-id-go-for-it-again-and-call-the-same-play-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-brady-id-go-for-it-again-and-call-the-same-play-again",
+      "title": "Joe Brady: I'd go for it again and call the same play again",
+      "body_text": "Bills head coach Joe Brady's team came up a yard short in New England on Sunday, but he wouldn't do anything different if he had it to do all over again.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-07T01:32:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Brady",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-take-10-7-lead-with-c-j-stroud-touchdown-pass",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-take-10-7-lead-with-c-j-stroud-touchdown-pass",
+      "title": "Texans take 10-7 lead with C.J. Stroud touchdown pass",
+      "body_text": "Houston started the third quarter with a 10-play, 80-yard scoring drive.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-07T03:11:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-wr-jordan-addison-lt-christian-darrisaw-are-active",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-wr-jordan-addison-lt-christian-darrisaw-are-active",
+      "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
+      "body_text": "The Vikings will see the return of wide receiver Jordan Addison and left tackle Christian Darrisaw.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-06T20:08:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jordan Addison",
+        "Christian Darrisaw",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0038994",
+        "00-0036616"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jeffersons-td-gives-vikings-10-0-lead-on-panthers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jeffersons-td-gives-vikings-10-0-lead-on-panthers",
+      "title": "Justin Jefferson's TD gives Vikings 10-0 lead on Panthers",
+      "body_text": "Justin Jefferson had not scored the past four games, and he has not had a 100-yard game this season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-06T22:00:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "Panthers Justin"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-vikings-steam-roll-panthers-in-first-half-lead-20-0",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-vikings-steam-roll-panthers-in-first-half-lead-20-0",
+      "title": "Justin Jefferson, Vikings steam roll Panthers in first half, lead 20-0",
+      "body_text": "The Vikings are rolling toward their ninth win, holding a 20-0 lead on the Panthers at halftime.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-06T22:57:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-career-high-225-receiving-yards",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-career-high-225-receiving-yards",
+      "title": "Justin Jefferson has career-high 225 receiving yards",
+      "body_text": "There is nothing wrong with Justin Jefferson.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-07T00:20:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-smoke-panthers-30-17-to-move-to-9-3",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-smoke-panthers-30-17-to-move-to-9-3",
+      "title": "Vikings smoke Panthers 30-17 to move to 9-3",
+      "body_text": "The Vikings raced past the Panthers on Sunday, winning 30-17.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-07T00:36:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-carter-pick-six-gives-eagles-28-14-lead-in-second-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-carter-pick-six-gives-eagles-28-14-lead-in-second-quarter",
+      "title": "Jalen Carter pick-six gives Eagles 28-14 lead in second quarter",
+      "body_text": "There has been a big man touchdown in the desert.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-06T22:17:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jalen Carter"
+      ],
+      "resolved_player_ids": [
+        "00-0038386"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-has-two-tds-eagles-lead-cardinals-28-17-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-has-two-tds-eagles-lead-cardinals-28-17-at-halftime",
+      "title": "Saquon Barkley has two TDs, Eagles lead Cardinals 28-17 at halftime",
+      "body_text": "It's been an entertaining first 30 minutes in Arizona, as the Eagles have a 28-17 lead over the Cardinals at halftime.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-06T22:30:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-break-home-losing-streak-defeat-eagles-39-38",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-break-home-losing-streak-defeat-eagles-39-38",
+      "title": "Cardinals break home losing streak, defeat Eagles 39-38",
+      "body_text": "For the first time since Sept. 2205, the Cardinals have won a game at home.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-07T00:20:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-elevate-wr-phillip-dorsett",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-elevate-wr-phillip-dorsett",
+      "title": "Cardinals elevate WR Phillip Dorsett",
+      "body_text": "Cardinals wide receiver Zay Jones, who is on the practice squad, is out of elevations.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-05T21:47:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Phillip Dorsett",
+        "Zay Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0032208",
+        "00-0033891"
+      ],
+      "team_hint": "ARI"
+    }
+  ]
+}

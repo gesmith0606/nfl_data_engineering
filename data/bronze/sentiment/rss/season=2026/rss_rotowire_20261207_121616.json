@@ -1,0 +1,84 @@
+{
+  "fetch_run_id": "5f538032-25c8-48eb-86f4-50fd22a1f73c",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-07T12:16:16.581427+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651943",
+      "url": "https://www.rotowire.com//football/player/mason-rudolph-12629",
+      "title": "Mason Rudolph: Nearly 300 yards, one TD in Week 13",
+      "body_text": "Rudolph was 20-for-29 passing for 286 yards, one touchdown and one interception and had five carries for two yards during Sunday's 13-10 victory against the Texans.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T08:57:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651942",
+      "url": "https://www.rotowire.com//football/player/woody-marks-18449",
+      "title": "Woody Marks: Leads backfield in carries in loss",
+      "body_text": "Marks rushed 10 times for 45 yards and caught two of three targets for 14 yards during Sunday night's 13-10 loss to Pittsburgh.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T08:52:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Woody Marks"
+      ],
+      "resolved_player_ids": [
+        "00-0040583"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651941",
+      "url": "https://www.rotowire.com//football/player/dk-metcalf-13424",
+      "title": "DK Metcalf: Four more catches in Week 13",
+      "body_text": "Metcalf posted four catches (on seven targets) for 59 yards during Sunday's 13-10 win versus the Texans.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T08:50:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651940",
+      "url": "https://www.rotowire.com//football/player/marvin-harrison-17674",
+      "title": "Marvin Harrison: Four catches during SNF",
+      "body_text": "Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T08:48:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Marvin Harrison"
+      ],
+      "resolved_player_ids": [
+        "00-0039849"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl651939",
+      "url": "https://www.rotowire.com//football/player/cj-stroud-16886",
+      "title": "C.J. Stroud: Tosses one TD on Sunday",
+      "body_text": "Stroud completed 25 of 39 passes for 238 yards, one touchdown and one interception while taking two carries for three yards during Sunday's 13-10 defeat at Pittsburgh.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-06T08:43:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Sunday Stroud"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

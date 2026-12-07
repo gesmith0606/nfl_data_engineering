@@ -1,0 +1,774 @@
+{
+  "fetch_run_id": "5f538032-25c8-48eb-86f4-50fd22a1f73c",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-07T12:16:15.956435+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "2909fc75-3f82-3f24-ad7e-dae90d558ac2",
+      "url": "https://sports.yahoo.com/nfl/articles/concerning-lions-ugly-win-over-120000866.html",
+      "title": "How concerning is the Lions’ ugly win over the Falcons?",
+      "body_text": "After an ugly win over the Atlanta Falcons, how concerned should Detroit Lions fans be?",
+      "author": "",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Atlanta Falcons",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "465bb467-782f-32fd-8cfd-27b4bc450b85",
+      "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-steelers-13-10-120000277.html",
+      "title": "5 takeaways from the Steelers’ 13-10 win over the Houston Texans",
+      "body_text": "Takeaways, overreactions and analysis from the Steelers’ Week 13 win.",
+      "author": "",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Houston Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "aaaca87d-c340-3d24-93a6-eb4ed47211ef",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-dallas-playoff-hopes-120000359.html",
+      "title": "Cowboys news: Dallas’ playoff hopes gained a little life after Sunday’s action",
+      "body_text": "Here is today’s Dallas Cowboys news",
+      "author": "",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b723a1a8-db65-413d-9629-65c4ddc82eae",
+      "url": "https://sports.yahoo.com/nfl/article/dallas-cowboys-vs-seattle-seahawks-how-to-watch-monday-night-football-tonight-start-time-and-where-to-stream-120000222.html",
+      "title": "Dallas Cowboys vs. Seattle Seahawks: How to watch Monday Night Football tonight, start time and where to stream",
+      "body_text": "Tune in to tonight's Cowboys vs. Seahawks MNF action without cable — here's how.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys",
+        "Seattle Seahawks",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "bdb755e6-4b4d-3f93-a5a5-2c5e362967a9",
+      "url": "https://sports.yahoo.com/nfl/articles/marcus-mariota-continues-struggle-tennessee-120000049.html",
+      "title": "Marcus Mariota continues to struggle in Tennessee - Daily Slop",
+      "body_text": "Washington misses huge opportunity on a Sunday when the Giants, Eagles and Texans all lost; who will play QB vs Texans on Sunday?",
+      "author": "",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Marcus Mariota",
+        "Daily Slop"
+      ],
+      "resolved_player_ids": [
+        "00-0032268"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "dee73d36-1e14-3f9a-8b45-5918610b9ec4",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-post-week-120000108.html",
+      "title": "New York Jets News: Post-Week 13 Playoffs & Tankathon NYJ Update",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Update Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "de9b8b21-861a-306d-bef4-6a8b1850065d",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-knew-needed-best-defense-114927693.html",
+      "title": "Steelers knew they needed to be &quot;the best defense in the stadium&quot; Sunday night",
+      "body_text": "Sunday night's game in Pittsburgh opened in rainy conditions and it remained a defensive struggle until Steelers kicker Chris Boswell's field goal sailed through the uprights for a 13-10 win at the final whistle.",
+      "author": "",
+      "published_at": "2026-12-07T11:49:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chris Boswell"
+      ],
+      "resolved_player_ids": [
+        "00-0031136"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "22a66f39-55c2-3cb6-9e21-3dbdd5285844",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-coaching-hot-seat-anyone-113219084.html",
+      "title": "NFL coaching hot seat: Is anyone under more pressure than Brian Schottenheimer?",
+      "body_text": "No NFL coach has yet been fired, but several, including Cowboys head coach Brian Schottenheimer, are on hot seats entering the stretch run.",
+      "author": "",
+      "published_at": "2026-12-07T11:32:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ae543edd-5fc2-331f-b115-8ac9d642cb6d",
+      "url": "https://sports.yahoo.com/nfl/articles/10-things-learned-patriots-vs-112011301.html",
+      "title": "10 things we learned from Patriots vs. Bills",
+      "body_text": "Takeaways and more from the Patriots’ Week 13 win.",
+      "author": "",
+      "published_at": "2026-12-07T11:20:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bills Takeaways"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "64130191-59d0-379b-97bb-4b1c3a117f4e",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-more-questions-answers-111900238.html",
+      "title": "Bengals News: More Questions than Answers",
+      "body_text": "The Bengals left Cleveland with bumps, bruises, and a loss to put them at 8-4.",
+      "author": "",
+      "published_at": "2026-12-07T11:19:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "More Questions",
+        "Answers The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "7029162f-9004-3330-8d2a-4f2daf1a2948",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-13-winners-losers-110641880.html",
+      "title": "NFL Week 13 winners, losers: Joe Burrow, Bengals near breaking point",
+      "body_text": "Joe Burrow and the Bengals might have found the limit of their pass-heavy offensive formula, which came up empty in a loss to the Browns.",
+      "author": "",
+      "published_at": "2026-12-07T11:06:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "6e0c75a9-8bdc-33ef-948c-2b5b7916ee20",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-north-roundup-cincinnati-slips-110500952.html",
+      "title": "AFC North Roundup: Cincinnati slips and slides out of first place",
+      "body_text": "The Bengals are struggling on both sides of the ball.",
+      "author": "",
+      "published_at": "2026-12-07T11:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "North Roundup",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "26c53f03-2d14-3d04-be5a-31b4feabc513",
+      "url": "https://sports.yahoo.com/nfl/articles/channel-seahawks-vs-cowboys-game-110443931.html",
+      "title": "What channel is the Seahawks vs Cowboys game today? Start time, schedule, streaming",
+      "body_text": "The Seahawks host the Cowboys on &quot;Monday Night Football&quot; in Week 13. Here is the channel, time and streaming info for this NFC clash.",
+      "author": "",
+      "published_at": "2026-12-07T11:04:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Seahawks",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "13944bfe-24cc-35dc-b89d-eab0911731e3",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-10-2-110000339.html",
+      "title": "The Bear’s Den: Bears 10-2 after beating Jacksonville Jaguars",
+      "body_text": "The Chicago Bears had a slow start against the Jacksonville Jaguars, but 27 unanswered points sealed the deal.",
+      "author": "",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Jacksonville Jaguars",
+        "The Chicago"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "1b9a3920-d6b5-3cc4-8d6a-357374706228",
+      "url": "https://sports.yahoo.com/betting/articles/lions-vs-titans-odds-opening-110000232.html",
+      "title": "Lions vs. Titans odds: Opening lines for Week 14 matchup",
+      "body_text": "Opening betting odds for the Week 14 matchup between the Detroit Lions and the Tennessee Titans.",
+      "author": "",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Tennessee Titans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "2d2a3466-a5dd-33d5-a623-fd4ca8287cab",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-bills-loss-reveals-110000699.html",
+      "title": "Chiefs News: Bills loss reveals No.1 seed path for Denver",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-07T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Denver The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "2b6036b3-7927-3a90-ba0b-2e624f6227b8",
+      "url": "https://sports.yahoo.com/nfl/articles/6-winners-losers-patriots-win-100000480.html",
+      "title": "6 winners and losers from Patriots’ win over the Bills",
+      "body_text": "Tommy DeVito, Marcus Jones, and other noteworthy players from Week 13.",
+      "author": "",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bills Tommy",
+        "Marcus Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0037253"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "632ac5da-bf6f-3287-8f50-b850100010e6",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-north-teams-combined-28-094758222.html",
+      "title": "NFC North teams are a combined 28-6 against the rest of the NFL",
+      "body_text": "The Bears, Lions, Vikings and Packers all won on Sunday, as the NFC North continues to dominate the rest of the league.",
+      "author": "",
+      "published_at": "2026-12-07T09:47:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "82c76852-47d2-33e8-b4bb-ae47210d4834",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-mason-rudolph-hell-085011316.html",
+      "title": "Mike McCarthy: Mason Rudolph is a hell of a quarterback, this is his opportunity",
+      "body_text": "&quot;He's waited nine years for this, and I'm excited for what he was able to get done tonight,&quot; McCarthy said after the Steelers beat the Texans.",
+      "author": "",
+      "published_at": "2026-12-07T08:50:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "788322e5-8f9f-358c-8ee4-3d5829ad29d9",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-win-again-patriots-sweep-063548465.html",
+      "title": "49ers win again as Patriots sweep Bills - NFL week 13",
+      "body_text": "The San Francisco 49ers stand alone as the NFL pacesetters after the Buffalo Bills' win streak was halted on Sunday.",
+      "author": "",
+      "published_at": "2026-12-07T08:47:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The San",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "002b766c-1764-38c8-8de4-9700bd2b7447",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-shedeur-sanders-era-looks-083018727.html",
+      "title": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
+      "body_text": "With Deshaun Watson almost certainly gone for good, it was time for a new quarterback to step up in Cleveland. The early results are encouraging",
+      "author": "",
+      "published_at": "2026-12-07T08:30:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Browns",
+        "Shedeur Sanders",
+        "With Deshaun"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "a15b9f70-b0e9-32aa-b657-28c19dd6a770",
+      "url": "https://sports.yahoo.com/nfl/articles/pat-freiermuth-scores-teams-lone-075516104.html",
+      "title": "Pat Freiermuth scores team's lone touchdown versus Houston",
+      "body_text": "Pat Freiermuth logged 28 yards on four receptions and scored the team's only touchdown in a 13-10 win over the Texans.",
+      "author": "",
+      "published_at": "2026-12-07T07:55:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pat Freiermuth",
+        "Houston Pat"
+      ],
+      "resolved_player_ids": [
+        "00-0036894"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "e3fc9627-d632-4311-8557-54650e03c47d",
+      "url": "https://sports.yahoo.com/nfl/article/6-instant-takeaways-from-nfl-week-13-bears--49ers-are-unstoppable-browns-make-a-statement-070451909.html",
+      "title": "6 INSTANT takeaways from NFL Week 13: Bears & 49ers are unstoppable, Browns make a statement",
+      "body_text": "Nate Tice & Hayden Winks give their instant takeaways from Week 13 of NFL action.",
+      "author": "Nate Tice,Hayden Winks",
+      "published_at": "2026-12-07T07:04:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nate Tice",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "20e13b7c-b519-3169-b8b1-934edb5f402a",
+      "url": "https://sports.yahoo.com/nfl/articles/why-tank-bigsby-couldnt-stop-070000106.html",
+      "title": "Why Tank Bigsby couldn't stop smiling all day at practice",
+      "body_text": "Eagles running back Tank Bigsby returned to the practice field on Wednesday and couldn't stop smiling.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Why Tank",
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "216eccd8-1767-34ad-b702-dcbde7936fe7",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-elevate-j-dillon-cardinals-171500183.html",
+      "title": "Eagles elevate A.J. Dillon for Cardinals game, rule out Tank Bigsby",
+      "body_text": "Dillon is set to be the Eagles' third running back against the Cardinals after he played in seven games for the team in 2025.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "253f81d6-0882-3e28-b797-6ee6efe3f0ec",
+      "url": "https://sports.yahoo.com/nfl/articles/jordan-mailata-ready-battle-josh-102142204.html",
+      "title": "Jordan Mailata ready for a battle with Josh Sweat that counts",
+      "body_text": "Jordan Mailata and Josh Sweat faced off countless times in Philly and now they'll do it in Arizona.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jordan Mailata",
+        "Josh Sweat"
+      ],
+      "resolved_player_ids": [
+        "00-0034429",
+        "00-0034381"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "2cf9388e-678c-3455-976b-b58da5601bc9",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-eagles-defense-crumbles-135348745.html",
+      "title": "Roob's Observations as Eagles defense crumbles in inexcusable loss to Cardinals",
+      "body_text": "The Eagles fell to the Cardinals, 39-38, after leading by 11 in the fourth quarter.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "32f5de43-0987-3dea-8bf9-3039579f7055",
+      "url": "https://sports.yahoo.com/nfl/articles/nick-sirianni-latest-eagles-meltdown-070000589.html",
+      "title": "Nick Sirianni after latest Eagles meltdown: ‘I put it on myself first'",
+      "body_text": "&quot;I didn't do a good enough job,&quot; the Eagles head coach said.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3762299b-f826-38b9-b95b-5024f00ba898",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-inactives-devonta-smith-good-132903824.html",
+      "title": "Eagles inactives: DeVonta Smith good to go vs. Cardinals",
+      "body_text": "Here's the full list of Eagles inactives for the Week 13 matchup against the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5c682c2c-1021-3c42-9a83-80b27094d515",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-devonta-smith-returns-150314749.html",
+      "title": "Eagles injury update: DeVonta Smith returns to practice",
+      "body_text": "Here's the latest injury report as the Eagles were back on the practice field Thursday afternoon.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "65e824ff-d023-3062-b173-fad767e170e5",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-milton-dawg-him-spreading-070000789.html",
+      "title": "Joe Milton has ‘that dawg' in him – it's spreading in Eagles locker room",
+      "body_text": "Joe Milton has been showing confidence and it's spreading inside the Eagles' locker room.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "6944b421-4f25-3a74-bce5-165ae7f059c0",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-predictions-week-13-070000152.html",
+      "title": "Eagles at Cardinals predictions for Week 13 of 2026 NFL season",
+      "body_text": "Here are our predictions for Eagles-Cardinals in Week 13 of the 2026 NFL season.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "70bc41a5-6252-340e-8001-edf6798f8351",
+      "url": "https://sports.yahoo.com/nfl/articles/updating-eagles-2027-draft-pick-080358369.html",
+      "title": "Updating Eagles' 2027 draft pick after Week 12",
+      "body_text": "Here's an updated look at the Eagles' draft stock after Week 12's games.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Updating Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "72153553-4f93-3095-92dd-13b55f154cad",
+      "url": "https://sports.yahoo.com/betting/articles/eagles-vs-cardinals-betting-guide-151847261.html",
+      "title": "Eagles vs Cardinals betting guide: Odds, props and picks",
+      "body_text": "The Eagles are suddenly streaking, and Joe Milton ride his hot streak in to Arizona for a bird battle.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles",
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "822c1ba8-6f31-3fb9-ad1c-4498e601e033",
+      "url": "https://sports.yahoo.com/nfl/articles/td-vs-cowboys-erased-lot-070000299.html",
+      "title": "TD vs. Cowboys erased a lot of disappointment and frustration for Kenny Moore",
+      "body_text": "Moore’s sixth-career touchdown trimmed the Cowboys’ lead to seven at 31-24.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kenny Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0033393"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8a30ac3d-3ba3-30b5-b5fa-1fb290b3eb41",
+      "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-five-quarterbacks-070000673.html",
+      "title": "Future Eagles Fits: Five quarterbacks to know in the 2027 NFL Draft",
+      "body_text": "Five signal-callers to become familiar with throughout the 2027 NFL Draft process.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Future Eagles",
+        "Draft Five"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9dd5e7d8-1b99-3873-aded-5baa489ca362",
+      "url": "https://sports.yahoo.com/nfl/articles/two-snaps-nfl-career-cole-070000738.html",
+      "title": "Two snaps into his NFL career, Cole Wisniewski had already made a huge impact",
+      "body_text": "The Eagles rookie 7th-round pick had a slow start to the season but showed promise against the Cowboys.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cole Wisniewski",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9f40d709-dd13-3bc5-aa6f-4c915058a969",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-13-winners-losers-135348977.html",
+      "title": "NFL Week 13 winners and losers: 49ers outlast Giants, Patriots upset Bills",
+      "body_text": "Here are some of the best and worst performers from Sunday's Week 13 action.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bills Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "9f9f9e4e-2b83-3aac-a682-6ababba38b79",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-grades-position-blowing-vs-135348801.html",
+      "title": "Eagles grades by position after blowing it vs. Cardinals",
+      "body_text": "Here's a look at our Eagles grades by position after the Eagles squandered a 15-point lead in a loss to the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "adfe2a37-dbc2-3aa1-9122-488991a6a1ec",
+      "url": "https://sports.yahoo.com/nfl/articles/jeremiah-trotter-jr-knocked-cardinals-135348332.html",
+      "title": "Jeremiah Trotter Jr. knocked out of Cardinals game with concussion",
+      "body_text": "Eagles lose Jeremiah Trotter Jr. to concussion against Cardinals.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jeremiah Trotter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039826"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b64364f7-fa48-37db-9fd4-0ff769470fb3",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-defense-shredded-guys-never-070000115.html",
+      "title": "Eagles defense shredded by guys you have never heard of before",
+      "body_text": "The Eagles' defense was shredded by a bunch of anonymous Cardinals on Sunday afternoon.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b6edb1e5-0a8a-3604-8814-d74295a53fcf",
+      "url": "https://sports.yahoo.com/nfl/articles/nobody-knows-better-eagles-fans-070000007.html",
+      "title": "Nobody knows better than Eagles fans what a backup QB can bring to a lost season",
+      "body_text": "Joe Milton is the latest Eagles quarterback to restore hope in the city.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b9a8a97f-a257-3eda-bc3e-462db897d3f7",
+      "url": "https://sports.yahoo.com/nfl/articles/whats-next-eagles-crushing-loss-070000111.html",
+      "title": "What's next for Eagles after crushing loss to Cardinals?",
+      "body_text": "With their playoff odds below 1%, what's left for the 2026 Eagles?",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ce695e95-6808-3f89-8bd8-ed2643821ed4",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-had-miserable-morning-070000780.html",
+      "title": "DeVonta Smith had a ‘miserable' morning after painful injury",
+      "body_text": "Eagles receiver DeVonta Smith explained the pain after Thanksgiving and adjusting to Joe Milton.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Milton"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d145f82d-4ef6-36c3-8207-7e466a669fca",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-cardinals-matchups-watch-week-070000706.html",
+      "title": "Eagles-Cardinals matchups to watch in Week 13",
+      "body_text": "Here are some key matchups to watch as the Eagles play the Cardinals on Sunday afternoon.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e37a0965-f97a-342c-9013-66c37c2b1ddf",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-game-statuses-140844855.html",
+      "title": "Eagles injury report: Game statuses for DeVonta Smith, Tank Bigsby",
+      "body_text": "Here's the Eagles final injury report of the week ahead of their game against the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e9f33782-30a7-3dfe-9c71-cfb7cdd5d55d",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-eagles-observations-why-sean-070000109.html",
+      "title": "In Roob's Eagles Observations: Why Sean Mannion could be back in 2027",
+      "body_text": "Sean Mannion's future, Saquon Barkley's struggles and more in Roob's 10 Random Eagles Observations.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "In Roob",
+        "Eagles Observations",
+        "Why Sean",
+        "Sean Mannion",
+        "Saquon Barkley",
+        "Random Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0032245",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ea9d2f30-6f8a-32c1-b6d0-cd5a409202ed",
+      "url": "https://sports.yahoo.com/nfl/articles/takeaways-mason-rudolph-steelers-top-233406277.html",
+      "title": "Takeaways as Mason Rudolph, Steelers top Texans 13-10 on Sunday Night Football",
+      "body_text": "In a key AFC playoff race battle, Pittsburgh held Houston to just 10 points in Mason Rudolph's second start.",
+      "author": "",
+      "published_at": "2026-12-07T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Rudolph",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "9f9b1dcf-6d04-3a1a-a07e-21467af07fb7",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-brady-made-call-tush-063149103.html",
+      "title": "Joe Brady made the right call with the tush push on fourth and goal",
+      "body_text": "The Bills didn’t convert on their last tush push. It was the right call anyway.",
+      "author": "",
+      "published_at": "2026-12-07T06:31:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Brady",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "b3aba2e8-cf18-3e9b-9950-a35787c24a6c",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-103806636.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "",
+      "published_at": "2026-12-07T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    }
+  ]
+}

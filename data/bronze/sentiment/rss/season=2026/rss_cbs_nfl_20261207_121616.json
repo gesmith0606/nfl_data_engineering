@@ -1,0 +1,564 @@
+{
+  "fetch_run_id": "5f538032-25c8-48eb-86f4-50fd22a1f73c",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-07T12:16:16.494697+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "d5df7225-c560-4448-867f-173da55351b2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+      "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
+      "body_text": "It was an ugly week for the Bengals",
+      "author": "John Breech",
+      "published_at": "2026-12-07T04:37:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "52d820a0-d0b4-4086-9a39-54e6895d2a20",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-13-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
+      "title": "NFL odds, picks: Brinson's NFL Week 13 best bets, player props, anytime TD scorers for Sunday's matchups",
+      "body_text": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
+      "author": "Will Brinson",
+      "published_at": "2026-12-07T04:30:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bijan Robinson",
+        "Josh Jacobs"
+      ],
+      "resolved_player_ids": [
+        "00-0038542",
+        "00-0035700"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "e327fb5f-eebf-49cd-9e8e-c5b4c75026ad",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Titans win drops them to third, Eagles slide into Top 10",
+      "body_text": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 13",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-07T04:29:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Chargers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "fe6a814a-6b83-45c3-b3fb-8b3a416a7aab",
+      "url": "https://www.cbssports.com/nfl/news/justin-jefferson-stats-vikings-panthers-2026/",
+      "title": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
+      "body_text": "Justin Jefferson erupted for 13 catches, 219 yards and a touchdown, leading the Vikings past the Panthers and reminding the NFL why he's one of the league's most feared receivers",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T03:03:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Jefferson"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "25e8793c-d6d5-4355-8c1d-60983d00195c",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
+      "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
+      "body_text": "Plus, the temperature rises on one hot-seat coach",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T01:48:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "b5ff1a1c-a902-4adb-80ff-d6810e2a2f0c",
+      "url": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
+      "title": "Chargers, Dolphins eliminated from NFL playoffs: Biggest offseason questions for both teams",
+      "body_text": "Miami knew it was in for a tough season, but Los Angeles was the NFL's biggest disappointment",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T01:45:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "60eb3acf-2804-4a24-a16b-5e48f872c36e",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-nfl-week-13-picks-steelers-texans-sunday-night-football/",
+      "title": "Use FanDuel promo code to get $200 bonus bets for NFL Week 13 picks, Steelers-Texans, Sunday Night Football",
+      "body_text": "Sign up to wager on Sunday NFL Week 13 games with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-07T00:19:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "fac9f485-f876-482a-86ce-a13430389005",
+      "url": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-predictions-time-use-polymarket-promo-code-cbssports-for-25-bonus-nfl-week-13-snf/",
+      "title": "Texans vs. Steelers odds, predictions, time: Use Polymarket promo code CBSSPORTS for $25 bonus on SNF",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Texans vs. Steelers in NFL Week 13",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-07T00:02:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ee9f289d-c7a0-4817-af72-d652c1540ea9",
+      "url": "https://www.cbssports.com/betting/news/texans-vs-steelers-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+      "title": "Texans vs. Steelers odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Pittsburgh Steelers vs. Houston Texans on Sunday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-06T23:59:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Pittsburgh Steelers",
+        "Houston Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "4b56b02d-69a6-48e2-8ba0-3990aa4716a6",
+      "url": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-picks-use-best-kalshi-promo-code-cbssports55-to-get-55-bonus-sunday-night-football/",
+      "title": "Texans-Steelers odds, picks: Use best Kalshi promo code CBSSPORTS55 to get $55 bonus for Sunday Night Football",
+      "body_text": "Here's a closer look at the top trading markets available at Kalshi for Houston vs. Pittsburgh Sunday Night Football for NFL Week 13",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-06T23:58:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Here",
+        "Pittsburgh Sunday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "e61662ee-106f-419a-8e65-ed1ff05116e4",
+      "url": "https://www.cbssports.com/nfl/news/titans-cam-ward-calls-out-commanders-defense-washington-dirty-players/",
+      "title": "Titans' Cam Ward calls out Commanders defense, says Washington has 'dirty players'",
+      "body_text": "Ward shredded the Commanders defense for 285 passing yards, 2 passing touchdowns and a 3-yard rushing touchdown",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-06T23:54:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "de40752a-01e3-4255-9e8c-d6d775fcfa89",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-texans-vs-steelers-sunday-night-football-nfl-week-13/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Texans vs. Steelers Sunday Night Football, NFL Week 13",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFL Week 12 Raiders vs. Browns SNF matchup",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-06T23:53:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Steelers Sunday",
+        "Night Football",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "3db5addb-0eee-41e5-be9f-4e7f2b32f2f7",
+      "url": "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/",
+      "title": "Carson Schwesinger injury: Browns star linebacker suffers season-ending injury in win vs. Bengals",
+      "body_text": "Cleveland will have to forge ahead without the reigning Defensive Rookie of the Year",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-06T23:53:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Carson Schwesinger",
+        "Bengals Cleveland",
+        "Defensive Rookie"
+      ],
+      "resolved_player_ids": [
+        "00-0040579"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "f9454208-dda1-4388-b659-04ce055ced0c",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-texans-picks-predictions-player-props-brinsons-nfl-week-13-best-bets-for-sunday-night-football/",
+      "title": "Steelers vs Texans picks, predictions, player props: Brinson's NFL Week 13 best bets for Sunday Night Football",
+      "body_text": "Houston is laying under a field goal on the road in what could be a low-scoring AFC wild-card clash, with high-value targets on Dalton Schultz, Germie Bernard and Nico Collins",
+      "author": "Will Brinson",
+      "published_at": "2026-12-06T23:40:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Houston",
+        "Dalton Schultz",
+        "Germie Bernard",
+        "Nico Collins"
+      ],
+      "resolved_player_ids": [
+        "00-0034383",
+        "00-0036554"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "dc8e0052-bd05-4189-a916-6cb73415af22",
+      "url": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-predictions-nfl-week-13-sunday-night-football-first-touchdown-scorer-picks/",
+      "title": "Texans vs. Steelers odds, predictions: NFL Week 13 Sunday Night Football first touchdown scorer picks",
+      "body_text": "Here are our top picks for first touchdown prediction markets on Week 13's Houston Texans vs. Pittsburgh Steelers matchup",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-07T00:05:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Houston Texans",
+        "Pittsburgh Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "7d7af888-dcae-4a81-bc53-bf627c3f93d7",
+      "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/",
+      "title": "Malik Nabers explains sideline outburst directed at Giants QB J.J. McCarthy",
+      "body_text": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T22:52:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Malik Nabers",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "eb9fb5f8-ee37-44b0-a69d-de380256e3bb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars/",
+      "title": "NFL Week 13 winners and losers: Cam Ward gives Titans bright future, Jaguars stack injuries and losses",
+      "body_text": "The best and worst from the NFL's Week 13 Sunday slate includes an offensive surge in Tennessee and Jacksonville's mounting issues",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-07T00:47:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "5eac5c0f-5de0-4117-919f-8e709f2b6afb",
+      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/",
+      "title": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
+      "body_text": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-06T22:41:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Shedeur Sanders",
+        "Bengals Sanders",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0040668",
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "d09b9d2a-e77f-4993-a374-b5c1391df96c",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-score-55-bonus-steelers-texans-nfl-sunday-night-football-predictions/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Score $55 bonus for Steelers-Texans, NFL Sunday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on all of Sunday's NFL Week 13 action",
+      "author": "Ryan Wooden",
+      "published_at": "2026-12-06T22:33:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "2d2583fb-ccee-406d-a4c3-6ba5b6e423bf",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-texans-steelers-sunday-night-football-betting/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Texans-Steelers, Sunday Night Football betting",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-06T22:25:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "873a3993-bb19-4a08-8548-97a1c3ae66c8",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-texans-steelers-nfl-sunday-night-football-betting/",
+      "title": "Use DraftKings promo code to get $150 in bonus bets for Texans vs. Steelers, NFL Sunday Night Football betting",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-06T22:23:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "1c9575b9-440a-4190-8dfa-87333a298002",
+      "url": "https://www.cbssports.com/prediction/news/kalshi-promo-code-cbssports55-earn-55-bonus-texans-steelers-sunday-night-football-predictions/",
+      "title": "Kalshi promo code CBSSPORTS55: Earn $55 bonus for Texans-Steelers, Sunday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-06T22:15:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "63da66e1-a7c0-4639-a523-6cc8ea547a97",
+      "url": "https://www.cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons/",
+      "title": "Lions' Jahmyr Gibbs addresses ankle injury suffered vs. Falcons after being carted off",
+      "body_text": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T21:43:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "564fe667-5042-4b3b-8b61-99a0f0a9f637",
+      "url": "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision/",
+      "title": "Bills make WR Keon Coleman inactive vs. Patriots due to coaching decision",
+      "body_text": "The coach's decision comes amid a steep production slide for the former second-round pick, who has failed to record more than 17 receiving yards in five consecutive games",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T20:32:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Keon Coleman"
+      ],
+      "resolved_player_ids": [
+        "00-0039901"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ea58d2a1-dad9-4085-9441-22a658f9058f",
+      "url": "https://www.cbssports.com/prediction/news/nfl-week-13-bills-vs-patriots-odds-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus-for-sunday/",
+      "title": "NFL Week 13 Bills vs. Patriots odds, picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus for Sunday",
+      "body_text": "Here are some of the top trading markets at Kalshi as the Patriots host the Bills in an an AFC East battle in NFL Week 13",
+      "author": "James Holliman",
+      "published_at": "2026-12-06T19:48:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "081e0c3b-9920-47b4-b96a-68396aee2238",
+      "url": "https://www.cbssports.com/prediction/news/dolphins-vs-broncos-odds-picks-best-kalshi-promo-code-cbssports55-for-55-bonus-on-nfl-week-13-sunday-games/",
+      "title": "Dolphins vs. Broncos odds, picks: Best Kalshi promo code CBSSPORTS55 for $55 bonus on NFL Week 13 Sunday games",
+      "body_text": "Here's a closer look at the top trading markets available at Kalshi for Miami vs. Denver as part of NFL Week 13 on  Sunday",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-06T19:45:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "e598b1fe-e1bf-4471-9e44-48044ba2654a",
+      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
+      "title": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans, X-rays on ankle negative",
+      "body_text": "Daniels got hurt on the Commanders' second play from scrimmage",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-06T22:53:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "9db9b871-c2aa-4bc4-84ff-1a32cec14357",
+      "url": "https://www.cbssports.com/betting/news/eagles-vs-cardinals-odds-picks-nfl-week-13-prediction-spread-betting-preview-best-bets-for-sundays-game/",
+      "title": "Eagles vs. Cardinals odds, picks, NFL Week 13 prediction, spread: Betting preview, best bets for Sunday's game",
+      "body_text": "Here's everything bettors need to know for Eagles vs. Cardinals in NFL Week 13",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-06T19:35:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "71c701e5-b674-45f6-aba2-95c5caa7e440",
+      "url": "https://www.cbssports.com/betting/news/panthers-vs-vikings-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
+      "title": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+      "body_text": "Here's everything bettors need to know for Panthers vs. Vikings in NFL Week 13",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-06T19:35:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "492ef8fe-a902-4f73-97fb-69a5e7eea366",
+      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/",
+      "title": "Michael Penix Jr. ruled out vs. Lions with shoulder injury, to undergo MRI",
+      "body_text": "Andy Dalton took over under center after the starter took a hard sideline hit on Atlanta's first play from scrimmage, adding another setback to a frustrating stretch",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T22:51:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Penix Jr",
+        "Andy Dalton"
+      ],
+      "resolved_player_ids": [
+        "00-0039917",
+        "00-0027973"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "9c0c3405-8e87-4aa3-b68b-ce5cbd28c4fc",
+      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-update-browns-qb-future-in-doubt/",
+      "title": "Deshaun Watson injury: Browns QB says he has 'so much left in me' but future is reportedly in doubt",
+      "body_text": "Watson suffered a season-ending knee injury against the Raiders in Week 12",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-06T18:52:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "9a737c36-5876-400f-bce4-57b9cad6da96",
+      "url": "https://www.cbssports.com/nfl/news/billboards-new-orleans-call-firing-kellen-moore-gm-mickey-loomis/",
+      "title": "Billboards pop up around New Orleans, call for the firing of Kellen Moore and GM Mickey Loomis",
+      "body_text": "The signs follow an anonymous newspaper ad targeting the front office as the New Orleans Saints sit at 3-8",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T18:50:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New Orleans",
+        "Kellen Moore",
+        "Mickey Loomis"
+      ],
+      "resolved_player_ids": [
+        "00-0029234"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "75d0e812-5fc7-4f25-9eab-14d5add50ed1",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/",
+      "title": "NFL Week 13 expert picks, best bets, odds: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
+      "body_text": "Can Denver cover a two-touchdown spread? CBSSports.com and SportsLine break down every single NFL game in Week 13",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-06T18:01:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Bengals",
+        "Can Denver"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "a7d2bd15-f03f-4a75-84bb-80d1f910d14a",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
+      "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-06T17:30:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "77e37b1e-35c9-4fa5-93c9-f75f3cbe4f74",
+      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/",
+      "title": "NFL picks against the spread, Week 13 2026: Expert ATS picks, predictions, best bets, player props for Dec. 6",
+      "body_text": "The SportsLine experts have locked in their top Week 13 picks from this week's NFL schedule, see who they are backing and fading here",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-06T17:19:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "b21d0a47-d178-45b3-9b3c-32244a5f1fbf",
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-totals-spreads/",
+      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Bears-Jaguars, Giants-49ers",
+      "body_text": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
+      "author": "Dustin Baker",
+      "published_at": "2026-12-06T17:09:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    }
+  ]
+}
