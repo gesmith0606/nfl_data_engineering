@@ -1,0 +1,105 @@
+{
+  "fetch_run_id": "8c6396e3-3865-4b35-ba3d-91bd015fe947",
+  "source": "rotowire",
+  "fetched_at": "2026-12-08T12:16:44.790943+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl652120",
+      "url": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "permalink": "",
+      "title": "Emanuel Wilson: Impresses in return to relevance",
+      "body_text": "Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-07T09:29:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Emanuel Wilson"
+      ],
+      "resolved_player_ids": [
+        "00-0038797"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652119",
+      "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
+      "permalink": "",
+      "title": "Sam Darnold: Efficient in low-volume night",
+      "body_text": "Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-07T09:23:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652118",
+      "url": "https://www.rotowire.com//football/player/george-pickens-15853",
+      "permalink": "",
+      "title": "George Pickens: Stonewalled by Seahawks in loss",
+      "body_text": "Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-07T09:16:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652117",
+      "url": "https://www.rotowire.com//football/player/dak-prescott-11008",
+      "permalink": "",
+      "title": "Dak Prescott: Fizzles after fast start in loss",
+      "body_text": "Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-07T09:06:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652114",
+      "url": "https://www.rotowire.com//football/player/javonte-williams-15306",
+      "permalink": "",
+      "title": "Javonte Williams: Stonewalled by Seahawks in loss",
+      "body_text": "Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-07T08:58:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Javonte Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0036997"
+      ],
+      "team_hint": "DAL"
+    }
+  ]
+}

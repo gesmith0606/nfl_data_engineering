@@ -1,0 +1,566 @@
+{
+  "fetch_run_id": "2d33af98-17d0-4054-9879-670142c75e64",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-08T12:16:36.495577+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "384ba0cc-dc2c-4e97-9b89-31891d9ba7e8",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/",
+      "title": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
+      "body_text": "Pete Prisco shares his Week 14 Power Rankings for the 2026 NFL season, including the Bengals dropping four spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-08T09:59:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "e327fb5f-eebf-49cd-9e8e-c5b4c75026ad",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
+      "body_text": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-08T04:55:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Chargers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4ab91dc9-f005-415a-b7e9-35fc33a7d080",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
+      "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+      "body_text": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-08T04:46:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brock Purdy",
+        "Mason Rudolph",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0034771",
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "182706ab-e448-4822-b9be-6d3d26eb5d72",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-08T04:20:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d5df7225-c560-4448-867f-173da55351b2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+      "title": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
+      "body_text": "It was an ugly week for the Bengals",
+      "author": "John Breech",
+      "published_at": "2026-12-08T04:10:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "2e796334-8850-416e-8299-7ce28c1b5dfb",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
+      "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 13",
+      "author": "Will Brinson",
+      "published_at": "2026-12-08T00:55:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d3221461-a1ec-45ec-903d-fc02d1278eb8",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
+      "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
+      "body_text": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
+      "author": "James Holliman",
+      "published_at": "2026-12-08T00:35:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "fb5d10a7-1456-41ec-8007-9b23bdc0faee",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-cowboys-vs-seahawks-monday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Cowboys vs. Seahawks on Monday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Cowboys vs. Seahawks MNF in NFL Week 13",
+      "author": "James Holliman",
+      "published_at": "2026-12-08T00:27:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "6d56be95-5e64-4fd0-bf97-f16a89e96a51",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-land-55-bonus-for-seahawks-cowboys-monday-night-football-predictions/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Land $55 bonus for Cowboys vs. Seahawks, Monday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-08T00:24:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "1747796a-df4c-44fb-847e-6eb6cfcde2f9",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Cowboys vs. Seahawks odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Cowboys vs. Seahawks on Monday Night Football",
+      "author": "Ryan Wooden",
+      "published_at": "2026-12-08T00:06:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "06b5c4a5-d836-4609-a37c-a27988fb6845",
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-cowboys-seahawks/",
+      "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Cowboys-Seahawks",
+      "body_text": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Ryan Wooden",
+      "published_at": "2026-12-07T23:59:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Seahawks Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5ac675d0-5138-4135-86c3-669e222d3a39",
+      "url": "https://www.cbssports.com/prediction/news/cowboys-seahawks-predictions-odds-polymarket-promo-code-cbssports-to-get-25-bonus-for-monday-night-football/",
+      "title": "Cowboys-Seahawks prediction, odds: Polymarket promo code CBSSPORTS to get $25 bonus for Monday Night Football",
+      "body_text": "Make Monday Night Football predictions for Dallas vs. Seattle in NFL Week 13",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-07T23:26:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Make"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a6b62374-977f-4e22-a0d7-0e80c259ce7e",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-for-cowboys-vs-seahawks-monday-night-football/",
+      "title": "Use FanDuel promo code to get $200 bonus bets by targeting Cowboys vs. Seahawks on Monday Night Football",
+      "body_text": "Sign up and bet with the latest FanDuel promo code on Monday to get your bonus bets",
+      "author": "Brandon Gustafson",
+      "published_at": "2026-12-07T23:19:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "6cf9a700-7e9e-44e5-8a83-6689ff212362",
+      "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/",
+      "title": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
+      "body_text": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-07T22:39:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joey Porter Jr",
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0039167"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8fb417ed-cf1c-4b3a-b453-3b52031ba20a",
+      "url": "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway/",
+      "title": "Jalen Hurts health update: Eagles QB sees decrease in blood clots as independent review of events is underway",
+      "body_text": "Hurts last played for Philadelphia in Week 5 against the Jaguars",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-07T22:28:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jalen Hurts"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "da93a048-48aa-4d31-a3cb-76eea01ade3d",
+      "url": "https://www.cbssports.com/college-football/news/austin-simmons-nfl-draft-missouri-qb-first-round-pick/",
+      "title": "Austin Simmons set to declare for NFL Draft: Missouri star QB projects as potential first-round pick",
+      "body_text": "Simmons initially re-signed to stay at Mizzou for 2027, but is now headed off to the NFL as a potential top pick",
+      "author": "Robby Kalland",
+      "published_at": "2026-12-07T22:27:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Austin Simmons"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "528fefc7-a4d1-4029-b05f-d9a8ac84c8e3",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction/",
+      "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
+      "body_text": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-07T23:25:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "495f54b3-9173-49fb-9ed6-3b95ee930d5f",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-cowboys-vs-seahawks-on-mnf-heat-vs-pacers-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Cowboys vs. Seahawks on MNF, Heat vs. Pacers and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-07T20:30:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "e598b1fe-e1bf-4471-9e44-48044ba2654a",
+      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
+      "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+      "body_text": "Daniels got hurt on the Commanders' second play from scrimmage on Sunday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T20:25:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "f752036a-e1dc-43f1-9caa-dab2d46818c6",
+      "url": "https://www.cbssports.com/nfl/news/which-nfl-coaches-fired-offseason-predicting-teams-move-after-2026-season/",
+      "title": "Which NFL coaches will be fired this offseason? Predicting which teams will move on after 2026 season ends",
+      "body_text": "As the end of the season nears, 'Black Monday' could bring plenty of change across the league.",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T20:14:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Black Monday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2be42f2e-0401-4e71-91eb-bf3fce1ba612",
+      "url": "https://www.cbssports.com/nfl/news/will-chargers-fire-jim-harbaugh-mike-mcdaniels-ouster-oc-save-coach-job-lost-season/",
+      "title": "Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season",
+      "body_text": "After Harbaugh fired McDaniel, all eyes are on his own job security",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-07T19:31:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Chargers",
+        "Jim Harbaugh",
+        "Why Mike",
+        "After Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "622fece2-da42-4a06-b3b1-50e217db007e",
+      "url": "https://www.cbssports.com/prediction/news/where-browns-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
+      "title": "Where Browns playoff chances stand entering NFL Week 14, according to Kalshi",
+      "body_text": "Kalshi's trading prices suggest the Cleveland Browns' playoff chances are surging after a huge win over the Bengals",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-07T18:08:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Where Browns",
+        "Kalshi Kalshi",
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "bad2cd9d-45e5-4e3e-9ca3-13306c0ddabf",
+      "url": "https://www.cbssports.com/prediction/news/where-texans-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
+      "title": "Where Texans playoff chances stand entering NFL Week 14, according to Kalshi",
+      "body_text": "Kalshi's trading prices suggest the Houston Texans' playoff chances are remote after their primetime loss in Pittsburgh",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-07T18:06:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Where Texans",
+        "Kalshi Kalshi",
+        "Houston Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "7d7af888-dcae-4a81-bc53-bf627c3f93d7",
+      "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/",
+      "title": "Giants' Malik Nabers explains sideline outburst directed at J.J. McCarthy, teammate downplays incident",
+      "body_text": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-07T18:36:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Malik Nabers",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "492ef8fe-a902-4f73-97fb-69a5e7eea366",
+      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/",
+      "title": "Michael Penix Jr. to miss Week 14 with shoulder injury as Falcons' quarterback woes intensify",
+      "body_text": "Andy Dalton took over under center after the starter took a hard sideline hit on Atlanta's first play from scrimmage in Sunday's loss to the Detroit Lions",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-07T17:47:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Penix Jr",
+        "Andy Dalton",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0039917",
+        "00-0027973"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "1a9bca55-73a4-4ac5-bb9f-349a180912fe",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-nfl-playoff-picture-week-13-grades-cowboys-seahawks-picks-monday-night/",
+      "title": "Pick Six: Breaking down NFL playoff picture, plus Week 13 grades and Cowboys-Seahawks picks for Monday night",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 7 in our latest Pick Six newsletter",
+      "author": "John Breech",
+      "published_at": "2026-12-07T17:44:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "0313a5b4-1f47-485b-8d0b-cbcc9f3a95e8",
+      "url": "https://www.cbssports.com/nfl/news/chargers-fire-offensive-coordinator-mike-mcdaniel/",
+      "title": "Chargers fire offensive coordinator Mike McDaniel: Stint with Justin Herbert ends after 12 games",
+      "body_text": "The Chargers are 31st in the NFL in offensive points per game and last in offensive touchdowns",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T17:52:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "885c91aa-42b4-4ef7-8d38-e3647c5fe429",
+      "url": "https://www.cbssports.com/nfl/news/broncos-honor-late-coach-jamar-cain-with-dominant-win/",
+      "title": "Broncos honor late coach Jamar Cain with dominant win: 'Wanted to have a special day for him'",
+      "body_text": "Cain died unexpectedly in the middle of the Broncos' season",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-07T17:04:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jamar Cain"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "425e73a5-c5b7-43ad-a263-607b871a83e2",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
+      "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
+      "body_text": "Denver released Dobbins last week after a one-game suspension for conduct detrimental to the team",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T16:34:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bhayshul Tuten"
+      ],
+      "resolved_player_ids": [
+        "00-0040719"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a14f3b11-ff6b-45b8-a911-c49827cf23da",
+      "url": "https://www.cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense/",
+      "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+      "body_text": "Jets, Titans, and Browns all have multiple first-round picks, while the Cardinals trades back into the first round to get their quarterback of the future amid historic turnover at the position.",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-07T22:26:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9eec80b8-fe1b-427a-98e7-0ebe17a79585",
+      "url": "https://www.cbssports.com/nfl/news/race-for-nfl-draft-no-1-overall-pick-chargers-jeremiah-smith-titans/",
+      "title": "Race for No. 1 overall pick: Chargers in control of Jeremiah Smith sweepstakes after Titans' win",
+      "body_text": "A win over Washington drops Tennessee to third in the draft order, putting the Chargers in prime position to land Ohio State star wide receiver Jeremiah Smith",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-07T14:43:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Ohio State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "fbd76bce-edb9-4765-9b07-a1a59f9a56a4",
+      "url": "https://www.cbssports.com/nfl/news/josh-allen-turnover-woes-patriots-is-bills-qb-slumping-or-more-worrisome/",
+      "title": "Josh Allen turnover woes continue vs. Patriots: Is Bills QB slumping, or is it more worrisome?",
+      "body_text": "Only Daniel Jones and Justin Herbert have more turnovers this season",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-07T14:29:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Is Bills",
+        "Only Daniel",
+        "Justin Herbert"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0036355"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "aa02c557-a09f-401a-b7fe-a766de35f44e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-winners-losers-cfp-bracket-set-with-picks-national-title-odds/",
+      "title": "NFL Week 13 grades, winners, losers; CFP bracket set with picks, national title odds",
+      "body_text": "Plus why Michigan is already in the market for a new coach",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-07T14:03:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2cc8cb70-c5b4-4e52-98b8-cbe6a3c768ea",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-cover-32-commanders-jayden-daniels-game-balls-biggest-gaffes/",
+      "title": "Cover 32: Commanders in awkward spot with Jayden Daniels, plus Week 13's game balls, biggest gaffes",
+      "body_text": "Tyler Sullivan dives into all of the biggest items from Week 13 in the NFL, including monster outings from Justin Jefferson and Carnell Tate",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-07T13:54:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jayden Daniels",
+        "Tyler Sullivan",
+        "Justin Jefferson",
+        "Carnell Tate"
+      ],
+      "resolved_player_ids": [
+        "00-0039910",
+        "00-0036322"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "a2950420-5592-4734-ac87-c863a6fd35d2",
+      "url": "https://www.cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey/",
+      "title": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
+      "body_text": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-07T17:46:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brandon Aubrey",
+        "Why Dallas"
+      ],
+      "resolved_player_ids": [
+        "00-0037692"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "17670f80-1ef5-402c-b638-ea7d315ea35c",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/",
+      "title": "NFL Week 14 early odds: Packers home underdogs vs. Bills, Chiefs favored at Bengals",
+      "body_text": "The Packers are getting points at Lambeau Field against the Bills in one of Week 14's marquee matchups",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-07T12:16:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bengals The",
+        "Lambeau Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    }
+  ]
+}

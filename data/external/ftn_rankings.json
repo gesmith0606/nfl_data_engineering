@@ -1,6 +1,6 @@
 {
   "source": "ftn",
-  "fetched_at": "2026-12-04T12:17:23.058770+00:00",
+  "fetched_at": "2026-12-08T12:17:04.230130+00:00",
   "players": [
     {
       "player_name": "Ja'Marr Chase",
@@ -803,7 +803,7 @@
     {
       "player_name": "J.K. Dobbins",
       "position": "RB",
-      "team": "FA",
+      "team": "JAC",
       "external_rank": 115,
       "rank": 115
     },
@@ -1979,7 +1979,7 @@
     {
       "player_name": "Jaydon Blue",
       "position": "RB",
-      "team": "PHI",
+      "team": "FA",
       "external_rank": 302,
       "rank": 283
     },

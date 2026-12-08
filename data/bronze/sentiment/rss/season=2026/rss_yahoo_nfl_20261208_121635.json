@@ -1,0 +1,787 @@
+{
+  "fetch_run_id": "2d33af98-17d0-4054-9879-670142c75e64",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-08T12:16:35.948787+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "9cd154ae-1eb5-3b32-8a72-b92ffd9bff46",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-14-120011630.html",
+      "title": "NFL power rankings Week 14: Whither Cowboys, Seahawks after Monday night meeting?",
+      "body_text": "Monday night's game in Seattle revealed two teams in diametrically opposed trajectories, the champion Seahawks alive and well and Dallas dead as a doorknob.",
+      "author": "",
+      "published_at": "2026-12-08T12:00:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Whither Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5b1c61d2-39c6-30b3-84ec-db293a688c1e",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-season-ends-seattle-120000518.html",
+      "title": "Cowboys news: Season all but ends in Seattle with blowout loss",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "715af5bf-b183-3de8-bda1-f1facb23b788",
+      "url": "https://sports.yahoo.com/nfl/articles/kenyatta-jackson-type-depth-piece-120000288.html",
+      "title": "Kenyatta Jackson is the type of depth piece the Panthers should take on Day 2 of the Draft",
+      "body_text": "Let’s take a closer look at one of the prospects the Panthers could select in the 2027 NFL Draft.",
+      "author": "",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kenyatta Jackson",
+        "Draft Let"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "781679a9-efc4-3a68-a618-b9bfaa7701ea",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-cam-ward-120000474.html",
+      "title": "Tennessee Titans news: Cam Ward feels more like a franchise QB",
+      "body_text": "Tennessee Titans quarterback Cam Ward is making improvements every week.",
+      "author": "",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "a1d61114-d967-36d7-9b61-26857f0c4ec2",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-tuesday-trenches-calamity-cleveland-120000170.html",
+      "title": "Bengals Tuesday Trenches: Calamity in Cleveland",
+      "body_text": "Another rough day in Cleveland for the Bengals.",
+      "author": "",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Tuesday",
+        "Cleveland Another"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "a67cc961-cea0-327b-b7e3-b1e770bf1607",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-qb-austin-120000727.html",
+      "title": "New York Jets News: QB Austin Simmons Entering the 2027 NFL Draft Changes Everything",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Austin Simmons",
+        "Draft Changes",
+        "Everything Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "403cd347-bbcc-36bb-be3d-ddfcb58f1ac2",
+      "url": "https://sports.yahoo.com/nfl/articles/terps-nfl-week-13-chad-114000546.html",
+      "title": "Terps in the NFL Week 13: Chad Ryland continues impressive season in win over Eagles",
+      "body_text": "See how Terps alumni fared in the league this week.",
+      "author": "",
+      "published_at": "2026-12-08T11:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chad Ryland",
+        "Eagles See"
+      ],
+      "resolved_player_ids": [
+        "00-0038567"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b4817a87-723e-32ec-8f9e-8db4188c16aa",
+      "url": "https://sports.yahoo.com/nfl/articles/jim-harbaugh-calls-firing-mike-113752066.html",
+      "title": "Jim Harbaugh calls firing Mike McDaniel &quot;a very hard thing to do&quot;",
+      "body_text": "Chargers head coach Jim Harbaugh did what some thought was an obviously necessary decision when he fired offensive coordinator Mike McDaniel on Monday, but Harbaugh said making that decision wasn't easy.",
+      "author": "",
+      "published_at": "2026-12-08T11:37:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jim Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "1339ca10-54f4-3ae3-bd80-d1b37afb30fe",
+      "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-troy-aikmans-future-113602342.html",
+      "title": "Jerry Jones on Troy Aikman's future: &quot;He will be a commentator&quot;",
+      "body_text": "As it relates to the football future of Hall of Fame quarterback Troy Aikman, only one thing is known with any degree of certainty: He won't be working for ESPN after Super Bowl LXI.",
+      "author": "",
+      "published_at": "2026-12-08T11:36:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Troy Aikman",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "4e8f2f6e-8fba-3904-ba35-fcfd16ad69c9",
+      "url": "https://sports.yahoo.com/nfl/articles/horse-tracks-players-aim-build-113557113.html",
+      "title": "Horse Tracks: Players aim to build on momentum from Miami win, one week at a time",
+      "body_text": "After an emotional rout of the Dolphins that has the Broncos back in the driver’s seat for the playoffs, players are insisting the way forward is to think “week-to-week” — even while fans and media salivate over the potential of a No. 1 seed and home-field advantage. “We’ve got another AFC East opponent next week, […]",
+      "author": "",
+      "published_at": "2026-12-08T11:35:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Horse Tracks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ce248255-e212-3c8c-b20c-e655945c7cd3",
+      "url": "https://sports.yahoo.com/nfl/articles/where-lions-fit-nfc-playoff-213554931.html",
+      "title": "Here is where the Lions fit in the NFC playoff picture after Week 13",
+      "body_text": "Where do the Detroit Lions fit in the NFC playoff picture and the NFC North standings?",
+      "author": "",
+      "published_at": "2026-12-08T11:28:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "9df42ca4-a0d1-3b65-bf9a-09b51d55c852",
+      "url": "https://sports.yahoo.com/nfl/articles/ja-marr-chase-huge-game-111500154.html",
+      "title": "Ja’Marr Chase has huge game in loss to Browns and joins elite company",
+      "body_text": "Chase joins elite company as he goes over 1,000 yards again.",
+      "author": "",
+      "published_at": "2026-12-08T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Marr Chase"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "ea918e4b-f24e-3f2f-9b1f-dd7a8fb651ec",
+      "url": "https://sports.yahoo.com/nfl/articles/poll-lions-record-final-5-110740692.html",
+      "title": "POLL: What will the Lions’ record be in their final 5 games?",
+      "body_text": "Predicting the Detroit Lions’ record in the final 5 games of the regular season.",
+      "author": "",
+      "published_at": "2026-12-08T11:07:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "06b278a2-4d58-3c71-a900-320e211a897a",
+      "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-start-em-sit-110349450.html",
+      "title": "Fantasy football Start ‘Em, Sit ‘Em: 16 players to start or sit in Week 14",
+      "body_text": "The 2026 fantasy football regular season is coming to an end. Who should you start and sit in Week 14? USA TODAY Sports breaks it down.",
+      "author": "",
+      "published_at": "2026-12-08T11:03:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0afb2c06-7c69-37d5-8d79-effd8d735509",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-news-injury-updates-j-110000057.html",
+      "title": "Giants news: Injury updates, J.J. McCarthy, Kayvon Thibodeaux, more",
+      "body_text": "New York Giants headlines for Tuesday",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kayvon Thibodeaux",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0037611"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "3b4d5765-7c84-399d-9f4a-1b0b4d6972e2",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-snap-counts-tough-loss-110000162.html",
+      "title": "Falcons snap counts from a tough loss at the hands of the Lions",
+      "body_text": "Here are the snap counts. I know you couldn’t sleep last night waiting for them, so my apologies. Offense LG Matthew Bergeron: 65 C Corey Levin: 65 RG Chris Lindstrom: 65 RT Jawaan Taylor: 65 LT Jake Matthews: 63 QB Andy Dalton: 62 WR Drake London: 58 RB Bijan Robinson: 56 TE Kyle Pitts: 48 […]",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lions Here",
+        "Matthew Bergeron",
+        "Corey Levin",
+        "Chris Lindstrom",
+        "Jawaan Taylor",
+        "Jake Matthews",
+        "Andy Dalton",
+        "Drake London",
+        "Bijan Robinson",
+        "Kyle Pitts"
+      ],
+      "resolved_player_ids": [
+        "00-0039048",
+        "00-0033793",
+        "00-0035630",
+        "00-0035237",
+        "00-0031279",
+        "00-0027973",
+        "00-0037238",
+        "00-0038542"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "86850c18-a33a-365b-8e37-72fa17ad3c91",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-visions-playoffs-110000841.html",
+      "title": "Cleveland Browns news: Visions of the playoffs seen over Cleveland",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 8 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Cleveland The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "a29aa29e-f541-36a2-abf8-56e824ec8037",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-chiefs-sign-defensive-110000559.html",
+      "title": "Chiefs News: Chiefs sign defensive lineman to practice squad",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b1a3f9ab-f99b-3418-9675-3523528bbce8",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-tee-higgins-play-110000456.html",
+      "title": "Bengals News: Will Tee Higgins play vs. Chiefs?",
+      "body_text": "It would be cool if he did…",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Will Tee"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "e1d499a8-f9b3-3a3f-8815-e4a749cd1b3b",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-caleb-williams-gets-110000523.html",
+      "title": "The Bear’s Den: Caleb Williams gets the last laugh yet again",
+      "body_text": "Chicago Bears quarterback Caleb Williams spends some time on social media, and he bookmarks disrespect for payback",
+      "author": "",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Caleb Williams",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c78e31db-cda3-3990-abdd-0ce9da386951",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-baby-come-back-100000545.html",
+      "title": "Golden Nuggets: Baby come back",
+      "body_text": "Your daily San Francisco 49ers news for Tuesday, December 8th, 2026",
+      "author": "",
+      "published_at": "2026-12-08T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "4edc8bce-f6e4-35ed-8537-58a6c973fd08",
+      "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-wont-coaching-change-093548096.html",
+      "title": "Jerry Jones: I won't make a coaching change, I don't owe you an answer about why",
+      "body_text": "Jones said Brian Schottenheimer will remain the Cowboys' head coach after Monday night's 36-10 loss.",
+      "author": "",
+      "published_at": "2026-12-08T09:35:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "12daa293-6c18-31ac-8173-0901a4a8d11e",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-just-one-half-vs-074104078.html",
+      "title": "Seahawks need just one half vs. Cowboys to do something they’d never done before",
+      "body_text": "Seattle had two players rush for two touchdowns in one half of football against the Cowboys.",
+      "author": "",
+      "published_at": "2026-12-08T07:41:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "9828f44f-455e-3ae3-882b-1d6e22157561",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-m-mnf-071943665.html",
+      "title": "Jaxon Smith-Njigba M.I.A. on MNF",
+      "body_text": "Jaxon Smith-Njigba had a season-low 32 yards receiving in Week 13 against Dallas as the Seahawks leaned on their running game in the win.",
+      "author": "",
+      "published_at": "2026-12-08T07:19:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "304a47f6-9b13-4930-8e4b-80b384a1cbee",
+      "url": "https://sports.yahoo.com/nfl/article/jerry-jones-on-cowboys-latest-wipeout-this-game-was-a-very-clear-notice-of-what-we-arent-070751382.html",
+      "title": "Jerry Jones on Cowboys' latest wipeout: 'This game was a very clear notice of what we aren't'",
+      "body_text": "Prescott was pressed about whether the defensive struggles affect the offense's morale. &quot;It shouldn't,&quot; Prescott said after a notably long pause.",
+      "author": "Kari Anderson",
+      "published_at": "2026-12-08T07:07:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "3e69607e-9b69-3d14-b3d8-9bdaeba140ae",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-snap-counts-te-usage-070000262.html",
+      "title": "Eagles snap counts: The TE usage without Dallas Goedert vs. Cardinals",
+      "body_text": "Here's a complete look at the Eagles' snap counts from their 39-38 loss to the Cardinals on Sunday.",
+      "author": "",
+      "published_at": "2026-12-08T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Goedert",
+        "Cardinals Here"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "4eac27b9-55e6-36c5-97e8-b414e456cbe9",
+      "url": "https://sports.yahoo.com/nfl/articles/where-saquon-barkley-4th-quarter-070000073.html",
+      "title": "Where was Saquon Barkley in the 4th quarter of nightmare loss to Cards?",
+      "body_text": "Saquon Barkley ran for 100 yards against Arizona but had just one carry in the game’s final 14 minutes.",
+      "author": "",
+      "published_at": "2026-12-08T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "9d0bfe4b-258b-32fc-b3c0-189d3d17ae36",
+      "url": "https://sports.yahoo.com/nfl/articles/roob-stats-jalen-carter-saquon-070000014.html",
+      "title": "In Roob Stats: Some Jalen Carter, some Saquon and lots of ‘Are you kidding me?'",
+      "body_text": "Stats on Jalen Carter, Saquon Barkley, DeVonta Smith and more from the Eagles' loss to the Cardinals.",
+      "author": "",
+      "published_at": "2026-12-08T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "In Roob",
+        "Some Jalen",
+        "Jalen Carter",
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0038386",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "894b58d6-35ec-327c-b3c8-0727691f9307",
+      "url": "https://sports.yahoo.com/nfl/articles/zach-charbonnet-torches-dallas-prime-064020767.html",
+      "title": "Zach Charbonnet torches Dallas in prime-time beatdown",
+      "body_text": "Zach Charbonnet had 125 yards and a pair of touchdowns on his 25 touches in a one-sided win over the Cowboys in Week 13.",
+      "author": "",
+      "published_at": "2026-12-08T06:40:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Charbonnet"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b3aba2e8-cf18-3e9b-9950-a35787c24a6c",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-103806636.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 13",
+      "body_text": "Bills and 49ers are currently the No. 1 seeds.",
+      "author": "",
+      "published_at": "2026-12-08T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "377269a6-b587-3165-8702-b1dd233dbf40",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-run-over-cowboys-dak-055559952.html",
+      "title": "Seahawks run all over Cowboys as Dak Prescott turns in brutal performance",
+      "body_text": "Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
+      "author": "",
+      "published_at": "2026-12-08T05:55:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott",
+        "Zach Charbonnet"
+      ],
+      "resolved_player_ids": [
+        "00-0033077",
+        "00-0039165"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ba1baedb-ffc3-381a-b281-2edfcf0ec9f6",
+      "url": "https://sports.yahoo.com/nfl/articles/george-pickens-never-gets-going-053034542.html",
+      "title": "George Pickens never gets going in Week 13",
+      "body_text": "George Pickens was held to a season-low 3-23-0 performance as the Seahawks smothered Dallas' offense in Week 13.",
+      "author": "",
+      "published_at": "2026-12-08T05:30:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "bef0f306-9336-3fd1-96ba-5fc6389fb710",
+      "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-gets-testy-reporters-052121640.html",
+      "title": "Jerry Jones gets testy with reporters after being pushed on why Brian Schottenheimer is still Cowboys coach",
+      "body_text": "Jerry Jones had no interest in explaining why he didn’t feel a coaching change was needed despite an embarrassing 36-10 loss to the Seahawks on “Monday Night Football.”",
+      "author": "",
+      "published_at": "2026-12-08T05:21:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "6dd18040-2922-3bde-b6d2-fc0f3bb2be6f",
+      "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-blunt-answer-why-051322503.html",
+      "title": "Jerry Jones has blunt answer for why he won't fire Brian Schottenheimer",
+      "body_text": "The Cowboys dropped to 5-8 after their &quot;Monday Night Football&quot; loss to the Seahawks. Team owner Jerry Jones said no coaching change is coming.",
+      "author": "",
+      "published_at": "2026-12-08T05:13:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "The Cowboys",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "815e2407-9623-3b15-a78a-e3caff9045a1",
+      "url": "https://sports.yahoo.com/nfl/articles/fans-direct-ire-david-blough-050000689.html",
+      "title": "Fans direct ire at David Blough and Dan Quinn – All aTwitter",
+      "body_text": "We follow Twitter so you don’t have to",
+      "author": "",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Blough",
+        "Dan Quinn"
+      ],
+      "resolved_player_ids": [
+        "00-0035040"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "89cfa891-38f7-389a-9709-066fdb57d0d0",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-vs-seahawks-1-winner-050000784.html",
+      "title": "Cowboys vs. Seahawks: 1 winner and 4 losers from the game",
+      "body_text": "One winner and four losers from the Seattle game",
+      "author": "",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "04531097-683f-3a62-8566-76ae62a7136f",
+      "url": "https://sports.yahoo.com/nfl/articles/javonte-williams-locked-down-mnf-045232039.html",
+      "title": "Javonte Williams locked down on MNF",
+      "body_text": "Javonte Williams totaled a season-low 46 combined yards during the team's blowout loss to Seattle in Week 13.",
+      "author": "",
+      "published_at": "2026-12-08T04:52:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Javonte Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0036997"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "e304ea8b-fe1f-3e6f-a194-c67d49489783",
+      "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-says-dallas-cowboys-043830371.html",
+      "title": "Jerry Jones says Dallas Cowboys will not make head coach change right now",
+      "body_text": "Jerry Jones said there will not be a head coach change right now",
+      "author": "",
+      "published_at": "2026-12-08T04:38:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ca819e53-eb71-348c-9bbc-0aac1c61c5c6",
+      "url": "https://sports.yahoo.com/nfl/articles/nightmare-performance-dak-prescott-043059382.html",
+      "title": "Nightmare performance for Dak Prescott",
+      "body_text": "Dak Prescott hit a 67-yard bomb for a touchdown on the opening drive but did little else in a blowout loss to the Seahawks in Week 13.",
+      "author": "",
+      "published_at": "2026-12-08T04:30:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "79fae323-f900-3b90-910c-dcec0353c736",
+      "url": "https://sports.yahoo.com/nfl/articles/where-cowboys-stand-nfc-east-042000102.html",
+      "title": "Where the Cowboys stand in the NFC East after Monday night",
+      "body_text": "The Cowboys got help on Sunday, but how did their Monday night game shake up the NFC East?",
+      "author": "",
+      "published_at": "2026-12-08T04:20:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "117ddc81-cdad-37ea-9a38-5711fc99f40e",
+      "url": "https://sports.yahoo.com/nfl/articles/where-rams-sit-nfc-wild-041511350.html",
+      "title": "This is where the Rams sit in the NFC wild card standings after Monday’s game",
+      "body_text": "Here’s where the Rams sit in the NFC playoff picture after ‘Monday Night Football’.",
+      "author": "",
+      "published_at": "2026-12-08T04:15:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "64d34878-2731-36b6-8074-702456500fd3",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-track-vs-dallas-pitiful-041431811.html",
+      "title": "Seahawks get on track vs. Cowboys' pitiful D: Winners and losers from MNF",
+      "body_text": "The Seahawks systematically dismantled the Cowboys on &quot;Monday Night Football&quot; in an outcome that was chock-full of consequences for the league.",
+      "author": "",
+      "published_at": "2026-12-08T04:14:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Seahawks",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "6609b6b8-0966-3b24-97d6-2eb3a7518161",
+      "url": "https://sports.yahoo.com/nfl/articles/where-dolphins-stand-now-2027-003748057.html",
+      "title": "Where the Dolphins stand right now in the 2027 NFL Draft order",
+      "body_text": "Taking a look at the 2027 NFL Draft order following Week 13",
+      "author": "",
+      "published_at": "2026-12-08T04:13:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "0f014a34-aca8-3b52-8e72-75b041e34983",
+      "url": "https://sports.yahoo.com/general/articles/nfl-playoff-picture-seahawks-win-041250283.html",
+      "title": "NFL playoff picture: What Seahawks win over Cowboys means in Week 13",
+      "body_text": "The Seahawks gain spot in the NFC West after win.",
+      "author": "",
+      "published_at": "2026-12-08T04:12:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Seahawks",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "611f4313-1b89-3a40-a9a5-1efa9b218341",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-east-playoff-picture-commanders-041231193.html",
+      "title": "NFC East playoff picture: Commanders stay in second after Cowboys loss",
+      "body_text": "Here’s how the NFC East stacks up after all the action from the NFL’s Week 13",
+      "author": "",
+      "published_at": "2026-12-08T04:12:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4e8199b2-2810-379a-b17a-2b6921d70f9c",
+      "url": "https://sports.yahoo.com/nfl/articles/did-packers-move-back-playoff-041225284.html",
+      "title": "Did the Packers move back into playoff position on Monday night?",
+      "body_text": "The Packers needed some help to move into playoff position Monday night. Did they get it?",
+      "author": "",
+      "published_at": "2026-12-08T04:12:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "a634595d-4d34-3627-8ed4-0bfc4a8f889d",
+      "url": "https://sports.yahoo.com/nfl/articles/monday-night-football-seahawks-embarrass-041049069.html",
+      "title": "Monday Night Football: Seahawks embarrass Cowboys 36-10",
+      "body_text": "The Seahawks rushed for 208 yards and forced three Dak Prescott turnovers.",
+      "author": "",
+      "published_at": "2026-12-08T04:10:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "The Seahawks",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "f346dc74-708c-38e3-bd3c-d20de6ae6d53",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-survive-49ers-loss-two-040800907.html",
+      "title": "Rams can survive 49ers loss — these two games hold their playoff key",
+      "body_text": "After Los Angeles Rams head coach Sean McVay announced on Monday morning that receiver Davante Adams would not practice this week and be listed as out for their Sunday showdown...",
+      "author": "",
+      "published_at": "2026-12-08T04:08:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "After Los",
+        "Angeles Rams",
+        "Davante Adams"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "cbd3994f-69c5-4daa-a434-b74370864bc6",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-14-bengals-went-from-world-beaters-to-head-scratching-slump-040733910.html",
+      "title": "NFL Power Rankings entering Week 14: Bengals went from world beaters to head-scratching slump",
+      "body_text": "The Bengals have hit a bit of a wall after a hot start to the season.",
+      "author": "Frank Schwab",
+      "published_at": "2026-12-08T04:07:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "8ebc53a9-2cee-45dd-993a-cba9d0ef251c",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/2027-nfl-draft-order-chargers-retake-no-1-spot-after-titans-roll-past-commanders-for-second-win-of-the-season-212242804.html",
+      "title": "2027 NFL Draft order: Chargers retake No. 1 spot after Titans roll past Commanders for second win of the season",
+      "body_text": "The Titans' big win on Sunday afternoon may have cost them the No. 1 overall pick next spring.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-06T21:22:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Titans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    }
+  ]
+}
