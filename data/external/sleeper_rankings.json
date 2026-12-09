@@ -1,6 +1,6 @@
 {
   "source": "sleeper",
-  "fetched_at": "2026-12-08T12:16:56.811491+00:00",
+  "fetched_at": "2026-12-09T12:19:53.390132+00:00",
   "players": [
     {
       "player_name": "Bijan Robinson",
@@ -1517,7 +1517,7 @@
     {
       "player_name": "Joe Mixon",
       "position": "RB",
-      "team": null,
+      "team": "SEA",
       "external_rank": 164,
       "sleeper_id": "4018",
       "rank": 190
@@ -1757,7 +1757,7 @@
     {
       "player_name": "Jaydon Blue",
       "position": "RB",
-      "team": "PHI",
+      "team": null,
       "external_rank": 189,
       "sleeper_id": "12457",
       "rank": 220

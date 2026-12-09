@@ -1,0 +1,835 @@
+{
+  "fetch_run_id": "c0f15c19-3ddd-4d9c-bba8-a1bc4b545b86",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-09T12:19:35.849651+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "3325479d-84b3-3d70-a183-739df9d81ff1",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-never-lost-faith-120859241.html",
+      "title": "Mike McCarthy: We never lost faith in DK Metcalf",
+      "body_text": "The Steelers have won two straight games since Aaron Rodgers's departure and increased contributions from wide receiver DK Metcalf on offense.",
+      "author": "",
+      "published_at": "2026-12-09T12:08:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Metcalf The",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a9c9e8a5-aba0-3b64-8fac-7928e6dc504f",
+      "url": "https://sports.yahoo.com/nfl/articles/4-key-matchups-watch-bengals-120500767.html",
+      "title": "4 key matchups to watch in Bengals vs. Chiefs",
+      "body_text": "Who will the Bengals deploy in trying to slow down Travis Kelce this week?",
+      "author": "",
+      "published_at": "2026-12-09T12:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs Who",
+        "Travis Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "263517ac-c15e-3f71-83ac-a5b484c4b8a0",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-lions-matchup-120000544.html",
+      "title": "Tennessee Titans news: Lions matchup offers great test",
+      "body_text": "The Tennessee Titans are facing off against the Detroit Lions in Week 14.",
+      "author": "",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "The Tennessee",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "32cdaa6f-857f-316a-85ac-08b25eba5109",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-secret-superstars-week-13-120000657.html",
+      "title": "NFL Secret Superstars, Week 13: Tommy DeVito, and 2 more surprise standouts in the AFC",
+      "body_text": "Tommy DeVito took apart one of the NFL's hottest defenses, Josh Downs became Patrick Mahomes' third-down security blanket, and Quincy Williams held the Browns' defense together after a major injury.",
+      "author": "",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Secret Superstars",
+        "Josh Downs",
+        "Patrick Mahomes",
+        "Quincy Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0038997",
+        "00-0033873",
+        "00-0035680"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "4ac1bbfc-2bed-3faa-bacd-09114df924a9",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-secret-superstars-week-13-120000577.html",
+      "title": "NFC Secret Superstars, Week 13: Kedon Slovis, Keenan Allen, and Jaylon Johnson",
+      "body_text": "Cardinals QB Kedon Slovis threw for 309 yards and three touchdowns in a 39-38 shootout, Keenan Allen moved the chains on every catch for the 49ers, and Jaylon Johnson shut down Trevor Lawrence for the Bears.",
+      "author": "",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Secret Superstars",
+        "Kedon Slovis",
+        "Keenan Allen",
+        "Jaylon Johnson",
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0039577",
+        "00-0030279",
+        "00-0036292",
+        "00-0036971"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "793e1a20-d60a-37f5-bcf0-a4902ce6713f",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-won-120000831.html",
+      "title": "Cowboys news: Jerry Jones won’t say why he’s keeping Brian Schottenheimer",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d0782d3c-edac-325d-aeed-b2f5f27b0f63",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-nyj-getting-120000963.html",
+      "title": "New York Jets News: NYJ is Getting the Right People Back at the Right Time",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Right People",
+        "Right Time"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "90d78ccb-3786-3884-873e-bab9324adae4",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-looked-had-parlay-tommy-114947612.html",
+      "title": "The Bills looked like they had a parlay on Tommy DeVito stats",
+      "body_text": "The BIlls defense must be a fan of Tommy DeVito because they sure acted like they wanted him to succeed",
+      "author": "",
+      "published_at": "2026-12-09T11:49:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0dc8100f-7225-3971-87d8-9d2255c7ebdb",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-film-room-joe-burrow-113000515.html",
+      "title": "Bengals Film Room: Joe Burrow takes a beating vs. Browns",
+      "body_text": "The Bengals must protect Joe Burrow better if they want to be a playoff contender.",
+      "author": "",
+      "published_at": "2026-12-09T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Film",
+        "Joe Burrow",
+        "Browns The"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "379de9e8-4841-3691-876b-f11a470c1f9c",
+      "url": "https://sports.yahoo.com/nfl/articles/survey-lions-beat-titans-week-113000932.html",
+      "title": "Survey: Will the Lions beat the Titans in Week 14?",
+      "body_text": "Checking in on Lions fans confidence in the direction of the team and getting their thoughts on the upcoming game.",
+      "author": "",
+      "published_at": "2026-12-09T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "ff35a2fa-5da3-3353-9038-a47f9edf3102",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-afc-nfc-110430658.html",
+      "title": "NFL playoff bracket with AFC, NFC playoff pictures, projected matchups",
+      "body_text": "The NFL playoff bracket is far from set, but here's an early look at how the matchups could shake out as teams jockey for playoff position.",
+      "author": "",
+      "published_at": "2026-12-09T11:04:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "4ba6b88e-8f31-34b0-966d-06719ed8fc47",
+      "url": "https://sports.yahoo.com/nfl/articles/examining-roster-ties-between-patriots-110233527.html",
+      "title": "Examining the roster ties between Patriots, Vikings ahead of Week 14",
+      "body_text": "The ex-Patriots and ex-Vikings set for Thursday night at Gillette Stadium.",
+      "author": "",
+      "published_at": "2026-12-09T11:02:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Gillette Stadium"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "7698bc04-dcb8-3b51-93e0-4ba9dd44cc5a",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-surprise-cut-tyrique-110000834.html",
+      "title": "The Bear’s Den: Surprise cut, Tyrique Stevenson released",
+      "body_text": "The Chicago Bears have moved on from Tyrique Stevenson, surprisingly relasing the embattled cornerback midweek.",
+      "author": "",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Tyrique Stevenson",
+        "The Chicago"
+      ],
+      "resolved_player_ids": [
+        "00-0039071"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "93abc915-927c-30e2-b20f-21eed31c3b3d",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-eli-manning-110000237.html",
+      "title": "NY Giants news: Eli Manning advances in Hall Of Fame voting, running game woes, more",
+      "body_text": "New York Giants headlines for Wednesday",
+      "author": "",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eli Manning",
+        "Of Fame",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0022803"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "983fec04-7cff-3e86-8c0e-c2ce55dfd2b2",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-welcoming-back-110000810.html",
+      "title": "Cleveland Browns news: Welcoming back an old friend on Sunday",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 9 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Sunday The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "bbd1efa5-f829-3ed0-b419-c6cbcde19f1a",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-l-jarius-sneed-110000650.html",
+      "title": "Chiefs News: L’Jarius Sneed designated to return from IR",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Jarius Sneed"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "fac0ac65-370d-3838-a629-e4fc3b3e1713",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-joe-mixon-returns-110000635.html",
+      "title": "Bengals News: Joe Mixon returns to the NFL",
+      "body_text": "Your daily dose of Bengals news!",
+      "author": "",
+      "published_at": "2026-12-09T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "3280fedf-b591-368b-be13-3de0ac3e1a82",
+      "url": "https://sports.yahoo.com/nfl/articles/number-crunch-patriots-sweep-bills-103033058.html",
+      "title": "The Number Crunch: Patriots sweep Bills in stunning fashion",
+      "body_text": "The Patriots beat their division rivals 26-24 in Week 13.",
+      "author": "",
+      "published_at": "2026-12-09T10:30:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Number",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "43e4ba96-570a-3bc4-baae-151c18050c2c",
+      "url": "https://sports.yahoo.com/nfl/articles/former-vikings-defender-among-patriots-100604092.html",
+      "title": "Former Vikings defender among Patriots’ latest tryout group",
+      "body_text": "Outside linebacker Cam’Ron Stewart spent the summer in Minnesota.",
+      "author": "",
+      "published_at": "2026-12-09T10:06:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Former Vikings",
+        "Ron Stewart"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e7eebd5b-6006-33ce-ac3b-481ad892ec35",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-los-angeles-100000973.html",
+      "title": "Golden Nuggets: We’re on to Los Angeles",
+      "body_text": "Your daily San Francisco 49ers news for Wednesday, December 8th, 2026",
+      "author": "",
+      "published_at": "2026-12-09T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Los Angeles",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "455dca1f-6e23-3e91-93e9-88eb6a565fd8",
+      "url": "https://sports.yahoo.com/nfl/articles/bobby-wagner-could-lions-debut-090811176.html",
+      "title": "Bobby Wagner could make his Lions debut on Sunday",
+      "body_text": "Lions head coach Dan Campbell said the veteran linebacker might be ready to go as soon as this week.",
+      "author": "",
+      "published_at": "2026-12-09T09:08:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bobby Wagner",
+        "Sunday Lions",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0029255",
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "033a220f-71eb-3047-998d-fc7d4495e9b3",
+      "url": "https://sports.yahoo.com/nfl/articles/vic-fangio-tries-explain-why-070000347.html",
+      "title": "Vic Fangio tries to explain why second straight defensive collapse happened",
+      "body_text": "The Eagles have allowed a combined 77 points and 872 yards in their last two games.",
+      "author": "",
+      "published_at": "2026-12-09T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vic Fangio",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "85145a2d-4044-35cd-8f09-21648d37c963",
+      "url": "https://sports.yahoo.com/nfl/articles/looking-eagles-game-offensive-collapse-070000259.html",
+      "title": "Looking into Eagles' late-game offensive collapse against Cardinals",
+      "body_text": "The Eagles did some good things on offense in Arizona but not at the end of their collapse.",
+      "author": "",
+      "published_at": "2026-12-09T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a7aea456-c07f-33fc-b17b-3b35a28ba393",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-jacoby-once-again-advances-050000451.html",
+      "title": "Joe Jacoby once again advances to top-25 in Hall of Fame voting- All aTwitter",
+      "body_text": "Jacoby reached the top-25 modern-era semifinalist stage eight times — and also advanced to the semifinalist stage twice in the Seniors category — for 10 total semifinalist appearances across both pathways",
+      "author": "",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Jacoby"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "21ba3877-dc00-3136-8192-2b2086432066",
+      "url": "https://sports.yahoo.com/nfl/articles/former-chicago-bears-head-coach-044948942.html",
+      "title": "Former Chicago Bears Head Coach Has High Praise For Caleb Williams",
+      "body_text": "Marc Trestman has been watching Caleb Williams closely and has been impressed with the Bears QB.",
+      "author": "",
+      "published_at": "2026-12-09T04:49:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Former Chicago",
+        "Bears Head",
+        "Coach Has",
+        "High Praise",
+        "For Caleb",
+        "Williams Marc",
+        "Caleb Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c6b250d8-e5a9-3bb7-b619-ef0490bac6a3",
+      "url": "https://sports.yahoo.com/nfl/articles/andrew-thomas-returned-elite-form-034607403.html",
+      "title": "Andrew Thomas has returned to elite form in time for Giants’ stretch run",
+      "body_text": "Andrew Thomas is playing like Andrew Thomas again, and it could be a huge difference-maker down the stretch for the Giants.",
+      "author": "",
+      "published_at": "2026-12-09T03:46:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Andrew Thomas"
+      ],
+      "resolved_player_ids": [
+        "00-0036386"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "8014c0da-6f0d-343a-b320-f44df03c014c",
+      "url": "https://sports.yahoo.com/nfl/articles/ken-anderson-willie-anderson-advance-034421396.html",
+      "title": "Ken Anderson, Willie Anderson advance to next round of Hall of Fame voting; Geno Atkins snubbed",
+      "body_text": "Two Bengals made it to the final 25 of this year’s class in the Pro Football Hall of Fame. One who should was snubbed.",
+      "author": "",
+      "published_at": "2026-12-09T03:44:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ken Anderson",
+        "Willie Anderson",
+        "Geno Atkins",
+        "Two Bengals",
+        "Pro Football"
+      ],
+      "resolved_player_ids": [
+        "00-0000352",
+        "00-0027720"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "5be2248a-3688-3237-8527-62fd4d39078c",
+      "url": "https://sports.yahoo.com/nfl/articles/enemy-reaction-2026-nfl-season-033205820.html",
+      "title": "Enemy Reaction, 2026 NFL season: Dallas Cowboys fan meltdowns!",
+      "body_text": "It was a Monday night meltdown for Cowboys fans after watching the Seahawks deliver a drubbing at Lumen Field!",
+      "author": "",
+      "published_at": "2026-12-09T03:32:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Enemy Reaction",
+        "Dallas Cowboys",
+        "Lumen Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "e1a355f9-105a-36cc-876a-12095f89f902",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-wr-great-reggie-wayne-032039482.html",
+      "title": "Colts WR great Reggie Wayne announced among 25 modern-era semifinalists for Pro Football HoF Class of 2027",
+      "body_text": "Former Colts wideout great Reggie Wayne continues to advance, and maybe this is the year, he finally gets in… it’s long overdue.",
+      "author": "",
+      "published_at": "2026-12-09T03:20:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Reggie Wayne",
+        "Pro Football",
+        "Former Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0020498"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "8f2d2f2e-514d-3ef9-9a1c-ae00d15db880",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-reunite-wr-kr-devin-031446280.html",
+      "title": "Ravens reunite with WR/KR Devin Duvernay",
+      "body_text": "The Ravens signed a familiar face to their practice squad on Monday.",
+      "author": "",
+      "published_at": "2026-12-09T03:14:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Devin Duvernay",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0036331"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "1bd0562b-873c-3e0f-81f9-90e300c0c0ce",
+      "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-14-power-031302150.html",
+      "title": "Chicago Bears week 14 power rankings roundup",
+      "body_text": "Number two is usually a bad thing, but in this week’s power rankings, it’s not. @SamHouseholder has the latest roundup.",
+      "author": "",
+      "published_at": "2026-12-09T03:13:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "89f80e82-a369-3306-9a44-0c746fe5b772",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-claim-former-saints-offensive-025830506.html",
+      "title": "Colts claim former Saints offensive tackle off waivers; Waive veteran wideout",
+      "body_text": "The Colts claimed a former Saints offensive tackle off waivers to help bolster their positional depth.",
+      "author": "",
+      "published_at": "2026-12-09T02:58:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Colts"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "8ebf4d1b-4ace-3643-8a29-b7301bd4e451",
+      "url": "https://sports.yahoo.com/nfl/articles/confidence-expectations-check-chicago-bears-023248881.html",
+      "title": "Confidence and Expectations Check for the Chicago Bears",
+      "body_text": "Bears fans, what are your minimum expectations for the team and how confident are you in the franchise’s direction?",
+      "author": "",
+      "published_at": "2026-12-09T02:32:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Expectations Check",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "156ee115-6e09-3e50-a2d3-4cf1a06c4f5c",
+      "url": "https://sports.yahoo.com/nfl/articles/csc-reacts-survey-saints-beat-023000612.html",
+      "title": "CSC Reacts Survey: Will the Saints beat the Panthers on Sunday?",
+      "body_text": "Vote in this week's reacts poll and let us know your thoughts.",
+      "author": "",
+      "published_at": "2026-12-09T02:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Reacts Survey"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "742221ff-ae4f-4ea9-b3f0-7ba73ed61d55",
+      "url": "https://sports.yahoo.com/article/32-teams-32-fantasy-football-facts-to-bully-week-14-020833797.html",
+      "title": "32 Teams. 32 Fantasy football facts to BULLY week 14",
+      "body_text": "Josh Norris and Hayden Winks are joined by Matt Harmon to serve up Stats vs. Film ahead of Week 14.",
+      "author": "Hayden Winks,Josh Norris,Matt Harmon",
+      "published_at": "2026-12-09T02:08:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Norris",
+        "Hayden Winks",
+        "Matt Harmon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "860beaa9-6764-3cec-97a7-7321eb01ca53",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-signing-two-time-pro-015851259.html",
+      "title": "Seahawks signing two-time Pro Bowler Joe Mixon to bolster running back depth",
+      "body_text": "Over the course of his career, he has has rushed for 7,428 career yards and 60 touchdowns.",
+      "author": "",
+      "published_at": "2026-12-09T01:58:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowler",
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "3da299d4-279d-3cec-8d3e-3872153dd9bc",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-vote-deshaun-watson-recipient-015314140.html",
+      "title": "Browns vote Deshaun Watson recipient of award commending courage and compassion",
+      "body_text": "Deshaun Watson is the Browns' recipient of the award for exemplifying &quot;courage, compassion, commitment and community.&quot;",
+      "author": "",
+      "published_at": "2026-12-09T01:53:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "cbdb9f79-02e0-4a17-b6b9-abc9d5aaf895",
+      "url": "https://sports.yahoo.com/nfl/article/the-uphill-battle-facing-brian-schottenheimer-cowboys-means-jerry-jones-must-make-a-decision-013541029.html",
+      "title": "The uphill battle facing Brian Schottenheimer, Cowboys means Jerry Jones must make a decision",
+      "body_text": "The Cowboys have put up strong offensive numbers under Schottenheimer's direction, but his overall 12-17-1 record as head coach is the bigger problem.",
+      "author": "Jori Epstein",
+      "published_at": "2026-12-09T01:35:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Jerry Jones",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "43d80e93-16cc-334b-8be7-c373faec75ff",
+      "url": "https://sports.yahoo.com/nfl/articles/eli-manning-takes-step-closer-013431479.html",
+      "title": "Eli Manning takes step closer in third quest to reach Football Hall of Fame",
+      "body_text": "Eli Manning is among the 25 semifinalists for the Pro Football Hall of Fame for the third time in as many years of eligibility.",
+      "author": "",
+      "published_at": "2026-12-09T01:34:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eli Manning",
+        "Football Hall",
+        "Fame Eli",
+        "Pro Football"
+      ],
+      "resolved_player_ids": [
+        "00-0022803"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "54d0acef-b010-3bab-b172-c1707cbac24e",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-add-qb-tommy-devito-013124078.html",
+      "title": "Patriots add QB Tommy DeVito to injury report as full participant",
+      "body_text": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
+      "author": "",
+      "published_at": "2026-12-09T01:31:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "6f084ba0-b3da-306a-aaeb-de3378ed96fe",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-add-big-name-rb-012654014.html",
+      "title": "Seahawks add big-name RB Joe Mixon in surprising practice squad move",
+      "body_text": "The Seahawks are signing RB Joe Mixon to their practice squad two months after initially deciding against it.",
+      "author": "",
+      "published_at": "2026-12-09T01:26:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Mixon",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "8ef4c817-bd30-31f9-b150-7f897af4d9bd",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-mixon-signing-seahawks-practice-012037797.html",
+      "title": "Joe Mixon signing with the Seahawks' practice squad",
+      "body_text": "The veteran running back is finally signing with the Seahawks ahead of Week 14.",
+      "author": "",
+      "published_at": "2026-12-09T01:20:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "902c0784-67da-3059-8caa-aa46eedd75f3",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-mixon-joins-seahawks-practice-011257259.html",
+      "title": "Joe Mixon joins Seahawks' practice squad",
+      "body_text": "More than two months after veteran running back Joe Mixon nearly joined the Seahawks, it has finally happened.",
+      "author": "",
+      "published_at": "2026-12-09T01:12:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "61f96050-58c5-344f-97c3-27399de5e515",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-power-rankings-week-14-010914341.html",
+      "title": "Patriots Power Rankings, Week 14: Pats vs. prognostications of doom",
+      "body_text": "Check out where the experts ranked the Patriots heading into Week 14",
+      "author": "",
+      "published_at": "2026-12-09T01:09:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patriots Power"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "cbf8bb7e-cec0-3bc8-ba04-ae716c148049",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-news-joe-mixon-signing-010811737.html",
+      "title": "Seahawks News: Joe Mixon signing to practice squad",
+      "body_text": "Seattle adds former Pro Bowler Joe Mixon to the practice squad.",
+      "author": "",
+      "published_at": "2026-12-09T01:08:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Seahawks News",
+        "Joe Mixon",
+        "Pro Bowler"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "ea6471ea-f7b7-31a6-9824-ff7106f2ce69",
+      "url": "https://sports.yahoo.com/college-football/articles/jets-geno-smith-ready-celebrate-010420281.html",
+      "title": "Jets’ Geno Smith ready to celebrate cousin Jeremiah Smith’s likely Heisman win",
+      "body_text": "Jets quarterback Geno Smith said he plans to be in attendance for the 2026 Heisman Trophy announcement Saturday night at Lincoln Center.",
+      "author": "",
+      "published_at": "2026-12-09T01:04:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Geno Smith",
+        "Jeremiah Smith",
+        "Heisman Trophy",
+        "Lincoln Center"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "2fac39b4-fa74-30e1-90f8-ba1dc124b607",
+      "url": "https://sports.yahoo.com/nfl/articles/closer-look-josh-downs-ascension-010000375.html",
+      "title": "A closer look at Josh Downs’ ascension in the Chiefs’ offense",
+      "body_text": "Josh Downs has elevated Kansas City’s offense. The win in Los Angeles was the best showcase of that yet.",
+      "author": "",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Downs",
+        "Kansas City",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0038997"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ee10ba6d-76b8-3168-b03a-42b34f17497e",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-13-010000574.html",
+      "title": "Miami Dolphins Discussion: Week 13 Game Vs Chicago Bears Predictions Edition",
+      "body_text": "We ask our fellow Phins fans for their takes/prediction on the home game this coming Sunday against the Chicago Bears.",
+      "author": "",
+      "published_at": "2026-12-09T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Vs Chicago",
+        "Bears Predictions",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7af24ec6-158e-4201-969f-f1028ca1b8f6",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-reportedly-signing-former-pro-bowl-rb-joe-mixon-to-practice-squad-004901198.html",
+      "title": "Seahawks reportedly signing former Pro Bowl RB Joe Mixon to practice squad",
+      "body_text": "The Seahawks are getting a needed reinforcement at running back.",
+      "author": "Jack Baer",
+      "published_at": "2026-12-09T00:49:01+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Joe Mixon",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "99d742b1-c79a-47f0-8e13-f4a682c5491f",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-131112047.html",
+      "title": "NFL news, live updates: Chargers fire OC Mike McDaniel; Jahmyr Gibbs, Jayden Daniels dealing with ankle injuries",
+      "body_text": "Follow along with the latest NFL news coming out of Week 13.",
+      "author": "Yahoo Sports Staff",
+      "published_at": "2026-12-07T13:11:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0039910"
+      ],
+      "team_hint": "LAC"
+    }
+  ]
+}

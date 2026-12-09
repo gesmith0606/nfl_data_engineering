@@ -1,0 +1,110 @@
+{
+  "fetch_run_id": "3a077848-9cfe-4292-a667-a74a3cba25a7",
+  "source": "rotowire",
+  "fetched_at": "2026-12-09T12:19:43.412987+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl652177",
+      "url": "https://www.rotowire.com//football/player/javonte-williams-15306",
+      "permalink": "",
+      "title": "Javonte Williams: Managing ankle issue but should be fine",
+      "body_text": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-08T04:52:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Javonte Williams",
+        "Todd Archer"
+      ],
+      "resolved_player_ids": [
+        "00-0036997"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652176",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "permalink": "",
+      "title": "Jordan Addison: Full participant in Tuesday's walkthrough",
+      "body_text": "Addison (thumb) was a full participant during Tuesday's walkthrough practice. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-08T04:48:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jordan Addison"
+      ],
+      "resolved_player_ids": [
+        "00-0038994"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl652175",
+      "url": "https://www.rotowire.com//football/player/ceedee-lamb-14411",
+      "permalink": "",
+      "title": "CeeDee Lamb: Nursing ankle injury, should play Week 15",
+      "body_text": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-08T04:43:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Todd Archer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl652148",
+      "url": "https://www.rotowire.com//football/player/joe-mixon-11707",
+      "permalink": "",
+      "title": "Joe Mixon: Works out for Seattle again",
+      "body_text": "Mixon (foot) took part in a workout with the Seahawks on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-08T01:37:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Mixon",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "nfl652137",
+      "url": "https://www.rotowire.com//football/player/omar-cooper-19314",
+      "permalink": "",
+      "title": "Omar Cooper: Returning to practice Tuesday",
+      "body_text": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-08T09:33:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Omar Cooper",
+        "Tuesday Jets",
+        "Aaron Glenn",
+        "Zack Rosenblatt",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    }
+  ]
+}

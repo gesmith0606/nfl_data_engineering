@@ -1,0 +1,230 @@
+{
+  "fetch_run_id": "0c0f8753-5d65-47d9-8dfd-8aad1aaf5e3b",
+  "source": "sleeper",
+  "fetched_at": "2026-12-09T12:19:39.419078+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 20,
+  "items": [
+    {
+      "sleeper_player_id": "11729",
+      "resolved_player_id": "00-0039364",
+      "player_name": "Sione Vaki",
+      "team": "DET",
+      "position": "RB",
+      "news_body": "",
+      "news_date": "2026-12-08T04:35:18.673000+00:00",
+      "trending_count": 2371460,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "12492",
+      "resolved_player_id": "00-0040134",
+      "player_name": "Pat Bryant",
+      "team": "DEN",
+      "position": "WR",
+      "news_body": "",
+      "news_date": "2026-12-08T13:15:34.990000+00:00",
+      "trending_count": 1803856,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "12524",
+      "resolved_player_id": "00-0040668",
+      "player_name": "Shedeur Sanders",
+      "team": "CLE",
+      "position": "QB",
+      "news_body": "",
+      "news_date": "2026-12-07T15:05:49.394000+00:00",
+      "trending_count": 678592,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "11579",
+      "resolved_player_id": "00-0039373",
+      "player_name": "Audric Estime",
+      "team": "NO",
+      "position": "RB",
+      "news_body": "",
+      "news_date": "2026-12-07T16:55:50.039000+00:00",
+      "trending_count": 587943,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "6083",
+      "resolved_player_id": null,
+      "player_name": "Matt Gay",
+      "team": "LV",
+      "position": "K",
+      "news_body": "",
+      "news_date": "2026-12-01T01:55:47.579000+00:00",
+      "trending_count": 551625,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "2505",
+      "resolved_player_id": "00-0031610",
+      "player_name": "Darren Waller",
+      "team": "CAR",
+      "position": "TE",
+      "news_body": "",
+      "news_date": "2026-12-08T15:00:33.608000+00:00",
+      "trending_count": 517122,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "11435",
+      "resolved_player_id": "00-0038797",
+      "player_name": "Emanuel Wilson",
+      "team": "SEA",
+      "position": "RB",
+      "news_body": "",
+      "news_date": "2026-12-08T14:40:34.885000+00:00",
+      "trending_count": 433368,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "13269",
+      "resolved_player_id": null,
+      "player_name": "Fernando Mendoza",
+      "team": "LV",
+      "position": "QB",
+      "news_body": "",
+      "news_date": "2026-12-08T19:35:35.368000+00:00",
+      "trending_count": 419136,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "8205",
+      "resolved_player_id": "00-0037197",
+      "player_name": "Isiah Pacheco",
+      "team": "DET",
+      "position": "RB",
+      "news_body": "",
+      "news_date": "2026-12-08T16:45:35.562000+00:00",
+      "trending_count": 362568,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "13421",
+      "resolved_player_id": null,
+      "player_name": "Eli Raridon",
+      "team": "NE",
+      "position": "TE",
+      "news_body": "",
+      "news_date": "2026-12-08T16:40:34.334000+00:00",
+      "trending_count": 209615,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "12520",
+      "resolved_player_id": "00-0040522",
+      "player_name": "Xavier Restrepo",
+      "team": "TEN",
+      "position": "WR",
+      "news_body": "",
+      "news_date": "2026-12-08T17:50:35.926000+00:00",
+      "trending_count": 178168,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "2020",
+      "resolved_player_id": "00-0031203",
+      "player_name": "Cairo Santos",
+      "team": "CHI",
+      "position": "K",
+      "news_body": "",
+      "news_date": "2026-12-08T01:45:18.149000+00:00",
+      "trending_count": 177030,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "11603",
+      "resolved_player_id": "00-0039793",
+      "player_name": "AJ Barner",
+      "team": "SEA",
+      "position": "TE",
+      "news_body": "",
+      "news_date": "2026-12-08T15:50:33.856000+00:00",
+      "trending_count": 164682,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "11834",
+      "resolved_player_id": "00-0039424",
+      "player_name": "Devaughn Vele",
+      "team": "NO",
+      "position": "WR",
+      "news_body": "",
+      "news_date": "2026-12-08T15:25:33.702000+00:00",
+      "trending_count": 158326,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "9480",
+      "resolved_player_id": "00-0038935",
+      "player_name": "Brenton Strange",
+      "team": "JAX",
+      "position": "TE",
+      "news_body": "",
+      "news_date": "2026-12-04T22:15:11.109000+00:00",
+      "trending_count": 154431,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "1264",
+      "resolved_player_id": "00-0029597",
+      "player_name": "Justin Tucker",
+      "team": "KC",
+      "position": "K",
+      "news_body": "",
+      "news_date": "2026-12-07T19:35:44.580000+00:00",
+      "trending_count": 141222,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "9482",
+      "resolved_player_id": "00-0039066",
+      "player_name": "Michael Mayer",
+      "team": "LV",
+      "position": "TE",
+      "news_body": "",
+      "news_date": "2026-11-30T16:45:51.250000+00:00",
+      "trending_count": 138528,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "9228",
+      "resolved_player_id": "00-0039150",
+      "player_name": "Bryce Young",
+      "team": "CAR",
+      "position": "QB",
+      "news_body": "",
+      "news_date": "2026-12-08T19:15:35.270000+00:00",
+      "trending_count": 137804,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "13296",
+      "resolved_player_id": null,
+      "player_name": "Caleb Douglas",
+      "team": "MIA",
+      "position": "WR",
+      "news_body": "",
+      "news_date": "2026-12-08T13:25:34.781000+00:00",
+      "trending_count": 128656,
+      "source": "sleeper"
+    },
+    {
+      "sleeper_player_id": "12718",
+      "resolved_player_id": "00-0040590",
+      "player_name": "Konata Mumpfield",
+      "team": "LAR",
+      "position": "WR",
+      "news_body": "",
+      "news_date": "2026-12-09T00:40:37.543000+00:00",
+      "trending_count": 125667,
+      "source": "sleeper"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "fetch_run_id": "fc5ece92-72ad-4943-b631-3e79e8e6c28e",
+  "source": "pft",
+  "fetched_at": "2026-12-09T12:19:47.486450+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-we-never-lost-faith-in-dk-metcalf",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-we-never-lost-faith-in-dk-metcalf",
+      "permalink": "",
+      "title": "Mike McCarthy: We never lost faith in DK Metcalf",
+      "body_text": "The Steelers have won two straight games since Aaron Rodgers's departure and increased contributions from wide receiver DK Metcalf on offense.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-09T12:08:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Metcalf The",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-claims-he-has-not-decided-whether-to-enter-the-2027-nfl-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-claims-he-has-not-decided-whether-to-enter-the-2027-nfl-draft",
+      "permalink": "",
+      "title": "Jeremiah Smith claims he has not decided whether to enter the 2027 NFL draft",
+      "body_text": "Ohio State wide receiver Jeremiah Smith is viewed as a potential first overall pick in the 2027 NFL draft, and almost certainly the first non-quarterback selected.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-09T11:36:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Ohio State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngatas-son-sam-pledges-his-oregon-nil-money-to-help-children-who-lost-a-parent",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngatas-son-sam-pledges-his-oregon-nil-money-to-help-children-who-lost-a-parent",
+      "permalink": "",
+      "title": "Haloti Ngata's son, Sam, pledges his Oregon NIL money to help children who lost a parent",
+      "body_text": "\"The first thing I learned from my father was humility,\" Sam Ngata said at Haloti Ngata's memorial service.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-09T10:12:46+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Haloti Ngata",
+        "Sam Ngata"
+      ],
+      "resolved_player_ids": [
+        "00-0024227"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday",
+      "permalink": "",
+      "title": "Bobby Wagner could make his Lions debut on Sunday",
+      "body_text": "Lions head coach Dan Campbell said the veteran linebacker might be ready to go as soon as this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-09T09:08:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bobby Wagner",
+        "Sunday Lions",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0029255",
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/burke-magnus-espn-is-looking-at-more-than-a-few-names-to-replace-troy-aikman",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/burke-magnus-espn-is-looking-at-more-than-a-few-names-to-replace-troy-aikman",
+      "permalink": "",
+      "title": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
+      "body_text": "ESPN president Jimmy Pitaro said two weeks ago that he finds the media coverage of the relationship between Troy Aikman and Joe Buck \"disappointing.\"",
+      "author": "Mike Florio",
+      "published_at": "2026-12-09T04:19:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Burke Magnus",
+        "Troy Aikman",
+        "Jimmy Pitaro",
+        "Joe Buck"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-knee-injury-puts-him-in-line-for-his-full-salary-from-the-browns-in-2027",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-knee-injury-puts-him-in-line-for-his-full-salary-from-the-browns-in-2027",
+      "permalink": "",
+      "title": "Deshaun Watson's knee injury puts him in line for his full salary from the Browns in 2027",
+      "body_text": "The season-ending injury suffered nine days ago by Browns quarterback Deshaun Watson seemingly leaves him without NFL pay in 2027, given that the Browns will surely terminate his contract before a $200 million poison-pill guarantee for 2027 vests on the third day of the league year in March.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-09T01:48:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant",
+      "permalink": "",
+      "title": "Patriots add QB Tommy DeVito to injury report as full participant",
+      "body_text": "The Patriots added quarterback Tommy DeVito to the injury report Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-09T01:31:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-joins-seahawks-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-joins-seahawks-practice-squad",
+      "permalink": "",
+      "title": "Joe Mixon joins Seahawks' practice squad",
+      "body_text": "More than two months after veteran running back Joe Mixon nearly joined the Seahawks, it has finally happened.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-09T01:12:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-is-nearly-dead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-is-nearly-dead",
+      "permalink": "",
+      "title": "The Protect College Sports Act is nearly dead",
+      "body_text": "Despite the best efforts of those who hope to cure supposed \"chaos\" in college sports by securing a license to violate the antitrust laws, the so-called Protect College Sports Act is nearly dead.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-09T00:32:29+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Protect",
+        "College Sports",
+        "Protect College",
+        "Sports Act"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-a-m-k-david-olano-declares-for-the-2027-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-a-m-k-david-olano-declares-for-the-2027-draft",
+      "permalink": "",
+      "title": "Texas A&M K David Olano declares for the 2027 draft",
+      "body_text": "Texas A&M kicker David Olano has declared for the 2027 NFL draft.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-09T00:29:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "David Olano"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-jordan-addison-ot-christian-darrisaw-listed-as-full-participants-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-jordan-addison-ot-christian-darrisaw-listed-as-full-participants-tuesday",
+      "permalink": "",
+      "title": "WR Jordan Addison, OT Christian Darrisaw listed as full participants Tuesday",
+      "body_text": "The Vikings had another walkthrough on Tuesday, so their injury report was again an estimation.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-09T00:12:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jordan Addison",
+        "Christian Darrisaw",
+        "Tuesday The"
+      ],
+      "resolved_player_ids": [
+        "00-0038994",
+        "00-0036616"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/20-6-million-watched-texans-steelers-on-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/20-6-million-watched-texans-steelers-on-sunday-night",
+      "permalink": "",
+      "title": "20.6 million watched Texans-Steelers on Sunday night",
+      "body_text": "The 13th Sunday of the 2026 season ended with a rematch of a 2025 wild-card playoff game.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-09T00:01:33+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-not-focused-on-his-future",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-not-focused-on-his-future",
+      "permalink": "",
+      "title": "Brian Schottenheimer not focused on his future",
+      "body_text": "Cowboys owner Jerry Jones has made it clear he will not dismiss Brian Schottenheimer during the season, but after the season?",
+      "author": "Charean Williams",
+      "published_at": "2026-12-08T23:48:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-claim-ot-easton-kilty-waive-wr-nick-westbrook-ikhine",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-claim-ot-easton-kilty-waive-wr-nick-westbrook-ikhine",
+      "permalink": "",
+      "title": "Colts claim OT Easton Kilty, waive WR Nick Westbrook-Ikhine",
+      "body_text": "The Colts announced a couple of roster moves on Tuesday afternoon.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T22:33:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Easton Kilty",
+        "Nick Westbrook",
+        "Ikhine The"
+      ],
+      "resolved_player_ids": [
+        "00-0040539"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-designate-cornerback-ljarius-sneed-to-return-from-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-designate-cornerback-ljarius-sneed-to-return-from-injured-reserve",
+      "permalink": "",
+      "title": "Chiefs designate cornerback L’Jarius Sneed to return from injured reserve",
+      "body_text": "Chiefs cornerback L’Jarius Sneed is getting closer to a return to the field.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-08T22:22:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jarius Sneed"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-says-he-had-a-dead-arm-feel-after-hit-in-loss-to-chiefs-but-fine-now",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-says-he-had-a-dead-arm-feel-after-hit-in-loss-to-chiefs-but-fine-now",
+      "permalink": "",
+      "title": "Matthew Stafford says he had a \"dead-arm feel\" after hit in loss to Chiefs but fine now",
+      "body_text": "Matthew Stafford injured his right arm on a hard hit from George Karlaftis with 2:41 remaining in the first half of last Thursday night's loss to the Chiefs.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-08T22:17:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Matthew Stafford",
+        "George Karlaftis"
+      ],
+      "resolved_player_ids": [
+        "00-0026498",
+        "00-0037192"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs",
+      "permalink": "",
+      "title": "Window led by Bills-Patriots averaged 25.695 million viewers for CBS",
+      "body_text": "Late-afternoon Sunday continues to be the biggest window of the NFL week.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-08T22:02:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-malik-mustapha-on-ir-sign-dl-mckinnley-jackson",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-malik-mustapha-on-ir-sign-dl-mckinnley-jackson",
+      "permalink": "",
+      "title": "49ers put Malik Mustapha on IR, sign DL McKinnley Jackson",
+      "body_text": "49ers safety Malik Mustapha is set to miss at least a month with a broken forearm and he'll spend his recovery time on the injured reserve list.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T22:00:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Malik Mustapha"
+      ],
+      "resolved_player_ids": [
+        "00-0039360"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-releasing-cb-tyrique-stevenson",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-releasing-cb-tyrique-stevenson",
+      "permalink": "",
+      "title": "Bears releasing CB Tyrique Stevenson",
+      "body_text": "The Bears are moving on from one of their cornerbacks.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-08T21:51:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tyrique Stevenson",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0039071"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-waive-db-nick-whiteside",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-waive-db-nick-whiteside",
+      "permalink": "",
+      "title": "Lions waive DB Nick Whiteside",
+      "body_text": "The Lions parted ways with a member of their defensive backfield on Tuesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T21:47:50+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Nick Whiteside",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0038841"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-worked-out-joe-mixon-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-worked-out-joe-mixon-again",
+      "permalink": "",
+      "title": "Seahawks worked out Joe Mixon, again",
+      "body_text": "Earlier this season, veteran running back Joe Mixon worked out for the Seahawks.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-08T21:43:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-four-players-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-four-players-on-injured-reserve",
+      "permalink": "",
+      "title": "Dolphins place four players on injured reserve",
+      "body_text": "The Dolphins have announced a series of roster moves on Tuesday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-08T21:30:48+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-waive-lb-k-j-henry",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-waive-lb-k-j-henry",
+      "permalink": "",
+      "title": "Steelers waive LB K.J. Henry",
+      "body_text": "The Steelers announced a change to their roster on Tuesday afternoon.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T21:21:20+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Henry The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-texans-lt-aireontae-ersery-has-grade-2-groin-strain",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-texans-lt-aireontae-ersery-has-grade-2-groin-strain",
+      "permalink": "",
+      "title": "Report: Texans LT Aireontae Ersery has Grade 2 groin strain",
+      "body_text": "Texans left tackle Aireontae Ersery left Sunday night's game after 49 games with a groin injury.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-08T21:07:47+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Aireontae Ersery"
+      ],
+      "resolved_player_ids": [
+        "00-0040745"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-release-ol-mekhi-becton",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-release-ol-mekhi-becton",
+      "permalink": "",
+      "title": "Packers release OL Mekhi Becton",
+      "body_text": "The Packers have moved on from a veteran offensive lineman.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-08T21:06:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mekhi Becton",
+        "The Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0036284"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-defense-is-worst-in-the-nfl-in-key-metrics-both-rushing-and-passing",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-defense-is-worst-in-the-nfl-in-key-metrics-both-rushing-and-passing",
+      "permalink": "",
+      "title": "Cowboys' defense is worst in the NFL in key metrics, both rushing and passing",
+      "body_text": "Jerry Jones described the Cowboy's performance as \"terrible\" after Monday night's 36-10 loss to the Seahawks.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-08T21:02:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-rookie-cb-chris-johnson-out-for-season-with-shoulder-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-rookie-cb-chris-johnson-out-for-season-with-shoulder-injury",
+      "permalink": "",
+      "title": "Dolphins rookie CB Chris Johnson out for season with shoulder injury",
+      "body_text": "The Dolphins will not have one of their talented young defensive backs for the rest of the year.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-08T21:01:01+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Johnson",
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [
+        "00-0035456"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-andrew-van-ginkel-injury-hes-been-the-ultimate-viking",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-andrew-van-ginkel-injury-hes-been-the-ultimate-viking",
+      "permalink": "",
+      "title": "Kevin O'Connell on Andrew Van Ginkel injury: He's been \"the ultimate Viking\"",
+      "body_text": "Van Ginkel will have season-ending shoulder surgery.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T20:51:44+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Andrew Van",
+        "Van Ginkel"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-to-waive-lb-charles-snowden",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-to-waive-lb-charles-snowden",
+      "permalink": "",
+      "title": "Falcons to waive LB Charles Snowden",
+      "body_text": "The Falcons will be making a change to their linebacker corps.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-08T20:05:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Charles Snowden",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0036711"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-officially-place-carson-schwesinger-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-officially-place-carson-schwesinger-on-ir",
+      "permalink": "",
+      "title": "Browns officially place Carson Schwesinger on IR",
+      "body_text": "The Browns have made an expected move, placing linebacker Carson Schwesinger on injured reserve.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-08T19:59:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Carson Schwesinger",
+        "The Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0040579"
+      ],
+      "team_hint": "CLE"
+    }
+  ]
+}

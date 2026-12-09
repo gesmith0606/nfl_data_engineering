@@ -1,0 +1,394 @@
+{
+  "fetch_run_id": "c0f15c19-3ddd-4d9c-bba8-a1bc4b545b86",
+  "source": "rss_espn_news",
+  "fetched_at": "2026-12-09T12:19:34.022124+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 24,
+  "items": [
+    {
+      "external_id": "US-EN-50716537",
+      "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
+      "title": "Seven things Solak thinks: Chargers risk losing Herbert? Should Dak request a trade?",
+      "body_text": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, plus more.",
+      "author": "Ben Solak",
+      "published_at": "2026-12-09T07:30:35+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Should Dak"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "US-EN-50715453",
+      "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+      "title": "Power Rankings: The best and worst teams, plus X factors for the final stretch",
+      "body_text": "We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
+      "author": "NFL Nation",
+      "published_at": "2026-12-09T07:30:35+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50727080",
+      "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+      "title": "Source: Seahawks adding RB Mixon to practice squad with Price lost for season",
+      "body_text": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
+      "author": "Brady Henderson",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "With Jadarian",
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "US-EN-50725312",
+      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+      "title": "Bears cut former starting CB Stevenson after recent decrease in playing time",
+      "body_text": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+      "author": "Courtney Cronin",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Bears",
+        "Tyrique Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0039071"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "US-EN-50722679",
+      "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+      "title": "Vikings' defense takes hit as sack leader Van Ginkel out for season",
+      "body_text": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
+      "author": "Kevin Seifert",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Van Ginkel",
+        "Andrew Van"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "US-EN-50723014",
+      "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
+      "title": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
+      "body_text": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
+      "author": "Jeff Legwold",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Big Ben",
+        "Pro Football",
+        "Ben Roethlisberger",
+        "Adrian Peterson",
+        "Rob Gronkowski",
+        "Antonio Brown",
+        "Richard Sherman"
+      ],
+      "resolved_player_ids": [
+        "00-0022924",
+        "00-0025394",
+        "00-0027656",
+        "00-0027793",
+        "00-0028092"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50725879",
+      "url": "https://www.espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
+      "title": "'Strength and honor': Ex-Ravens star Ngata remembered as gentle giant at funeral",
+      "body_text": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
+      "author": null,
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Ray Lewis",
+        "Bo Jackson",
+        "Haloti Ngata"
+      ],
+      "resolved_player_ids": [
+        "00-0009889",
+        "00-0024227"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "US-EN-50720240",
+      "url": "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
+      "title": "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
+      "body_text": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coaching change with four games remaining.",
+      "author": "Todd Archer",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Seattle Seahawks",
+        "Brian Schottenheimer",
+        "Dallas Cowboys",
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "US-EN-50716959",
+      "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+      "title": "Eagles' Hurts making positive progress in recovery from blood clots, agent says",
+      "body_text": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+      "author": "Tim McManus",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Jalen Hurts"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "US-EN-50714954",
+      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
+      "title": "Chargers fire OC McDaniel, with Harbaugh citing 'inconsistencies' on offense",
+      "body_text": "Chargers coach Jim Harbaugh said inconsistencies on offense led to the firing of offensive coordinator Mike McDaniel on Monday.",
+      "author": "Alanis Thames",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Jim Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "US-EN-50676285",
+      "url": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
+      "title": "🤔 QB Hurts FAQ: Recovery, contract, NFLPA review, more",
+      "body_text": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
+      "author": "Tim McManus",
+      "published_at": "2026-12-09T03:06:21+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Jalen Hurts"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "US-EN-50716418",
+      "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production",
+      "title": "What's going on with Josh Allen? And can the Bills' QB return to MVP form?",
+      "body_text": "The production of Buffalo's quarterback is down after a hot start to the season.",
+      "author": "Nick Suss",
+      "published_at": "2026-12-09T07:30:43+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-50704266",
+      "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+      "title": "Three losses shook up the AFC 1-seed race: What went wrong for Jags, Bills and Bengals?",
+      "body_text": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses?",
+      "author": "Bill Barnwell",
+      "published_at": "2026-12-09T07:30:43+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-49745176",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "NFL playoff picture: Updated projections, chances to make the postseason",
+      "body_text": "With Week 14 on deck, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "author": "ESPN staff",
+      "published_at": "2026-12-08T16:22:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "With Week",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50719173",
+      "url": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+      "title": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+      "body_text": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+      "author": "Brady Henderson and Todd Archer",
+      "published_at": "2026-12-08T15:07:26+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Dak Prescott",
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0033077",
+        "00-0034869"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "US-EN-FFWaiverWirePickUp-50713346",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50713346/fantasy-football-waivers-free-agent-pickups-nfl-week-14",
+      "title": "Free agents: Get some RB insurance? Can you trust Sanders, Bryant?",
+      "body_text": "Eric Karabell lists the top available players worth adding for the week ahead.",
+      "author": "Eric Karabell",
+      "published_at": "2026-12-08T19:36:17+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Eric Karabell"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-49949224",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49949224/fantasy-football-2026-updated-rest-season-rankings",
+      "title": "Rest-of-season rankings: Brock Purdy claims the No. 2 QB spot from Josh Allen",
+      "body_text": "Need to know how to value players from this point forward for the fantasy playoffs? Eric Karabell has you covered.",
+      "author": "Eric Karabell",
+      "published_at": "2026-12-08T19:36:17+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Brock Purdy",
+        "Josh Allen",
+        "Eric Karabell"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50716041",
+      "url": "https://www.espn.com/nfl/story/_/id/50716041/struggling-ravens-insist-focus-winning-week-14",
+      "title": "Tanking? Why struggling Ravens insist focus is on winning, not a higher draft pick",
+      "body_text": "GM Eric DeCosta argues he is not focused on Baltimore's draft standing with five games remaining.",
+      "author": "Jamison Hensley",
+      "published_at": "2026-12-08T13:04:20+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "US-EN-50670168",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+      "title": "Welcome to NFL draft season: 30 questions on QBs, standout prospects and teams to watch",
+      "body_text": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
+      "author": "Mel Kiper Jr., Jordan Reid, Field Yates, Ben Solak and NFL Nation reporters",
+      "published_at": "2026-12-07T14:43:34+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Could Jeremiah"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50676368",
+      "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year",
+      "title": "How many Super Bowl MVPs were the right call? Let's rename the award winners for all 60 years",
+      "body_text": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+      "author": "Dan Graziano",
+      "published_at": "2026-12-09T06:55:47+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Super Bowl",
+        "Did Tom",
+        "Malcolm Butler",
+        "Was Peyton",
+        "Kenneth Walker"
+      ],
+      "resolved_player_ids": [
+        "00-0031218",
+        "00-0038134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50714953",
+      "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches",
+      "title": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win over the Dolphins",
+      "body_text": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+      "author": "Jeff Legwold",
+      "published_at": "2026-12-07T18:52:45+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Bo Nix",
+        "Dolphins The"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "US-EN-50707547",
+      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+      "title": "'Houston, we have a DUB': Steelers' jabs at Texans after SNF win top NFL trolls",
+      "body_text": "NFL teams remained petty in Week 13, led by posts from the Seattle Seahawks aimed at the Dallas Cowboys.",
+      "author": "Anthony Gharib",
+      "published_at": "2026-12-07T18:52:45+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Seattle Seahawks",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "US-EN-50709186",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
+      "title": "Early bets for NFL Week 14: Two road teams to grab before the spread moves",
+      "body_text": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+      "author": "ESPN",
+      "published_at": "2026-12-07T15:01:11+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Which Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50709288",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "title": "Week 14 odds for every game",
+      "body_text": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "author": "ESPN",
+      "published_at": "2026-12-07T15:01:11+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}
