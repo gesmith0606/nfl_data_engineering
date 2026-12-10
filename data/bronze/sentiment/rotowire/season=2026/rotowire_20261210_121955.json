@@ -1,0 +1,113 @@
+{
+  "fetch_run_id": "0452818a-1da2-41b4-9e1a-74a3b561bd89",
+  "source": "rotowire",
+  "fetched_at": "2026-12-10T12:19:55.086320+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl652319",
+      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "permalink": "",
+      "title": "Matthew Stafford: Full practice Wednesday",
+      "body_text": "Stafford (right elbow) practiced fully Wednesday, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-09T04:18:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Matthew Stafford",
+        "Wednesday Stafford",
+        "Adam Caplan"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl652311",
+      "url": "https://www.rotowire.com//football/player/malik-willis-15872",
+      "permalink": "",
+      "title": "Malik Willis: Limited at practice Wednesday",
+      "body_text": "Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-09T03:08:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Malik Willis",
+        "Wednesday Willis",
+        "David Furones",
+        "South Florida",
+        "Sun Sentinel"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl652306",
+      "url": "https://www.rotowire.com//football/player/dandre-swift-14394",
+      "permalink": "",
+      "title": "D'Andre Swift: Tending to knee injury",
+      "body_text": "Swift was limited at Wednesday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-09T02:39:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Andre Swift"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl652305",
+      "url": "https://www.rotowire.com//football/player/matthew-golden-18500",
+      "permalink": "",
+      "title": "Matthew Golden: Limited listing Wednesday",
+      "body_text": "Golden (ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-09T02:31:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Matthew Golden",
+        "Wednesday Golden",
+        "Matt Schneidman",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0040667"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl652304",
+      "url": "https://www.rotowire.com//football/player/caleb-williams-17695",
+      "permalink": "",
+      "title": "Caleb Williams: Avoids Week 14 injury report",
+      "body_text": "Williams (finger) didn't appear on the Bears' initial Week 14 injury report posted Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-09T02:30:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Caleb Williams",
+        "Avoids Week"
+      ],
+      "resolved_player_ids": [
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    }
+  ]
+}

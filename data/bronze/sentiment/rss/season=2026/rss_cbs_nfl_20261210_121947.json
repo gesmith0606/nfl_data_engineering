@@ -1,0 +1,592 @@
+{
+  "fetch_run_id": "45043f6a-6e02-48a3-aeff-ce0a7f03fd87",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-10T12:19:47.198093+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "3dc0009b-9022-4c45-8808-6ad6171a5574",
+      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
+      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+      "body_text": "The suspension occurred back in October",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-10T01:09:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Perrion Winfrey"
+      ],
+      "resolved_player_ids": [
+        "00-0038126"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "daa978d3-4768-46f3-af82-bcd72a8e547d",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "body_text": "A complete rundown of every team's current injury situation",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-10T00:43:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Joe Burrow",
+        "Cam Skattebo",
+        "Carnell Tate"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0036442",
+        "00-0040715"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "85076612-e192-43ac-a36b-ee0fd789e94b",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-picks-predictions-best-bets-week-14-2026/",
+      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-10T00:40:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "b9504639-3e61-42aa-87bd-b2132cbd18cd",
+      "url": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/",
+      "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating personal conduct policy",
+      "body_text": "Hill can sign with someone, but he cannot participate in any team activity until after the conclusion of the postseason",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-09T21:38:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyreek Hill"
+      ],
+      "resolved_player_ids": [
+        "00-0033040"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "64926491-d5e6-4347-8d02-9dd47f7e8f33",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-09T20:30:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Utah State",
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "8ccbb1db-ced0-483c-8e89-7fdc6f82ad0b",
+      "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+      "title": "Week 14 clinch scenarios for NFL playoffs: How two teams can punch their postseason ticket",
+      "body_text": "Our first official playoff clinches could happen this week, but it's not as easy as simply winning one game.",
+      "author": "John Breech",
+      "published_at": "2026-12-09T19:56:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "fd584cdc-5ab1-42c4-bdf6-d5de496ee6a4",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/",
+      "title": "Agent's Take: A.J. Brown, Trey Hendrickson headline costly 2026 NFL veteran acquisitions falling short",
+      "body_text": "High-priced trades and record-setting contracts haven't panned out for several contenders as injuries and slumping production turn major offseason investments into costly headaches",
+      "author": "Joel Corry",
+      "published_at": "2026-12-09T19:37:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "3b77f3d1-de90-4333-8288-f9f9d101cf48",
+      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-injured-reserve-falcons-2027-nfl-draft/",
+      "title": "Michael Penix Jr. injury could push Falcons toward QB in 2027 NFL Draft",
+      "body_text": "Michael Penix Jr.'s latest shoulder injury, Atlanta's 3-9 record and a looming fifth-year option decision could push the Falcons to target another franchise quarterback in the 2027 NFL Draft",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-09T18:33:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Penix Jr",
+        "Draft Michael"
+      ],
+      "resolved_player_ids": [
+        "00-0039917"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "504864d0-e36a-4aa9-9b1b-0030e1820ffa",
+      "url": "https://www.cbssports.com/nfl/news/ranking-falcons-browns-storylines-shedeur-sanders-kevin-stefanski-draft-prank-call/",
+      "title": "Ranking Falcons vs. Browns storylines: Shedeur Sanders vs. Kevin Stefanski, the 'prank call,' and more",
+      "body_text": "Kevin Stefanski heads back to Cleveland to face a quarterback he reportedly doubted, while the Browns try to protect their postseason hopes behind Shedeur Sanders",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-09T18:13:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ranking Falcons",
+        "Shedeur Sanders",
+        "Kevin Stefanski"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "32554fc0-f38f-46a5-96e8-773850fcf459",
+      "url": "https://www.cbssports.com/nfl/news/texans-rb-david-montgomery-miss-remainder-season-due-foot-injury/",
+      "title": "Texans run struggles continue: RB David Montgomery to miss season with foot injury, per report",
+      "body_text": "Second-year back Woody Marks and Emari Demercado will lead Houston's backfield as the 5-7 Texans try to salvage their slim playoff hopes",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-09T17:59:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "David Montgomery",
+        "Woody Marks",
+        "Emari Demercado"
+      ],
+      "resolved_player_ids": [
+        "00-0035685",
+        "00-0040583",
+        "00-0038705"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "e5f134f5-1ce7-4318-b6ba-5ae2e84b1e88",
+      "url": "https://www.cbssports.com/nfl/draft/news/mike-renner-2027-nfl-draft-big-board-top-200-prospects-bowl-season/",
+      "title": "Mike Renner's 2027 NFL Draft Big Board: Ranking top 200 prospects before bowl season kicks off",
+      "body_text": "Conference championships are in the books, and while Jeremiah Smith remains the top prospect, Renner's big board has major shakeups as a new QB enters the top 10.",
+      "author": "Mike Renner",
+      "published_at": "2026-12-09T18:18:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Renner",
+        "Draft Big",
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "3bd6f36d-6de6-4276-919f-2a70afd5d253",
+      "url": "https://www.cbssports.com/nfl/news/predicting-2026-nfl-playoff-field-week-14-steelers/",
+      "title": "Predicting full 14-team NFL playoff field heading into Week 14: Steelers win AFC North, Seahawks sneak in",
+      "body_text": "Here are the 14 teams projected to make the NFL playoffs this year",
+      "author": "John Breech",
+      "published_at": "2026-12-09T17:26:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "048902ca-2779-4c43-b336-f231e0b46607",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-chiefs-nfl-joe-burrow-patrick-mahomes-2026/",
+      "title": "Bengals vs. Chiefs: Historic NFL trend favors Joe Burrow over Patrick Mahomes",
+      "body_text": "Joe Burrow holds a 3-2 career edge over Patrick Mahomes and enters the Chiefs-Bengals Week 14 showdown with a remarkable historical trend in his favor",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-09T15:56:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Patrick Mahomes",
+        "Bengals Week"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d67d024c-ab6d-44bc-946f-b1ba775c76c8",
+      "url": "https://www.cbssports.com/nfl/news/should-worried-josh-allen-bills-finally-superman-help/",
+      "title": "Should we be worried about Josh Allen? Or are the Bills finally giving Superman some help?",
+      "body_text": "What Allen's previous slumps and Buffalo's defensive resurgence tell us about its Super Bowl chances",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-09T16:11:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "What Allen",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "3d3fa665-bb33-4fc7-84a1-4b036e50e94a",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-qb-power-rankings-brock-purdy-josh-allen-2026/",
+      "title": "NFL Week 14 QB Power Rankings: Brock Purdy is No. 1, but how far should Josh Allen fall?",
+      "body_text": "Brock Purdy claims the No. 1 spot after a four-touchdown performance, while Shedeur Sanders surges 11 places and Josh Allen falls to the edge of the top 10",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-09T15:07:01+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Brock Purdy",
+        "Josh Allen",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0034857",
+        "00-0040668"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "62cd685c-0a2e-41b5-be4c-bc9f90e20f3f",
+      "url": "https://www.cbssports.com/betting/news/saints-vs-panthers-nfl-picks-new-orleans-likely-to-join-unwanted-exclusive-club-sunday-on-cbs/",
+      "title": "Saints vs. Panthers NFL picks: New Orleans likely to join unwanted exclusive club Sunday on CBS",
+      "body_text": "The Saints have trailed in 29 straight games ahead of visiting the Panthers Sunday on CBS",
+      "author": "Matt Severance",
+      "published_at": "2026-12-09T14:44:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New Orleans",
+        "The Saints",
+        "Panthers Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "5d82593b-3faf-47c1-a21e-5d57c1bb7d93",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/",
+      "title": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
+      "body_text": "Breaking down five potential NFL Week 14 upsets, including the Patriots against the Vikings and the Packers against the Bills",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-09T15:10:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "4236ca07-d7df-4a3c-b6be-c2696766ca22",
+      "url": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
+      "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+      "body_text": "Plus Pete Prisco's Week 14 NFL Power Rankings",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-09T14:07:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Plus Pete",
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f4c9aa0e-5ca8-45d0-bd70-77ae085ac3c6",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/",
+      "title": "NFL Week 14 picks, predictions, best bets: Packers further Josh Allen's slump, Jets stun Broncos",
+      "body_text": "Tyler Sullivan picks every game on the Week 14 schedule, including five locks against the spread",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-09T12:54:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Broncos Tyler"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "45f8471a-a18a-4fcf-9349-79f0be2b9bab",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+      "title": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+      "body_text": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-09T12:50:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "fea04669-13c1-4dc3-8a54-5b440cf340e1",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers/",
+      "title": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+      "body_text": "After Week 14, the postseason bubble is shrinking, and New England and Houston are moving in opposite directions",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-09T14:36:01+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "After Week",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "69a62d7e-0ed7-448b-b498-b1d237db6d4a",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
+      "title": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
+      "body_text": "Mixon has not played in the NFL since 2024 due to a degenerative foot issue",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-09T01:23:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0033897"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "aed48767-f302-49bb-8204-1077eca805dc",
+      "url": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
+      "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+      "body_text": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-08T22:37:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyrique Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0039071"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7c14b8c0-bd62-4395-a3b5-7de8ce74d858",
+      "url": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
+      "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
+      "body_text": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-08T22:54:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Patriots",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "afce53d2-6a8a-4a8e-aeb9-61eefa274f92",
+      "url": "https://www.cbssports.com/prediction/news/where-rams-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
+      "title": "Where Rams playoff chances stand entering NFL Week 14, according to Kalshi",
+      "body_text": "Kalshi's trading prices suggest the Los Angeles Rams' playoff chances are continuing to diminish",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-08T18:23:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Where Rams",
+        "Kalshi Kalshi",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "3159982b-3260-43f5-b0fd-42e512502e17",
+      "url": "https://www.cbssports.com/nfl/news/25-players-advancing-pro-football-hall-of-fame-vote/",
+      "title": "Eli Manning, Rob Gronkowski, Ben Roethlisberger among 25 players advancing in Pro Football Hall of Fame vote",
+      "body_text": "The group will be reduced to 13 in the next step, the results of which will be announced in three weeks",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-08T18:26:01+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Eli Manning",
+        "Rob Gronkowski",
+        "Ben Roethlisberger",
+        "Pro Football"
+      ],
+      "resolved_player_ids": [
+        "00-0022803",
+        "00-0027656",
+        "00-0022924"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "e52fc2ff-7935-4a4c-9ed9-08ba9b15ac61",
+      "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/",
+      "title": "North Carolina's Bill Belichick stiff arms NFL speculation ahead of Tar Heels' Mayo Bowl date with Illinois",
+      "body_text": "Several pro teams have reportedly shown interest in the future NFL Hall of Famer",
+      "author": "Brad Crawford",
+      "published_at": "2026-12-08T17:54:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North Carolina",
+        "Bill Belichick",
+        "Tar Heels",
+        "Mayo Bowl",
+        "Illinois Several"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f6d6353e-8cb2-4d41-ae2e-6490ea714d7f",
+      "url": "https://www.cbssports.com/nfl/news/jerry-jones-fired-coach-in-season-brian-schottenheimer-different-wade-phillips/",
+      "title": "Jerry Jones has fired a coach in-season before. What makes Brian Schottenheimer different from Wade Phillips?",
+      "body_text": "Jones insists that he won't fire Schottenheimer at least until the end of the season",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-08T17:01:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "Wade Phillips"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "41d22dc4-94db-4006-8bcf-ecdcef39820d",
+      "url": "https://www.cbssports.com/nfl/news/vikings-lose-andrew-van-ginkel-for-rest-of-season-injury-update/",
+      "title": "Vikings lose key defensive playmaker for remainder of the season, per report",
+      "body_text": "In a massive blow to Minnesota's second-ranked scoring defense, Andrew Van Ginkel requires surgery after injuring his shoulder while attempting a tackle on Sunday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-08T17:10:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Andrew Van"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "e174b6bf-11b5-4051-ba1f-fb8177c72307",
+      "url": "https://www.cbssports.com/nfl/news/how-dallas-cowboys-defense-has-cost-dak-prescott-hall-of-fame-career/",
+      "title": "What could have been: How Cowboys' defense has cost Dak Prescott a Hall of Fame career",
+      "body_text": "It was another embarrassing performance by Dallas' defense on Monday as we approach another lost year for Prescott",
+      "author": "Douglas Clawson",
+      "published_at": "2026-12-08T16:23:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Cowboys",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "1170e1c3-70c2-4ae7-b85f-3fc29a8fa158",
+      "url": "https://www.cbssports.com/nfl/news/nfl-pretenders-contenders-week-13-playoff-picture-vikings-giants-steelers/",
+      "title": "NFL pretenders and contenders after Week 13: Vikings for real, no faith in Giants or Steelers",
+      "body_text": "Breaking down the 14 teams currently holding playoff spots to see who has a legitimate shot to hoist the Lombardi Trophy and who is skating on thin ice",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-08T16:21:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Steelers Breaking",
+        "Lombardi Trophy"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "971d40ad-372d-4208-b33b-6d63acd9df26",
+      "url": "https://www.cbssports.com/nfl/news/historic-opoy-race-jahmyr-gibbs-jaxon-smith-njigba-award-rewrite-record-books/",
+      "title": "Historic OPOY race: Jahmyr Gibbs, Jaxon Smith-Njigba battle for award as both look to rewrite record books",
+      "body_text": "Gibbs is still on pace to shatter Chris Johnson's single-season yards-from-scrimmage record, while Smith-Njigba is flirting with Calvin Johnson's single-season receiving-yards record.",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-08T16:13:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Jaxon Smith",
+        "Chris Johnson",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0035456",
+        "00-0025389"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "68fe8ae2-9cc3-475a-9c02-814afd5fe75e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-packers-rams-seahawks/",
+      "title": "NFL playoff picture: Ranking NFC wild card contenders with Packers, Rams, Seahawks in tie",
+      "body_text": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-08T14:43:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "fdccd8be-148a-40bb-abce-7fb2c6a14df6",
+      "url": "https://www.cbssports.com/nfl/news/mike-mcdaniel-justin-herbert-is-jeremiah-smith-the-answer-chargers-new-qb/",
+      "title": "Mike McDaniel couldn't save Justin Herbert. Is Jeremiah Smith the answer, or is it time for a new QB?",
+      "body_text": "An elite young receiver and the right offensive coordinator have helped veteran QBs rediscover their form before",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-08T14:18:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Is Jeremiah"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "1b55c80f-15bf-436f-ba60-a37b32313cb0",
+      "url": "https://www.cbssports.com/nfl/news/jerry-jones-wont-fire-brian-schottenheimer-cowboys-coaching-change/",
+      "title": "Jerry Jones insists he won't make in-season coaching change: 'I don't owe y'all an answer'",
+      "body_text": "The Cowboys' 36-10 loss to the Seahawks was the largest of Schottenheimer's tenure",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-08T14:17:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "efdfa098-7b86-4e11-8fd6-ff323e613bc2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-score-predictions-packers-bills-vikings-pats-49ers/",
+      "title": "NFL Week 14 picks, score predictions: Packers shock Bills, Vikings destroy Pats, 49ers clinch NFC West",
+      "body_text": "Here's your weekly dose of John Breech's NFL picks",
+      "author": "John Breech",
+      "published_at": "2026-12-10T04:17:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "West Here",
+        "John Breech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    }
+  ]
+}
