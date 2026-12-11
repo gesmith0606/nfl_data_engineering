@@ -1,0 +1,511 @@
+{
+  "fetch_run_id": "adc52060-ff32-459c-9e0b-9b6950138f6b",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-11T12:18:25.634354+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-is-fine-after-taking-a-good-football-hit-from-kevin-byard-iii",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-is-fine-after-taking-a-good-football-hit-from-kevin-byard-iii",
+      "title": "Justin Jefferson is fine after taking a \"good football hit\" from Kevin Byard III",
+      "body_text": "Before the Vikings' defense slammed the door on the Patriots' final drive of the game, the offense had the opportunity to close it shut more gently.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T11:26:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "Kevin Byard III"
+      ],
+      "resolved_player_ids": [
+        "00-0036322",
+        "00-0033132"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-dont-listen-to-the-stats-about-my-double-team-rate",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-dont-listen-to-the-stats-about-my-double-team-rate",
+      "title": "Aaron Donald: \"Don't listen to the stats\" about my double-team rate",
+      "body_text": "Rams defensive tackle Aaron Donald has played 10 games this season, after a two-year retirement.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T10:59:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Aaron Donald"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-improve-to-2-2-when-scoring-less-than-12-points-all-other-teams-combined-are-0-48",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-improve-to-2-2-when-scoring-less-than-12-points-all-other-teams-combined-are-0-48",
+      "title": "Vikings improve to 2-2 when scoring less than 12 points, all other teams combined are 0-48",
+      "body_text": "The Vikings are winning with defense like no other team in the NFL.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-11T10:39:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings",
+      "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
+      "body_text": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-11T09:19:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Vrabel",
+        "Vikings Vrabel"
+      ],
+      "resolved_player_ids": [
+        "00-0016960"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "body_text": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-11T08:33:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-to-vikings-locker-room-start-dreaming-of-what-it-could-be",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-to-vikings-locker-room-start-dreaming-of-what-it-could-be",
+      "title": "Kevin O'Connell to Vikings' locker room: \"Start dreaming of what it could be\"",
+      "body_text": "After Thursday night's 10-9 win over the Patriots, which moved the Vikings to 10-3 on the season, coach Kevin O'Connell had a message for his team in the locker room.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T05:52:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "After Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-break-a-couple-of-long-streaks-with-win-at-new-england",
+      "title": "Vikings break a couple of long streaks with win at New England",
+      "body_text": "It was ugly.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T05:08:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-denies-mocking-j-j-mccarthy",
+      "title": "Malik Nabers denies mocking J.J. McCarthy",
+      "body_text": "On Sunday, the Giants collectively downplayed a sideline interaction between receiver Malik Nabers and quarterback J.J.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T04:51:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malik Nabers",
+        "On Sunday"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-vikings-hold-on-for-10-9-win-over-patriots",
+      "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+      "body_text": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T04:36:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Patriots The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-ruled-out-with-knee-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-ruled-out-with-knee-injury",
+      "title": "Vikings TE Gavin Bartholomew ruled out with knee injury",
+      "body_text": "Vikings tight end Gavin Bartholomew was injured on Jordan Mason's 12-yard run on third-and-1 with 3:33 remaining in the third quarter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T03:33:34+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gavin Bartholomew",
+        "Jordan Mason"
+      ],
+      "resolved_player_ids": [
+        "00-0040215",
+        "00-0037525"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-take-7-3-lead-in-third-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-take-7-3-lead-in-third-quarter",
+      "title": "Vikings take 7-3 lead in third quarter",
+      "body_text": "The end zones are not off limits in Gillette Stadium tonight after all.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T03:16:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gillette Stadium"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-patriots-lead-vikings-3-0-at-halftime",
+      "title": "Thursday Night Football: Patriots lead Vikings 3-0 at halftime",
+      "body_text": "Kirk Cousins has thrown two interceptions, and the Vikings turned it over on downs at the New England 13.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T02:36:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Kirk Cousins",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mark-sanchez-officially-settles-lawsuit-filed-by-victim-of-october-2025-assault",
+      "title": "Mark Sanchez officially settles lawsuit filed by victim of October 2025 assault",
+      "body_text": "As expected, former NFL quarterback and former Fox broadcaster Mark Sanchez has settled the civil lawsuit filed against him by a truck driver Sanchez assaulted in October 2025.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T01:48:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mark Sanchez"
+      ],
+      "resolved_player_ids": [
+        "00-0026898"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-de-myles-garrett-did-not-practice-again-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-de-myles-garrett-did-not-practice-again-thursday",
+      "title": "Rams OLB Myles Garrett did not practice again Thursday",
+      "body_text": "Rams outside linebacker Myles Garrett (hamstring/knee) remained out of practice Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T00:49:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett",
+        "Thursday Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-wont-practice-wednesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-wont-practice-wednesday",
+      "title": "Myles Garrett won't practice Wednesday",
+      "body_text": "Rams defensive end Myles Garrett (hamstring) will not practice Wednesday, coach Sean McVay said.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-09T22:23:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett",
+        "Wednesday Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots",
+      "title": "Thursday Night Football: LB Blake Cashman is active for Vikings vs. Patriots",
+      "body_text": "The Vikings will have linebacker Blake Cashman for Thursday Night Football.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T00:11:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Blake Cashman",
+        "Patriots The"
+      ],
+      "resolved_player_ids": [
+        "00-0035276"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-kelee-ringo-jonathan-jones-tariq-woolen-remain-out-of-eagles-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-kelee-ringo-jonathan-jones-tariq-woolen-remain-out-of-eagles-practice",
+      "title": "CBs Kelee Ringo, Jonathan Jones, Tariq Woolen remain out of Eagles' practice",
+      "body_text": "The Eagles are banged up in the secondary.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-10T23:33:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kelee Ringo",
+        "Jonathan Jones",
+        "Tariq Woolen",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0039140",
+        "00-0032580"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns",
+      "title": "Harold Fannin, Mason Graham return to practice for Browns",
+      "body_text": "The Browns had six players out of practice on Wednesday and five of them were able to get back on the field Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:56:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Harold Fannin",
+        "Mason Graham",
+        "Browns The"
+      ],
+      "resolved_player_ids": [
+        "00-0040663",
+        "00-0040685"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-deebo-samuel-returns-to-practice-but-wr-mike-evans-remains-out",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-deebo-samuel-returns-to-practice-but-wr-mike-evans-remains-out",
+      "title": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
+      "body_text": "49ers wide receiver Mike Evans remained out of practice Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-10T22:52:41+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deebo Samuel",
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0035719",
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-to-sign-with-dolphins",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-to-sign-with-dolphins",
+      "title": "Tyrique Stevenson to sign with Dolphins",
+      "body_text": "Cornerback Tyrique Stevenson went unclaimed on waivers after being dropped by the Bears earlier this week, but he has reportedly found a new home as a free agent.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:49:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyrique Stevenson",
+        "Dolphins Cornerback"
+      ],
+      "resolved_player_ids": [
+        "00-0039071"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-has-grade-2-ac-joint-sprain-wants-to-return-for-week-18",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-has-grade-2-ac-joint-sprain-wants-to-return-for-week-18",
+      "title": "Michael Penix Jr. has Grade 2 AC joint sprain, wants to return for Week 18",
+      "body_text": "Penix will miss the next four games while on injured reserve.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-10T21:48:41+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Michael Penix Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039917"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-see-return-of-de-danielle-hunter-wr-tank-dell-to-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-see-return-of-de-danielle-hunter-wr-tank-dell-to-practice",
+      "title": "Texans see return of DE Danielle Hunter, WR Tank Dell to practice",
+      "body_text": "The Texans saw the return of wide receiver Tank Dell (shoulder) and defensive end Danielle Hunter (hamstring) to practice Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-10T22:37:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Danielle Hunter",
+        "Tank Dell",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0031565",
+        "00-0038977"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-bhayshul-tuten-parker-washington-as-limited-practice-participants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-bhayshul-tuten-parker-washington-as-limited-practice-participants",
+      "title": "Jaguars list Bhayshul Tuten, Parker Washington as limited practice participants",
+      "body_text": "Reporters at the open portion of Thursday's Jaguars practice noted that wide receiver Parker Washington had returned to the field and the Jaguars say that running back Bhayshul Tuten was able to participate as well.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:34:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bhayshul Tuten",
+        "Parker Washington"
+      ],
+      "resolved_player_ids": [
+        "00-0040719",
+        "00-0038606"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-get-chris-godwin-back-at-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-get-chris-godwin-back-at-practice",
+      "title": "Buccaneers get Chris Godwin back at practice",
+      "body_text": "The Buccaneers need to keep winning to keep home of winning the NFC South alive and their chances of doing so this week would be helped by the presence of wide receiver Chris Godwin in the lineup against the Ravens.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:28:16+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chris Godwin",
+        "The Buccaneers"
+      ],
+      "resolved_player_ids": [
+        "00-0033921"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-returns-to-practice-as-a-limited-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-returns-to-practice-as-a-limited-participant",
+      "title": "Cam Skattebo returns to practice as a limited participant",
+      "body_text": "The Giants had every player on the 53-man roster on the field for Thursday's practice, including running back Cam Skattebo.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:12:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cam Skattebo",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-remains-out-of-practice-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-remains-out-of-practice-thursday",
+      "title": "Greg Rousseau remains out of practice Thursday",
+      "body_text": "The Bills practiced without a key defensive player for the second straight day on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T22:04:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Greg Rousseau",
+        "Thursday The"
+      ],
+      "resolved_player_ids": [
+        "00-0036914"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
+      "title": "Injury reports full participation for Jayden Daniels on Thursday",
+      "body_text": "Commanders quarterback Jayden Daniels said Thursday that he will play in Sunday's game against the Texans with no limitations.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-10T21:43:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jayden Daniels",
+        "Thursday Commanders"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-says-he-did-not-engage-in-conduct-detrimental-to-the-broncos",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-says-he-did-not-engage-in-conduct-detrimental-to-the-broncos",
+      "title": "J.K. Dobbins says he did not engage in \"conduct detrimental\" to the Broncos",
+      "body_text": "Running back J.K.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-10T21:41:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Broncos Running"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-elevate-dt-eric-gregory-for-thursday-night-football",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-elevate-dt-eric-gregory-for-thursday-night-football",
+      "title": "Patriots elevate DT Eric Gregory for Thursday Night Football",
+      "body_text": "The Patriots elevated defensive tackle Eric Gregory from the practice squad to the game-day roster for Thursday Night Football, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-10T21:25:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Eric Gregory",
+        "Thursday Night",
+        "Football The"
+      ],
+      "resolved_player_ids": [
+        "00-0040371"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-db-sebastian-castro-to-active-roster-designate-cb-donte-kent-for-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-db-sebastian-castro-to-active-roster-designate-cb-donte-kent-for-return",
+      "title": "Steelers sign DB Sebastian Castro to active roster, designate CB Donte Kent for return",
+      "body_text": "The Steelers plucked a player off of their practice squad to fill an open spot on their 53-man roster.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-10T20:59:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sebastian Castro",
+        "Donte Kent",
+        "The Steelers"
+      ],
+      "resolved_player_ids": [
+        "00-0040527",
+        "00-0040232"
+      ],
+      "team_hint": "PIT"
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "fetch_run_id": "adc52060-ff32-459c-9e0b-9b6950138f6b",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-11T12:18:27.536042+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "45f8471a-a18a-4fcf-9349-79f0be2b9bab",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "body_text": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-11T05:26:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "4ab02a35-5409-438a-8dae-a3f9d4267bcc",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release/",
+      "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
+      "body_text": "Dobbins pushed back on the narrative surrounding his exit from Denver",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-11T01:20:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "54aa62d6-44f0-4a58-88b8-553fb87bbfa5",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-vikings-patriots-thursday-night-football-betting/",
+      "title": "Use DraftKings promo code to get $150 in bonus bets for Vikings-Patriots, Thursday Night Football betting",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for Patriots vs. Vikings on Thursday Night Football",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-11T00:10:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "a6b62374-977f-4e22-a0d7-0e80c259ce7e",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-vikings-vs-patriots-picks-nfl-thursday-night-football/",
+      "title": "Use FanDuel promo code to get $200 in bonus bets for Vikings vs. Patriots picks, NFL Thursday Night Football",
+      "body_text": "Sign up with the latest FanDuel promo code and wager on Thursday Night Football to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-10T23:58:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e98484b5-347d-4076-a30b-d1003188d382",
+      "url": "https://www.cbssports.com/betting/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-vikings-vs-patriots-nfl-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Vikings vs. Patriots, NFL Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades when making predictions on Week 14 Thursday Night Football",
+      "author": "James Holliman",
+      "published_at": "2026-12-10T23:46:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "f87d59bb-619c-4c8e-aaae-ab130fead065",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-vikings/",
+      "title": "Week 14 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Patriots-Vikings",
+      "body_text": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-10T23:26:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Vikings Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "db17648c-4714-4310-94ba-39f8e1915934",
+      "url": "https://www.cbssports.com/betting/news/vikings-vs-patriots-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+      "title": "Vikings vs. Patriots odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for New England Patriots vs. Minnesota Vikings on Thursday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-10T23:24:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "New England",
+        "Minnesota Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "19b9acd7-5c09-4c83-a052-2bdf244d9296",
+      "url": "https://www.cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks/",
+      "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
+      "body_text": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff implications",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-10T23:17:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Tommy",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "36038871-0029-4538-af5d-24305af140f5",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
+      "title": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
+      "author": "Will Brinson",
+      "published_at": "2026-12-10T23:05:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "49027719-24a7-4847-b10b-cd9356dfb111",
+      "url": "https://www.cbssports.com/nfl/news/can-offensive-coordinator-save-justin-herbert-mike-mcdaniel-firing-qb-rebound/",
+      "title": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
+      "body_text": "The Chargers shook up their coaching staff, and Herbert might benefit down the stretch of the season",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-10T22:50:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Why Mike",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "6d56be95-5e64-4fd0-bf97-f16a89e96a51",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-for-vikings-vs-patriots-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for Vikings vs. Patriots on Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-10T22:30:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "bca9dbdf-5cd9-4647-bb1c-71d09c2ee854",
+      "url": "https://www.cbssports.com/nfl/news/jets-non-kicker-lead-kickoffs-why-strategy-could-take-over-nfl/",
+      "title": "The Jets don't use a kicker on kickoffs: Why the strategy could take over the NFL",
+      "body_text": "After the Jets had a kickoff returned for a touchdown, fullback Andrew Beck took over kickoff duties so New York could have an extra defender. The Jets have had the league's best kickoff team since.",
+      "author": "John Breech",
+      "published_at": "2026-12-10T21:13:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Jets",
+        "Andrew Beck",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0034959"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "8fc7cf89-fd47-4ebf-9987-1bdff81f47de",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-10T20:30:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "db3fb9ea-8051-4a89-be8b-4b9c6893d9e7",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-patriots-vikings-thursday-night-football-betting/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Patriots-Vikings, Thursday Night Football betting",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for Patriots vs. Vikings on Thursday Night Football",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-10T19:35:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "85a7ac81-8d25-4b3e-b65d-7060c66d9749",
+      "url": "https://www.cbssports.com/nfl/news/brian-flores-remain-minnesota-dc-lawsuit-against-nfl-vikings-competitive-advantage/",
+      "title": "Brian Flores expected to remain in Minnesota as DC: How his lawsuit against NFL works in Vikings' favor",
+      "body_text": "Minnesota's defensive coordinator has built an elite unit, but NFL owners reportedly remain reluctant to consider him for open head-coaching jobs while his discrimination lawsuit against the league is pending",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-10T19:05:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brian Flores"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "66cb6f97-a8a4-449b-875e-6cb06ada3bfb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-might-flex-the-49ers-sunday-night-week-17-why-leagues-best-team-boot/",
+      "title": "NFL might flex the 49ers out of Sunday night in Week 17: Why the league's best team might get the boot",
+      "body_text": "Why the NFL's best team might be kicked out of primetime in Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-10T18:18:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "8297fe88-f80b-4cd3-b28e-138d9ca56469",
+      "url": "https://www.cbssports.com/nfl/news/zay-flowers-wreck-everyone-elses-season-heres-how-ravens-can-do-it/",
+      "title": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
+      "body_text": "The Ravens have a chance to significantly influence the playoff picture due to their schedule to end the season",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-10T17:54:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zay Flowers",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0039064"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "9dae16f3-b718-4f10-98c0-fe87ff51bf23",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-vikings-patriots-predictions-tnf-nfl-week-14-picks-josh-allen-tumbles-qb-rankings/",
+      "title": "Pick Six: Vikings-Patriots predictions for TNF, plus NFL Week 14 picks and Josh Allen tumbles in QB rankings",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 10",
+      "author": "John Breech",
+      "published_at": "2026-12-10T17:46:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "a84a10cd-cc3d-4909-a517-a43ca501504a",
+      "url": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award/",
+      "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+      "body_text": "Quarterbacks Love, Caleb Williams and Bryce Young are among the winners representing their teams",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-10T17:56:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Walter Payton",
+        "Year Award",
+        "Derrick Henry",
+        "Jordan Love",
+        "Quarterbacks Love",
+        "Caleb Williams",
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0036264",
+        "00-0039918",
+        "00-0039150"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "713c73fc-9f7d-455d-bd52-b92295066001",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-odds-lines-totals-spreads/",
+      "title": "Week 14 NFL odds, lines, totals, spreads for every game, including Vikings-Patriots, Bengals-Chiefs, more",
+      "body_text": "See the latest Week 14 NFL odds, spreads, moneylines and totals for every game, including Patriots-Vikings, Bengals-Chiefs and Packers-Bills.",
+      "author": "Dustin Baker",
+      "published_at": "2026-12-10T15:05:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "85076612-e192-43ac-a36b-ee0fd789e94b",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spread-picks-predictions-best-bets-week-14-2026/",
+      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-10T14:53:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "51dcee14-af40-4c4a-8270-3bfdb66a8fac",
+      "url": "https://www.cbssports.com/nfl/news/ranking-nfl-week-1-games-playoff-odds-projections-2026/",
+      "title": "Ranking NFL Week 14's most important games based on playoff odds and projections",
+      "body_text": "Using the latest postseason projections, we rank the five Week 14 games with the biggest implications for the NFL playoff picture",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-10T14:24:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "74286b1a-0c94-43e3-bd18-59dcf9cf0ccc",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-experts-vikings-patriots-chiefs-bengals/",
+      "title": "NFL Week 14 picks: Experts face off on Vikings at Patriots, Chiefs vs. Bengals",
+      "body_text": "Our experts make their Week 14 picks against the spread for Chiefs-Bengals, Rams-49ers, Bills-Packers and the weekend's other biggest games",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-10T14:04:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bengals Our"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "dfe09def-fbef-4c40-9227-5fd7d8e5c9ab",
+      "url": "https://www.cbssports.com/nfl/news/nfl-predictions-tyreek-hill-suspended-2026-cbs-sports-all-america-team-cfb/",
+      "title": "NFL Week 14 predictions; Tyreek Hill suspended; 2026 CBS Sports All-America Team announced",
+      "body_text": "Plus, the Falcons have placed QB Michael Penix on IR",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-10T13:55:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyreek Hill",
+        "Sports All",
+        "America Team",
+        "Michael Penix"
+      ],
+      "resolved_player_ids": [
+        "00-0033040",
+        "00-0039917"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "9dc9be6d-3492-4e34-aad3-8a70acb072ef",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-trade-deadline-winners-best-additions-jeffery-simmons-kirk-cousins/",
+      "title": "Biggest winners of the 2026 NFL trade deadline: Ranking best additions one month later",
+      "body_text": "One month after the 2026 NFL trade deadline, we rank the five acquisitions making the biggest impact for their new teams, led by Bears star Jeffery Simmons",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-10T13:38:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeffery Simmons"
+      ],
+      "resolved_player_ids": [
+        "00-0035643"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "af11813a-a635-4d41-b2d2-8eaacde6d902",
+      "url": "https://www.cbssports.com/nfl/news/week-14-super-bowl-stock-report-chiefs-texans/",
+      "title": "Week 14 Super Bowl stock report: Chiefs legitimize championship resume, Texans teeter on playoff elimination",
+      "body_text": "We assess the NFL title race after Week 13 and identify three upcoming games that could reshape the Super Bowl picture",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-10T13:12:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "54b28115-9936-4578-b63c-eac5d14d02d1",
+      "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-for-nfl-week-14-zac-taylors-seat-heats-up-emeka-egbuka-erupts/",
+      "title": "It wouldn't shock me if ... for NFL Week 14: Zac Taylor's seat heats up, Emeka Egbuka erupts",
+      "body_text": "Our five bold calls for Week 14 include Josh Allen's turnovers persisting and Omarion Hampton going off",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-10T13:00:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zac Taylor",
+        "Emeka Egbuka",
+        "Josh Allen",
+        "Omarion Hampton"
+      ],
+      "resolved_player_ids": [
+        "00-0040129",
+        "00-0034857",
+        "00-0040666"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "3dc0009b-9022-4c45-8808-6ad6171a5574",
+      "url": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
+      "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+      "body_text": "The suspension occurred back in October",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-10T01:09:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Perrion Winfrey"
+      ],
+      "resolved_player_ids": [
+        "00-0038126"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "daa978d3-4768-46f3-af82-bcd72a8e547d",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
+      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
+      "body_text": "A complete rundown of every team's current injury situation",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-10T00:43:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Joe Burrow",
+        "Cam Skattebo",
+        "Carnell Tate"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0036442",
+        "00-0040715"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "b9504639-3e61-42aa-87bd-b2132cbd18cd",
+      "url": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/",
+      "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating personal conduct policy",
+      "body_text": "Hill can sign with someone, but he cannot participate in any team activity until after the conclusion of the postseason",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-09T21:38:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyreek Hill"
+      ],
+      "resolved_player_ids": [
+        "00-0033040"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "64926491-d5e6-4347-8d02-9dd47f7e8f33",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-utah-state-vs-byu-sharks-vs-kings-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Utah State vs. BYU, Sharks vs. Kings and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Wednesday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-09T20:30:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Utah State",
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "8ccbb1db-ced0-483c-8e89-7fdc6f82ad0b",
+      "url": "https://www.cbssports.com/nfl/news/week-14-clinch-scenarios-nfl-playoffs-two-teams-postseason-ticket-bills-49ers/",
+      "title": "Week 14 clinch scenarios for NFL playoffs: How two teams can punch their postseason ticket",
+      "body_text": "Our first official playoff clinches could happen this week, but it's not as easy as simply winning one game.",
+      "author": "John Breech",
+      "published_at": "2026-12-09T19:56:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "fd584cdc-5ab1-42c4-bdf6-d5de496ee6a4",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-a-j-brown-trey-hendrickson-costly-2026-nfl-veteran-acquisitions/",
+      "title": "Agent's Take: A.J. Brown, Trey Hendrickson headline costly 2026 NFL veteran acquisitions falling short",
+      "body_text": "High-priced trades and record-setting contracts haven't panned out for several contenders as injuries and slumping production turn major offseason investments into costly headaches",
+      "author": "Joel Corry",
+      "published_at": "2026-12-09T19:37:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "3b77f3d1-de90-4333-8288-f9f9d101cf48",
+      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-injured-reserve-falcons-2027-nfl-draft/",
+      "title": "Michael Penix Jr. injury could push Falcons toward QB in 2027 NFL Draft",
+      "body_text": "Michael Penix Jr.'s latest shoulder injury, Atlanta's 3-9 record and a looming fifth-year option decision could push the Falcons to target another franchise quarterback in the 2027 NFL Draft",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-09T18:33:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Penix Jr",
+        "Draft Michael"
+      ],
+      "resolved_player_ids": [
+        "00-0039917"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "504864d0-e36a-4aa9-9b1b-0030e1820ffa",
+      "url": "https://www.cbssports.com/nfl/news/ranking-falcons-browns-storylines-shedeur-sanders-kevin-stefanski-draft-prank-call/",
+      "title": "Ranking Falcons vs. Browns storylines: Shedeur Sanders vs. Kevin Stefanski, the 'prank call,' and more",
+      "body_text": "Kevin Stefanski heads back to Cleveland to face a quarterback he reportedly doubted, while the Browns try to protect their postseason hopes behind Shedeur Sanders",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-09T18:13:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ranking Falcons",
+        "Shedeur Sanders",
+        "Kevin Stefanski"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "32554fc0-f38f-46a5-96e8-773850fcf459",
+      "url": "https://www.cbssports.com/nfl/news/texans-rb-david-montgomery-miss-remainder-season-due-foot-injury/",
+      "title": "Texans run struggles continue: RB David Montgomery to miss season with foot injury, per report",
+      "body_text": "Second-year back Woody Marks and Emari Demercado will lead Houston's backfield as the 5-7 Texans try to salvage their slim playoff hopes",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-09T17:59:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "David Montgomery",
+        "Woody Marks",
+        "Emari Demercado"
+      ],
+      "resolved_player_ids": [
+        "00-0035685",
+        "00-0040583",
+        "00-0038705"
+      ],
+      "team_hint": "HOU"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "fetch_run_id": "adc52060-ff32-459c-9e0b-9b6950138f6b",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-11T12:18:27.616688+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652583",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "title": "Tommy DeVito: Ragged night in Week 14 loss",
+      "body_text": "DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-10T09:21:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652582",
+      "url": "https://www.rotowire.com//football/player/tj-hockenson-13610",
+      "title": "T.J. Hockenson: Contributes five catches in win",
+      "body_text": "Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-10T09:10:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652580",
+      "url": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "title": "Romeo Doubs: Leads pass catchers in loss",
+      "body_text": "Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-10T09:02:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Romeo Doubs"
+      ],
+      "resolved_player_ids": [
+        "00-0037816"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652579",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "title": "Jordan Addison: Production boost in win",
+      "body_text": "Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-10T08:56:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jordan Addison"
+      ],
+      "resolved_player_ids": [
+        "00-0038994"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652577",
+      "url": "https://www.rotowire.com//football/player/kirk-cousins-8057",
+      "title": "Kirk Cousins: Navigates three turnovers in win",
+      "body_text": "Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-10T08:51:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "NE"
+    }
+  ]
+}

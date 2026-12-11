@@ -1,0 +1,779 @@
+{
+  "fetch_run_id": "adc52060-ff32-459c-9e0b-9b6950138f6b",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-11T12:18:27.025663+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "1866926e-f719-3360-9d91-fd98fb4a8d17",
+      "url": "https://sports.yahoo.com/betting/articles/bengals-vs-chiefs-odds-expert-120500167.html",
+      "title": "Bengals vs. Chiefs odds, expert picks, and our prediction for Week 14 matchup",
+      "body_text": "Another classic matchup between these two teams.",
+      "author": "",
+      "published_at": "2026-12-11T12:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "8d115652-d913-3ff7-ab47-826da2634962",
+      "url": "https://sports.yahoo.com/nfl/articles/washington-commanders-vs-houston-texans-120046890.html",
+      "title": "Washington Commanders vs Houston Texans Week 14: Five Questions with Battle Red Blog",
+      "body_text": "The Commanders face the AFC version of themselves when the Texans come to town",
+      "author": "",
+      "published_at": "2026-12-11T12:00:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Washington Commanders",
+        "Houston Texans",
+        "Five Questions",
+        "Battle Red",
+        "Blog The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "0e47e48b-0a37-36aa-9345-81382eb7f315",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-love-hate-120000565.html",
+      "title": "New York Jets News: Love-Hate Breece Hall Relationship",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Hate Breece",
+        "Hall Relationship"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "120a9829-df38-3efd-b4ff-9dbc477f6f3c",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-coaching-staff-continues-120000004.html",
+      "title": "Cowboys news: Coaching staff continues to get poached with 4 games to go",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "18748acc-872a-32a5-8fd2-03a94d021306",
+      "url": "https://sports.yahoo.com/nfl/articles/tampa-bay-buccaneers-news-bucs-120000638.html",
+      "title": "Tampa Bay Buccaneers news: Bucs still have faint playoff hopes",
+      "body_text": "The Tampa Bay Buccaneers are two games back of the Carolina Panthers in the NFC South standings.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tampa Bay",
+        "The Tampa",
+        "Bay Buccaneers",
+        "Carolina Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "4250b14b-18f8-3b65-b79c-04f3504446ff",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-zac-taylor-feeling-120000559.html",
+      "title": "Bengals News: Zac Taylor is feeling the heat to beat Chiefs",
+      "body_text": "Zac Taylor’s job can’t survive another year missing the playoffs.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Zac Taylor",
+        "Chiefs Zac"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "51b8258e-4dec-317a-b2c9-8a37dbc26c8e",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-abandoned-borrowed-car-120000638.html",
+      "title": "Aaron Rodgers abandoned borrowed car at airport following release from Steelers",
+      "body_text": "The Steelers’ Aaron Rodgers drama just took another bizarre turn.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Steelers The"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "6203a80f-ebe3-3c16-86a6-a8b5a2ea02cf",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-rb-tyler-allgeier-quietly-120000287.html",
+      "title": "Cardinals RB Tyler Allgeier quietly having a colossal year",
+      "body_text": "The “Allgeier Express Show” coming to a gridiron near you",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tyler Allgeier",
+        "Allgeier Express"
+      ],
+      "resolved_player_ids": [
+        "00-0037263"
+      ],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "647f32ca-fb14-3755-92bb-0af5183758a9",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-lions-could-120000649.html",
+      "title": "Tennessee Titans news: Lions could be shorthanded vs. Titans",
+      "body_text": "The Tennessee Titans could take advantage of a banged-up Detroit Lions squad.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "Titans The",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "7a2b4c62-407d-3924-a971-e88c99d25af4",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-explains-decision-kyle-120000652.html",
+      "title": "Mike Vrabel explains decision to make Kyle Williams a healthy inactive vs. Vikings",
+      "body_text": "Williams was inactive for the first time in his career.",
+      "author": "",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Vrabel",
+        "Kyle Williams",
+        "Vikings Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0016960",
+        "00-0040131"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "3951ddef-0bb3-38b1-b4ff-2bd71fa70184",
+      "url": "https://sports.yahoo.com/nfl/articles/why-browns-become-mental-hurdle-113000940.html",
+      "title": "Why have the Browns become such a mental hurdle for Joe Burrow and the Bengals?",
+      "body_text": "It’s become a reality that Burrow and the Bengals struggle against the Browns.",
+      "author": "",
+      "published_at": "2026-12-11T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "3bd83f37-fbf6-3b16-b6e9-04bf0735e70f",
+      "url": "https://sports.yahoo.com/nfl/articles/10-things-learned-patriots-vs-110029087.html",
+      "title": "10 things we learned from Patriots vs. Vikings",
+      "body_text": "Takeaways and more from the Patriots’ Week 14 loss.",
+      "author": "",
+      "published_at": "2026-12-11T11:00:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Takeaways"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "678409ad-2290-3cda-99ee-5e24be281c44",
+      "url": "https://sports.yahoo.com/nfl/articles/meaningful-december-football-becoming-standard-110000220.html",
+      "title": "Meaningful December football is becoming the standard for the Broncos (again)",
+      "body_text": "The Broncos have established a standard again where meaningful December games are an expectation not an exception.",
+      "author": "",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Meaningful December",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "801d2e53-a3eb-3ac7-b090-f6dc2410b424",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-familiar-qb-110000260.html",
+      "title": "Cleveland Browns news: A familiar QB comes back to face the Browns",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 11 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Browns The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "af2a0b2c-28b5-31ea-bdab-5d74ace1b083",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-cam-skattebo-110000659.html",
+      "title": "NY Giants news: Cam Skattebo returns to practice, J.J. McCarthy, Malik Nabers, more",
+      "body_text": "New York Giants headlines for Friday",
+      "author": "",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "Malik Nabers",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040715",
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "b19cc632-8845-3043-8ca6-ea2ca5145d3c",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-gordon-practicing-stevenson-110000108.html",
+      "title": "The Bear’s Den: Gordon practicing, Stevenson signs with Miami Dolphins",
+      "body_text": "Will Kyler Gorden be available to help the Chicago Bears his weekend on the road against the Miami Dolphins?",
+      "author": "",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Miami Dolphins",
+        "Will Kyler",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "60ddc46b-9174-3b99-874d-f73b363ad6d5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-race-packers-seahawks-100002205.html",
+      "title": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
+      "body_text": "Two NFC West rivals clash in the Bay Area, while the Bengals look to beat the formidable Chiefs to regain much needed momentum",
+      "author": "",
+      "published_at": "2026-12-11T10:00:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bay Area"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "81b98310-7e66-349e-8738-5212f15109bf",
+      "url": "https://sports.yahoo.com/nfl/articles/4-winners-losers-patriots-loss-100000087.html",
+      "title": "4 winners and losers from the Patriots’ loss to the Vikings",
+      "body_text": "Kevin Byard, Andy Borregales, and other noteworthy players from Week 14.",
+      "author": "",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Kevin",
+        "Andy Borregales"
+      ],
+      "resolved_player_ids": [
+        "00-0040200"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "abcb0536-a065-31b9-a9f1-5ad7a4d11c2d",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-rb-love-100000429.html",
+      "title": "Update on Cardinals RB Love",
+      "body_text": "Miss the rookie",
+      "author": "",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Love Miss"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "0d192e46-119d-310c-8d2a-84164a8f4697",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-not-happy-patriots-091915399.html",
+      "title": "Mike Vrabel not happy with Patriots' run game in loss to Vikings",
+      "body_text": "Vrabel said the Patriots' running attack for the last two weeks has not been good enough.",
+      "author": "",
+      "published_at": "2026-12-11T09:19:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Vrabel",
+        "Vikings Vrabel"
+      ],
+      "resolved_player_ids": [
+        "00-0016960"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "007d903b-5e04-3095-accd-ed659b38e4a4",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-103313596.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "body_text": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "author": "",
+      "published_at": "2026-12-11T08:33:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "57b4259a-51bc-3228-ba4e-0ad0a1be1530",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-week-14-stock-market-071155424.html",
+      "title": "Vikings Week 14 Stock Market Report",
+      "body_text": "The Minnesota Vikings found a way to win an ugly game on the road against the New England Patriots, on a short week, 10-9. The Vikings didn’t play well and turned over the ball 3 times on the road in a game that meant much more to the Patriots in terms of making the postseason. […]",
+      "author": "",
+      "published_at": "2026-12-11T07:11:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Week",
+        "Stock Market",
+        "Report The",
+        "Minnesota Vikings",
+        "New England",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "506a8e70-f7f1-30cb-8b5a-f925c25d861b",
+      "url": "https://sports.yahoo.com/betting/articles/colts-vs-eagles-betting-guide-070000267.html",
+      "title": "Colts vs Eagles betting guide: Odds, props & picks",
+      "body_text": "After an embarrassing loss last week, are the Colts the target for a bounce-back game?",
+      "author": "",
+      "published_at": "2026-12-11T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a6a67c4d-fab7-359b-8689-4a374232722b",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-colts-matchups-watch-week-070000267.html",
+      "title": "Eagles-Colts matchups to watch in Week 14",
+      "body_text": "Here are some key matchups to watch as the Eagles host the Colts in Week 14.",
+      "author": "",
+      "published_at": "2026-12-11T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b3b04141-d6ae-30c8-bd74-859c1c332bb2",
+      "url": "https://sports.yahoo.com/nfl/articles/cole-wisniewski-plans-bad-moment-070000050.html",
+      "title": "How Cole Wisniewski plans to use bad moment against Cards",
+      "body_text": "Cole Wisniewski gave up a huge touchdown play against the Cardinals but he has been through this before.",
+      "author": "",
+      "published_at": "2026-12-11T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "How Cole",
+        "Cards Cole"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "c9e80fe6-daea-3f72-9327-edbbb3a1fa44",
+      "url": "https://sports.yahoo.com/nfl/articles/little-bit-stability-worked-wonders-070000500.html",
+      "title": "How a little bit of stability has worked wonders for Eagles' offensive line",
+      "body_text": "Six straight games with the same five starters have helped the Eagles' offensive line turn a corner.",
+      "author": "",
+      "published_at": "2026-12-11T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "1d1897a4-e901-3389-9eac-011d59805988",
+      "url": "https://sports.yahoo.com/nfl/articles/5-moments-defined-patriots-loss-061750472.html",
+      "title": "5 moments that defined the Patriots’ loss to the Vikings",
+      "body_text": "Relive the crucial moments from the Patriots’ loss in Week 14.",
+      "author": "",
+      "published_at": "2026-12-11T06:17:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Relive"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "53b31e4b-bc4e-356f-9d7c-16bab45266f3",
+      "url": "https://sports.yahoo.com/nfl/articles/good-bad-t-gets-beat-051309803.html",
+      "title": "The good, the bad, the s—t that gets you beat from Patriots vs. Vikings",
+      "body_text": "Let’s use Mike Vrabel’s categorizations to break down the Patriots’ loss in Week 14.",
+      "author": "",
+      "published_at": "2026-12-11T05:13:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Let",
+        "Mike Vrabel"
+      ],
+      "resolved_player_ids": [
+        "00-0016960"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "508a2a41-0f27-300d-9276-603adde91fcb",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-break-couple-long-streaks-050837451.html",
+      "title": "Vikings break a couple of long streaks with win at New England",
+      "body_text": "It was ugly.",
+      "author": "",
+      "published_at": "2026-12-11T05:08:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "e64a035e-b946-3cca-8119-71a4c76d15ff",
+      "url": "https://sports.yahoo.com/nfl/articles/instant-analysis-patriots-loss-vikings-050400503.html",
+      "title": "Instant analysis from Patriots’ loss to Vikings",
+      "body_text": "Observations from Week 14 at Gillette Stadium.",
+      "author": "",
+      "published_at": "2026-12-11T05:04:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Observations",
+        "Gillette Stadium"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "be6f5dbf-6c5f-3689-899c-fe0dc27d8f47",
+      "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-t-keep-magic-045748607.html",
+      "title": "Tommy DeVito can’t keep magic going in ghastly Patriots ‘TNF’ loss to Vikings",
+      "body_text": "The Vikings feasted on Cutlets Thursday night.",
+      "author": "",
+      "published_at": "2026-12-11T04:57:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings The",
+        "Cutlets Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "49667821-d737-3b35-9a4d-b8977cb60d42",
+      "url": "https://sports.yahoo.com/nfl/articles/defense-rules-day-vikings-outlast-045204146.html",
+      "title": "Defense rules the day as Vikings outlast Patriots: TNF winners, losers",
+      "body_text": "The Vikings won a defensive struggle against the Patriots on &quot;Thursday Night Football.&quot; Here's the winners and losers of the contest.",
+      "author": "",
+      "published_at": "2026-12-11T04:52:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Vikings",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "84697ecf-27cf-339d-8537-fdb0887e314d",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-playoff-picture-changed-around-044534029.html",
+      "title": "Here is how the NFC playoff picture changed around the Bears Thursday night",
+      "body_text": "What does the NFC North race look like after the the Vikings game Thursday?",
+      "author": "",
+      "published_at": "2026-12-11T04:45:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "6adb5fdc-6e75-34b0-8125-a133be43f400",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-back-playoff-spot-044342344.html",
+      "title": "The Browns are back in a playoff spot!",
+      "body_text": "The Browns didn’t play Thursday night, but the team they were tied with did. How did it change the AFC playoff picture?",
+      "author": "",
+      "published_at": "2026-12-11T04:43:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "e1244835-c8f3-3f3e-8297-2ba2ecb10fc9",
+      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-vikings-hold-043649969.html",
+      "title": "Thursday Night Football: Vikings hold on for 10-9 win over Patriots",
+      "body_text": "The Vikings held the Patriots to 193 yards and totaled three sacks and two takeaways.",
+      "author": "",
+      "published_at": "2026-12-11T04:36:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Patriots The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "cce0dab4-0fb6-30d6-a0a1-a799235c4c12",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-playoff-scenarios-patriots-thursday-043350682.html",
+      "title": "Bills playoff scenarios with the Patriots Thursday night loss",
+      "body_text": "The Bills are atop the AFC, annd the Patriots helped them on Thursday night by losing.",
+      "author": "",
+      "published_at": "2026-12-11T04:33:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patriots Thursday",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "1388f647-e074-39b2-a172-3a1322ca051e",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-looks-around-043248110.html",
+      "title": "How the AFC playoff picture looks around the Steelers after Thursday night",
+      "body_text": "How did the Patriots game on Thursday night impact the AFC playoff picture?",
+      "author": "",
+      "published_at": "2026-12-11T04:32:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "a1dda2ed-9095-3acc-ab9b-442f8afe524d",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-overcome-multiple-mistakes-hang-043039933.html",
+      "title": "Vikings Overcome Multiple Mistakes, Hang On to Take Down Patriots",
+      "body_text": "Ugly, but a win is a win, folks",
+      "author": "",
+      "published_at": "2026-12-11T04:30:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Overcome",
+        "Multiple Mistakes",
+        "Take Down",
+        "Patriots Ugly"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e9214611-d6d8-3c93-9b0e-45c435bf474a",
+      "url": "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-043026418.html",
+      "title": "Where the Patriots stand in the AFC playoff picture right now",
+      "body_text": "A look at the AFC playoff standings in Week 14.",
+      "author": "",
+      "published_at": "2026-12-11T04:30:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "062ea46e-ad17-3459-bb71-3fcbff849054",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-vikings-live-updates-005540124.html",
+      "title": "Patriots vs. Vikings recap: Offense stifled in 10-9 loss",
+      "body_text": "The Patriots have dropped to 7-6 on the year.",
+      "author": "",
+      "published_at": "2026-12-11T04:27:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "0c415175-0916-3516-bb9e-473a0f5d2bf3",
+      "url": "https://sports.yahoo.com/nfl/articles/did-thursday-night-game-impact-042445859.html",
+      "title": "How did the Thursday night game impact the Vikings’ playoff position?",
+      "body_text": "The Vikings are definitely in playoff position, but where are they on the list?",
+      "author": "",
+      "published_at": "2026-12-11T04:24:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "40d3b576-8faa-3f73-951e-f10102c3b0b1",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-win-over-patriots-tnf-042233921.html",
+      "title": "What Vikings win over Patriots on TNF means for playoff picture",
+      "body_text": "The Vikings beat the Patriots on Thursday Night Football. We break down what it means for the playoff picture.",
+      "author": "",
+      "published_at": "2026-12-11T04:22:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Vikings",
+        "The Vikings",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "665bf3ab-671a-3593-9325-faf8b5bb52a9",
+      "url": "https://sports.yahoo.com/nfl/articles/where-lions-fit-nfc-playoff-042122377.html",
+      "title": "Here is where the Lions fit in the NFC playoff picture after Thursday night",
+      "body_text": "Where do the Detroit Lions sit in the NFC playoff picture and the NFC North standings?",
+      "author": "",
+      "published_at": "2026-12-11T04:21:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e9b85702-833f-43d3-a072-f85d3fba7200",
+      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-14-latest-news-updates-for-jahmyr-gibbs-tee-higgins-more-players-for-fantasy-football-204311277.html",
+      "title": "NFL Injury Report, Week 14: Latest news, updates for Jahmyr Gibbs, Tee Higgins, more players for fantasy football",
+      "body_text": "We go over the Week 14 NFL injury report, providing player updates with fantasy football analysis.",
+      "author": "Yahoo Sports Fantasy Staff",
+      "published_at": "2026-12-07T18:37:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Injury Report",
+        "Jahmyr Gibbs",
+        "Tee Higgins"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0036410"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "cdb102ad-75ae-3ca2-b091-82aadb1562d6",
+      "url": "https://sports.yahoo.com/nfl/articles/caleb-lomu-injured-week-14-035102878.html",
+      "title": "Caleb Lomu injured in Week 14",
+      "body_text": "New England Patriots OT Caleb Lomu forced to exit in Week 14",
+      "author": "",
+      "published_at": "2026-12-11T03:51:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Lomu",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "7f26d5a0-a6ef-3464-8569-bdc00c604e11",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-rookie-caleb-lomu-suffers-021128017.html",
+      "title": "Patriots rookie Caleb Lomu suffers knee injury vs. Vikings",
+      "body_text": "Lomu is questionable to return.",
+      "author": "",
+      "published_at": "2026-12-11T03:39:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Lomu",
+        "Vikings Lomu"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "980a6115-614f-3f41-a6dc-8761ac1372e5",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-kirk-cousins-completely-loses-033358261.html",
+      "title": "Vikings’ Kirk Cousins completely loses it after throwing second interception against Patriots",
+      "body_text": "Kirk Cousins looked like he wanted a do-over during the first half of &quot;Thursday Night Football.&quot;",
+      "author": "",
+      "published_at": "2026-12-11T03:33:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kirk Cousins",
+        "Patriots Kirk",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "72b81bcc-2faf-326c-a13b-277d3433e0a3",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-7-3-lead-third-031628803.html",
+      "title": "Vikings take 7-3 lead in third quarter",
+      "body_text": "The end zones are not off limits in Gillette Stadium tonight after all.",
+      "author": "",
+      "published_at": "2026-12-11T03:16:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Gillette Stadium"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "7e290453-e6c3-3fa7-9eb8-342cd923859d",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-rg-vega-ioane-upgraded-031205189.html",
+      "title": "Ravens RG Vega Ioane upgraded on 2nd injury report of Week 14",
+      "body_text": "The Ravens upgraded four on Thursday, but Trey Hendrickson and Rashod Bateman missed their second straight practice.",
+      "author": "",
+      "published_at": "2026-12-11T03:12:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vega Ioane",
+        "The Ravens",
+        "Trey Hendrickson",
+        "Rashod Bateman"
+      ],
+      "resolved_player_ids": [
+        "00-0033935",
+        "00-0036550"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "00b0af11-2884-3108-881b-18ea7906e5e6",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-back-practice-025000014.html",
+      "title": "Jaxon Smith-Njigba back at practice Thursday",
+      "body_text": "Seattle Seahawks WR Jaxon Smith-Njigba full practices Thursday",
+      "author": "",
+      "published_at": "2026-12-11T02:50:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Thursday Seattle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    }
+  ]
+}
