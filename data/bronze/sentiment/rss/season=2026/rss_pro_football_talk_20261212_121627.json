@@ -1,0 +1,502 @@
+{
+  "fetch_run_id": "59a93e01-7347-445d-a2a1-11e628c658e3",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-12T12:16:27.672838+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
+      "title": "Charlie Weis Jr. leaves LSU to become Alabama's offensive coordinator",
+      "body_text": "Alabama has hired offensive coordinator Charlie Weis Jr. away from LSU.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T11:19:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Charlie Weis Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
+      "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
+      "body_text": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T10:06:53+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Miami Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
+      "title": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
+      "body_text": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T09:02:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Wallace",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0039772"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-ot-blake-fisher-calls-assault-allegation-a-learning-experience",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-ot-blake-fisher-calls-assault-allegation-a-learning-experience",
+      "title": "Texans OT Blake Fisher calls assault allegation a \"learning experience\"",
+      "body_text": "Texans tackle Blake Fisher faces an allegation of assault.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T04:08:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Blake Fisher"
+      ],
+      "resolved_player_ids": [
+        "00-0039857"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
+      "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+      "body_text": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T02:09:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gavin Bartholomew",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0040215"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+      "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
+      "body_text": "The Protect College Sports Act is nearly dead.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T01:00:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Hakeem Jeffries",
+        "Protect College",
+        "Sports Act",
+        "The Protect",
+        "College Sports"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-doesnt-have-much-to-say-about-j-k-dobbinss-recent-comments",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-doesnt-have-much-to-say-about-j-k-dobbinss-recent-comments",
+      "title": "Sean Payton doesn't have much to say about J.K. Dobbins's recent comments",
+      "body_text": "On Thursday, new Jaguars running back J.K.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T00:43:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sean Payton",
+        "On Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-havent-beaten-the-bengals-in-cincinnati-since-1984",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-havent-beaten-the-bengals-in-cincinnati-since-1984",
+      "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
+      "body_text": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T23:58:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kansas City"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lb-coach-scott-symons-leaving-to-become-virginia-techs-defensive-coordinator",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lb-coach-scott-symons-leaving-to-become-virginia-techs-defensive-coordinator",
+      "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
+      "body_text": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T23:43:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Scott Symons",
+        "Virginia Tech",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-list-brock-bowers-as-questionable-expect-him-to-play",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-list-brock-bowers-as-questionable-expect-him-to-play",
+      "title": "Raiders list Brock Bowers as questionable, expect him to play",
+      "body_text": "Raiders head coach Klint Kubiak said earlier this week that he expects tight end Brock Bowers to play against the Chargers on Sunday and nothing has changed on that front on Friday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T23:01:53+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Bowers",
+        "Klint Kubiak"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-two-list-dt-jarran-reed-as-doubtful",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-two-list-dt-jarran-reed-as-doubtful",
+      "title": "Seahawks rule out two, list DT Jarran Reed as doubtful",
+      "body_text": "The Seahawks ruled out right tackle Abraham Lucas (ankle) and cornerback Nehemiah Pritchett (hamstring) for Sunday’s game against the Giants.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T22:56:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jarran Reed",
+        "The Seahawks",
+        "Abraham Lucas",
+        "Nehemiah Pritchett"
+      ],
+      "resolved_player_ids": [
+        "00-0032387",
+        "00-0037812",
+        "00-0039795"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-returned-to-practice-friday-questionable-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-returned-to-practice-friday-questionable-for-sunday",
+      "title": "Myles Garrett returned to practice Friday, questionable for Sunday",
+      "body_text": "Rams outside linebacker Myles Garrett (hamstring/knee) returned to practice Friday on a limited basis.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T22:33:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett",
+        "Sunday Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-list-mike-evans-deebo-samuel-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-list-mike-evans-deebo-samuel-as-questionable",
+      "title": "49ers list Mike Evans, Deebo Samuel as questionable",
+      "body_text": "The 49ers had wide receivers Mike Evans and Deebo Samuel on the field for Friday's practice and they could have both players in the lineup against the Rams on Sunday as well.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T22:36:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Evans",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-rb-cj-donaldson-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-place-rb-cj-donaldson-on-injured-reserve",
+      "title": "Saints place RB CJ Donaldson on injured reserve",
+      "body_text": "The Saints placed rookie running back CJ Donaldson on injured reserve Friday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T21:46:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Saints"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve",
+      "title": "Malik Willis listed as questionable to come off injured reserve",
+      "body_text": "Dolphins quarterback Malik Willis practiced for the third straight day on Friday, but the team isn't ready to say if he'll come off of injured reserve to start against the Bears on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T21:42:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malik Willis"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills",
+      "title": "Josh Jacobs among Packers questionable for Sunday vs. Bills",
+      "body_text": "The Packers may or may not have running back Josh Jacobs available when they play the Bills on Sunday night.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-11T21:38:41+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Jacobs",
+        "Bills The"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashee-rice-explains-decision-to-file-for-bankruptcy",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rashee-rice-explains-decision-to-file-for-bankruptcy",
+      "title": "Rashee Rice explains decision to file for bankruptcy",
+      "body_text": "Last month, Chiefs receiver Rashee Rice filed for federal bankruptcy protection, citing $3.45 million in debt.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T21:31:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Rashee Rice"
+      ],
+      "resolved_player_ids": [
+        "00-0039067"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return",
+      "title": "Texans WR Tank Dell is questionable; DE Danielle Hunter is set to return",
+      "body_text": "Texans wide receiver Tank Dell (shoulder) returned to full participation in Friday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T21:24:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tank Dell",
+        "Danielle Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0038977",
+        "00-0031565"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-db-josh-blackwell-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-db-josh-blackwell-on-injured-reserve",
+      "title": "Bears put DB Josh Blackwell on injured reserve",
+      "body_text": "The Bears ruled defensive back Josh Blackwell out for Sunday's game against the Dolphins with an ankle injury and Blackwell's absence from the lineup will go beyond this weekend.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T21:21:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Blackwell",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0037129"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-raise-ticket-prices-for-fifth-straight-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-raise-ticket-prices-for-fifth-straight-season",
+      "title": "Commanders raise season ticket prices for fifth straight season",
+      "body_text": "It will once again become more expensive to attend Commanders home games.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T21:06:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-officially-questionable-for-week-14-vs-titans",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-officially-questionable-for-week-14-vs-titans",
+      "title": "Jahmyr Gibbs officially questionable for Week 14 vs. Titans",
+      "body_text": "It's currently unclear whether or not running back Jahmyr Gibbs will be able to play against the Titans on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-11T21:05:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-unconcerned-about-kayvon-thibodeauxs-tiff-with-boomer-esiason",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-unconcerned-about-kayvon-thibodeauxs-tiff-with-boomer-esiason",
+      "title": "John Harbaugh unconcerned about Kayvon Thibodeaux's tiff with Boomer Esiason",
+      "body_text": "Giants linebacker Kayvon Thibodeaux and former NFL quarterback Boomer Esiason have traded barbs this week.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T20:53:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "John Harbaugh",
+        "Kayvon Thibodeaux",
+        "Boomer Esiason"
+      ],
+      "resolved_player_ids": [
+        "00-0037611"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles",
+      "title": "Riq Woolen, Dallas Goedert ruled out for Eagles",
+      "body_text": "The Eagles will not have cornerback Riq Woolen in the lineup against the Colts on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T20:51:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Riq Woolen",
+        "Dallas Goedert",
+        "Eagles The"
+      ],
+      "resolved_player_ids": [
+        "00-0037079",
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-become-a-target-magnet-in-kirko-2-0",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-become-a-target-magnet-in-kirko-2-0",
+      "title": "Justin Jefferson has become a target magnet in Kirko 2.0",
+      "body_text": "The return of Kirk Cousins has sparked a resurgence of Justin Jefferson.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T20:47:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0036322",
+        "00-0029604"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-laporta-lions-agree-to-four-year-extension",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-laporta-lions-agree-to-four-year-extension",
+      "title": "Sam LaPorta, Lions agree to four-year extension",
+      "body_text": "Detroit has locked up one of its key offensive players for several years.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-11T20:45:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-smith-jaylon-moore-set-to-play-for-chiefs-on-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-smith-jaylon-moore-set-to-play-for-chiefs-on-sunday",
+      "title": "Trey Smith, Jaylon Moore set to play for Chiefs on Sunday",
+      "body_text": "The Chiefs are heading into Week 14 with a healthier offensive line.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T20:45:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Trey Smith",
+        "Jaylon Moore",
+        "Sunday The"
+      ],
+      "resolved_player_ids": [
+        "00-0036660",
+        "00-0036557"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-tee-higgins-off-injury-report-set-to-play",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-tee-higgins-off-injury-report-set-to-play",
+      "title": "Joe Burrow, Tee Higgins off injury report, set to play",
+      "body_text": "The Bengals are officially expecting all of their players on the 53-man roster to be available for Sunday’s game against the Chiefs.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-11T20:35:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Tee Higgins",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0036410"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-list-kyle-pitts-four-others-as-questionable-to-face-browns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-list-kyle-pitts-four-others-as-questionable-to-face-browns",
+      "title": "Falcons list Kyle Pitts, four others as questionable to face Browns",
+      "body_text": "Tight end Kyle Pitts is one of five Falcons players with a questionable tag for Sunday's game in Cleveland.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-11T20:33:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyle Pitts",
+        "Browns Tight"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-wr-chris-godwin-is-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-wr-chris-godwin-is-questionable",
+      "title": "Bucs WR Chris Godwin is questionable",
+      "body_text": "The Buccaneers list wide receiver Chris Godwin as questionable to play in Sunday's game against the Ravens.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-11T20:32:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Chris Godwin",
+        "The Buccaneers"
+      ],
+      "resolved_player_ids": [
+        "00-0033921"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/netflix-lands-2030-2034-world-cup-for-3-5-billion",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/netflix-lands-2030-2034-world-cup-for-3-5-billion",
+      "title": "Netflix lands 2030, 2034 World Cup for $3.5 billion",
+      "body_text": "Netflix has secured the U.S. rights to the 2030 and 2034 World Cups for $3.5 billion, which Fox paid only $485 million for in 2026.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-11T19:10:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "World Cup",
+        "World Cups"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

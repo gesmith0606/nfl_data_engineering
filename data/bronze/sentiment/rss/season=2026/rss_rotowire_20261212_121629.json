@@ -1,0 +1,102 @@
+{
+  "fetch_run_id": "59a93e01-7347-445d-a2a1-11e628c658e3",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-12T12:16:29.623789+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652699",
+      "url": "https://www.rotowire.com//football/player/sione-vaki-17760",
+      "title": "Sione Vaki: Could be No. 1 RB in Week 14",
+      "body_text": "Vaki has a chance to be the Lions' lead running back Sunday against the Titans with position mates Jahmyr Gibbs (ankle) and Isiah Pacheco (back, IR) listed as questionable for that contest, Tim Twentyman of the team's official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-11T03:15:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Sione Vaki",
+        "Jahmyr Gibbs",
+        "Isiah Pacheco",
+        "Tim Twentyman"
+      ],
+      "resolved_player_ids": [
+        "00-0039364",
+        "00-0039139",
+        "00-0037197"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652683",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "title": "Kyren Williams: Practices fully Friday",
+      "body_text": "Williams (toe) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-11T02:26:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kyren Williams",
+        "Friday Williams",
+        "Sarah Barshop"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652672",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "title": "Deebo Samuel: Questionable for Week 14",
+      "body_text": "Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-11T02:07:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Deebo Samuel",
+        "Nick Wagoner"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652670",
+      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "title": "Mike Evans: Listed as questionable",
+      "body_text": "Evans (Achilles) is listed as questionable for Sunday's game versus the Rams, Nick Wagoner of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-11T02:03:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Mike Evans",
+        "Nick Wagoner"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652671",
+      "url": "https://www.rotowire.com//football/player/jaxson-dart-18574",
+      "title": "Jaxson Dart: Unlikely to return for playoffs",
+      "body_text": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-11T02:03:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jaxson Dart",
+        "John Harbaugh",
+        "Dan Duggan",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": "NYG"
+    }
+  ]
+}

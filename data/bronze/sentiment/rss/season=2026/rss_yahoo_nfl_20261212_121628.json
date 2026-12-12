@@ -1,0 +1,803 @@
+{
+  "fetch_run_id": "59a93e01-7347-445d-a2a1-11e628c658e3",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-12T12:16:28.894393+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "253a8532-11d6-3433-a0a5-30bc34cdddaa",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-flight-connections-12-120000786.html",
+      "title": "New York Jets Flight Connections 12/12/26",
+      "body_text": "Happy Saturday, Gang Green Nation! The Jets are one day away from a game against the Denver Broncos. The Jets entered their bye week on a two game winning streak. Can they continue the momentum coming out of their bye week. Below are your daily Jets links as you ponder the question. Bo Nix & […]",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets Flight",
+        "Happy Saturday",
+        "Gang Green",
+        "The Jets",
+        "Denver Broncos",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "3e4c5132-db30-31b8-860a-647bdc8b8b2e",
+      "url": "https://sports.yahoo.com/nfl/articles/washington-still-catch-giants-fans-120000910.html",
+      "title": "Can Washington still catch the Giants? Fans weigh in on the final five games ahead of Houston - survey results",
+      "body_text": "Quarterly survey trends suggest Hogs Haven members have had a strong read on this roster all year, and the math is getting tight.",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Can Washington",
+        "Hogs Haven"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "4402058e-8c11-32e2-bc1e-d102b3e1eed1",
+      "url": "https://sports.yahoo.com/nfl/articles/detroit-fans-pick-winner-lions-120000825.html",
+      "title": "Detroit fans pick winner of the Lions vs. Titans game",
+      "body_text": "Detroit Lions fans discuss their confidence level in the team and predict the winner of this week’s game.",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "7da5c165-4431-355f-b0d8-5bffdecda5c4",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-qb-kedon-slovis-had-120000500.html",
+      "title": "Cardinals QB Kedon Slovis had a great mentor in high school. Kurt Warner opens up",
+      "body_text": "Who doesn’t want Warner to teach your kid how to play quarterback?",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kedon Slovis",
+        "Kurt Warner"
+      ],
+      "resolved_player_ids": [
+        "00-0039577",
+        "00-0017200"
+      ],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "bee153d5-eb85-3646-8128-ee064eeea776",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-must-limit-impact-jets-120000942.html",
+      "title": "Broncos must limit impact of Jets’ youth movement to earn tenth victory of the season",
+      "body_text": "To keep pace in a tough AFC playoff race, the Denver Broncos have to take care of business against the New York Jets. That starts by limiting the impact of their promising young core of players.",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "edfc6405-5acd-3b9a-aca6-a76e4838d7c5",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-conflicting-bill-belichick-120000877.html",
+      "title": "Cowboys news: Conflicting Bill Belichick rumors concerning Dallas",
+      "body_text": "Here is today's Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Conflicting Bill",
+        "Dallas Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "aff60fb2-5c46-3e2b-9fe0-c18941424798",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-tyler-boyd-wants-111700408.html",
+      "title": "Bengals News: Tyler Boyd wants to continue NFL career",
+      "body_text": "A former Bengals standout wide receiver doesn’t want to see his playing days over, yet.",
+      "author": "",
+      "published_at": "2026-12-12T11:17:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Tyler Boyd"
+      ],
+      "resolved_player_ids": [
+        "00-0033009"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "356710e1-a922-328c-85ce-3abe3d2f3ffe",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-healthy-110000382.html",
+      "title": "NY Giants news: Giants healthy heading to Seattle, J.J. McCarthy, more",
+      "body_text": "New York Giants headlines for Saturday.",
+      "author": "",
+      "published_at": "2026-12-12T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "91484afe-45d9-3c2f-8085-36684fa3d6fa",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-vs-49ers-watch-start-110000938.html",
+      "title": "Rams vs. 49ers: How to watch, start time, odds and score prediction",
+      "body_text": "Everything you need to know about the Rams facing the San Francisco 49ers, including start time, how to watch and a score prediction for the game.",
+      "author": "",
+      "published_at": "2026-12-12T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "a0de8e47-517e-31f1-b045-cd745cddcce9",
+      "url": "https://sports.yahoo.com/nfl/articles/chargers-vs-raiders-watch-start-110000073.html",
+      "title": "Chargers vs. Raiders: How to watch, start time and prediction",
+      "body_text": "Everything you need to know about the Chargers facing the Las Vegas Raiders on Sunday, including start time, how to watch and a score prediction.",
+      "author": "",
+      "published_at": "2026-12-12T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "b1f61483-f246-3cef-8c5f-4c83114ce88a",
+      "url": "https://sports.yahoo.com/nfl/articles/dolphins-practicing-crowd-noise-silent-100653810.html",
+      "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
+      "body_text": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
+      "author": "",
+      "published_at": "2026-12-12T10:06:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "6a14d8a7-73f0-3209-b6c6-521403e02cb8",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-memo-team-social-100100520.html",
+      "title": "Golden Nuggets: Memo to the team’s social managers… more Unc videos please",
+      "body_text": "Your daily San Francisco 49ers news for Saturday, December 12th, 2026",
+      "author": "",
+      "published_at": "2026-12-12T10:01:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "bcca6b41-d716-349e-8fa1-df997d7f0af3",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-downgrade-starting-cornerback-josh-090200339.html",
+      "title": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
+      "body_text": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers.",
+      "author": "",
+      "published_at": "2026-12-12T09:02:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Wallace",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0039772"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "3cc9b16c-6bf1-3743-863e-e28e439ffcaf",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-different-eagles-offensive-070000823.html",
+      "title": "Roob's Observations: How different will Eagles' offensive line look in 2027?",
+      "body_text": "How confusing the Zach Ertz situation is, the Eagles' biggest disappointment and more in this edition of Roob's Random Observations.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Ertz",
+        "Random Observations"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "40680160-4ed7-3273-8fb7-31f85a065e5c",
+      "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-five-underrated-070000108.html",
+      "title": "Future Eagles Fits: Five underrated names soaring up NFL draft boards",
+      "body_text": "Here are five players whose stock has continued to rise throughout the college football campaign.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Future Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "68a2d355-0dab-3f69-9d6b-11401b387169",
+      "url": "https://sports.yahoo.com/nfl/articles/nolan-smith-having-career-dont-070000905.html",
+      "title": "Nolan Smith is having a career year but don't expect him to celebrate",
+      "body_text": "After a two-sack performance Sunday in Arizona, Nolan Smith has a career-high eight sacks.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nolan Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0039013"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "69fcc025-6d78-3666-8a1c-fe215e6e46b4",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-notebook-saquon-barkley-explains-070000588.html",
+      "title": "Eagles notebook: Saquon Barkley explains dealing with down seasons",
+      "body_text": "In the latest Eagles notebook: Saquon Barkley on losing, Mac McWilliams ready for his chance and more.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "91c91225-9781-38af-92aa-26a393519a0f",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-stock-stock-down-among-070000991.html",
+      "title": "Eagles stock up, stock down among players who will be here in 2027",
+      "body_text": "Here's an Eagles stock watch as we enter the final stretch of the 2026 season.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e4b5f105-14b0-3968-9cc5-2259848e54b7",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-colts-predictions-week-070000359.html",
+      "title": "Eagles vs. Colts predictions for Week 14 of 2026 NFL season",
+      "body_text": "Here are our Eagles-Colts predictions for Week 14 of the 2026 NFL season.",
+      "author": "",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2e0d6700-d84e-3be8-b821-a387547d03dd",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-vs-dolphins-watch-listen-043902645.html",
+      "title": "Bears vs. Dolphins: How to Watch and Listen, Odds, Previews, and More",
+      "body_text": "Here’s everything you need to know about the Bears-Dolphins game, including a few milestones the Bears could hit!",
+      "author": "",
+      "published_at": "2026-12-12T04:39:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "More Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "197a9997-4a57-3ae8-b8bc-414d3e8ad855",
+      "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-weighs-kayvon-thibodeaux-035755557.html",
+      "title": "John Harbaugh weighs in on Kayvon Thibodeaux-Boomer Esiason Giants drama",
+      "body_text": "Harbaugh added he hadn’t spoken to Thibodeaux about it.",
+      "author": "",
+      "published_at": "2026-12-12T03:57:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh",
+        "Kayvon Thibodeaux",
+        "Boomer Esiason"
+      ],
+      "resolved_player_ids": [
+        "00-0037611"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "e0714218-d3c2-3788-9b58-be040e6ae6f6",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-getting-much-needed-boost-032316406.html",
+      "title": "Giants getting much-needed boost with Cam Skattebo’s return against Seahawks",
+      "body_text": "The offense could use the help.",
+      "author": "",
+      "published_at": "2026-12-12T03:23:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "Seahawks The"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "4a418d5b-272c-3561-8e82-ad33ddcac3cb",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-omar-cooper-jr-eager-023136931.html",
+      "title": "Jets’ Omar Cooper Jr. eager to get back on track after injury-marred rookie season",
+      "body_text": "Jets rookie wide receiver Omar Cooper Jr. is set to return Sunday against the Broncos after missing two games with ankle and groin injuries.",
+      "author": "",
+      "published_at": "2026-12-12T02:31:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Omar Cooper Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "b36ad1cb-4fbd-3624-ba8b-f2aedef794d3",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-browns-injury-report-023028299.html",
+      "title": "Falcons vs. Browns injury report: Billy Bowman Jr., two others ruled out",
+      "body_text": "The Falcons have a scary injury report for their game against the Browns.",
+      "author": "",
+      "published_at": "2026-12-12T02:30:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Billy Bowman Jr",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0040156"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "27eee57a-2e04-31d8-9fdf-9ce50d4a4dfb",
+      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-play-vs-49ers-022557795.html",
+      "title": "Will Myles Garrett play vs. 49ers? Sean McVay shares injury update",
+      "body_text": "Myles Garrett was a limited participant in practice on Friday, but Rams head coach Sean McVay expressed hope that Garrett could suit up in Week 14.",
+      "author": "",
+      "published_at": "2026-12-12T02:25:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Will Myles",
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "38d3fdc0-7f72-349c-87c8-db9a57710417",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-jets-look-win-022243031.html",
+      "title": "NFL predictions: Jets look for a win over a quality opponent against 9-3 Broncos",
+      "body_text": "The Jets look for an upset when the Broncos come to town on Sunday",
+      "author": "",
+      "published_at": "2026-12-12T02:22:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Broncos The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "9dc2da97-0d68-3925-b74c-667bdd5f906b",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-te-gavin-bartholomew-mcl-020929107.html",
+      "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+      "body_text": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+      "author": "",
+      "published_at": "2026-12-12T02:09:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Gavin Bartholomew",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0040215"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "833ded0f-d6fa-32ad-a836-6119e976f819",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-suffer-another-injury-scare-015636929.html",
+      "title": "Rams suffer another injury scare to depleted secondary ahead of crucial 49ers game",
+      "body_text": "For the many problems the Rams have run into this season, hamstring injuries have remained a constant. Cornerback Josh Wallace entered Friday’s practice as a full go, but as the...",
+      "author": "",
+      "published_at": "2026-12-12T01:56:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cornerback Josh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "ffa5a176-11e1-38b7-aa41-5f3571071e24",
+      "url": "https://sports.yahoo.com/nfl/articles/bryce-baringer-texted-injured-friend-013424244.html",
+      "title": "Bryce Baringer texted his injured friend to check on him. Four days later, he was his replacement",
+      "body_text": "When Bryce Baringer woke up last Friday morning and learned that Rams punter Ethan Evans had injured his knee the night before against the Chiefs, his first instinct was to...",
+      "author": "",
+      "published_at": "2026-12-12T01:34:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bryce Baringer",
+        "When Bryce",
+        "Ethan Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0038610",
+        "00-0039059"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "6c34998a-6323-3c25-9be4-bd64008e4f2f",
+      "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-hoping-play-week-012645567.html",
+      "title": "Jahmyr Gibbs hoping to play in Week 14",
+      "body_text": "Detroit Lions RB Jahmyr Gibbs could play in Week 14 despite ankle injury",
+      "author": "",
+      "published_at": "2026-12-12T01:26:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "cc04af92-48c6-36d4-948d-bd2738138cd1",
+      "url": "https://sports.yahoo.com/nfl/articles/george-kittle-makes-impassioned-case-011738361.html",
+      "title": "George Kittle makes impassioned case for little-known 49ers teammate to make Pro Bowl",
+      "body_text": "49ers star tight end George Kittle on Friday made an impassioned case for a little-known teammate to make his first Pro Bowl.",
+      "author": "",
+      "published_at": "2026-12-12T01:17:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Kittle",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0033288"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "f8adf529-9d25-355f-848d-c3ae1fa96469",
+      "url": "https://sports.yahoo.com/betting/articles/bears-dolphins-3-props-play-010000721.html",
+      "title": "Bears at Dolphins: 3 Props to Play",
+      "body_text": "Here are 3 props to consider for the Bears- Dolphins game featuring Caleb Williams, Rome Odunze, Zavion Thomas, and Salvon Ahmed.",
+      "author": "",
+      "published_at": "2026-12-12T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Play Here",
+        "Caleb Williams",
+        "Rome Odunze",
+        "Zavion Thomas",
+        "Salvon Ahmed"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0039919",
+        "00-0036020"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c4551810-21ff-38ac-bba1-c4af3d66acab",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-ready-play-004910067.html",
+      "title": "Jaxon Smith-Njigba ready to play in Week 14",
+      "body_text": "Seahawks WR Jaxon Smith-Njigba log back-to-back full practices after day off and should see plenty of targets",
+      "author": "",
+      "published_at": "2026-12-12T00:49:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "5afcc19e-b239-3a1b-8112-c5929a34f568",
+      "url": "https://sports.yahoo.com/nfl/articles/las-vegas-raiders-los-angeles-004400808.html",
+      "title": "Las Vegas Raiders-Los Angeles Chargers FEED Topic: Monitoring Fernando Mendoza to Brock Bowers connection",
+      "body_text": "We should finally get to see how the rookie quarterback performs with his top target",
+      "author": "",
+      "published_at": "2026-12-12T00:44:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Las Vegas",
+        "Los Angeles",
+        "Monitoring Fernando",
+        "Brock Bowers"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "be0e7f5a-cd5a-39dd-bd89-99576e3ef85f",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-steelers-friday-injury-updates-000924015.html",
+      "title": "Jaguars-Steelers Friday Injury Updates For MNF",
+      "body_text": "Jaguars and Steelers enter Sunday relatively healthy, with WR Parker Washington and RB Bhayshul Tuten in focus.",
+      "author": "",
+      "published_at": "2026-12-12T00:09:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Steelers Friday",
+        "Injury Updates",
+        "Parker Washington",
+        "Bhayshul Tuten"
+      ],
+      "resolved_player_ids": [
+        "00-0038606",
+        "00-0040719"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "954efa22-98cf-3ea9-82fa-a18707b7171e",
+      "url": "https://sports.yahoo.com/betting/articles/rams-fans-confident-49ers-game-000100030.html",
+      "title": "What can Rams’ fans be confident about for 49ers game?",
+      "body_text": "Fan confidence low as Rams prepare to take on the best team in the NFL",
+      "author": "",
+      "published_at": "2026-12-12T00:01:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1bae807a-f8fc-398f-9a91-4c9749e20d8b",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-chance-10-win-mark-000000603.html",
+      "title": "Broncos have a chance to get to the 10 win mark vs. Jets",
+      "body_text": "The Denver Broncos need to keep stacking wins in a competitive AFC this season and they do control their own destiny. There is no way they can lose the #1 seed if they win out. That has to start this week as they begin a two-game road trip starting with the New York Jets. When […]",
+      "author": "",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jets The",
+        "Denver Broncos",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "cdf1222a-3c8b-33c4-afc7-b7a83ecfb11c",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-fans-not-want-recycle-000000692.html",
+      "title": "Cowboys fans do not want to recycle ‘big-name’ coaches",
+      "body_text": "Cowboys fans pass on 2 big-name coaches",
+      "author": "",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b6820ec3-c29e-3683-b662-c7bbd382d68f",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-havent-beaten-bengals-cincinnati-235854607.html",
+      "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
+      "body_text": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
+      "author": "",
+      "published_at": "2026-12-11T23:58:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kansas City"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "42db0437-7715-31d5-8c80-ba3ede22ebec",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-starting-running-back-quinshon-234539524.html",
+      "title": "Browns starting running back Quinshon Judkins out for huge Week 14 game",
+      "body_text": "The Browns will be without another key offensive piece as they continue their push for a playoff spot.",
+      "author": "",
+      "published_at": "2026-12-11T23:45:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Quinshon Judkins",
+        "The Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0040784"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0326fea8-7623-3aec-bfb8-7b1b2edb36a4",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-injury-catch-brock-purdy-234453628.html",
+      "title": "Rams injury update will catch Brock Purdy’s eye",
+      "body_text": "The San Francisco 49ers offensive line will likely face one of its biggest tests of the season on Sunday.",
+      "author": "",
+      "published_at": "2026-12-11T23:44:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brock Purdy",
+        "The San"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "a411c206-4af1-3ad9-8e3e-fd6296aaf14e",
+      "url": "https://sports.yahoo.com/nfl/articles/indianapolis-colts-injury-report-week-234338030.html",
+      "title": "Indianapolis Colts Injury Report: Week 14 Who’s In and Who’s Out",
+      "body_text": "Indianapolis Colts injury report",
+      "author": "",
+      "published_at": "2026-12-11T23:43:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Indianapolis Colts",
+        "Injury Report",
+        "Out Indianapolis"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "f41783bf-1f33-32dd-af9c-b119fd644f9a",
+      "url": "https://sports.yahoo.com/college-football/articles/cowboys-lb-coach-scott-symons-234327186.html",
+      "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
+      "body_text": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
+      "author": "",
+      "published_at": "2026-12-11T23:43:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Scott Symons",
+        "Virginia Tech",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "aef9cbfc-b41e-334e-899a-1d7dcc54bafb",
+      "url": "https://sports.yahoo.com/nfl/articles/raiders-week-14-chargers-present-234300667.html",
+      "title": "Raiders Week 14: The Chargers that present the biggest matchup problems",
+      "body_text": "Ladd McConkey, Omarion Hampton are productive weapons; Los Angeles defensive front can wreck Las Vegas offensive plans",
+      "author": "",
+      "published_at": "2026-12-11T23:43:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Raiders Week",
+        "The Chargers",
+        "Omarion Hampton",
+        "Los Angeles",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0040666"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "368468d1-c643-3752-a833-26cea7670086",
+      "url": "https://sports.yahoo.com/nfl/articles/ex-vikings-qbs-alienated-j-234117918.html",
+      "title": "Ex-Vikings QBs alienated J.J. McCarthy — including from karaoke",
+      "body_text": "A report reveals J.J. McCarthy was isolated by Vikings QBs during his rookie year, missing meetings and karaoke before his trade to the Giants.",
+      "author": "",
+      "published_at": "2026-12-11T23:41:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "d56fa946-c1fe-33e8-bc20-aaf53abc5b47",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-host-cfl-most-outstanding-233121551.html",
+      "title": "Bengals host CFL’s Most Outstanding Canadian Tyson Philpot, three CFL defensive backs for workouts",
+      "body_text": "The Bengals are going back to the CFL to try and find another hidden gem.",
+      "author": "",
+      "published_at": "2026-12-11T23:31:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Most Outstanding",
+        "Canadian Tyson",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "f047097b-c111-3532-a8af-aafe2b02fe12",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-without-star-pass-rusher-181451570.html",
+      "title": "Bills to be without star pass rusher for game vs. Packers",
+      "body_text": "Buffalo’s star edge rusher won’t play vs. Packers",
+      "author": "",
+      "published_at": "2026-12-11T23:30:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Packers Buffalo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "a6aeffaa-bd8d-33fd-aa23-aa5e0f6adedc",
+      "url": "https://sports.yahoo.com/nfl/articles/friday-night-happy-hour-living-233000196.html",
+      "title": "Friday Night Happy Hour: Living for… Monday?",
+      "body_text": "Come through. Stay awhile.",
+      "author": "",
+      "published_at": "2026-12-11T23:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Friday Night",
+        "Happy Hour"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "5fe644e7-150b-35a0-a20a-de16ee861bb8",
+      "url": "https://sports.yahoo.com/nfl/articles/super-bowl-winning-coach-bruce-232314368.html",
+      "title": "Super Bowl-winning coach Bruce Arians wants another NFL shot",
+      "body_text": "The Super Bowl-winning head coach emphatically told insider Josina Anderson that he “want[s] to coach in the NFL again,” despite having been out of coaching since 2021.",
+      "author": "",
+      "published_at": "2026-12-11T23:23:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl",
+        "Bruce Arians",
+        "The Super",
+        "Josina Anderson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "50e32fdf-867f-3bfd-9942-db49d6c42405",
+      "url": "https://sports.yahoo.com/nfl/articles/raiders-list-brock-bowers-questionable-230153877.html",
+      "title": "Raiders list Brock Bowers as questionable, expect him to play",
+      "body_text": "Raiders head coach Klint Kubiak said earlier this week that he expects tight end Brock Bowers to play against the Chargers on Sunday and nothing has changed on that front on Friday.",
+      "author": "",
+      "published_at": "2026-12-11T23:01:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brock Bowers",
+        "Klint Kubiak"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "LV"
+    }
+  ]
+}
