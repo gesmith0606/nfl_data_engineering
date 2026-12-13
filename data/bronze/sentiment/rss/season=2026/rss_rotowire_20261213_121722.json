@@ -1,0 +1,99 @@
+{
+  "fetch_run_id": "4a4d1a23-26ee-4e8f-9bcd-d3fb02291492",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-13T12:17:22.433306+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652860",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "title": "Deebo Samuel: Expected by 49ers to play Sunday",
+      "body_text": "The 49ers are expecting Samuel (shoulder) to play Sunday against the Rams, per Adam Schefter of ESPN, but the wideout is slated to be tested pregame to make sure.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T04:11:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Deebo Samuel",
+        "Sunday The",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652859",
+      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
+      "title": "Josh Jacobs: 'Good to go' for Week 14",
+      "body_text": "Jacobs (finger/ankle) is \"good to go\" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T04:07:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Josh Jacobs",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652858",
+      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "title": "Mike Evans: Trending toward playing Sunday",
+      "body_text": "The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T04:03:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Mike Evans",
+        "Sunday The",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652857",
+      "url": "https://www.rotowire.com//football/player/myles-garrett-11914",
+      "title": "Myles Garrett: Expected to play Sunday",
+      "body_text": "Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T03:55:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Myles Garrett",
+        "Sunday Garrett",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl652856",
+      "url": "https://www.rotowire.com//football/player/brock-bowers-17693",
+      "title": "Brock Bowers: Expected to return Sunday",
+      "body_text": "Bowers (ankle) \"is expected to make his return and play\" Sunday against the Chargers, Tom Pelissero of Netflix reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T03:48:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Brock Bowers",
+        "Sunday Bowers",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "LAC"
+    }
+  ]
+}

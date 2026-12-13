@@ -1,0 +1,768 @@
+{
+  "fetch_run_id": "4a4d1a23-26ee-4e8f-9bcd-d3fb02291492",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-13T12:17:21.731312+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "9f1588a2-0413-4b16-be67-fc264514710f",
+      "url": "https://sports.yahoo.com/nfl/article/new-york-giants-vs-seattle-seahawks-how-to-watch-todays-nfl-game-plus-tv-channel-and-streaming-info-121000303.html",
+      "title": "New York Giants vs. Seattle Seahawks: How to watch today's NFL game, plus TV channel and streaming info",
+      "body_text": "How to watch the New York Giants vs. Seattle Seahawks game this Sunday.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-13T12:10:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Seattle Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "e2973224-b293-34a8-813d-f6de42f2028d",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-playoff-picture-odds-remaining-120201077.html",
+      "title": "Packers playoff picture: Odds, remaining schedule, NFC North standings",
+      "body_text": "The Packers have made the playoffs as the NFC's No. 7 seed in three consecutive seasons. They are on a similar trajectory in 2026.",
+      "author": "",
+      "published_at": "2026-12-13T12:02:01+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "022ca4a0-c72c-3dc4-8d5d-d352a9ecae36",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-promote-dt-david-olajiga-120000430.html",
+      "title": "Ravens promote DT David Olajiga, elevate OLB Kaimon Rucker for NFL debut",
+      "body_text": "The Ravens made a handful of roster moves on Saturday in preparation for their Week 14 matchup with the Buccaneers.",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Olajiga",
+        "Kaimon Rucker",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0039938",
+        "00-0040658"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "03c38496-d848-4f12-aeef-e85c15102ed3",
+      "url": "https://sports.yahoo.com/nfl/article/sunday-night-football-how-to-watch-the-buffalo-bills-vs-green-bay-packers-game-tonight-120000811.html",
+      "title": "Sunday Night Football: How to watch the Buffalo Bills vs. Green Bay Packers game tonight",
+      "body_text": "Here's how to tune into Sunday Night Football tonight without cable.",
+      "author": "Danica Creahan",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Buffalo Bills",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "35d5de33-566b-3c43-b05e-0538d2eb1ee0",
+      "url": "https://sports.yahoo.com/fantasy/articles/browns-falcons-fantasy-prop-bets-120000424.html",
+      "title": "Browns-Falcons fantasy and prop bets: Bet on Dylan Sampson, and a Falcons INT",
+      "body_text": "Dylan Sampson is ready for more reps.",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dylan Sampson"
+      ],
+      "resolved_player_ids": [
+        "00-0040162"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "89d7adaf-c238-4b42-bdf3-49cd3052ddda",
+      "url": "https://sports.yahoo.com/nfl/article/kansas-city-chiefs-vs-cincinnati-bengals-how-to-watch-the-nfl-game-today-channel-streaming-info-and-more-120000450.html",
+      "title": "Kansas City Chiefs vs. Cincinnati Bengals: How to watch the NFL game today, channel, streaming info and more",
+      "body_text": "How to watch the 49ers vs. Giants game this Sunday.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "Cincinnati Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ab579a1c-f85b-36c3-ab00-eea290da88d9",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-caleb-downs-silence-120000009.html",
+      "title": "Cowboys news: Caleb Downs’ silence speaks volumes",
+      "body_text": "Here’s today’s Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Downs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "bbd2e6d1-8677-36ce-9dbc-dd1b77665bea",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-jets-watch-game-120000378.html",
+      "title": "Broncos vs. Jets: How to watch, game time, TV schedule, game preview and more",
+      "body_text": "Here’s how to watch today’s game between the Denver Broncos and New York Jets in Week 14.",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "c35ac739-e313-3e68-8c88-5cf1e5bcaf23",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-vs-broncos-preview-prediction-120000619.html",
+      "title": "Jets vs. Broncos: Preview, prediction, what to watch for in Week 14",
+      "body_text": "An inside look at Sunday’s Jets-Broncos matchup at MetLife Stadium:",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "d4f1bc8e-baae-36ec-84f9-2fe3f3cb7a02",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-vs-bills-week-14-120000058.html",
+      "title": "Packers vs. Bills, Week 14 Primer: How to watch, game time, odds, & more",
+      "body_text": "Here’s your primer on how and when to tune in for Sunday’s big game.",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "f2eb0d81-9559-3636-be74-2b1c8de14f50",
+      "url": "https://sports.yahoo.com/nfl/articles/k-lavon-chaisson-back-washington-120000312.html",
+      "title": "Will K’Lavon Chaisson be back in Washington in ‘27? - Daily Slop",
+      "body_text": "With 4 sacks and 3 forced fumbles on a 1-year deal, his future in burgundy & gold may be tied to that of the coaching staff",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lavon Chaisson",
+        "Daily Slop"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f5af48cf-e20a-3487-a684-d5161c08a3b2",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-flight-connections-12-120000402.html",
+      "title": "New York Jets Flight Connections 12/13/26",
+      "body_text": "Happy Sunday, Gang Green Nation! Below are your Jets links as we prepare for the Jets to face the Denver Broncos. D’Angelo Ponds tells The Post how his ‘1 percent’ mentality fueled his fast Jets rise – Steve Serby/NY Post Potential No. 1 pick Drew Mestemaker declares for 2027 NFL Draft — and Jets could […]",
+      "author": "",
+      "published_at": "2026-12-13T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets Flight",
+        "Happy Sunday",
+        "Gang Green",
+        "Denver Broncos",
+        "Angelo Ponds",
+        "The Post",
+        "Steve Serby",
+        "Post Potential",
+        "Drew Mestemaker"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ff17335c-f45d-36b4-ada4-ede942b7fe23",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-week-14-fan-rooting-115500107.html",
+      "title": "Bengals Week 14 fan rooting guide for NFL playoff hopes",
+      "body_text": "Here’s a quick rooting guide for Bengals fans for Week 14 of the 2026 NFL season.",
+      "author": "",
+      "published_at": "2026-12-13T11:55:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "1ed01fd9-9705-3565-8531-0a4c4c9ecba3",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-chiefs-watch-game-113500219.html",
+      "title": "Bengals vs. Chiefs: How to watch, game time, TV info, online stream, weather report, and more",
+      "body_text": "This is shaping up to be another great game in the Bengals vs. Chiefs rivalry.",
+      "author": "",
+      "published_at": "2026-12-13T11:35:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "65195439-32ae-49bc-a25f-6c8d5d053aaf",
+      "url": "https://sports.yahoo.com/nfl/article/houston-texans-vs-washington-commanders-how-to-watch-todays-nfl-game-plus-tv-channel-and-streaming-info-113500399.html",
+      "title": "Houston Texans vs. Washington Commanders: How to watch today's NFL game, plus TV channel and streaming info",
+      "body_text": "Find out how to watch the Houston Texans vs. Washington Commanders game this Sunday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-13T11:35:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Houston Texans",
+        "Washington Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "16756fd8-0290-3078-8d06-3fc838ef7990",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-chiefs-news-pregame-113400360.html",
+      "title": "Bengals vs. Chiefs news and pregame discussion",
+      "body_text": "A huge one for the trajectory of the Bengals is on deck this afternoon.",
+      "author": "",
+      "published_at": "2026-12-13T11:34:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "5ad36f46-50d0-30e1-9980-e8a768029921",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-time-cage-113000865.html",
+      "title": "Cleveland Browns news: Time to cage the Falcons!",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 13 edition of the Sunday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-13T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Sunday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "a7c585ca-16df-3d69-8a14-f7352bfd8269",
+      "url": "https://sports.yahoo.com/nfl/articles/watch-lions-vs-titans-tv-113000649.html",
+      "title": "How to watch Lions vs. Titans: TV, streaming, radio, more",
+      "body_text": "TV, online streaming, announcer, and kickoff time information for Detroit Lions vs. Tennessee Titans",
+      "author": "",
+      "published_at": "2026-12-13T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Tennessee Titans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "88bbd172-7be1-3055-9445-7dc91eb232f9",
+      "url": "https://sports.yahoo.com/nfl/articles/report-lions-rb-jahmyr-gibbs-111014417.html",
+      "title": "Report: Lions RB Jahmyr Gibbs unlikely to play vs. Titans",
+      "body_text": "Detroit Lions RB Jahmyr Gibbs is unlikely to play, but still a game-time decision vs. Titans.",
+      "author": "",
+      "published_at": "2026-12-13T11:10:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Titans Detroit"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "b2126b9f-f002-3b0d-8d14-b05807a54a18",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-entire-season-comes-down-110432896.html",
+      "title": "Rams' entire season comes down to game vs bitter NFC West rival 49ers",
+      "body_text": "The Los Angeles Rams remain in contention for an NFC playoff bid but will need a strong finish to the 2026-27 NFL season.",
+      "author": "",
+      "published_at": "2026-12-13T11:04:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Los",
+        "Angeles Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "8fe02ca7-916f-3826-9954-f6571d5122ae",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-game-tv-area-today-110345246.html",
+      "title": "What NFL game is on TV in your area today? Week 14 coverage map",
+      "body_text": "Find the NFL Week 14 games airing in your area Sunday with FOX and CBS coverage maps, broadcast information and TV assignments.",
+      "author": "",
+      "published_at": "2026-12-13T11:03:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "24557a62-c6f9-324f-9021-d63c1260e7ac",
+      "url": "https://sports.yahoo.com/nfl/articles/mr-bronco-garett-bolles-nominated-110000060.html",
+      "title": "“Mr. Bronco” Garett Bolles nominated as Walter Payton Man of the Year",
+      "body_text": "Bolles has become a cornerstone of the Broncos organization, and his impact extends well beyond the football field.",
+      "author": "",
+      "published_at": "2026-12-13T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Garett Bolles",
+        "Walter Payton",
+        "Year Bolles"
+      ],
+      "resolved_player_ids": [
+        "00-0033538"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "4dcde986-b603-3639-8a2c-f338079c5e3f",
+      "url": "https://sports.yahoo.com/nfl/articles/arizona-cardinals-win-over-eagles-110000631.html",
+      "title": "Arizona Cardinals win over the Eagles, Kedon Slovis and a new quarterback controversy?",
+      "body_text": "Talking the Arizona Cardinals win over the Eagles.",
+      "author": "",
+      "published_at": "2026-12-13T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Arizona Cardinals",
+        "Kedon Slovis"
+      ],
+      "resolved_player_ids": [
+        "00-0039577"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e6ba53b9-042a-4a47-8479-6d13b06d8551",
+      "url": "https://sports.yahoo.com/nfl/article/los-angeles-rams-vs-san-francisco-49ers-how-to-watch-the-nfl-game-today-plus-tv-channel-and-streaming-info-110000385.html",
+      "title": "Los Angeles Rams vs. San Francisco 49ers: How to watch the NFL game today, plus TV channel and streaming info",
+      "body_text": "How to watch the Los Angeles Rams vs. San Francisco 49ers game this Sunday.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-13T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Los Angeles",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "d15a11be-4781-3bc6-9acf-e44ca790341e",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-14-105833806.html",
+      "title": "What NFL games are on today? Week 14 TV channels, Sunday schedule, results",
+      "body_text": "The NFL Week 14 schedule is loaded with important games Sunday as the league's playoff picture comes into focus. Here's how to watch every matchup.",
+      "author": "",
+      "published_at": "2026-12-13T10:58:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "97c3dd94-9fef-3a82-9753-28cc1d347f44",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-could-eliminated-playoff-contention-100000300.html",
+      "title": "Here’s how the Falcons could be eliminated from playoff contention on Sunday",
+      "body_text": "Two dominos have to fall this week for the Falcons to stay in playoff contention, including a win over the Browns.",
+      "author": "",
+      "published_at": "2026-12-13T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Two"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "395b126f-a71c-3b6f-84ff-ff0f55f27111",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-vs-steelers-key-matchups-093624041.html",
+      "title": "Jaguars vs Steelers key matchups: Familiar face returns to Jacksonville",
+      "body_text": "Three key battles that the Jaguars will face on Monday Night Football",
+      "author": "",
+      "published_at": "2026-12-13T09:36:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jacksonville Three",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "5d6f67c8-93f9-3f05-b50a-17ab302b08f3",
+      "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-first-093530203.html",
+      "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
+      "body_text": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
+      "author": "",
+      "published_at": "2026-12-13T09:35:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://sports.yahoo.com/video/why-dj-moore-could-quiet-080000633.html",
+      "url": "https://sports.yahoo.com/video/why-dj-moore-could-quiet-080000633.html",
+      "title": "",
+      "body_text": "",
+      "author": "",
+      "published_at": "2026-12-13T12:16:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c23e2604-77e8-4de8-8c7a-6c6986a7dee0",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-14-193950120.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 14",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the WR position in Week 14.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-10T19:39:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0040d4ca-c0e8-346e-851f-230269e593b7",
+      "url": "https://sports.yahoo.com/betting/articles/chicago-bears-vs-miami-dolphins-070350759.html",
+      "title": "Chicago Bears vs. Miami Dolphins: Picks and Predictions",
+      "body_text": "Scores, highlights, predictions, and major plays the WCG writers predict for the Chicago Bears vs Miami Dolphins game",
+      "author": "",
+      "published_at": "2026-12-13T07:03:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chicago Bears",
+        "Miami Dolphins",
+        "Predictions Scores"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "e08c30e2-ff39-4687-8865-57ba4cd3a43a",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-rb-blueprint-for-week-14-202443034.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' RB Blueprint for Week 14",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the RB position in Week 14.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-09T20:24:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "683f5c9a-400b-3c76-abb9-7e34bffb44dc",
+      "url": "https://sports.yahoo.com/nfl/articles/daily-norseman-staff-nfl-picks-063449140.html",
+      "title": "Daily Norseman Staff NFL Picks, Week 14",
+      "body_text": "Time to make the picks!",
+      "author": "",
+      "published_at": "2026-12-13T06:34:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Daily Norseman"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f13e3bbe-d129-4c34-bd17-caebc2b4751d",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-14-152357069.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 14",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the onesie positions in Week 14.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-10T15:23:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "d95ad3cb-2835-3d87-9adb-6b800c867bfc",
+      "url": "https://sports.yahoo.com/nfl/articles/kyle-mccord-set-start-week-032938284.html",
+      "title": "Kyle McCord set to start in Week 14",
+      "body_text": "Miami Dolphins QB Kyle McCord to draw the start against Chicago",
+      "author": "",
+      "published_at": "2026-12-13T03:29:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "b561dd3c-1278-3389-99da-7c63760e0e82",
+      "url": "https://sports.yahoo.com/nfl/articles/myles-garretts-injury-status-crucial-032435730.html",
+      "title": "Myles Garrett's injury status is crucial to Rams' playoff hopes",
+      "body_text": "Injuries are piling up for the Los Angeles Rams and their playoff hopes are hanging in the balance. They need Myles Garrett to stay alive.",
+      "author": "",
+      "published_at": "2026-12-13T03:24:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "b40198b6-ef55-3bad-bc17-22ef9d47d41d",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-vs-denver-broncos-031513789.html",
+      "title": "New York Jets vs Denver Broncos Pre-Game Ball",
+      "body_text": "David Bailey can be a decisive factor for the Jets against Bo Nix and the Broncos",
+      "author": "",
+      "published_at": "2026-12-13T03:15:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Denver Broncos",
+        "Game Ball",
+        "David Bailey",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ff3c96d4-c759-39d5-8576-23660530f800",
+      "url": "https://sports.yahoo.com/nfl/articles/opportunity-knocks-aaron-glenn-york-025538504.html",
+      "title": "Opportunity knocks for Aaron Glenn and the New York Jets",
+      "body_text": "The Jets have a shot at a signature win on Sunday",
+      "author": "",
+      "published_at": "2026-12-13T02:55:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "New York",
+        "Jets The"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "5a4d49b8-5683-3fe4-b200-60c3c92462fc",
+      "url": "https://sports.yahoo.com/nfl/articles/chargers-face-franchise-altering-decision-021004268.html",
+      "title": "Chargers face franchise-altering decision on Justin Herbert during final stretch",
+      "body_text": "The Chargers have five regular-season games left and will carefully monitor how the team performs, including quarterback Justin Herbert. NFL insider Tom Pelissero revealed in his Substack on Saturday that...",
+      "author": "",
+      "published_at": "2026-12-13T02:10:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "The Chargers",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "3ef04ea7-727e-34c7-ab8c-3b2cc0d7d546",
+      "url": "https://sports.yahoo.com/nfl/articles/3-dallas-cowboys-players-fined-011713462.html",
+      "title": "3 Dallas Cowboys players fined for illegal tackles on Seahawks star",
+      "body_text": "Charbonnet scored 2 touchdowns and drew 3 fines out of Cowboys players.",
+      "author": "",
+      "published_at": "2026-12-13T01:17:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "50b7721b-c7f2-388a-9db6-b3126b12c468",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-elevate-offensive-lineman-rule-011544880.html",
+      "title": "Jets elevate offensive lineman, rule out two on IR ahead of Broncos game",
+      "body_text": "Massive Samoan joins Jets active roster for Broncos game on Sunday",
+      "author": "",
+      "published_at": "2026-12-13T01:15:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Massive Samoan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a6c04237-d3d0-3051-8de0-cd13625c0ed3",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-brewer-fined-facemask-overturned-010828211.html",
+      "title": "Aaron Brewer fined for facemask on overturned TD in Dolphins vs. Broncos in Week 13",
+      "body_text": "A Broncos tight end was also fined for unnecessary roughness in Week 13.",
+      "author": "",
+      "published_at": "2026-12-13T01:08:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Brewer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "1c8d1416-d73f-3dcd-ac18-a925357f8926",
+      "url": "https://sports.yahoo.com/nfl/articles/spencer-rattler-one-brink-being-010046702.html",
+      "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
+      "body_text": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
+      "author": "",
+      "published_at": "2026-12-13T01:00:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Spencer Rattler"
+      ],
+      "resolved_player_ids": [
+        "00-0039376"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "2618525e-3cb3-35d3-a810-613119e3424b",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-fans-week-14-010000379.html",
+      "title": "Miami Dolphins Fans: Your Week 14 Game Vs Chicago Bears Predictions",
+      "body_text": "Miami Dolphins fans sound off on and offer their predictions for tomorrow afternoons game against the Chicago Bears.",
+      "author": "",
+      "published_at": "2026-12-13T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Your Week",
+        "Vs Chicago",
+        "Bears Predictions",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "e590bb40-2c2d-32b9-90b1-9309b1010372",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-te-nate-adkins-fined-005649650.html",
+      "title": "Broncos TE Nate Adkins fined for unnecessary roughness vs. Dolphins in Week 13",
+      "body_text": "The Dolphins’ center also received a hefty unnecessary roughness fine from Week 13.",
+      "author": "",
+      "published_at": "2026-12-13T00:56:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nate Adkins",
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [
+        "00-0038783"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "5894d8cb-f2d6-368e-9a92-9e11c923329a",
+      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-england-patriots-lbs-002504522.html",
+      "title": "Buffalo Bills and New England Patriots LBs fined for Week 13 play",
+      "body_text": "Bills LB Terrel Bernard and Patriots LB Robert Spillane were hit with fines following Week 13 clash.",
+      "author": "",
+      "published_at": "2026-12-13T00:45:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "New England",
+        "Terrel Bernard",
+        "Robert Spillane"
+      ],
+      "resolved_player_ids": [
+        "00-0037254",
+        "00-0034720"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "f4a88fb5-11b1-356e-ba06-f220261c4a57",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-news-key-matchups-know-004448071.html",
+      "title": "Bills news: Key matchups to know and players to watch vs. Packers",
+      "body_text": "The Bills hope to bounce back in primetime when they face the Green Bay on Sunday Night Football vs. the Packers.",
+      "author": "",
+      "published_at": "2026-12-13T00:44:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Packers The",
+        "Green Bay",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e8fad1e6-d332-3891-b945-e77b2d717c98",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-jakobe-thomas-fined-unnecessary-004317440.html",
+      "title": "Vikings S Jakobe Thomas fined for unnecessary roughness vs. Panthers in Week 13",
+      "body_text": "The Vikings safety will have to pony up a chunk of change for a blindside block in Week 13.",
+      "author": "",
+      "published_at": "2026-12-13T00:43:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jakobe Thomas",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "038a8afd-a1b7-35a6-83e8-8570071be75f",
+      "url": "https://sports.yahoo.com/nfl/articles/saints-vs-packers-leads-hefty-002636943.html",
+      "title": "Saints vs. Packers leads to hefty fine for 1 player from each team",
+      "body_text": "Plus, one Saints player was fined for unnecessary roughness.",
+      "author": "",
+      "published_at": "2026-12-13T00:26:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "a92795ce-2d8f-3531-8860-112701b1c9c0",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-north-teams-now-29-002503192.html",
+      "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
+      "body_text": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
+      "author": "",
+      "published_at": "2026-12-13T00:25:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "fetch_run_id": "4a4d1a23-26ee-4e8f-9bcd-d3fb02291492",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-13T12:17:22.236004+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "e5921187-c1b9-4507-97c8-345ea39da784",
+      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-14-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-13/",
+      "title": "NFL picks against the spread, Week 14 2026: Expert ATS picks, predictions, best bets, player props for Dec. 13",
+      "body_text": "The SportsLine experts have locked in their top Week 14 picks from this week's NFL schedule. See who they are backing and fading here",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-13T12:07:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "14fae28f-03a9-4428-8c00-1e4cab9bd172",
+      "url": "https://www.cbssports.com/prediction/news/titans-vs-lions-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/",
+      "title": "Titans vs. Lions odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Titans vs. Lions in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T11:45:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "2c822e0f-5f72-4419-88bd-57b2a053b1ac",
+      "url": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
+      "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "body_text": "Here's everything bettors need to know for Broncos vs. Jets in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T11:00:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "d15f8d89-f8be-42be-9997-6f7a79a35f1f",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/",
+      "title": "NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+      "body_text": "CBSSports.com and SportsLine break down every single NFL game in Week 14",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-13T11:00:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "45f8471a-a18a-4fcf-9349-79f0be2b9bab",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+      "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
+      "body_text": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-13T10:00:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d374c67b-663c-4811-bb86-a6f16b465d37",
+      "url": "https://www.cbssports.com/nfl/news/falcons-elevate-daniel-jones-to-serve-as-backup-qb-andy-dalton-browns/",
+      "title": "Falcons elevate Daniel Jones to serve as backup QB: Could he see any playing time vs. Browns?",
+      "body_text": "Jones joined the team in November after he was cut by the Colts",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-12T22:23:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "3951e2e4-980d-48c8-a98c-35aaefa318b3",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-name-kyle-mccord-starter-vs-bears-malik-willis/",
+      "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR",
+      "body_text": "Willis returned to the practice field this week after spending the last four weeks on IR",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-12T21:39:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Malik Willis"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "437b046c-34d0-42e4-a6ee-6497bca55f8b",
+      "url": "https://www.cbssports.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/",
+      "title": "Packers vs. Bills on 'SNF': Will Buffalo drop two straight with No. 1 seed on the line?",
+      "body_text": "Jordan Love and Green Bay look to defend home turf",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-12T20:36:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Buffalo",
+        "Jordan Love",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0036264"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "4039e094-5579-4bef-a3e7-9f6488c74c82",
+      "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
+      "title": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+      "body_text": "Aiyuk remains on Washington's practice squad",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-12T16:56:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brandon Aiyuk"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "6b677ef9-8d5b-4a15-aff0-0699e69fd1d3",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-anytime-td-best-bets-anthony-richardson-josh-allen/",
+      "title": "NFL Week 14 anytime TD best bets: Anthony Richardson and Josh Allen find pay dirt Sunday",
+      "body_text": "Bijan Robinson offers rare value, and Josh Allen is primed for goal-line redemption",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-12T16:44:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Anthony Richardson",
+        "Josh Allen",
+        "Sunday Bijan"
+      ],
+      "resolved_player_ids": [
+        "00-0039164",
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "afdac2db-31ff-4f21-a387-aff1d1cc49c8",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-last-minute-picks-predictions-best-bets-jets-broncos-jaguars/",
+      "title": "NFL Week 14 last-minute picks, predictions, best bets: Jets stun Broncos at home, Jaguars roll in primetime",
+      "body_text": "Need some last-minute advice on how to bet the Week 14 slate? Allow us to be of assistance",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-12T16:18:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "4271913f-29a7-4e65-8a5c-8045394f863a",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+      "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+      "body_text": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-12T01:36:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Myles Garrett",
+        "The Lions",
+        "Penei Sewell",
+        "Josh Jacobs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0033868",
+        "00-0036880",
+        "00-0035700"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "d6a4ddb9-ea3a-40d4-a071-4e703c4784ce",
+      "url": "https://www.cbssports.com/nfl/news/lions-extend-tight-end-sam-laporta-on-a-massive-contract/",
+      "title": "Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs",
+      "body_text": "LaPorta gets paid in the final year of his contract after voicing his displeasure about his lack of financial security in October",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-11T21:17:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowler"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "09cd2ad3-d91a-4c14-b08a-3c20044fbb84",
+      "url": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
+      "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
+      "body_text": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
+      "author": "JP Acosta",
+      "published_at": "2026-12-11T17:31:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "dd352a2a-01b5-4055-bc3e-7e3f8005f8e3",
+      "url": "https://www.cbssports.com/nfl/news/j-j-mccarthy-vikings-tenure-new-york-giants-qb/",
+      "title": "Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset",
+      "body_text": "A new report details the frostbite, injuries, weight loss and fractured relationships that marked McCarthy's turbulent Vikings tenure before he found a fresh start with the Giants",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-11T17:18:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "a6a82227-7d03-40b6-808d-8254b9d96244",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-chiefs-rams-packers-featured-in-week-14-parlays-for-favorites-underdogs/",
+      "title": "NFL odds, picks, predictions: Chiefs, Rams, Packers featured in Week 14 parlays for favorites, underdogs",
+      "body_text": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-11T15:46:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Tierney"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "db243b9d-2804-47b6-ace5-284a16358fc0",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-14-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
+      "title": "NFL odds, picks: Brinson's NFL Week 14 best bets, player props, anytime TD scorers for Sunday's matchups",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 14",
+      "author": "Will Brinson",
+      "published_at": "2026-12-11T15:32:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "1dc2a687-d84d-41d2-b0e4-02e113d98c10",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-underrated-games-steelers-jaguars-panthers-browns/",
+      "title": "Week 14 underrated games: Why these three NFL games are must watch this week",
+      "body_text": "We're pinpointing a divisional matchup, plus a battle of two AFC contenders",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-11T15:03:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "1add563b-6fea-45a9-8d06-ebcffbb0b0f6",
+      "url": "https://www.cbssports.com/nfl/news/vikings-patriots-tnf-nfl-michigan-coach-dickert-mlb-free-agent-lockout/",
+      "title": "Vikings edge Patriots on TNF; Michigan hires Jake Dickert; MLB free agent landing spots after lockout",
+      "body_text": "Plus, NBA Power Rankings ahead of the in-season tournament final",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-11T13:29:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jake Dickert",
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "ee5d7ea5-0e17-44da-b089-89785ff229a5",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-best-bets-josh-allens-turnover-under-49ers-rams-chiefs-josh-downs/",
+      "title": "Week 14 best bets: Josh Allen's turnover woes continue, UNDER looks good in 49ers-Rams Part II",
+      "body_text": "Plus, picks for every game this week",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-11T12:49:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Rams Part II"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "9748bdd1-97b0-4326-b7a7-09c30187e351",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-bold-predictions-chargers-justin-herbert-bengals-chiefs-joe-burrow/",
+      "title": "Week 14 bold predictions: Justin Herbert goes off without Mike McDaniel, Joe Burrow has big day",
+      "body_text": "Kirk Cousins and the Vikings kicked off Week 14 with an unfathomable victory, but Sunday's schedule could cook up even more shocking outcomes",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-11T12:40:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Joe Burrow",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0036355",
+        "00-0036442",
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "1ba1d000-be73-4e9f-8753-7506cba4699e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-odds-best-bets-shedeur-sanders-browns-broncos/",
+      "title": "Week 14 picks, best bets: Why Shedeur Sanders will impress again for Browns, Broncos stay hot",
+      "body_text": "Jordan Dajani gives his picks for Week 14 of the 2026 NFL season",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-11T12:19:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Why Shedeur",
+        "Jordan Dajani"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "4ab02a35-5409-438a-8dae-a3f9d4267bcc",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release/",
+      "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
+      "body_text": "Dobbins pushed back on the narrative surrounding his exit from Denver",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-11T01:20:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "e98484b5-347d-4076-a30b-d1003188d382",
+      "url": "https://www.cbssports.com/betting/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-vikings-vs-patriots-nfl-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Vikings vs. Patriots, NFL Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades when making predictions on Week 14 Thursday Night Football",
+      "author": "James Holliman",
+      "published_at": "2026-12-10T23:46:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "db17648c-4714-4310-94ba-39f8e1915934",
+      "url": "https://www.cbssports.com/betting/news/vikings-vs-patriots-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+      "title": "Vikings vs. Patriots odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for New England Patriots vs. Minnesota Vikings on Thursday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-10T23:24:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "New England",
+        "Minnesota Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "19b9acd7-5c09-4c83-a052-2bdf244d9296",
+      "url": "https://www.cbssports.com/nfl/news/patriots-vs-vikings-prediction-odds-spread-line-thursday-night-football-picks/",
+      "title": "Patriots vs. Vikings prediction: Can Tommy DeVito work his magic against Vikings' defense?",
+      "body_text": "Tommy DeVito and the Patriots pursue their third consecutive victory as Kirk Cousins and the Vikings visit Foxborough for a pivotal Thursday night matchup with major playoff implications",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-10T23:17:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Tommy",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "36038871-0029-4538-af5d-24305af140f5",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-vikings-odds-picks-prediction-nfl-week-14-best-bets-player-props-for-thursday-night-football/",
+      "title": "Patriots vs. Vikings odds, picks, prediction: NFL Week 14 best bets, player props for Thursday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 14",
+      "author": "Will Brinson",
+      "published_at": "2026-12-10T23:05:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "49027719-24a7-4847-b10b-cd9356dfb111",
+      "url": "https://www.cbssports.com/nfl/news/can-offensive-coordinator-save-justin-herbert-mike-mcdaniel-firing-qb-rebound/",
+      "title": "Can a midseason change save Justin Herbert? Why Mike McDaniel's firing might fuel a QB rebound",
+      "body_text": "The Chargers shook up their coaching staff, and Herbert might benefit down the stretch of the season",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-10T22:50:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Why Mike",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "bca9dbdf-5cd9-4647-bb1c-71d09c2ee854",
+      "url": "https://www.cbssports.com/nfl/news/jets-non-kicker-lead-kickoffs-why-strategy-could-take-over-nfl/",
+      "title": "The Jets don't use a kicker on kickoffs: Why the strategy could take over the NFL",
+      "body_text": "After the Jets had a kickoff returned for a touchdown, fullback Andrew Beck took over kickoff duties so New York could have an extra defender. The Jets have had the league's best kickoff team since.",
+      "author": "John Breech",
+      "published_at": "2026-12-10T21:13:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Jets",
+        "Andrew Beck",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0034959"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "8fc7cf89-fd47-4ebf-9987-1bdff81f47de",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-vikings-nfl-week-14-tnf-pistons-at-76ers-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Patriots vs. Vikings NFL Week 14 TNF, Pistons at 76ers and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-10T20:30:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "85a7ac81-8d25-4b3e-b65d-7060c66d9749",
+      "url": "https://www.cbssports.com/nfl/news/brian-flores-remain-minnesota-dc-lawsuit-against-nfl-vikings-competitive-advantage/",
+      "title": "Brian Flores expected to remain in Minnesota as DC: How his lawsuit against NFL works in Vikings' favor",
+      "body_text": "Minnesota's defensive coordinator has built an elite unit, but NFL owners reportedly remain reluctant to consider him for open head-coaching jobs while his discrimination lawsuit against the league is pending",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-10T19:05:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brian Flores"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "66cb6f97-a8a4-449b-875e-6cb06ada3bfb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-might-flex-the-49ers-sunday-night-week-17-why-leagues-best-team-boot/",
+      "title": "NFL might flex the 49ers out of Sunday night in Week 17: Why the league's best team might get the boot",
+      "body_text": "Why the NFL's best team might be kicked out of primetime in Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-10T18:18:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "8297fe88-f80b-4cd3-b28e-138d9ca56469",
+      "url": "https://www.cbssports.com/nfl/news/zay-flowers-wreck-everyone-elses-season-heres-how-ravens-can-do-it/",
+      "title": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
+      "body_text": "The Ravens have a chance to significantly influence the playoff picture due to their schedule to end the season",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-10T17:54:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zay Flowers",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0039064"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "9dae16f3-b718-4f10-98c0-fe87ff51bf23",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-vikings-patriots-predictions-tnf-nfl-week-14-picks-josh-allen-tumbles-qb-rankings/",
+      "title": "Pick Six: Vikings-Patriots predictions for TNF, plus NFL Week 14 picks and Josh Allen tumbles in QB rankings",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 10",
+      "author": "John Breech",
+      "published_at": "2026-12-10T17:46:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "a84a10cd-cc3d-4909-a517-a43ca501504a",
+      "url": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award/",
+      "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+      "body_text": "Quarterbacks Love, Caleb Williams and Bryce Young are among the winners representing their teams",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-10T17:56:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Walter Payton",
+        "Year Award",
+        "Derrick Henry",
+        "Jordan Love",
+        "Quarterbacks Love",
+        "Caleb Williams",
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0036264",
+        "00-0039918",
+        "00-0039150"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "51dcee14-af40-4c4a-8270-3bfdb66a8fac",
+      "url": "https://www.cbssports.com/nfl/news/ranking-nfl-week-1-games-playoff-odds-projections-2026/",
+      "title": "Ranking NFL Week 14's most important games based on playoff odds and projections",
+      "body_text": "Using the latest postseason projections, we rank the five Week 14 games with the biggest implications for the NFL playoff picture",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-10T14:24:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

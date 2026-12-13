@@ -1,0 +1,469 @@
+{
+  "fetch_run_id": "4a4d1a23-26ee-4e8f-9bcd-d3fb02291492",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-13T12:17:20.408567+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-can-be-the-first-player-ever-with-90-catches-in-his-first-six-seasons",
+      "title": "Amon-Ra St. Brown can be the first player ever with 90 catches in his first six seasons",
+      "body_text": "St. Brown had at least 90 catches in each of his first five seasons, and he now has 83 catches in Year 6.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-13T09:35:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15",
+      "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
+      "body_text": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T01:00:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Spencer Rattler"
+      ],
+      "resolved_player_ids": [
+        "00-0039376"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-have-a-shot-at-a-very-specific-scoring-record",
+      "title": "Eagles have a shot at a very specific scoring record",
+      "body_text": "The Eagles have had a strange season — and a very strange couple of weeks.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T00:49:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up",
+      "title": "First two parts of Quarterback of the Future are up",
+      "body_text": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that indirectly contributed to the detour into this world of covering the NFL every single day.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T02:13:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy",
+      "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
+      "body_text": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T01:40:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Heisman Trophy",
+        "Archie Griffin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall",
+      "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
+      "body_text": "The four teams of the black-and-blue division continue to bruise and bloody the rest of the league.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T00:25:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/speculation-linking-bill-belichick-and-the-cowboys-goes-back-three-years",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/speculation-linking-bill-belichick-and-the-cowboys-goes-back-three-years",
+      "title": "Speculation linking Bill Belichick and the Cowboys goes back three years",
+      "body_text": "There was chatter about a Bill and Jerry connection three years ago.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T19:49:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bill Belichick"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve",
+      "title": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
+      "body_text": "The Lions placed left tackle Penei Sewell on injured reserve Saturday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-12T21:26:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Penei Sewell",
+        "Joe Bachie",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0036880",
+        "00-0035895"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
+      "title": "Commanders put WR Luke McCaffrey on injured reserve",
+      "body_text": "The Commanders did not elevate wide receiver Brandon Aiyuk from the practice squad for Sunday's game against the Texans, but they did make a couple of roster moves involving wideouts.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T21:09:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Commanders",
+        "Brandon Aiyuk"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad",
+      "title": "Bears elevate TE Qadir Ismail from the practice squad",
+      "body_text": "The Bears promoted tight end Qadir Ismail from the practice squad to the active roster for Sunday's game against the Dolphins, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-12T21:08:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Qadir Ismail",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0039843"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-parker-washington-out-for-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-parker-washington-out-for-monday-night",
+      "title": "Jaguars rule Parker Washington out for Monday night",
+      "body_text": "Jaguars wide receiver Parker Washington returned to practice this week, but his return to game action will have to wait a little longer.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T21:02:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Parker Washington"
+      ],
+      "resolved_player_ids": [
+        "00-0038606"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matt-patricia-eyes-a-return-to-the-nfl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matt-patricia-eyes-a-return-to-the-nfl",
+      "title": "Report: Matt Patricia eyes a return to the NFL",
+      "body_text": "Matt Patricia resigned as Ohio State's defensive coordinator this week.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-12T20:49:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Matt Patricia",
+        "Ohio State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-elevate-te-harrison-bryant-rb-davon-booth",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-elevate-te-harrison-bryant-rb-davon-booth",
+      "title": "Colts elevate TE Harrison Bryant, RB Davon Booth",
+      "body_text": "The Colts today elevated running back Davon Booth and tight end Harrison Bryant to the active roster from the practice squad for Sunday's game against the Eagles, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-12T20:34:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Harrison Bryant",
+        "Davon Booth",
+        "The Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0036232"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
+      "title": "Steelers RB Rico Dowdle is questionable to play on Monday night",
+      "body_text": "Steelers running back Rico Dowdle appeared to be on the path to clearing concussion protocol in time to play against the Jaguars on Monday night, but his availability became more uncertain on Saturday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T20:29:10+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Rico Dowdle"
+      ],
+      "resolved_player_ids": [
+        "00-0036139"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-teams-are-eliminated-and-up-to-six-more-could-join-them-on-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-teams-are-eliminated-and-up-to-six-more-could-join-them-on-sunday",
+      "title": "Four teams are eliminated, and up to six more could join them on Sunday",
+      "body_text": "Last week, four teams were eliminated from playoff contention.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T20:19:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sunday Last"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-elevate-lb-krys-barnes-rb-hassan-haskins",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-elevate-lb-krys-barnes-rb-hassan-haskins",
+      "title": "Browns elevate LB Krys Barnes, RB Hassan Haskins",
+      "body_text": "The Browns elevated linebacker Krys Barnes and running back Hassan Haskins from the practice squad for Sunday's game against the Falcons.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-12T20:13:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Krys Barnes",
+        "Hassan Haskins",
+        "The Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0035961",
+        "00-0037617"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
+      "title": "Eagles to waive LB A.J. Epenesa",
+      "body_text": "The Eagles are parting ways with a veteran member of their defense.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T18:02:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Epenesa The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-has-no-plan-to-retire-in-the-near-future",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-has-no-plan-to-retire-in-the-near-future",
+      "title": "Art Rooney II has no plan to retire \"in the near future\"",
+      "body_text": "Dan Rooney Jr. is the next in line, but it's unknown when he'll take over.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T15:31:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Art Rooney II",
+        "Dan Rooney Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
+      "title": "J.K. Dobbins will be active for the Jaguars on Monday night",
+      "body_text": "Veteran running back J.K.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T15:57:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
+      "title": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
+      "body_text": "Wide receiver Brandon Aiyuk's Commanders debut will not come on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T15:43:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brandon Aiyuk"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/oklahoma-state-qb-drew-mestemaker-is-entering-the-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/oklahoma-state-qb-drew-mestemaker-is-entering-the-draft",
+      "title": "Oklahoma State QB Drew Mestemaker is entering the draft",
+      "body_text": "Mestemaker is expected to be a top pick in April.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-12T15:32:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Oklahoma State",
+        "Drew Mestemaker"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-the-running-game-becoming-an-afterthought-it-will-be-harder-for-the-bengals-to-win-in-the-elements",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-the-running-game-becoming-an-afterthought-it-will-be-harder-for-the-bengals-to-win-in-the-elements",
+      "title": "With the running game becoming an afterthought, it will be harder for the Bengals to win in the elements",
+      "body_text": "Quarterback Joe Burrow said before the season that he senses 2019 LSU vibes in the 2026 Bengals.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T14:33:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Quarterback Joe"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-has-indeed-disappeared-for-now",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-has-indeed-disappeared-for-now",
+      "title": "Aaron Rodgers has indeed disappeared, for now",
+      "body_text": "Aaron Rodgers has vowed to be Keyser Söze when his playing career ends.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T13:28:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-thinks-the-dolphins-will-set-an-nfl-record-for-snaps-played-by-rookies",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeff-hafley-thinks-the-dolphins-will-set-an-nfl-record-for-snaps-played-by-rookies",
+      "title": "Jeff Hafley thinks the Dolphins will set an NFL record for snaps played by rookies",
+      "body_text": "No team in the NFL is relying on rookies like the Dolphins are.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T13:19:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jeff Hafley"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
+      "title": "Charlie Weis Jr. leaves LSU to become Alabama's offensive coordinator",
+      "body_text": "Alabama has hired offensive coordinator Charlie Weis Jr. away from LSU.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T11:19:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Charlie Weis Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
+      "title": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
+      "body_text": "Sunday's Bears-Dolphins game may have more Bears fans in the stands than Dolphins fans.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T10:06:53+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Miami Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
+      "title": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
+      "body_text": "The Rams are preparing to be without a big part of their secondary on Sunday against the 49ers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-12T09:02:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Wallace",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0039772"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-ot-blake-fisher-calls-assault-allegation-a-learning-experience",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-ot-blake-fisher-calls-assault-allegation-a-learning-experience",
+      "title": "Texans OT Blake Fisher calls assault allegation a \"learning experience\"",
+      "body_text": "Texans tackle Blake Fisher faces an allegation of assault.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T04:08:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Blake Fisher"
+      ],
+      "resolved_player_ids": [
+        "00-0039857"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
+      "title": "Vikings TE Gavin Bartholomew has an MCL injury",
+      "body_text": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T02:09:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gavin Bartholomew",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0040215"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+      "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
+      "body_text": "The Protect College Sports Act is nearly dead.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-12T01:00:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Hakeem Jeffries",
+        "Protect College",
+        "Sports Act",
+        "The Protect",
+        "College Sports"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}
