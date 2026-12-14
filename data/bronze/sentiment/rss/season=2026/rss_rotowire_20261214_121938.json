@@ -1,0 +1,87 @@
+{
+  "fetch_run_id": "8ced3338-9c57-4614-808b-0d27934bb694",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-14T12:19:38.198734+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653195",
+      "url": "https://www.rotowire.com//football/player/tucker-kraft-16649",
+      "title": "Tucker Kraft: Avoids serious knee injury",
+      "body_text": "Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending considering there are four games left in the campaign, Rob Demovsky of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T10:23:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tucker Kraft",
+        "Rob Demovsky"
+      ],
+      "resolved_player_ids": [
+        "00-0038996"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653192",
+      "url": "https://www.rotowire.com//football/player/dalton-kincaid-16697",
+      "title": "Dalton Kincaid: Pedestrian stat line in high-scoring win",
+      "body_text": "Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T09:27:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Dalton Kincaid"
+      ],
+      "resolved_player_ids": [
+        "00-0038933"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653191",
+      "url": "https://www.rotowire.com//football/player/khalil-shakir-15892",
+      "title": "Khalil Shakir: TD among season-high nine catches",
+      "body_text": "Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T09:26:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Khalil Shakir"
+      ],
+      "resolved_player_ids": [
+        "00-0037261"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653190",
+      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
+      "title": "Josh Jacobs: Season-high 76 rushing yards, TD in loss",
+      "body_text": "Jacobs (finger/ankle) rushed 19 times for 76 yards and a touchdown while catching all three of his targets for 15 yards in Sunday's 40-37 loss to the Bills.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T09:25:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Josh Jacobs"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653189",
+      "url": "https://www.rotowire.com//football/player/dj-moore-12477",
+      "title": "DJ Moore: Pivotal in Week 14 win after early blunder",
+      "body_text": "Moore caught seven of eight targets for 98 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-8 yards and lost a fumble.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-13T09:23:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    }
+  ]
+}

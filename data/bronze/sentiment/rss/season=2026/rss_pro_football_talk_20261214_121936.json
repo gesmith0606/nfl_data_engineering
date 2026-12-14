@@ -1,0 +1,491 @@
+{
+  "fetch_run_id": "8ced3338-9c57-4614-808b-0d27934bb694",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-14T12:19:36.092238+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ed-oliver-dont-wake-josh-allen-up-if-youre-not-ready-to-deal-with-him",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ed-oliver-dont-wake-josh-allen-up-if-youre-not-ready-to-deal-with-him",
+      "title": "Ed Oliver: Don't wake Josh Allen up if you're not ready to deal with him",
+      "body_text": "After Bills quarterback Josh Allen was stopped on a pair of sneaks near the end zone at the end of Buffalo's Week 13 loss to the Patriots, he told reporters that he hasn't \"been myself\" and needs to change that in order for the team's offense to reach its full potential.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T11:57:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ed Oliver",
+        "Josh Allen",
+        "After Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0035230",
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleurs-late-punt-showed-he-didnt-learn-from-how-dan-campbell-beat-him",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleurs-late-punt-showed-he-didnt-learn-from-how-dan-campbell-beat-him",
+      "title": "Matt LaFleur's late punt showed he didn't learn from how Dan Campbell beat him",
+      "body_text": "In Sunday night's loss to the Bills, the Packers punted in the same situation when the Lions went for it to beat them earlier in the season.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-14T11:33:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Dan Campbell",
+        "In Sunday"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
+      "title": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
+      "body_text": "Saturday's Bears-Bills game in Buffalo is a big one, between the NFC North leader and the team that has owned the NFC North.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-14T09:55:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-do-not-think-tucker-kraft-tore-his-acl-but-he-might-be-out-for-the-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-do-not-think-tucker-kraft-tore-his-acl-but-he-might-be-out-for-the-season",
+      "title": "Packers do not think Tucker Kraft tore his ACL, but he might be out for the season",
+      "body_text": "The Packers' starting tight end was carted off the field during Sunday night's loss to the Bills.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-14T09:06:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tucker Kraft",
+        "The Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0038996"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "body_text": "The 49ers will clinch the NFC West if they beat the Rams.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-14T05:48:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
+      "title": "Matt LaFleur: \"I wish we would have punted the football\"",
+      "body_text": "Of all the decisions for which Packers coach Matt LaFleur can be criticized after a 40-37 loss to the Bills that included a blown 17-point lead, his decision to ask kicker Trey Smack to try a 59-yard field goal with 3:20 left in the third quarter will draw the most scrutiny.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T05:18:34+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Trey Smack"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
+      "title": "Sunday Night Football: Bills storm back to defeat Packers, 40-37",
+      "body_text": "The Bills scored touchdowns on each of their final five possessions to defeat the Packers and keep hold of the AFC's No. 1 seed.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T04:57:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sunday Night",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-throws-third-td-pass-packers-lead-bills-37-27",
+      "title": "Jordan Love throws third TD pass, Packers lead Bills 37-27",
+      "body_text": "Matthew Golden caught his second touchdown of the game to put Green Bay up by 10 in the fourth quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T04:08:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jordan Love",
+        "Matthew Golden",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0036264",
+        "00-0040667"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter",
+      "title": "James Cook ties NFL record with rushing TD, Bills down 30-27 at start of fourth quarter",
+      "body_text": "Don’t look now, Packers fans.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T03:55:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "James Cook"
+      ],
+      "resolved_player_ids": [
+        "00-0037248"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni",
+      "title": "Eagles players express support for Nick Sirianni",
+      "body_text": "The Eagles failed to show up for Sunday's game against the Colts, resulting in a 27-0 shutout loss at home to a team that entered the game with a 3-9 record.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T03:44:41+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Nick Sirianni",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
+      "title": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
+      "body_text": "Green Bay's offense is putting it on Buffalo.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T03:28:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jordan Love",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0036264"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/headset-outage-apparently-impacted-all-games-in-the-1-00-p-m-et-window",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/headset-outage-apparently-impacted-all-games-in-the-1-00-p-m-et-window",
+      "title": "Headset outage apparently impacted all games in the 1:00 p.m. ET window",
+      "body_text": "On most days, it's desirable to have a company's name on the NFL's headsets.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T02:33:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-sets-franchise-record-for-td-passes-packers-lead-23-13-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-sets-franchise-record-for-td-passes-packers-lead-23-13-at-halftime",
+      "title": "Josh Allen sets franchise record for TD passes, Packers lead 23-13 at halftime",
+      "body_text": "Allen threw his 238th career regular-season touchdown pass late in the second quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T03:09:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-has-been-sacked-at-least-five-times-in-each-of-his-three-starts",
+      "title": "Fernando Mendoza has been sacked at least five times in each of his three starts",
+      "body_text": "After getting clowned by teammate Maxx Crosby for wearing a suit that didn't quite fit him, Raiders rookie quarterback Fernando Mendoza visited a tailor during the bye week.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-13T20:36:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Fernando Mendoza",
+        "Maxx Crosby"
+      ],
+      "resolved_player_ids": [
+        "00-0034973"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-accounts-for-three-tds-as-chargers-lead-raiders-21-6-at-half",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-accounts-for-three-tds-as-chargers-lead-raiders-21-6-at-half",
+      "title": "Justin Herbert accounts for three TDs as Chargers lead Raiders 21-6 at half",
+      "body_text": "In his first game with Shane Day calling plays, Justin Herbert is having his best game of the season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-13T22:34:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Herbert",
+        "Shane Day"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-chargers-crush-raiders-41-18",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-chargers-crush-raiders-41-18",
+      "title": "Justin Herbert, Chargers crush Raiders 41-18",
+      "body_text": "Shane Day had a successful debut as a play caller, getting Justin Herbert back on track for at least one week.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T00:12:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Herbert",
+        "Shane Day"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-myles-garrett-all-active-for-49ers-rams",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-myles-garrett-all-active-for-49ers-rams",
+      "title": "Deebo Samuel, Mike Evans, Myles Garrett all active for 49ers-Rams",
+      "body_text": "Both the 49ers and Rams will have key players for Sunday's matchup.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-13T20:22:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deebo Samuel",
+        "Mike Evans",
+        "Myles Garrett",
+        "Rams Both"
+      ],
+      "resolved_player_ids": [
+        "00-0035719",
+        "00-0031408",
+        "00-0033868"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-52-yard-catch-leads-to-george-kittle-13-yard-touchdown-49ers-lead-7-3",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-52-yard-catch-leads-to-george-kittle-13-yard-touchdown-49ers-lead-7-3",
+      "title": "Deebo Samuel 52-yard catch leads to George Kittle 13-yard touchdown, 49ers lead 7-3",
+      "body_text": "Deebo Samuel has already made an impact in his return to play.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-13T21:54:37+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deebo Samuel",
+        "George Kittle"
+      ],
+      "resolved_player_ids": [
+        "00-0035719",
+        "00-0033288"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-of-the-day-gives-49ers-14-6-lead",
+      "title": "Brock Purdy's second TD pass of the day gives 49ers 14-6 lead",
+      "body_text": "The Rams and 49ers have each been in the red zone twice.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-13T22:18:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brock Purdy",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-in-control-lead-rams-17-6-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-in-control-lead-rams-17-6-at-halftime",
+      "title": "49ers in control, lead Rams 17-6 at halftime",
+      "body_text": "The 49ers have been in control of their matchup against the Rams, leading the contest 17-6 at halftime.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-13T22:45:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-clinch-nfc-west-beat-rams-27-12",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-clinch-nfc-west-beat-rams-27-12",
+      "title": "49ers clinch NFC West, beat Rams 27-12",
+      "body_text": "San Francisco is the first team this season to punch its ticket to the playoffs.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T00:21:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-active-for-the-seahawks",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-active-for-the-seahawks",
+      "title": "Quenton Nelson is active for the Seahawks",
+      "body_text": "Seahawks left guard Quenton Nelson didn't practice on Thursday or Friday, but head coach Mike Macdonald said he expected Nelson to play against the Giants on Sunday and Macdonald's prediction was the correct one.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-13T20:09:05+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Quenton Nelson",
+        "Seahawks Seahawks",
+        "Mike Macdonald"
+      ],
+      "resolved_player_ids": [
+        "00-0034342"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
+      "title": "Seahawks block punt, take 7-0 lead on Giants",
+      "body_text": "The Seahawks special teams came up with a big play early in Sunday's home game against the Giants.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-13T21:43:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Giants The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lead-giants-17-10-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lead-giants-17-10-at-halftime",
+      "title": "Seahawks lead Giants 17-10 at halftime",
+      "body_text": "Giants head coach John Harbaugh may be wishing he figured out a way to hire his nephew Jay as his team's special teams coach.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-13T22:53:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-second-td-puts-seahawks-up-31-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigbas-second-td-puts-seahawks-up-31-10",
+      "title": "Jaxon Smith-Njigba's second TD puts Seahawks up 31-10",
+      "body_text": "Seahawks wide receiver Jaxon Smith-Njigba had an uncharacteristically quiet game in the Week 13 win over the Cowboys, but he's back to his old self against the Giants this Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-13T23:46:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-ty-okada-out-with-a-knee-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-ty-okada-out-with-a-knee-injury",
+      "title": "Seahawks rule Ty Okada out with a knee injury",
+      "body_text": "The Seahawks will be down a starting safety for the rest of Sunday's game against the Giants.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T00:02:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ty Okada",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0038765"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-ngiba-scores-three-times-as-seahawks-rout-giants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-ngiba-scores-three-times-as-seahawks-rout-giants",
+      "title": "Jaxon Smith-Njigba scores three times as Seahawks rout Giants",
+      "body_text": "The 38-10 win moves Seattle to 8-5 on the season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T00:39:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Giants The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot",
+      "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
+      "body_text": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-13T22:18:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Devin Bush",
+        "Cam Lewis",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0035525",
+        "00-0035357"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rushing-td-gives-packers-17-7-lead-over-bills",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-rushing-td-gives-packers-17-7-lead-over-bills",
+      "title": "Jordan Love rushing TD gives Packers 17-7 lead over Bills",
+      "body_text": "Green Bay has extended its lead over Buffalo.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T02:34:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jordan Love",
+        "Bills Green"
+      ],
+      "resolved_player_ids": [
+        "00-0036264"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-take-10-7-lead-but-tucker-kraft-gets-carted-due-to-knee-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-take-10-7-lead-but-tucker-kraft-gets-carted-due-to-knee-injury",
+      "title": "Packers take 10-7 lead, but Tucker Kraft gets carted due to knee injury",
+      "body_text": "The Packers have taken the lead over the Bills early in the second quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T02:11:24+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tucker Kraft",
+        "The Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0038996"
+      ],
+      "team_hint": "BUF"
+    }
+  ]
+}

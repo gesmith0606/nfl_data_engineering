@@ -1,0 +1,534 @@
+{
+  "fetch_run_id": "8ced3338-9c57-4614-808b-0d27934bb694",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-14T12:19:38.157123+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "8add8c35-c523-48fe-b0bc-e3e4b6eabf16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+      "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+      "body_text": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "author": "John Breech",
+      "published_at": "2026-12-14T05:09:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "ddb60cac-8678-4699-816b-2406a98a5677",
+      "url": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
+      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+      "body_text": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T03:17:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Chargers Justin"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "1910e62f-dfe4-4558-88db-dc0c0580be76",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "body_text": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-14T02:41:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "0292ca97-f908-451b-8dfa-27f055279cd3",
+      "url": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
+      "title": "Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history",
+      "body_text": "Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami",
+      "author": "John Breech",
+      "published_at": "2026-12-14T01:58:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "9fb7fe5f-86df-43e0-abe8-a8a77e02e1e2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-overreactions-demeco-ryans-toast-chiefs-frauds-two-end-of-season-honors/",
+      "title": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "body_text": "One star running back isn't getting the love he deserves",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T01:14:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Are Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "db3fb9ea-8051-4a89-be8b-4b9c6893d9e7",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-14T00:42:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bills Sunday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "6d56be95-5e64-4fd0-bf97-f16a89e96a51",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bills-Packers, NFL Week 14 Sunday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T00:32:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "f51078d4-9005-42c2-bd34-161a75d46546",
+      "url": "https://www.cbssports.com/nfl/news/panthers-chuba-hubbard-declares-bryce-young-get-paid-career-day-what-qb-sign/",
+      "title": "Panthers' Chuba Hubbard declares Bryce Young is 'going to get paid' after career day. What could QB sign for?",
+      "body_text": "Young threw a career-high four passing touchdowns, and he is having the best season of his career prior to contract year in 2027",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T00:23:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chuba Hubbard",
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0036555",
+        "00-0039150"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "669980a5-bee9-4f86-b526-2f45d6cc5151",
+      "url": "https://www.cbssports.com/prediction/news/bills-packers-odds-picks-prediction-time-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Bills vs. Packers odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $25 bonus on SNF",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Packers vs. Bills in NFL Week 14",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-14T00:21:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "56383094-6a86-482f-8031-f615d09d2c05",
+      "url": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+      "title": "Bills vs. Packers prediction, odds, betting preview, start time: Sunday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Packers vs. Bills on Sunday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-14T00:16:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "7d37cd8d-c90b-4d05-a193-e51dd3265102",
+      "url": "https://www.cbssports.com/prediction/news/bills-vs-packers-odds-sunday-night-football-preview-best-kalshi-promo-code-cbssports55-55-bonus/",
+      "title": "Bills vs. Packers odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "Here are the prediction markets available at Kalshi for Bills-Packers SNF in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T00:14:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "fbc2307c-55af-4b2e-a715-7c560913c52c",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-bills-vs-packers-nfl-week-14-sunday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Bills vs. Packers on NFL Week 14 Sunday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFL Week 14 Bills vs. Packers SNF matchup",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T23:55:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "2b12b4fa-660e-4e6f-8985-2c1f082995ec",
+      "url": "https://www.cbssports.com/nfl/news/saints-eliminated-nfl-playoff-will-new-orleans-fire-kellen-moore-mickey-loomis/",
+      "title": "Saints eliminated from NFL playoff contention: Will New Orleans fire Kellen Moore, Mickey Loomis?",
+      "body_text": "Sweeping changes could be in store for a bottom-dweller in the NFL's worst division",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-13T23:19:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will New",
+        "Kellen Moore",
+        "Mickey Loomis"
+      ],
+      "resolved_player_ids": [
+        "00-0029234"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "0ad04852-aba0-4851-8562-edf8a76e7222",
+      "url": "https://www.cbssports.com/nfl/news/cam-ward-qb-titans-rebuild-2027-nfl-draft/",
+      "title": "Cam Ward is playing like one of the NFL's best QBs -- did the Titans' rebuild just get a whole lot easier?",
+      "body_text": "History offers reasons to believe in Ward's turnaround, and Tennessee has the draft capital to build a winner around him",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-13T23:05:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "a6dba840-a37c-43d7-96dd-be5c45c518cc",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-winners-losers-bengals-offensive-balance-victory-ravens-keep-crumbling/",
+      "title": "NFL Week 14 winners and losers: Bengals find offensive balance in marquee victory, Rams fall apart",
+      "body_text": "The best and worst across the league on Sunday included Cincinnati's most impressive win of the season and another Baltimore collapse",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-14T00:53:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "33075df2-2fb2-48e9-89c4-835d620e3aa5",
+      "url": "https://www.cbssports.com/nfl/news/ranking-craziest-finishes-week-14-buccaneers-broncos-commanders/",
+      "title": "Ranking craziest finishes of Week 14: Buccaneers, Broncos, Commanders get walk-off wins",
+      "body_text": "Plus, the Texans make the wrong kind of history",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-13T22:55:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "54aa62d6-44f0-4a58-88b8-553fb87bbfa5",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-packers-nfl-sunday-night-football-betting/",
+      "title": "Use DraftKings promo code to get $150 in bonus bets for Bills-Packers, NFL Sunday Night Football betting",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL Week 14",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-13T22:27:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "a6b62374-977f-4e22-a0d7-0e80c259ce7e",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-nfl-week-14-bills-vs-packers-sunday-night-football/",
+      "title": "Use FanDuel promo code to get $200 bonus bets for NFL Week 14, Bills vs. Packers on Sunday Night Football",
+      "body_text": "Sign up to wager on Sunday with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T22:23:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "bd4143f7-dfa9-4617-8f9d-c633186aaf69",
+      "url": "https://www.cbssports.com/nfl/news/watch-bears-score-wild-touchdown-caleb-williams-luther-burden-iii-steals-interception/",
+      "title": "WATCH: Bears score wild touchdown after Caleb Williams avoids sack, Luther Burden III steals away interception",
+      "body_text": "One of the wackiest plays you'll see this season!",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-13T20:37:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Luther Burden III"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0040735"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "63ed461b-ec46-49a4-98c7-27d3a9c90281",
+      "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+      "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs' matchup vs. Bengals",
+      "body_text": "Kelce was clearly distraught over something, and he let his coaches know about it",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-13T19:43:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Travis Kelce",
+        "Andy Reid",
+        "Bengals Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7461b6a2-21ee-40f7-9b8c-435bdb05d995",
+      "url": "https://www.cbssports.com/prediction/news/rams-vs-49ers-odds-week-14-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "title": "Rams vs. 49ers odds, Week 14 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "Here's a closer look at the top trading markets available at Kalshi for Rams vs. 49ers as part of NFL Week 14 on Sunday",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T19:40:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "d1b774cb-3ae6-498f-a782-040e462e6883",
+      "url": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+      "title": "Chuck Clark loses his mind: Lions safety ejected for throwing punch at JC Latham, rushes field after ejection",
+      "body_text": "Chuck Clark lost his absolute mind during a timeout in the second quarter",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-13T22:45:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chuck Clark"
+      ],
+      "resolved_player_ids": [
+        "00-0033294"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a21b66a9-aad9-4e14-a80a-e8a9dd1f115c",
+      "url": "https://www.cbssports.com/prediction/news/giants-vs-seahawks-odds-week-14-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "title": "Giants vs. Seahawks odds, Week 14 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "Here are the prediction markets available at Kalshi for Giants vs. Seahawks in NFL Week 14 on Sunday",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-13T19:23:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "e995d01c-3a0a-47a2-8ef3-740a3bf81883",
+      "url": "https://www.cbssports.com/nfl/news/mike-tomlins-coaching-future-possible-roadblock-could-prevent-teams-from-hiring/",
+      "title": "Mike Tomlin's coaching future: NFL teams looking to hire former Steelers coach face possible roadblock",
+      "body_text": "Tomlin's contract with the Steelers makes things complicated",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-14T03:52:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Tomlin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "d15f8d89-f8be-42be-9997-6f7a79a35f1f",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/",
+      "title": "NFL Week 14 expert picks, best bets, odds: Will the Seahawks rout the Giants? Who wins Rams or 49ers?",
+      "body_text": "CBSSports.com and SportsLine break down every single NFL game in Week 14",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-13T18:01:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "d2c04ed8-e6b9-46bc-b2ec-b76e86745c89",
+      "url": "https://www.cbssports.com/betting/news/colts-vs-eagles-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets/",
+      "title": "Colts vs. Eagles odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "body_text": "Here's everything bettors need to know for Colts vs. Eagles in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-13T17:23:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2c822e0f-5f72-4419-88bd-57b2a053b1ac",
+      "url": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets/",
+      "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "body_text": "Here's everything bettors need to know for Broncos vs. Jets in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T17:22:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "4d73d444-b17d-4593-bfa5-fb9650093031",
+      "url": "https://www.cbssports.com/prediction/news/bears-vs-dolphins-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Bears vs. Dolphins odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Bears vs. Dolphins in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-13T17:21:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "4e57b939-3e03-4822-9a72-a66337031c25",
+      "url": "https://www.cbssports.com/betting/news/chiefs-vs-bengals-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
+      "title": "Chiefs vs. Bengals odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
+      "body_text": "Here's everything bettors need to know for Chiefs vs. Bengals in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-13T17:20:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "14fae28f-03a9-4428-8c00-1e4cab9bd172",
+      "url": "https://www.cbssports.com/prediction/news/titans-vs-lions-odds-week-14-nfl-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/",
+      "title": "Titans vs. Lions odds, Week 14 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Titans vs. Lions in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-13T17:17:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "713c73fc-9f7d-455d-bd52-b92295066001",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-lines-spreads-odds-totals/",
+      "title": "Week 14 NFL odds, lines, totals, spreads for every game, including Chiefs-Bengals, Rams-49ers, more",
+      "body_text": "See the latest Week 14 NFL odds, spreads, moneylines and totals for every game, including Bengals-Chiefs, 49ers-Rams and Packers-Bills.",
+      "author": "Dustin Baker",
+      "published_at": "2026-12-13T17:02:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "bb938d4f-a9f2-48af-be65-8108fccaec77",
+      "url": "https://www.cbssports.com/nfl/news/patriots-tommy-devito-could-miss-upcoming-game-vs-chiefs-with-rib-injury/",
+      "title": "Patriots' Tommy DeVito could miss upcoming game vs. Chiefs with rib injury, per report",
+      "body_text": "Behren Morton and Brandon Allen are New England's current QB options if DeVito can't go",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-13T17:16:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Behren Morton",
+        "Brandon Allen",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0032434"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "85076612-e192-43ac-a36b-ee0fd789e94b",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-betting-advice-spread-picks-game-predictions-week-14-2026/",
+      "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-13T16:44:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "f87d59bb-619c-4c8e-aaae-ab130fead065",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-sunday-december-13/",
+      "title": "Week 14 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 13",
+      "body_text": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-13T16:33:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Top Week",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "e5921187-c1b9-4507-97c8-345ea39da784",
+      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-14-2026-expert-ats-picks-best-bets-predictions-player-props-for-dec-13/",
+      "title": "NFL picks against the spread, Week 14 2026: Expert ATS picks, best bets, predictions, player props for Dec. 13",
+      "body_text": "The SportsLine experts have locked in their top Week 14 picks from this week's NFL schedule. See who they are backing and fading here",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-13T16:29:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ba9032e6-31e7-4db1-a516-79a34db25e63",
+      "url": "https://www.cbssports.com/betting/news/bills-vs-packers-picks-predictions-player-props-brinsons-nfl-week-14-best-bets-for-sunday-night-football/",
+      "title": "Bills vs. Packers picks, predictions, player props: Brinson's NFL Week 14 best bets for Sunday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday Night Football as the Bills visit the Packers in NFL Week 14",
+      "author": "Will Brinson",
+      "published_at": "2026-12-13T15:00:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    }
+  ]
+}

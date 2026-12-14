@@ -1,0 +1,498 @@
+{
+  "fetch_run_id": "8ced3338-9c57-4614-808b-0d27934bb694",
+  "source": "rss_espn_news",
+  "fetched_at": "2026-12-14T12:19:35.741638+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 32,
+  "items": [
+    {
+      "external_id": "US-EN-50736856",
+      "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+      "title": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
+      "body_text": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+      "author": "Nick Suss and Rob Demovsky",
+      "published_at": "2026-12-14T05:01:24+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Josh Allen",
+        "Packers The",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-50777875",
+      "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+      "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+      "body_text": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+      "author": "Nick Suss",
+      "published_at": "2026-12-14T07:35:49+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "With Bills",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-50777989",
+      "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
+      "title": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
+      "body_text": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
+      "author": "Rob Demovsky",
+      "published_at": "2026-12-14T07:35:49+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-50774742",
+      "url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
+      "title": "With Deion on hand, Shedeur on mark again in another Browns win",
+      "body_text": "Shedeur Sanders completed 30 of 33 passes for 235 yards and one touchdown in the Browns' 27-13 win.",
+      "author": "Daniel Oyefusi",
+      "published_at": "2026-12-14T07:35:49+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "With Deion",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "US-EN-50775346",
+      "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
+      "title": "Mayfield stuns Ravens, throws 1st walk-off TD pass in Bucs' history",
+      "body_text": "Mayfield made some dramatic history to keep the Buccaneers in the playoff hunt and extend the Ravens' misery in close games.",
+      "author": "Jamison Hensley",
+      "published_at": "2026-12-14T07:35:49+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "US-EN-50771663",
+      "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+      "title": "Lions' Clark hopes to avoid suspension after losing his cool following ejection",
+      "body_text": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
+      "author": "Eric Woodyard",
+      "published_at": "2026-12-14T07:35:50+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Chuck Clark"
+      ],
+      "resolved_player_ids": [
+        "00-0033294"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "US-EN-50776812",
+      "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
+      "title": "49ers (12-1) wrap up NFC West with 4 games left, have sights on top seed",
+      "body_text": "The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
+      "author": "Nick Wagoner",
+      "published_at": "2026-12-14T07:35:50+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "US-EN-50777048",
+      "url": "https://www.espn.com/nfl/story/_/id/50777048/justin-herbert-best-game-season-chargers-rout-raiders",
+      "title": "'Vintage Justin Herbert' on display in Chargers' 1st game since McDaniel exit",
+      "body_text": "Quarterback Justin Herbert threw for a season-high 272 yards and accounted for four touchdowns in the Chargers' first game since firing offensive coordinator Mike McDaniel, a 41-18 win over the Raiders.",
+      "author": "Alanis Thames",
+      "published_at": "2026-12-14T07:35:50+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Vintage Justin",
+        "Quarterback Justin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "US-EN-50775182",
+      "url": "https://www.espn.com/nfl/story/_/id/50775182/anthony-richardson-sr-reflects-journey-colts-win",
+      "title": "Richardson: Tears at end of Colts' win reflective of my journey, team's support",
+      "body_text": "Anthony Richardson Sr., the once-embattled ex-first-round pick, had tears of joy streaming down his face near the end of the Colts' 27-0 win vs. the Eagles.",
+      "author": "Stephen Holder",
+      "published_at": "2026-12-14T07:35:50+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Anthony Richardson Sr"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "US-EN-50773100",
+      "url": "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
+      "title": "😈 Colts turn Philly-themed jabs into the best of NFL Week 14's trolls",
+      "body_text": "The Colts went full Philly on the Eagles, while the Panthers went in the archives after scoring 52 points.",
+      "author": "ESPN Staff",
+      "published_at": "2026-12-14T07:35:50+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Colts"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "US-EN-50770979",
+      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "title": "Big questions from NFL Week 14: What's left for the 49ers? Browns' ceiling with Shedeur Sanders?",
+      "body_text": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "author": "NFL Nation",
+      "published_at": "2026-12-14T00:59:13+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "US-EN-50770748",
+      "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+      "title": "Will we see a Burrow-Mahomes sequel? Sorting Week 14 NFL overreactions",
+      "body_text": "Is a Joe Burrow-Patrick Mahomes AFC title game rematch coming? Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
+      "author": "Dan Graziano",
+      "published_at": "2026-12-14T00:59:13+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Sorting Week",
+        "Joe Burrow",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0033873"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "US-EN-50771422",
+      "url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+      "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+      "body_text": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
+      "author": "Michael DiRocco",
+      "published_at": "2026-12-14T12:12:17+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Is Trevor",
+        "Liam Coen"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "US-EN-50776574",
+      "url": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
+      "title": "Quiet by nature, loud in impact: How Patrick Graham is energizing the Steelers' defense",
+      "body_text": "Entering Monday's showdown with the Jaguars, Pittsburgh's D-coordinator is \"a really good leader of men.\"",
+      "author": "Brooke Pryor",
+      "published_at": "2026-12-14T12:12:17+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "How Patrick",
+        "Entering Monday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "US-EN-50777334",
+      "url": "https://www.espn.com/nfl/story/_/id/50777334/seahawks-sam-darnold-breaks-5-tds-vs-giants",
+      "title": "Seahawks elated to see Darnold hit stride with 5 TDs: 'Just a baller'",
+      "body_text": "After injuries and interceptions defined Sam Darnold's first three months, his teammates were happy to revel in his five-touchdown performance Sunday.",
+      "author": "Brady Henderson",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "US-EN-50774410",
+      "url": "https://www.espn.com/nfl/story/_/id/50774410/eagles-players-throw-support-glue-nick-sirianni",
+      "title": "Eagles players throw support behind 'glue' Sirianni after shutout loss to Colts",
+      "body_text": "Eagles players threw their support behind coach Nick Sirianni after being shut out at home 27-0 by the Colts on Sunday.",
+      "author": "Tim McManus",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Colts Eagles",
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "US-EN-50775781",
+      "url": "https://www.espn.com/nfl/story/_/id/50775781/broncos-win-17th-straight-one-score-game-regular-season",
+      "title": "For Broncos, latest one-score win proof late-game heroics 'not an accident'",
+      "body_text": "Sunday was the 17th consecutive time the Broncos have won a one-score game in the regular season, something Sean Payton said isn't an accident.",
+      "author": "Jeff Legwold",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "For Broncos",
+        "Sean Payton"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "US-EN-50776564",
+      "url": "https://www.espn.com/nfl/story/_/id/50776564/rams-matthew-stafford-eases-worries-ailing-elbow",
+      "title": "Rams' Stafford eases worries about ailing elbow: Ball coming out just fine",
+      "body_text": "Rams QB Matthew Stafford said his ailing elbow isn't affecting his ability to make throws to all parts of the field.",
+      "author": "Sarah Barshop",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "US-EN-50776778",
+      "url": "https://www.espn.com/nfl/story/_/id/50776778/bears-vow-better-sloppy-win-vs-one-win-dolphins",
+      "title": "Bears vow to be better after sloppy victory vs. 1-win Dolphins",
+      "body_text": "The Bears admitted they were far from their best in a narrow 29-23 victory over the one-win Dolphins but were ultimately satisfied to extend their league-best winning streak.",
+      "author": "Courtney Cronin",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Dolphins The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "US-EN-50775063",
+      "url": "https://www.espn.com/nfl/story/_/id/50775063/joe-burrow-win-vs-chiefs-big-bengals-already-contenders",
+      "title": "Burrow: Win over Chiefs 'big,' but Bengals already considered selves contenders",
+      "body_text": "The notion that Sunday's 30-20 victory over the Chiefs was required to instill self-confidence with the Bengals felt like \"hyperbole\" to quarterback Joe Burrow.",
+      "author": "Ben Baby",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50775959",
+      "url": "https://www.espn.com/nfl/story/_/id/50775959/mahomes-takes-blame-endzone-int-recent-4th-quarter-woes",
+      "title": "Mahomes takes blame for end zone INT, recent fourth-quarter woes",
+      "body_text": "Patrick Mahomes took the blame for a late-game INT at the 2-yard line while acknowledging the Chiefs' recent struggles in the fourth quarter of close games.",
+      "author": "Nate Taylor",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50771895",
+      "url": "https://www.espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
+      "title": "Bears' win over Fins marred by several key injuries, including to LB Bush (knee)",
+      "body_text": "Bears linebacker Devin Bush was ruled out because of an injury to his right knee, one of several key injuries Chicago suffered Sunday.",
+      "author": "Courtney Cronin",
+      "published_at": "2026-12-14T07:36:25+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Devin Bush"
+      ],
+      "resolved_player_ids": [
+        "00-0035525"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "US-EN-FFSundayHighLows-50774344",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50774344/nfl-week-14-fantasy-football-winners-losers-injuries-rankings-more",
+      "title": "Fantasy winners and losers: Chuba Hubbard, Jameson Williams come up big",
+      "body_text": "Jaxon Smith-Njigba, Chuba Hubbard and Josh Allen propelled fantasy teams in Week 14, while Kenneth Walker III and DeVonta Smith were among the biggest disappointments.",
+      "author": "Matt Bowen and Tristan H. Cockcroft",
+      "published_at": "2026-12-14T00:39:48+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Chuba Hubbard",
+        "Jameson Williams",
+        "Jaxon Smith",
+        "Josh Allen",
+        "Kenneth Walker III"
+      ],
+      "resolved_player_ids": [
+        "00-0036555",
+        "00-0037240",
+        "00-0034857",
+        "00-0038134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-40699880",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Leading scorers for Week 14 through Sunday's early games",
+      "body_text": "Here are the leading fantasy scorers through Week 14.",
+      "author": "ESPN Fantasy",
+      "published_at": "2026-12-14T00:39:48+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50705161",
+      "url": "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history",
+      "title": "What are the best catches in Super Bowl history? Let's rank the top 10",
+      "body_text": "Ahead of Super Bowl LXI, we ranked the most iconic catches in the big game -- from David Tyree's helmet catch to Santonio Holmes' toe-tapper.",
+      "author": "John Keim and Nick Wagoner",
+      "published_at": "2026-12-14T07:40:24+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Super Bowl",
+        "David Tyree",
+        "Santonio Holmes"
+      ],
+      "resolved_player_ids": [
+        "00-0021927",
+        "00-0024240"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50744251",
+      "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+      "title": "The anguish (and hope) of the NFL's most heartbroken fanbases",
+      "body_text": "In an ESPN survey, fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of Super Bowl disappointment.",
+      "author": "Mike Kaye",
+      "published_at": "2026-12-14T07:40:24+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "US-EN-50775200",
+      "url": "https://www.espn.com/nfl/story/_/id/50775200/jets-cover-0-blitz-loss-broncos",
+      "title": "'It sucks': How the Jets' costly Cover 0 blitz delivered another painful loss",
+      "body_text": "New York is 2-6 in one-score games, with the latest against the Broncos cementing another losing season.",
+      "author": "Rich Cimini",
+      "published_at": "2026-12-14T03:59:14+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "US-EN-50734997",
+      "url": "https://www.espn.com/nfl/story/_/id/50734997/cornerback-scores-new-coverage-metrics-stats-positioning",
+      "title": "Unveiling our NFL cornerback scores metric -- a new way to size up coverage: How it works, takeaways",
+      "body_text": "ESPN's cornerback scores grade positioning before the throw, ability to deter targets and what happens when the ball comes in a CB's direction.",
+      "author": "Seth Walder",
+      "published_at": "2026-12-12T21:35:42+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50742950",
+      "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
+      "title": "Solak picks 10 races to watch in the NFL's final weeks: NFC North, DPOY, more",
+      "body_text": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+      "author": "Ben Solak",
+      "published_at": "2026-12-12T21:35:42+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Can Jeffery",
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50718091",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "title": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline Week 14 uniforms",
+      "body_text": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "author": "Anthony Gharib",
+      "published_at": "2026-12-14T00:38:32+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "US-EN-50733737",
+      "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+      "title": "NFL playoff clinching scenarios: Which teams can secure a postseason berth in Week 14?",
+      "body_text": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
+      "author": "ESPN staff",
+      "published_at": "2026-12-14T06:14:41+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-49745176",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "title": "NFL playoff picture: Updated projections, chances to make the postseason",
+      "body_text": "With Week 14 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "author": "ESPN staff",
+      "published_at": "2026-12-14T06:14:41+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "With Week",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}
