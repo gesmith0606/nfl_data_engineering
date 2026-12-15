@@ -1,0 +1,768 @@
+{
+  "fetch_run_id": "d0f5ed08-2827-4a55-8fb2-0f2ebba27ff8",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-15T12:18:49.725222+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "0ff6bfcc-85db-3c9b-8bfb-2fa9a5bbb1df",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-hc-mike-lafleur-hot-120000751.html",
+      "title": "Is Cardinals HC Mike LaFleur on the hot seat? Short answer: Nope",
+      "body_text": "First year head coach has had plenty of challenges",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Cardinals",
+        "Nope First"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "366538f7-1146-39ca-8b6f-94daa8b5860f",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-david-bailey-120000983.html",
+      "title": "New York Jets News: David Bailey Makes Even More NFL History",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "David Bailey",
+        "Makes Even",
+        "History Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "58a6222e-8f1a-3061-9e80-ee8eada21601",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-brian-schottenheimer-teases-120000777.html",
+      "title": "Cowboys news: Brian Schottenheimer teases personnel changes post-bye",
+      "body_text": "Here is today’s Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "956e19d7-56ca-3050-b88c-fd05b0cb5f11",
+      "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-steelers-27-9-120000113.html",
+      "title": "5 takeaways from the Steelers’ 27-9 loss to the Jacksonville Jaguars",
+      "body_text": "Takeaways, overreactions and analysis from the Steelers’ Week 14 loss.",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a7f0e7c8-14fe-3147-92de-554639f4a8eb",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-tuesday-trenches-resilience-120000099.html",
+      "title": "Bengals Tuesday Trenches: Resilience",
+      "body_text": "The Bengals made a statement on Sunday with their 30-20 win over the Chiefs on Sunday.",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Tuesday",
+        "Resilience The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b727cb4d-0378-3931-9c16-59b9243be12c",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-evaluating-team-120000732.html",
+      "title": "Tennessee Titans news: Evaluating the team’s latest loss",
+      "body_text": "The Tennessee Titans are picking up the pieces after their loss against the Detroit Lions.",
+      "author": "",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "The Tennessee",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "49c82e48-417d-34f3-a9b3-95347233287d",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-jaguars-win-115551645.html",
+      "title": "NFL playoff picture: What Jaguars’ win over Steelers means in Week 14",
+      "body_text": "Here’s what the Jaguars’ win over the Steelers means for the AFC playoff chase",
+      "author": "",
+      "published_at": "2026-12-15T11:55:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "aa910442-77a4-3bbe-bd39-f80d7f9d18f3",
+      "url": "https://sports.yahoo.com/nfl/articles/concerning-detroit-lions-offensive-line-114522275.html",
+      "title": "How concerning are the Detroit Lions’ offensive line injuries?",
+      "body_text": "Can the Detroit Lions survive the injuries along the offensive line?",
+      "author": "",
+      "published_at": "2026-12-15T11:45:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "c470fa43-d6f3-3e6a-aa9a-dd4d1b16669c",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-113217684.html",
+      "title": "NFL power rankings Week 15: How far do Steelers fall after blowout loss to Jaguars?",
+      "body_text": "Pittsburgh may be projected to reach playoffs, but Steelers aren't in top 14 of our power poll.",
+      "author": "",
+      "published_at": "2026-12-15T11:32:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "0e268e4b-16f9-3adb-8ca5-fafdef5c87b2",
+      "url": "https://sports.yahoo.com/nfl/articles/writing-wall-patriots-releasing-christian-110752354.html",
+      "title": "Writing was on the wall for Patriots releasing Christian Barmore",
+      "body_text": "Notes and thoughts on the Patriots’ snap counts from their 10-9 loss to the Vikings.",
+      "author": "",
+      "published_at": "2026-12-15T11:07:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christian Barmore"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "049522f9-f5dc-3037-844b-b10702a55fe0",
+      "url": "https://sports.yahoo.com/nfl/articles/cincinnati-now-near-lock-nfl-110000136.html",
+      "title": "Cincinnati now a near-lock to make NFL Playoffs",
+      "body_text": "Right in the thick of it.",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoffs Right"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2059682b-aeea-31fe-9e8f-a407b375a456",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-wins-losses-injuries-110000062.html",
+      "title": "The Bear’s Den: Wins & Losses, Injuries and Ben Johnson",
+      "body_text": "Ben Johnson didn’t do the Stanky Leg following a sub-par performance with injuries, but Chicago still got the win",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Ben Johnson",
+        "Stanky Leg"
+      ],
+      "resolved_player_ids": [
+        "00-0034557"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "3d842211-417b-3732-bec9-f0552603ce79",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-closing-book-110000201.html",
+      "title": "Cleveland Browns news: Closing the book on the win over Atlanta",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 15 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Atlanta The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "576da3ea-6aa4-31d6-8e7e-7e05b618f7c0",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-15-110000960.html",
+      "title": "NFL Power Rankings for Week 15: Bears get big NFC wake-up call",
+      "body_text": "The Bears better keep their eyes on the windshield and not in the rearview mirror.",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7c6bbc46-e102-381e-95e1-813f7870a0c4",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-chiefs-mystique-gone-110000556.html",
+      "title": "Chiefs News: Is the Chiefs’ mystique gone?",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "a0646a89-758f-3f0a-8442-fe10b7883a75",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-considering-110000293.html",
+      "title": "NY Giants news: Giants considering kicking options, injuries mount, more",
+      "body_text": "New York Giants headlines for Tuesday",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "f080bb52-c937-386e-8dc6-97c438fa88c9",
+      "url": "https://sports.yahoo.com/nfl/articles/horse-tracks-broncos-come-behind-110000913.html",
+      "title": "Horse Tracks: Broncos’ come-from-behind wins are ‘not by accident’",
+      "body_text": "The Denver Broncos didn’t stumble into another late win over the New York Jets. If you listen to Sean Payton … they basically planned for it. At least…they practiced for it. A day after the Broncos rallied at MetLife Stadium, Payton pointed out that the situational work in practice is what shapes how the Broncos […]",
+      "author": "",
+      "published_at": "2026-12-15T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Horse Tracks",
+        "The Denver",
+        "New York",
+        "Sean Payton"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "16b6b8f9-1f09-37a7-88dd-8f55c61df89c",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-charging-ahead-los-100000580.html",
+      "title": "Golden Nuggets: We’re charging ahead to Los Angeles",
+      "body_text": "Your daily San Francisco 49ers news for Tuesday, December 15th, 2026",
+      "author": "",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Los Angeles",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "7438b769-5f8d-3eac-a957-6b2f1dc387d9",
+      "url": "https://sports.yahoo.com/nfl/articles/three-reasons-jaguars-beat-steelers-085008401.html",
+      "title": "Three reasons the Jaguars beat the Steelers",
+      "body_text": "The Jaguars smothered the Steelers for their ninth win of the season",
+      "author": "",
+      "published_at": "2026-12-15T08:50:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Steelers The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "65481138-8ead-33e6-b6b0-8be1568b719c",
+      "url": "https://sports.yahoo.com/nfl/articles/ways-position-eagles-final-4-070000188.html",
+      "title": "Ways at each position Eagles can make final 4 games more watchable for fans",
+      "body_text": "The Eagles are coming to the end of a miserable 2026 season but can at least use these last four games for evaluation.",
+      "author": "",
+      "published_at": "2026-12-15T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ec6f8005-cdfb-30aa-b0a1-e200600263cf",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-snap-counts-deeper-pathetic-070000191.html",
+      "title": "Eagles snap counts: Deeper into pathetic offensive performance",
+      "body_text": "The Eagles had just 46 snaps and ran just 45 offensive plays in their shutout loss to the Colts.",
+      "author": "",
+      "published_at": "2026-12-15T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ffb0468d-b120-3003-84cc-e281ae3a81c2",
+      "url": "https://sports.yahoo.com/nfl/articles/weeks-roobs-eagles-stats-arrived-070000898.html",
+      "title": "This week's Roob's Eagles Stats has arrived; enter at your own risk",
+      "body_text": "The Eagles' anemic offense, a Zach Ertz record and more highlight this week's Roob's Stats.",
+      "author": "",
+      "published_at": "2026-12-15T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Stats",
+        "The Eagles",
+        "Zach Ertz"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "cba81398-b892-4a37-bc2e-ac20c3ef673c",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/trevor-lawrence-in-concussion-protocol-after-leading-jaguars-to-dominant-win-over-steelers-063807556.html",
+      "title": "Trevor Lawrence in concussion protocol after leading Jaguars to dominant win over Steelers",
+      "body_text": "Trevor Lawrence played the entire game on Monday night, and powered Jacksonville to a convincing 27-9 win.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-15T06:38:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Steelers Trevor"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c2aff0b8-4f5e-3c36-8c16-6eb9408b6904",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-concussion-062944004.html",
+      "title": "Jaguars QB Trevor Lawrence is in concussion protocol",
+      "body_text": "This is not a drill.",
+      "author": "",
+      "published_at": "2026-12-15T06:29:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "83597147-8453-316d-911d-b683544a5110",
+      "url": "https://sports.yahoo.com/nfl/articles/dk-metcalf-talking-mad-t-062414224.html",
+      "title": "DK Metcalf ‘talking mad s–t’ to Travis Hunter after violent ‘MNF’ tussle in Jaguars-Steelers clash",
+      "body_text": "Travis Hunter appeared to get under the skin of DK Metcalf enough that the two got chippy with each other late in the fourth quarter and exchanged some words after the final whistle.",
+      "author": "",
+      "published_at": "2026-12-15T06:24:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "2465df58-9075-32c6-8445-409c4ff114dc",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthys-steelers-offense-problem-054953228.html",
+      "title": "Mike McCarthy's Steelers offense is a problem - with or without Aaron Rodgers",
+      "body_text": "Mike McCarthy was expected to bring an offensive renaissance, Instead, the Steelers are foundering an the playoffs loom.",
+      "author": "",
+      "published_at": "2026-12-15T05:49:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "9a19fb2a-cfdd-3b5b-8c6c-ef14f0545969",
+      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-enters-concussion-protocol-054911865.html",
+      "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+      "body_text": "Team announced the development following the game.",
+      "author": "",
+      "published_at": "2026-12-15T05:49:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "2a7d3b70-e943-3830-b958-cc7f59e4f2c8",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-27-9-loss-053830520.html",
+      "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to &quot;clean our own house&quot;",
+      "body_text": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+      "author": "",
+      "published_at": "2026-12-15T05:38:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Steelers",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "7fa6dbb0-298c-317f-8fcd-0829dbf1ea90",
+      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-lands-concussion-protocol-053504200.html",
+      "title": "Trevor Lawrence lands in concussion protocol after Jaguars' win over Steelers",
+      "body_text": "Despite finishing out Monday's win over the Steelers, Jaguars QB Trevor Lawrence landed in concussion protocol after the game, the team announced.",
+      "author": "",
+      "published_at": "2026-12-15T05:35:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Steelers Despite"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "efd6a6fd-c2c9-410c-a43d-9f49307f9d93",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/travis-hunter-gets-into-physical-heated-exchange-with-dk-metcalf-in-win-over-steelers-im-just-out-here-having-fun-053416035.html",
+      "title": "Travis Hunter gets into physical, heated exchange with DK Metcalf in win over Steelers: 'I'm just out here having fun'",
+      "body_text": "Travis Hunter and DK Metcalf met at midfield after the Jaguars' win on Monday night and kept talking after their fourth-quarter exchange.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-15T05:34:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "0de98160-c4c5-340c-ad99-b3bf80970cce",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-stock-report-27-9-051500006.html",
+      "title": "Steelers stock report after 27-9 loss to Jaguars",
+      "body_text": "Pittsburgh Steelers stock report after their 27-9 loss to the Jacksonville Jaguars.",
+      "author": "",
+      "published_at": "2026-12-15T05:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars Pittsburgh",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "77365101-992a-49f8-84d7-e5041432be68",
+      "url": "https://sports.yahoo.com/fantasy/article/playoff-trust-meter-are-justin-herbert-and-anthony-richardson-back-050526240.html",
+      "title": "Playoff Trust Meter: Are Justin Herbert and Anthony Richardson back?!",
+      "body_text": "The fantasy regular season is reaching its conclusion and it’s time to pivot to the most important time of the year. The fantasy playoffs. But first, Matt Harmon and Hayden Winks breakdown all the fantasy takeaways between the Steelers and Jaguars on MNF. Then, Harmon and Justin Boone launch the ‘Fantasy Playoff Trust Meter’ to determine which players you can trust and can’t trust in your lineups in Week 15. To end the show, Boone shares his top ten waiver adds for Week 15.",
+      "author": "Matt Harmon,Justin Boone",
+      "published_at": "2026-12-15T05:05:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Trust",
+        "Are Justin",
+        "Anthony Richardson",
+        "Matt Harmon",
+        "Hayden Winks",
+        "Justin Boone",
+        "Fantasy Playoff",
+        "Trust Meter"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "007d903b-5e04-3095-accd-ed659b38e4a4",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-103313596.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "body_text": "The 49ers clinched the NFC West.",
+      "author": "",
+      "published_at": "2026-12-15T05:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "ad09bb17-3fb8-39ec-b156-457eff6bc73a",
+      "url": "https://sports.yahoo.com/betting/articles/jaguars-vs-texans-odds-opening-045658554.html",
+      "title": "Jaguars vs. Texans odds: Opening lines for Week 15 matchup",
+      "body_text": "Put ‘em in the dirt, Jags!",
+      "author": "",
+      "published_at": "2026-12-15T04:56:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "4ae31ca5-55a8-3ed2-ba75-89317e63c52e",
+      "url": "https://sports.yahoo.com/nfl/articles/monday-night-heres-where-raiders-044637566.html",
+      "title": "After Monday night, heres where the Raiders sit in the AFC playoff standings",
+      "body_text": "Where do the Raiders sit in the AFC Wild Card race after Week 14?",
+      "author": "",
+      "published_at": "2026-12-15T04:46:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "After Monday",
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "e91be0aa-4a32-3f34-9c62-f2a5665ffb56",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-grades-jaylen-warren-disappears-042826558.html",
+      "title": "Steelers grades: Jaylen Warren disappears again as Mason Rudolph, offense flop vs. Jaguars",
+      "body_text": "Pittsburgh's defense also didn't have it's &quot;A&quot; game as its playoff positioning took a big hit. USA TODAY Sports graded the Steelers performance.",
+      "author": "",
+      "published_at": "2026-12-15T04:28:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaylen Warren",
+        "Mason Rudolph",
+        "Jaguars Pittsburgh"
+      ],
+      "resolved_player_ids": [
+        "00-0037228",
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "fe79d52b-f218-3534-85ed-2c773ef98697",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-remind-afc-playoff-potential-042720111.html",
+      "title": "Jaguars Remind AFC of Their Playoff Potential in Win Over Steelers",
+      "body_text": "A powerful ground attack and relentless defense propelled the Jaguars to a statement victory over the Steelers.",
+      "author": "",
+      "published_at": "2026-12-15T04:27:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars Remind",
+        "Their Playoff",
+        "Win Over"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "5875edb5-543a-35a2-a20d-2a9cd226eefe",
+      "url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-042354958.html",
+      "title": "Where the Broncos stand in the AFC playoff picture after Week 14",
+      "body_text": "Here is how the AFC playoff picture finished Week 14",
+      "author": "",
+      "published_at": "2026-12-15T04:23:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ae33100d-ef96-4f9c-941d-31e9479a5673",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-15-nfc-north-might-be-historically-strong-but-who-wins-it-042317163.html",
+      "title": "NFL Power Rankings entering Week 15: NFC North might be historically strong, but who wins it?",
+      "body_text": "The NFC North is looking like one of the best divisions in recent history.",
+      "author": "Frank Schwab",
+      "published_at": "2026-12-15T04:23:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "b3abcf43-ed7d-3fb2-9729-b64d805e3c81",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-first-place-afc-playoff-042259889.html",
+      "title": "The Bills are in first place, but the AFC playoff picture is all shook up after Week 14",
+      "body_text": "The Bills are atop the AFC, and they got a little bit of help Sunday. But just a little.",
+      "author": "",
+      "published_at": "2026-12-15T04:22:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ddbd68a0-0ad8-3d63-b1e0-56d9253e0614",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-taken-down-jaguars-blowout-042245244.html",
+      "title": "Steelers taken down by Jaguars in blowout fashion, fall to 8-5",
+      "body_text": "Steelers fall to Jaguars in Week 14, fall to No. 7 seed in AFC playoffs.",
+      "author": "",
+      "published_at": "2026-12-15T04:22:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "6816de20-5e94-3765-a325-860893cf38aa",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-game-steelers-sag-playoff-042222530.html",
+      "title": "Jaguars have get-right game, Steelers sag in playoff race: MNF winners and losers",
+      "body_text": "While the Jaguars closed in on a second straight AFC South title, the Steelers' playoff prospects are on the edge after Week 14.",
+      "author": "",
+      "published_at": "2026-12-15T04:22:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a84b0480-4954-4d10-8696-4a1a0a88c47f",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-15-49ers-flexing-muscles-with-first-clinched-spot-041758663.html",
+      "title": "NFL Playoff Picture Week 15: 49ers flexing muscles with first clinched spot",
+      "body_text": "The Niners clinched the league's first playoff spot for the 2026 season, appearing to be the strongest team right now. But who can challenge them?",
+      "author": "Eric Edholm",
+      "published_at": "2026-12-15T04:17:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Niners"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "2bc90d39-d7ed-364a-8a25-ea578e9d1478",
+      "url": "https://sports.yahoo.com/nfl/articles/where-steelers-sit-afc-playoff-041500184.html",
+      "title": "Here’s where the Steelers sit in the AFC playoff picture after Week 14",
+      "body_text": "Two AFC playoff teams squared off Monday night. How did it impact the standings?",
+      "author": "",
+      "published_at": "2026-12-15T04:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "558c2699-6205-3427-9613-d6932120fb43",
+      "url": "https://sports.yahoo.com/nfl/articles/monday-night-football-jaguars-beat-041354043.html",
+      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
+      "body_text": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
+      "author": "",
+      "published_at": "2026-12-15T04:13:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "e6b712df-85b9-346c-8c6c-4cc7762a20f5",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-got-help-afc-wild-041327197.html",
+      "title": "The Patriots got some help in the AFC Wild Card standings on Monday night",
+      "body_text": "The Patriots remain out of the playoff picture, but the Steelers opened a door for them on Monday.",
+      "author": "",
+      "published_at": "2026-12-15T04:13:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots",
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "0414b87e-6ca0-4e05-aa05-685079ccfff6",
+      "url": "https://sports.yahoo.com/nfl/live/steelers-jaguars-score-live-updates-inactives-highlights-stats-where-to-watch-week-14-monday-night-football-235140870.html",
+      "title": "Steelers offense struggles again to score with Mason Rudolph at QB, and Jaguars get easy win",
+      "body_text": "The Jaguars defense had an outstanding night against the Steelers.",
+      "author": "Frank Schwab",
+      "published_at": "2026-12-14T23:51:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Rudolph",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ed78b45e-3275-47b5-92ff-124d62402bbc",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/2027-nfl-draft-order-dolphins-take-no-1-spot-after-chargers-roll-past-raiders-for-first-win-following-split-with-oc-mike-mcdaniel-004252710.html",
+      "title": "2027 NFL Draft order: Dolphins take No. 1 spot after Chargers roll past Raiders for first win following split with OC Mike McDaniel",
+      "body_text": "The Dolphins fell to 1-12 on Sunday afternoon, and are now the lone team in the league with just a single win this season.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-14T00:31:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "245b9db6-4365-3d4f-a289-ac5e125d3017",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-playoff-picture-loss-jaguars-040940631.html",
+      "title": "Steelers playoff picture: How loss to Jaguars shakes up AFC seeding race",
+      "body_text": "Pittsburgh remains in firm control of an opportunity to earn a spot in the postseason bracket. The road to the Super Bowl will be tougher.",
+      "author": "",
+      "published_at": "2026-12-15T04:09:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "97d55d73-ecd3-31e9-aef9-a686a03fa4df",
+      "url": "https://sports.yahoo.com/nfl/articles/did-browns-spot-afc-north-040659759.html",
+      "title": "How did the Browns’ spot in the AFC North standings shift after the Steelers loss?",
+      "body_text": "The Browns have moved past the Pittsburgh Steelers.",
+      "author": "",
+      "published_at": "2026-12-15T04:06:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Browns",
+        "Pittsburgh Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    }
+  ]
+}

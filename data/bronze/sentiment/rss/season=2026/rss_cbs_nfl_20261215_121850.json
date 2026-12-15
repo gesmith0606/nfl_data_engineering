@@ -1,0 +1,564 @@
+{
+  "fetch_run_id": "d0f5ed08-2827-4a55-8fb2-0f2ebba27ff8",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-15T12:18:50.437751+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "1d398d22-253f-481a-9371-4dd90fa17de7",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "body_text": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-15T09:00:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "dc939d22-d6d6-4e67-8dda-7c924839df8e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+      "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T05:41:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1910e62f-dfe4-4558-88db-dc0c0580be76",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "body_text": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-15T04:45:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "8add8c35-c523-48fe-b0bc-e3e4b6eabf16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+      "body_text": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "author": "John Breech",
+      "published_at": "2026-12-15T04:20:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "91ed90a9-5e11-4e11-ab4c-896d22852959",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-monday-night-football-week-14-steelers-vs-jaguars/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Monday Night Football Week 14 Steelers vs. Jaguars",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Steelers vs. Jaguars MNF in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-15T01:05:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football Week",
+        "Jaguars New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "f87d59bb-619c-4c8e-aaae-ab130fead065",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-steelers-jaguars/",
+      "title": "Week 14 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Steelers-Jaguars",
+      "body_text": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-15T00:29:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jaguars Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ef10e90c-f9bc-46ef-a8f5-d87001175301",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Steelers vs. Jaguars prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Jaguars vs. Steelers on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-15T00:04:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "d23ccfd8-da0a-43bf-abbb-574a46abc132",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-steelers-vs-jaguars-monday-night-football-betting/",
+      "title": "Use FanDuel promo code to get $200 bonus bets for Steelers vs. Jaguars, Monday Night Football betting",
+      "body_text": "Sign up to wager on Monday Night Football with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-14T23:54:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c5e869e9-a318-4e68-b007-235e24bbf266",
+      "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-prediction-how-to-watch-mnf/",
+      "title": "Steelers vs. Jaguars prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
+      "body_text": "Two 8-4 AFC contenders meet on 'Monday Night Football' as Pittsburgh chases the AFC North lead and Jacksonville tries to snap out of a recent turnover slump",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-14T23:39:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Pittsburgh",
+        "Can Jacksonville",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "5a695463-e2d9-4e07-a58c-2f0069e63dc2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-schedule-revealed-colts-bengals-vikings-commanders/",
+      "title": "NFL Week 16 schedule revealed: Colts-Bengals and Vikings-Commanders scheduled for day after Christmas",
+      "body_text": "Week 16 features at least one game every day from Thursday-Monday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T22:43:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "fbc283ff-39a5-410e-8511-9d84dc5a6603",
+      "url": "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/",
+      "title": "Colts' Sauce Gardner out for rest of 2026 season with neck injury, per report",
+      "body_text": "Gardner's worst season of his five-season NFL career comes to an end after Week 14",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T22:36:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sauce Gardner"
+      ],
+      "resolved_player_ids": [
+        "00-0037190"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "194038e6-ac1f-45a0-b2c4-eb56badffdde",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-odds-picks-player-props-experts-nfl-week-14-best-bets-for-monday-night-football/",
+      "title": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
+      "body_text": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
+      "author": "Will Brinson",
+      "published_at": "2026-12-14T22:33:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "04c84c85-e8b1-49c5-9c6e-31e1f733f766",
+      "url": "https://www.cbssports.com/prediction/news/steelers-jaguars-odds-monday-night-football-prediction-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Steelers vs. Jaguars odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Make Monday Night Football predictions for Pittsburgh vs. Jacksonville in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T22:13:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "70ac3836-fefb-41c6-8bba-49e75743d301",
+      "url": "https://www.cbssports.com/nfl/news/eagles-team-doctor-takes-leave-jalen-hurts-blood-clot-investigation/",
+      "title": "Eagles' team doctor reportedly takes leave from team amid Jalen Hurts' blood clots investigation",
+      "body_text": "Philadelphia's chief medical officer, Arsh Dhanota, hasn't been at the team's last two games after a joint investigation with the NFL and the NFLPA began",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T21:50:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jalen Hurts",
+        "Arsh Dhanota"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d1b774cb-3ae6-498f-a782-040e462e6883",
+      "url": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+      "title": "NFL suspends Lions' Chuck Clark for throwing punch, rushing field after ejection vs. Titans",
+      "body_text": "Clark lost his mind during a timeout in the second quarter, and he will now pay for it",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-14T20:56:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chuck Clark",
+        "Titans Clark"
+      ],
+      "resolved_player_ids": [
+        "00-0033294"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "f0949ee3-1b52-49de-a90a-a6d1f8fdf908",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-14T20:30:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "4e6869e5-d698-46b7-8fe1-01a2a96b5b8d",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-steelers-jaguars-nfl-week-14-monday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Steelers-Jaguars NFL Week 14 Monday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T19:58:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "63ed461b-ec46-49a4-98c7-27d3a9c90281",
+      "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+      "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
+      "body_text": "Kelce was clearly distraught over something, and he let his coaches know about it",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-14T19:55:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Travis Kelce",
+        "Andy Reid",
+        "Bengals Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "73e03e72-cbe3-4779-b231-1cab7e5890cf",
+      "url": "https://www.cbssports.com/nfl/news/patriots-releasing-starting-dt-christian-barmore-landing-spots/",
+      "title": "Christian Barmore projected landing spots after release from Patriots: Giants among possible destinations",
+      "body_text": "Barmore will now be subject to waivers",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-14T19:35:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Barmore"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "1b6f60df-99af-4695-ba54-7f44ba92e80c",
+      "url": "https://www.cbssports.com/nfl/news/bears-suffer-two-major-injuries-devin-bush-jr-stephen-carlson-acl-tears-impact/",
+      "title": "Bears suffer two major injuries: How will Devin Bush Jr., Stephen Carlson ACL tears impact postseason hopes?",
+      "body_text": "Two Bears saw their seasons end in Week 14",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-14T18:22:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Devin Bush Jr",
+        "Stephen Carlson",
+        "Two Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0035525",
+        "00-0035039"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "cad6f77a-0021-43a4-9654-92f16b97c997",
+      "url": "https://www.cbssports.com/nfl/draft/news/renners-2027-nfl-mock-draft-new-no-1-pick-four-top-10-qbs-dolphins-move-top-spot/",
+      "title": "Renner's 2027 NFL mock draft: A new No. 1 overall pick, four top-10 QBs as Dolphins move to top spot",
+      "body_text": "Six different quarterbacks come off the board, and Heisman winner Jeremiah Smith falls out of the top spot in Mike Renner's latest mock draft",
+      "author": "Mike Renner",
+      "published_at": "2026-12-14T21:04:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Mike Renner"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "3de8a771-306f-4dd7-a538-b8d3d20a198b",
+      "url": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/",
+      "title": "Tucker Kraft suffers significant MCL tear and Packers TE likely to undergo surgery, per report",
+      "body_text": "Kraft was carted off in the first quarter of Sunday's Week 14 loss to the Bills",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-14T18:12:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tucker Kraft"
+      ],
+      "resolved_player_ids": [
+        "00-0038996"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "4246835e-d1bd-4cb2-b589-6109188218c1",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-breaking-down-nfl-playoff-picture-craziest-stats-week-14/",
+      "title": "Pick Six: Breaking down NFL playoff picture, plus craziest stats from Week 14 and 'MNF' picks",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 14",
+      "author": "John Breech",
+      "published_at": "2026-12-14T17:28:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "55008e75-83cb-41b4-b06b-bbaca5ffba53",
+      "url": "https://www.cbssports.com/nfl/news/eagles-defend-nick-sirianni-after-loss-can-coach-save-his-job/",
+      "title": "Eagles stars defend 'leader' Nick Sirianni after shutout loss: Can Super Bowl-winning coach save his job?",
+      "body_text": "The results give Philadelphia a reason to move on from Sirianni, but the locker room has not given up on him",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-14T17:30:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Nick Sirianni",
+        "Can Super"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "8058f81c-49fc-433b-b767-babf6968b2fe",
+      "url": "https://www.cbssports.com/nfl/news/nfl-investigating-outage-coaches-headsets-week-14-report/",
+      "title": "NFL investigating league-wide outage to coaches' headsets during early slate of Week 14 games, per report",
+      "body_text": "The outage lasted three to five minutes and the belief is that is was a one-time incident",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-14T16:34:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7f6bbfbc-fb3c-492e-aa9c-d2ca0b82bc9a",
+      "url": "https://www.cbssports.com/nfl/news/who-will-win-nfc-east-predicting-commanders-giants-nfl-playoffs/",
+      "title": "Who will win NFC East? Predicting whether Commanders will catch Giants for playoff berth",
+      "body_text": "Washington crept to within a game of New York in Week 14 ... and owns the tiebreaker",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T15:41:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "6a465dda-a6c2-4f18-bd6b-95960969b638",
+      "url": "https://www.cbssports.com/nfl/news/packers-matt-lafleur-regrets-pivotal-decision-field-goal-bills/",
+      "title": "Packers' Matt LaFleur regrets pivotal decision in loss to Bills after Buffalo stages late comeback",
+      "body_text": "The momentum-swinging call played a role in the Packers surrendering a 17-point lead",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-14T14:57:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "78db3ad2-2401-407d-9a55-747bf7aebe54",
+      "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-time-shedeur-sanders-anthony-richardson-week-14-game-balls-gaffes/",
+      "title": "Cover 32: Time to buy Shedeur Sanders, Anthony Richardson hype? Plus Week 14 game balls, biggest gaffes",
+      "body_text": "Tyler Sullivan dives into all of the biggest items from Week 14 in the NFL, including Baker Mayfield's comeback win and Jaxon Smith-Njigba's continued dominance",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-14T13:58:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Shedeur Sanders",
+        "Anthony Richardson",
+        "Plus Week",
+        "Tyler Sullivan",
+        "Baker Mayfield",
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0040668",
+        "00-0039164",
+        "00-0034855"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "aeb9be5d-8909-4a0f-9171-4a8b4c332169",
+      "url": "https://www.cbssports.com/nfl/news/wild-finishes-reshape-nfl-playoff-race-inside-latest-cfb-coaching-carousel-drama/",
+      "title": "Wild finishes reshape NFL playoff race; inside latest CFB coaching carousel drama",
+      "body_text": "Plus early Women's World Cup predictions",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-14T13:39:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "World Cup"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "96bfc6ae-dccd-47af-97f3-92797bf7c98d",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-early-odds-vikings-lions-2026/",
+      "title": "NFL Week 15 early odds: Vikings slight favorites in heavyweight matchup with Lions, Jets favored on the road",
+      "body_text": "The Vikings have gone from underdogs to favorites against the Lions, while the Chiefs' spread against the Patriots has ballooned amid quarterback uncertainty",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-14T12:58:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ddb60cac-8678-4699-816b-2406a98a5677",
+      "url": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
+      "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+      "body_text": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a change",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T03:17:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert",
+        "Chargers Justin"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "0292ca97-f908-451b-8dfa-27f055279cd3",
+      "url": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
+      "title": "Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history",
+      "body_text": "Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami",
+      "author": "John Breech",
+      "published_at": "2026-12-14T01:58:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "9fb7fe5f-86df-43e0-abe8-a8a77e02e1e2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-overreactions-demeco-ryans-toast-chiefs-frauds-two-end-of-season-honors/",
+      "title": "NFL Week 14 overreactions: Is DeMeco Ryans toast in Houston? Are Chiefs frauds? Plus, two end-of-season honors",
+      "body_text": "One star running back isn't getting the love he deserves",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T01:14:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Are Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "db3fb9ea-8051-4a89-be8b-4b9c6893d9e7",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-week-14-nfl-picks-packers-bills-sunday-night-football/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for NFL picks, Packers-Bills Sunday Night Football",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-14T00:42:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bills Sunday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "6d56be95-5e64-4fd0-bf97-f16a89e96a51",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-bills-packers-nfl-week-14-sunday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bills-Packers, NFL Week 14 Sunday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T00:32:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "f51078d4-9005-42c2-bd34-161a75d46546",
+      "url": "https://www.cbssports.com/nfl/news/panthers-chuba-hubbard-declares-bryce-young-get-paid-career-day-what-qb-sign/",
+      "title": "Panthers' Chuba Hubbard declares Bryce Young is 'going to get paid' after career day. What could QB sign for?",
+      "body_text": "Young threw a career-high four passing touchdowns, and he is having the best season of his career prior to contract year in 2027",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T00:23:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chuba Hubbard",
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0036555",
+        "00-0039150"
+      ],
+      "team_hint": "CAR"
+    }
+  ]
+}

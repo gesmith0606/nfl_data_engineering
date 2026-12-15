@@ -1,0 +1,480 @@
+{
+  "fetch_run_id": "d0f5ed08-2827-4a55-8fb2-0f2ebba27ff8",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-15T12:18:48.565944+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-monday-night-showed-i-was-done-dirty-by-the-broncos",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-monday-night-showed-i-was-done-dirty-by-the-broncos",
+      "title": "J.K. Dobbins: Monday night showed I was \"done dirty\" by the Broncos",
+      "body_text": "Running back J.K.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T12:06:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Broncos Running"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win",
+      "title": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+      "body_text": "Team announced the development following the game.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-15T05:49:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-made-several-costly-decisions-in-sundays-overtime-loss",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-made-several-costly-decisions-in-sundays-overtime-loss",
+      "title": "Texans made several costly decisions in Sunday's overtime loss",
+      "body_text": "Texans' coach DeMeco Ryans accepted the blame after his team's overtime loss to the Commanders, but he didn't explain his several questionable decisions, in which he coached as if he couldn't decide whether his team's six-point lead was safe, or whether to stay aggressive and keep throwing the ball.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-15T11:46:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game",
+      "title": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
+      "body_text": "\"Ask him,\" Hunter said about Metcalf. \"He probably was upset about how the game went. I'm just out there having fun, playing football.\"",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-15T09:25:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+      "body_text": "The 49ers clinched the NFC West.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-15T05:05:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house",
+      "title": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
+      "body_text": "The Steelers had won two games in a row since the very public implosion of quarterback Aaron Rodgers's relationship with the team.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-15T05:38:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Steelers",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-beat-up-steelers-27-9",
+      "title": "Monday Night Football: Jaguars beat up Steelers 27-9",
+      "body_text": "The Jaguars, who had lost two of their past three games, moved to 9-4 with a dominating performance.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T04:13:54+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunters-int-sets-up-jaguars-td-27-9-lead",
+      "title": "Travis Hunter's INT sets up Jaguars TD, 27-9 lead",
+      "body_text": "The Steelers have repeatedly targeted Travis Hunter, with some success, but Mason Rudolph went at the Jaguars cornerback one too many times.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T03:53:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Travis Hunter",
+        "The Steelers",
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0040718",
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make",
+      "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
+      "body_text": "After Sunday's 27-12 loss to the 49ers, Rams quarterback Matthew Stafford didn't have much to say about reports that he has a UCL sprain in his throwing elbow, which may require offseason surgery.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-15T03:36:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Matthew Stafford",
+        "After Sunday"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-rt-warren-mcclendon-out-for-season-with-ruptured-triceps",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-rt-warren-mcclendon-out-for-season-with-ruptured-triceps",
+      "title": "Rams RT Warren McClendon out for season with ruptured triceps",
+      "body_text": "Rams right tackle Warren McClendon will miss the rest of the season with a ruptured triceps, coach Sean McVay said Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T03:11:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-run-by-steelers-in-first-half-lead-17-6",
+      "title": "Monday Night Football: Jaguars run by Steelers in first half, lead 17-6",
+      "body_text": "Bhayshul Tuten and JK Dobbins have combined for 101 yards and two touchdowns.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T02:53:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Bhayshul Tuten"
+      ],
+      "resolved_player_ids": [
+        "00-0040719"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blame-me-for-texans-late-game-struggles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-blame-me-for-texans-late-game-struggles",
+      "title": "DeMeco Ryans: Blame me for Texans' late-game struggles",
+      "body_text": "The Texans tied an NFL record on Sunday, losing a seventh game while leading or tied in the final two minutes.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T02:34:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-scores-in-his-jaguars-debut-for-10-6-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-scores-in-his-jaguars-debut-for-10-6-lead",
+      "title": "J.K. Dobbins scores in his Jaguars debut for 10-6 lead",
+      "body_text": "J.K.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T02:26:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dante-moore-will-return-to-oregon-in-2027",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dante-moore-will-return-to-oregon-in-2027",
+      "title": "Dante Moore will return to Oregon in 2027",
+      "body_text": "Moore missed most of the 2026 season with a head injury.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T00:12:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Dante Moore"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-rb-bhayshul-tuten-steelers-rb-rico-dowdle-are-active",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jaguars-rb-bhayshul-tuten-steelers-rb-rico-dowdle-are-active",
+      "title": "Monday Night Football: Jaguars RB Bhayshul Tuten, Steelers RB Rico Dowdle are active",
+      "body_text": "Jaguars running back Bhayshul Tuten will return for Monday Night Football.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T23:58:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Bhayshul Tuten",
+        "Rico Dowdle"
+      ],
+      "resolved_player_ids": [
+        "00-0040719",
+        "00-0036139"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton",
+      "title": "Bills work out OL Mekhi Becton",
+      "body_text": "The Bills worked out offensive lineman Mekhi Becton on Monday, according to the NFL's transactions report.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T23:43:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mekhi Becton",
+        "The Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0036284"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft",
+      "title": "USC OT Elijah Paige declares for NFL draft",
+      "body_text": "USC offensive tackle Elijah Paige has declared for the 2027 NFL draft.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T23:18:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Elijah Paige"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-chief-medical-officer-arsh-dhanota-takes-leave-from-team",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-chief-medical-officer-arsh-dhanota-takes-leave-from-team",
+      "title": "Eagles' chief medical officer Arsh Dhanota takes leave from team",
+      "body_text": "With the NFL and NFL Players Association embarking on an investigation of the medical care and treatment provided to Eagles quarterback Jalen Hurts in October, news has emerged that the Eagles' chief medical officer, Arsh Dhanota, has taken personal leave from the team.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T22:10:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Arsh Dhanota",
+        "Players Association",
+        "Jalen Hurts"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-59-yard-field-goal-try-was-a-dumbass-decision",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-59-yard-field-goal-try-was-a-dumbass-decision",
+      "title": "Matt LaFleur: 59-yard field-goal try was a \"dumbass decision\"",
+      "body_text": "Packers coach Matt LaFleur met with reporters on Monday, the day after a 40-37 loss to the Bills.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T23:09:44+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-limited-in-return-to-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-limited-in-return-to-practice",
+      "title": "Chargers list Derwin James as limited in return to practice",
+      "body_text": "The Chargers only held a walkthrough on Monday, but they had a notable addition to their first practice report ahead of Thursday night's home game against the 49ers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T23:02:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Derwin James",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0034790"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-estimate-mike-evans-as-non-participant-monday-deebo-samuel-limited",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-estimate-mike-evans-as-non-participant-monday-deebo-samuel-limited",
+      "title": "49ers estimate Mike Evans as non-participant Monday, Deebo Samuel limited",
+      "body_text": "The 49ers saw the return of wide receiver Deebo Samuel on Sunday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T22:55:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Evans",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-gregory-desrosiers-off-waivers-place-lb-denzel-perryman-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-gregory-desrosiers-off-waivers-place-lb-denzel-perryman-on-ir",
+      "title": "Chargers claim RB Gregory Desrosiers off waivers, place LB Denzel Perryman on IR",
+      "body_text": "The Chargers claimed running back Gregory Desrosiers off waivers, the team announced Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-14T22:39:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Gregory Desrosiers",
+        "Denzel Perryman",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0032103"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-patriots-averaged-17-20-million-viewers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-patriots-averaged-17-20-million-viewers",
+      "title": "Vikings-Patriots averaged 17.20 million viewers",
+      "body_text": "Yes, matchups deliver.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-14T22:22:09+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-elevate-lb-jacoby-windmon-for-monday-night-vs-jaguars",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-elevate-lb-jacoby-windmon-for-monday-night-vs-jaguars",
+      "title": "Steelers elevate LB Jacoby Windmon for Monday night vs. Jaguars",
+      "body_text": "Pittsburgh has made one move in advance of Monday night’s game against Jacksonville.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T22:13:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jacoby Windmon",
+        "Jaguars Pittsburgh"
+      ],
+      "resolved_player_ids": [
+        "00-0039457"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-sauce-gardner-out-for-season-with-neck-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-sauce-gardner-out-for-season-with-neck-injury",
+      "title": "Report: Sauce Gardner out for season with neck injury",
+      "body_text": "Colts cornerback Sauce Gardner has reportedly played his final snap of the 2026 season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T22:05:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sauce Gardner"
+      ],
+      "resolved_player_ids": [
+        "00-0037190"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15",
+      "title": "Saints rule out Tyler Shough for Week 15",
+      "body_text": "Spencer Rattler will be behind center for the Saints for at least another week.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T21:54:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Shough",
+        "Spencer Rattler"
+      ],
+      "resolved_player_ids": [
+        "00-0040743",
+        "00-0039376"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-elevate-cb-alijah-huzzie-wr-austin-trammell",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-elevate-cb-alijah-huzzie-wr-austin-trammell",
+      "title": "Jaguars elevate CB Alijah Huzzie, WR Austin Trammell",
+      "body_text": "The Jaguars added a pair of players to the roster for Monday night's game against the Steelers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T21:52:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Alijah Huzzie",
+        "Austin Trammell",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0040411",
+        "00-0036841"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-announces-commanders-vikings-colts-bengals-will-be-played-on-saturday-in-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-announces-commanders-vikings-colts-bengals-will-be-played-on-saturday-in-week-16",
+      "title": "NFL announces Commanders-Vikings, Colts-Bengals will be played on Saturday in Week 16",
+      "body_text": "The NFL has announced the finalized schedule for Week 16, including the two games that will be played on Saturday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-14T21:32:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-practice-squad-put-ot-chukwuebuka-godrick-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-practice-squad-put-ot-chukwuebuka-godrick-on-ir",
+      "title": "Dolphins sign Tyrique Stevenson to practice squad, put OT Chukwuebuka Godrick on IR",
+      "body_text": "Word came late last week that the Dolphins would sign cornerback Tyrique Stevenson and the move became official on Monday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T21:22:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyrique Stevenson",
+        "Chukwuebuka Godrick"
+      ],
+      "resolved_player_ids": [
+        "00-0039071",
+        "00-0039174"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-s-ty-okada-to-miss-time-with-knee-injury-but-could-return-this-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-s-ty-okada-to-miss-time-with-knee-injury-but-could-return-this-season",
+      "title": "Seahawks S Ty Okada to miss time with knee injury, but could return this season",
+      "body_text": "Seahawks safety Ty Okada was quickly ruled out of Sunday's win over the Giants after hurting his knee, but the team is not ruling out a return to the field at some point this season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-14T21:03:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ty Okada"
+      ],
+      "resolved_player_ids": [
+        "00-0038765"
+      ],
+      "team_hint": "SEA"
+    }
+  ]
+}

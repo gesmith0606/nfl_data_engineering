@@ -1,0 +1,86 @@
+{
+  "fetch_run_id": "d0f5ed08-2827-4a55-8fb2-0f2ebba27ff8",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-15T12:18:50.567773+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653365",
+      "url": "https://www.rotowire.com//football/player/rico-dowdle-14657",
+      "title": "Rico Dowdle: Nets 15 scrimmage yards in loss",
+      "body_text": "Dowdle rushed six times for eight yards and brought in all three targets for seven yards in the Steelers' 27-9 loss to the Jaguars on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-14T09:28:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Rico Dowdle"
+      ],
+      "resolved_player_ids": [
+        "00-0036139"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653364",
+      "url": "https://www.rotowire.com//football/player/mason-rudolph-12629",
+      "title": "Mason Rudolph: Serviceable numbers in loss",
+      "body_text": "Rudolph completed 19 of 30 passes for 231 yards with no touchdowns and one interception and rushed twice for six yards in the Steelers' 27-9 loss to the Jaguars on Monday night. He also committed a fumble that remained with Pittsburgh.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-14T09:23:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653363",
+      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "title": "Trevor Lawrence: Enters concussion protocol",
+      "body_text": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-14T09:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "The Jaguars",
+        "John Shipley"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653362",
+      "url": "https://www.rotowire.com//football/player/jk-dobbins-14418",
+      "title": "J.K. Dobbins: Auspicious Jags debut Monday night",
+      "body_text": "Dobbins rushed nine times for 47 yards and a touchdown in the Jaguars' 27-9 win over the Steelers on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-14T09:19:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Auspicious Jags"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653360",
+      "url": "https://www.rotowire.com//football/player/dk-metcalf-13424",
+      "title": "DK Metcalf: Highly efficient with three catches",
+      "body_text": "Metcalf brought in three of six targets for 91 yards in the Steelers' 27-9 loss to the Jaguars on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    }
+  ]
+}
