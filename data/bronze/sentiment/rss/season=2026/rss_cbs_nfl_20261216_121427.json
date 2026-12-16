@@ -1,0 +1,553 @@
+{
+  "fetch_run_id": "2116bc5e-7e0c-447c-be53-a6c303e0710e",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-16T12:14:27.917598+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "48a5c9d3-1dd4-4161-a9d1-a361bcb33319",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-steelers-browns/",
+      "title": "AFC playoff picture: Ranking wild card contenders as Steelers, Browns battle for final postseason spot",
+      "body_text": "The AFC North could send three teams to the playoffs, but Pittsburgh and Cleveland are not safe just yet",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-16T11:52:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "01dd4495-75ef-4ef3-95db-c5c58b4e74f0",
+      "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
+      "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "body_text": "Irving's posts appear to suggest that he is seriously considering walking away from football.",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-16T04:23:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Is Bucky"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "93b1a846-80c6-4a4d-8c9c-a5de49ea8779",
+      "url": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
+      "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
+      "body_text": "As Shedeur Sanders blossoms into a potential franchise quarterback in Cleveland, his father hasn't forgotten the criticism that preceded his son's NFL arrival",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T22:59:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Deion Sanders",
+        "As Shedeur"
+      ],
+      "resolved_player_ids": [
+        "00-0014324"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "d23ccfd8-da0a-43bf-abbb-574a46abc132",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-north-carolina-vs-nc-state-nba-college-basketball/",
+      "title": "Use FanDuel promo code to get $200 bonus bets for North Carolina vs. NC State, NBA, college football",
+      "body_text": "Sign up to wager on Tuesday's top games with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-15T22:54:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "cef0c153-dfd1-414a-a2c0-c61244bb1406",
+      "url": "https://www.cbssports.com/nfl/news/texans-claim-christian-barmore-waivers-patriots/",
+      "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
+      "body_text": "Christian Barmore is headed to Houston just one day after his surprising release from New England, giving the Texans a potentially valuable addition to their struggling defense",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T22:04:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Barmore",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "ad65941f-51d5-4d2f-b390-699b6c2222a3",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/",
+      "title": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
+      "body_text": "Only one NFL team has clinched a playoff berth so far, but that could change dramatically in Week 15 with seven more teams in position to punch their tickets",
+      "author": "John Breech",
+      "published_at": "2026-12-15T21:28:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "23354c8e-21fa-4784-84d3-57528e79ff9a",
+      "url": "https://www.cbssports.com/nfl/news/patriots-a-j-brown-ineligible-return-regular-season-offseason-trade-ages-poorly-wrs-injuries/",
+      "title": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "body_text": "The Patriots made a roster move that blocked Brown from returning unless they make the playoffs",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T21:11:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "5f4b1307-7acc-4f1d-9748-e98a96ecca53",
+      "url": "https://www.cbssports.com/nfl/news/nfl-head-coach-hot-seat-rankings-kellen-moore-feeling-heat-entering-week-15/",
+      "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
+      "body_text": "Moore is one of eight head coaches who might be coaching for his job",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-15T22:49:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kellen Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0029234"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "8a3c06fc-b722-440b-a728-db2c15599162",
+      "url": "https://www.cbssports.com/nfl/news/vikings-blake-cashman-frustrated-lack-contract-extension-minnesota-pay-keep/",
+      "title": "Vikings' Blake Cashman 'frustrated' with lack of contract extension: What would Minnesota pay to keep him?",
+      "body_text": "A career year has Cashman in line for a multi-million dollar pay bump",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T20:36:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Blake Cashman"
+      ],
+      "resolved_player_ids": [
+        "00-0035276"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "e0de79f2-c0c2-436a-a57d-39283945145a",
+      "url": "https://www.cbssports.com/nfl/news/sean-mcvay-retirement-rumors-speculation-rams-coach-might-call-it-quits/",
+      "title": "Sean McVay retirement rumors: Why there's speculation that Rams coach might call it quits after 2026 season",
+      "body_text": "A looming roster rebuild, Matthew Stafford's uncertain future and potential interest from TV networks could push the 40-year-old away from the sideline",
+      "author": "John Breech",
+      "published_at": "2026-12-15T19:07:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "ff9bc03b-28e4-4c13-ae73-82f12f655981",
+      "url": "https://www.cbssports.com/nfl/news/heisman-jeremiah-smiths-dream-come-true-playing-cousin-geno-new-york/",
+      "title": "Could we see Heisman winner Jeremiah Smith's 'dream come true' by playing with his cousin, Geno, in New York?",
+      "body_text": "The Jets have the draft capital to make a significant trade up to get the star wide receiver",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-15T18:52:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "New York",
+        "The Jets"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "827d56fc-bd8a-4e6c-ba58-cd8e8400e8c2",
+      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-long-term-qb-what-stats-film-offseason-decision/",
+      "title": "Can Shedeur Sanders be the Browns long-term answer at QB? What the stats, film say amid big offseason decision",
+      "body_text": "Browns general manager Andrew Berry has built a strong football infrastructure in spite of Deshaun Watson albatross, but is Sanders the missing piece at QB?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-15T18:56:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Shedeur",
+        "Andrew Berry",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0190e7b5-73cd-4e13-99e2-5b98dcc75097",
+      "url": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/",
+      "title": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
+      "body_text": "Metcalf confronted Hunter following Pittsburgh's 27-9 loss to Jacksonville, but the Jaguars rookie wasn't particularly bothered by the veteran receiver's warning",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-15T16:49:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "1f11b7b2-3490-4f01-91ee-31467a492c23",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-done-dirty-broncos-jaguars-debut/",
+      "title": "J.K. Dobbins says he was 'done dirty' by the Broncos after scoring in Jaguars debut",
+      "body_text": "Dobbins says he wanted more of an opportunity in Denver",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-15T15:15:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a4cfbfe4-f1dd-4421-8800-55388d557d53",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/",
+      "title": "NFL Week 15 picks and score predictions: Bears shock Bills in Buffalo, Browns pull off Giant-sized upset",
+      "body_text": "Here's your weekly dose of John Breech's NFL picks",
+      "author": "John Breech",
+      "published_at": "2026-12-15T17:49:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Breech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ae1c1c6f-f487-4669-a97f-380df49056d0",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-seahawks-rams-packers/",
+      "title": "NFL playoff picture: Ranking NFC wild card contenders with Seahawks ascending; Rams, Packers stumbling",
+      "body_text": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-15T15:12:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "a13d137c-cd98-44df-a82c-9e045f720019",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-15-2026/",
+      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-15T14:30:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ec39dbe8-74ed-41cf-a41d-c6ef9fc146e5",
+      "url": "https://www.cbssports.com/nfl/news/week-14-lessons-josh-allen-still-superman-might-have-be-seahawks-rounding-form/",
+      "title": "Week 14 lessons: Josh Allen can still be Superman, and he might have to be, plus Seahawks rounding into form",
+      "body_text": "Also, another mid-round rookie wide receiver is impressing",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-15T15:37:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "f83e756b-b493-401e-9860-d1306f225208",
+      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-jaguars-win-steelers-nfl-mnf-dante-moore-oregon-cfp-upset/",
+      "title": "Trevor Lawrence injury clouds Jaguars' big win; Dante Moore staying at Oregon; ranking CFP upset potential",
+      "body_text": "Plus, NBA trade season is about to heat up in a big way",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-15T13:54:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Dante Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "1d398d22-253f-481a-9371-4dd90fa17de7",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "body_text": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-15T09:00:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "dc939d22-d6d6-4e67-8dda-7c924839df8e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+      "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T05:41:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1910e62f-dfe4-4558-88db-dc0c0580be76",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "body_text": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-15T04:45:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "8add8c35-c523-48fe-b0bc-e3e4b6eabf16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+      "body_text": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "author": "John Breech",
+      "published_at": "2026-12-15T04:20:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "91ed90a9-5e11-4e11-ab4c-896d22852959",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-monday-night-football-week-14-steelers-vs-jaguars/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Monday Night Football Week 14 Steelers vs. Jaguars",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Steelers vs. Jaguars MNF in NFL Week 14",
+      "author": "James Holliman",
+      "published_at": "2026-12-15T01:05:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football Week",
+        "Jaguars New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "f87d59bb-619c-4c8e-aaae-ab130fead065",
+      "url": "https://www.cbssports.com/betting/news/week-14-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-steelers-jaguars/",
+      "title": "Week 14 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Steelers-Jaguars",
+      "body_text": "Top Week 14 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-15T00:29:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jaguars Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ef10e90c-f9bc-46ef-a8f5-d87001175301",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Steelers vs. Jaguars prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Jaguars vs. Steelers on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-15T00:04:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c5e869e9-a318-4e68-b007-235e24bbf266",
+      "url": "https://www.cbssports.com/nfl/news/jaguars-vs-steelers-prediction-how-to-watch-mnf/",
+      "title": "Steelers vs. Jaguars prediction: Will Pittsburgh win third straight? Can Jacksonville rebound from loss?",
+      "body_text": "Two 8-4 AFC contenders meet on 'Monday Night Football' as Pittsburgh chases the AFC North lead and Jacksonville tries to snap out of a recent turnover slump",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-14T23:39:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Pittsburgh",
+        "Can Jacksonville",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "5a695463-e2d9-4e07-a58c-2f0069e63dc2",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-schedule-revealed-colts-bengals-vikings-commanders/",
+      "title": "NFL Week 16 schedule revealed: Colts-Bengals and Vikings-Commanders scheduled for day after Christmas",
+      "body_text": "Week 16 features at least one game every day from Thursday-Monday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-14T22:43:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "fbc283ff-39a5-410e-8511-9d84dc5a6603",
+      "url": "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/",
+      "title": "Colts' Sauce Gardner out for rest of 2026 season with neck injury, per report",
+      "body_text": "Gardner's worst season of his five-season NFL career comes to an end after Week 14",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T22:36:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sauce Gardner"
+      ],
+      "resolved_player_ids": [
+        "00-0037190"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "194038e6-ac1f-45a0-b2c4-eb56badffdde",
+      "url": "https://www.cbssports.com/betting/news/steelers-vs-jaguars-odds-picks-player-props-experts-nfl-week-14-best-bets-for-monday-night-football/",
+      "title": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
+      "body_text": "Steelers vs. Jaguars odds, NFL Week 14 picks, player props: Expert's best bets for Monday Night Football",
+      "author": "Will Brinson",
+      "published_at": "2026-12-14T22:33:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "04c84c85-e8b1-49c5-9c6e-31e1f733f766",
+      "url": "https://www.cbssports.com/prediction/news/steelers-jaguars-odds-monday-night-football-prediction-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Steelers vs. Jaguars odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Make Monday Night Football predictions for Pittsburgh vs. Jacksonville in NFL Week 14",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-14T22:13:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "70ac3836-fefb-41c6-8bba-49e75743d301",
+      "url": "https://www.cbssports.com/nfl/news/eagles-team-doctor-takes-leave-jalen-hurts-blood-clot-investigation/",
+      "title": "Eagles' team doctor reportedly takes leave from team amid Jalen Hurts' blood clots investigation",
+      "body_text": "Philadelphia's chief medical officer, Arsh Dhanota, hasn't been at the team's last two games after a joint investigation with the NFL and the NFLPA began",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-14T21:50:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jalen Hurts",
+        "Arsh Dhanota"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d1b774cb-3ae6-498f-a782-040e462e6883",
+      "url": "https://www.cbssports.com/nfl/news/chuck-clark-loses-mind-lions-safety-ejected-throwing-punch-jc-latham-ejection/",
+      "title": "NFL suspends Lions' Chuck Clark for throwing punch, rushing field after ejection vs. Titans",
+      "body_text": "Clark lost his mind during a timeout in the second quarter, and he will now pay for it",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-14T20:56:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chuck Clark",
+        "Titans Clark"
+      ],
+      "resolved_player_ids": [
+        "00-0033294"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "f0949ee3-1b52-49de-a90a-a6d1f8fdf908",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-steelers-vs-jaguars-on-mnf-nets-vs-pistons-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Steelers vs. Jaguars on MNF, Nets vs. Pistons and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-14T20:30:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "63ed461b-ec46-49a4-98c7-27d3a9c90281",
+      "url": "https://www.cbssports.com/nfl/news/travis-kelce-erupts-andy-reid-coaches-chiefs-vs-bengals/",
+      "title": "Travis Kelce erupts at Andy Reid, coaches on sideline during Chiefs loss to Bengals",
+      "body_text": "Kelce was clearly distraught over something, and he let his coaches know about it",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-14T19:55:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Travis Kelce",
+        "Andy Reid",
+        "Bengals Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "73e03e72-cbe3-4779-b231-1cab7e5890cf",
+      "url": "https://www.cbssports.com/nfl/news/patriots-releasing-starting-dt-christian-barmore-landing-spots/",
+      "title": "Christian Barmore projected landing spots after release from Patriots: Giants among possible destinations",
+      "body_text": "Barmore will now be subject to waivers",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-14T19:35:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Barmore"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "NE"
+    }
+  ]
+}

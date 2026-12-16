@@ -1,0 +1,111 @@
+{
+  "fetch_run_id": "9f1b9794-877b-4c16-aae0-ee62192c2aaf",
+  "source": "rotowire",
+  "fetched_at": "2026-12-16T12:14:37.574458+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl653492",
+      "url": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "permalink": "",
+      "title": "Bucky Irving: May not be available Sunday vs. Saints",
+      "body_text": "Irving posted a series of cryptic messages on social media Tuesday, and the Buccaneers \"started to move forward in their preparation to play without (him)\" in Sunday's Week 15 matchup against New Orleans, James Palmer of Bleacher Report reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-15T07:14:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bucky Irving",
+        "Saints Irving",
+        "New Orleans",
+        "James Palmer",
+        "Bleacher Report"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "nfl653456",
+      "url": "https://www.rotowire.com//football/player/lamar-jackson-12561",
+      "permalink": "",
+      "title": "Lamar Jackson: Still could return despite long playoff odds",
+      "body_text": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-15T05:44:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Lamar Jackson",
+        "Jamison Hensley"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl653444",
+      "url": "https://www.rotowire.com//football/player/dallas-goedert-12860",
+      "permalink": "",
+      "title": "Dallas Goedert: Listed as limited in Tuesday's walkthrough",
+      "body_text": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-15T05:10:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dallas Goedert"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl653441",
+      "url": "https://www.rotowire.com//football/player/dandre-swift-14394",
+      "permalink": "",
+      "title": "D'Andre Swift: Deemed full participant in walkthrough Tuesday",
+      "body_text": "Swift (knee) was labeled a full participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-15T05:01:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Andre Swift",
+        "Tuesday Swift"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl653411",
+      "url": "https://www.rotowire.com//football/player/dezhaun-stribling-19330",
+      "permalink": "",
+      "title": "De'Zhaun Stribling: Still poised to resume practicing Week 16",
+      "body_text": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-15T02:08:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zhaun Stribling",
+        "San Francisco",
+        "Kyle Shanahan",
+        "Jennifer Lee",
+        "Sports Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

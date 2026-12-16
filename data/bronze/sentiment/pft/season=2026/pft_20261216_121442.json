@@ -1,0 +1,582 @@
+{
+  "fetch_run_id": "f8949e27-811b-4f49-ab71-b174e0861267",
+  "source": "pft",
+  "fetched_at": "2026-12-16T12:14:42.830676+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+      "permalink": "",
+      "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
+      "body_text": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-16T11:59:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+      "permalink": "",
+      "title": "Vikings optimistic that Myles Price, NFL's top return man, will play against the Lions",
+      "body_text": "In a season when the Vikings haven't made many big plays on offense, they have the best special teams playmaker in the NFL in Myles Price.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-16T11:50:04+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Price"
+      ],
+      "resolved_player_ids": [
+        "00-0040506"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons",
+      "permalink": "",
+      "title": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons",
+      "body_text": "Henry ran for his 12th touchdown of the season on Sunday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-16T08:46:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derrick Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0032764"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/olb-demarcus-lawrence-og-quenton-nelson-sat-out-tuesdays-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/olb-demarcus-lawrence-og-quenton-nelson-sat-out-tuesdays-practice",
+      "permalink": "",
+      "title": "OLB DeMarcus Lawrence, OG Quenton Nelson sat out Tuesday's practice",
+      "body_text": "The Seahawks had a walkthrough Tuesday as they began preparations for Saturday's game against the Eagles.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-16T04:52:46+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Quenton Nelson",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0034342"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
+      "permalink": "",
+      "title": "Ohio State DBs Jaylen McClain, Jermaine Mathews declare for NFL draft",
+      "body_text": "Ohio State is losing safety Jaylen McClain and cornerback Jermaine Mathews Jr. to the NFL as the Buckeyes defensive backs have declared for the 2027 draft.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-16T04:39:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ohio State",
+        "Jermaine Mathews",
+        "Jermaine Mathews Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-listed-as-limited-as-he-seeks-to-return-from-shoulder-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-listed-as-limited-as-he-seeks-to-return-from-shoulder-injury",
+      "permalink": "",
+      "title": "Dallas Goedert listed as limited as he seeks to return from shoulder injury",
+      "body_text": "The Eagles began preparations for Saturday's game against the Seahawks, holding a walkthrough Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-16T04:18:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dallas Goedert",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-returns-to-a-limited-practice-giving-him-a-chance-to-play-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-returns-to-a-limited-practice-giving-him-a-chance-to-play-thursday",
+      "permalink": "",
+      "title": "Mike Evans returns to a limited practice, giving him a chance to play Thursday",
+      "body_text": "49ers wide receiver Mike Evans returned to practice Tuesday as a limited participant.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-16T03:55:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-seems-to-indicate-hes-done-with-football",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-seems-to-indicate-hes-done-with-football",
+      "permalink": "",
+      "title": "Bucky Irving seems to indicate he's done with football",
+      "body_text": "Latest addition to Instagram story reads like a farewell to the game.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T03:11:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-deliberately-threaded-needle-to-get-first-and-goal-without-scoring-a-touchdown",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-deliberately-threaded-needle-to-get-first-and-goal-without-scoring-a-touchdown",
+      "permalink": "",
+      "title": "Bills deliberately threaded needle to get first and goal without scoring a touchdown",
+      "body_text": "Sunday night's come-from-behind win by the Bills over the Packers in Green Bay included a key, late-game play that allowed the Bills to convert a first down on third and eight from the Packers' 11 without scoring a touchdown that would have left the home team with 1:50 on the clock.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T02:54:27+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/late-week-14-window-on-fox-averages-26-478-million-viewers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/late-week-14-window-on-fox-averages-26-478-million-viewers",
+      "permalink": "",
+      "title": "Late Week 14 window on Fox averages 26.478 million viewers",
+      "body_text": "Fox's monopoly on big games in Week 14 didn't deliver as expected in the early window.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T02:18:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Late Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-passes-the-house-heads-to-reconciliation-process",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-passes-the-house-heads-to-reconciliation-process",
+      "permalink": "",
+      "title": "Protect College Sports Act passes the House, heads to reconciliation process",
+      "body_text": "Last month, the people voted for comprehensive change in Congress.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T02:04:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Protect College",
+        "Sports Act"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success",
+      "permalink": "",
+      "title": "Deion Sanders fires back at critics after Shedeur's 2026 success",
+      "body_text": "In the two games since Browns quarterback Deshaun Watson suffered a season-ending ACL tear, quarterback Shedeur Sanders has been stellar.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T01:30:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deion Sanders",
+        "Deshaun Watson",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0014324",
+        "00-0033537",
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-regains-a-pulse-but-theres-still-a-long-way-to-go",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-regains-a-pulse-but-theres-still-a-long-way-to-go",
+      "permalink": "",
+      "title": "Protect College Sports Act regains a pulse, but there's still a long way to go",
+      "body_text": "The so-called Protect College Sports Act, which was dead last week, has shown signs of life.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T01:10:29+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Protect College",
+        "Sports Act"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thanks-to-the-49ers-visiting-sofi-stadium-its-a-lot-more-expensive-to-attend-a-charges-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thanks-to-the-49ers-visiting-sofi-stadium-its-a-lot-more-expensive-to-attend-a-charges-game",
+      "permalink": "",
+      "title": "Thanks to the 49ers visiting SoFi Stadium, it's a lot more expensive to attend a Charges game",
+      "body_text": "The Rams avoided the annual takeover of SoFi Stadium by 49ers fans, thanks to the Rams' ability to export the game to Australia.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T00:52:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/foxs-week-14-early-window-led-by-chiefs-bengals-barely-beats-cbss-week-14-early-window",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/foxs-week-14-early-window-led-by-chiefs-bengals-barely-beats-cbss-week-14-early-window",
+      "permalink": "",
+      "title": "Fox's Week 14 early window, led by Chiefs-Bengals, barely beats CBS's Week 14 early window",
+      "body_text": "When it comes to Week 14 of the 2026 NFL season, the biggest upset comes from the TV ratings.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-16T00:04:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday",
+      "permalink": "",
+      "title": "49ers CB Deommodore Lenoir has sprained knee, not ruled out for Thursday",
+      "body_text": "49ers cornerback Deommodore Lenoir sprained his knee in Sunday's victory over the Rams, coach Kyle Shanahan said Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T23:15:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deommodore Lenoir",
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [
+        "00-0036563"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-place-ot-blake-freeland-on-ir",
+      "permalink": "",
+      "title": "Jets place OT Blake Freeland on IR",
+      "body_text": "The Jets placed offensive tackle Blake Freeland on injured reserve Tuesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T23:02:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Blake Freeland",
+        "The Jets"
+      ],
+      "resolved_player_ids": [
+        "00-0039158"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-worked-out-darius-slayton",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-worked-out-darius-slayton",
+      "permalink": "",
+      "title": "Vikings worked out Darius Slayton",
+      "body_text": "Veteran wide receiver Darius Slayton got a look from the Vikings today.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-15T22:48:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Darius Slayton"
+      ],
+      "resolved_player_ids": [
+        "00-0035535"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/2026-nfl-playoff-scenarios-bills-jaguars-panthers-can-clinch-their-divisions-in-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/2026-nfl-playoff-scenarios-bills-jaguars-panthers-can-clinch-their-divisions-in-week-15",
+      "permalink": "",
+      "title": "2026 NFL Playoff Scenarios: Bills, Jaguars, Panthers can clinch their divisions in Week 15",
+      "body_text": "The 49ers became the first team in 2026 to clinch a postseason berth by beating the Rams to win the NFC West on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-15T21:37:08+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Scenarios"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-dt-demonte-capehart",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-dt-demonte-capehart",
+      "permalink": "",
+      "title": "Titans claim DT DeMonte Capehart",
+      "body_text": "The Titans are making a change to their defensive line for the final weeks of the regular season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T22:35:04+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Capehart The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
+      "permalink": "",
+      "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
+      "body_text": "The Giants brought in competition for Dominic Zvada after he missed another field goal Sunday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T22:31:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ben Sauls",
+        "Dominic Zvada",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0040530"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-bring-back-a-j-epenesa-put-jalyx-hunt-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-bring-back-a-j-epenesa-put-jalyx-hunt-on-ir",
+      "permalink": "",
+      "title": "Eagles bring back A.J. Epenesa, put Jalyx Hunt on IR",
+      "body_text": "The Eagles waived linebacker A.J.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T22:28:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jalyx Hunt",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0039740"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-place-andrew-van-ginkel-gavin-bartholomew-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-place-andrew-van-ginkel-gavin-bartholomew-on-ir",
+      "permalink": "",
+      "title": "Vikings place Andrew Van Ginkel, Gavin Bartholomew on IR",
+      "body_text": "The Vikings have made a few roster moves on Tuesday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-15T22:16:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Andrew Van",
+        "Gavin Bartholomew",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0040215"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-run-game-struggles-continue-as-jaylen-warren-has-only-194-yards-over-the-past-five-games",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-run-game-struggles-continue-as-jaylen-warren-has-only-194-yards-over-the-past-five-games",
+      "permalink": "",
+      "title": "Steelers' run game struggles continue as Jaylen Warren has only 194 yards over the past five games",
+      "body_text": "In the five games since their bye week, the Steelers have not run the ball as much or as effectively as they did earlier in the season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-15T22:15:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jaylen Warren"
+      ],
+      "resolved_player_ids": [
+        "00-0037228"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-fox-having-chiefs-bengals-cbs-s-week-14-1-00-p-m-et-window-averaged-15-27-million",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-fox-having-chiefs-bengals-cbs-s-week-14-1-00-p-m-et-window-averaged-15-27-million",
+      "permalink": "",
+      "title": "Despite Fox having Chiefs-Bengals, CBS's Week 14 1:00 p.m. ET window averaged 15.27 million",
+      "body_text": "The Week 14 Sunday afternoon schedule created a huge advantage for Fox.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-15T21:58:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Despite Fox",
+        "The Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jonathan-greenard-out-for-season-will-have-ankle-surgery",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jonathan-greenard-out-for-season-will-have-ankle-surgery",
+      "permalink": "",
+      "title": "Eagles LB Jonathan Greenard out for season, will have ankle surgery",
+      "body_text": "Eagles head coach Nick Sirianni said that the team won't be changing their approach as they finish out a losing season, but their defensive approach will no longer include linebacker Jonathan Greenard.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T21:56:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jonathan Greenard",
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [
+        "00-0036224"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-place-devin-bush-stephen-carlson-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-place-devin-bush-stephen-carlson-on-injured-reserve",
+      "permalink": "",
+      "title": "Bears place Devin Bush, Stephen Carlson on injured reserve",
+      "body_text": "The Bears have made roster moves for two players who suffered season-ending injuries during Sunday's win over the Dolphins.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-15T21:56:33+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Devin Bush",
+        "Stephen Carlson",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0035525",
+        "00-0035039"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/court-ruling-makes-texas-tech-qb-thomas-castellanos-ineligible-for-cfp",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/court-ruling-makes-texas-tech-qb-thomas-castellanos-ineligible-for-cfp",
+      "permalink": "",
+      "title": "Court ruling makes Texas Tech QB Thomas Castellanos ineligible for CFP",
+      "body_text": "Before the 2026 college football season began, Texas Tech was plunged into uncertainty when the Big 12 strong-armed the Red Raiders into not using quarterback Brendan Sorsby, after he'd secured an injunction allowing him to play.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-15T21:46:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Texas Tech",
+        "Thomas Castellanos",
+        "Red Raiders",
+        "Brendan Sorsby"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-claim-christian-barmore-off-of-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-claim-christian-barmore-off-of-waivers",
+      "permalink": "",
+      "title": "Texans claim Christian Barmore off of waivers",
+      "body_text": "Defensive tackle Christian Barmore has a new home.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T21:38:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Christian Barmore"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-were-preparing-mason-rudolph-to-go-beat-baltimore",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-were-preparing-mason-rudolph-to-go-beat-baltimore",
+      "permalink": "",
+      "title": "Mike McCarthy: We're preparing Mason Rudolph to go beat Baltimore",
+      "body_text": "The Steelers offense had a rough night in Jacksonville on Monday, but that hasn't caused head coach Mike McCarthy to rethink anything about his quarterback plans.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-15T21:27:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mason Rudolph",
+        "Baltimore The"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    }
+  ]
+}
