@@ -214,13 +214,24 @@ YAHOO_FORM_JS = r"""(async (A) => {
  const out = {found: true, action: (f.getAttribute('action') || '').split('?')[0],
               drops, faab: !!f.querySelector('input[name=faab]'), submits};
  if (!A.submit) return JSON.stringify(out);
- const sub = submits.find(([n]) => n.includes('drop') === !!A.dpid);
+ // Pick the button by what it SAYS, not by its name. With an empty roster
+ // spot Yahoo serves two: submit_add_drop "Add X now, don't drop anyone" and
+ // submit_drop_player "Create claim to Add this player and drop another
+ // player". Both names contain "drop", so matching on the name sent a claim
+ // WITH a drop to the no-drop button (2026-12-01, then again 2026-12-15).
+ const noDrop = ([, t]) => /don.t drop/i.test(t);
+ const sub = A.dpid
+   ? (submits.find(s => !noDrop(s) && /drop/i.test(s[1])) || submits.find(s => !noDrop(s)))
+   : (submits.find(noDrop) || submits.find(([, t]) => !/drop/i.test(t)));
  if (!sub) { out.error = 'no matching submit button'; return JSON.stringify(out); }
+ out.heading = txt(d.querySelector('h1, h2, h3')).slice(0, 80);
  if (out.action !== `/f1/${A.lid}/${A.team}/addplayer`) {
    out.error = `form posts to ${out.action}, not to our team`;
    return JSON.stringify(out);
  }
- if (A.expect_claim && !(out.faab && /claim/i.test(sub[1]))) {
+ // The no-drop button never says "claim"; on a waiver player the page heading
+ // ("Claim Player From Waivers") and the bid box are what make it one.
+ if (A.expect_claim && !(out.faab && /claim/i.test(sub[1] + ' ' + out.heading))) {
    out.error = 'Yahoo no longer offers a waiver claim for this player';
    return JSON.stringify(out);
  }

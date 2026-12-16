@@ -176,30 +176,39 @@ def routes(results: dict) -> List[str]:
     espn_cookie = results.get("espn_cookies")
     yahoo_api = results.get("yahoo_api")
     tab = "claude-in-chrome tab (runbook 'Chrome-tab fallback')"
+    api_pools = "refresh_league_pools.py --source api (no browser)"
     espn_read = (
-        "ESPN cookies (direct)"
+        f"ESPN cookies — {api_pools}"
         if espn_cookie
         else (
             "--espn-browser"
             if pw
-            else "refresh_league_pools.py (debug Chrome)" if cdp else tab
+            else "refresh_league_pools.py --source cdp (debug Chrome)" if cdp else tab
         )
     )
+    # `submit_claims.py --espn-http` posts over HTTPS but still runs its
+    # pre-check and read-back through the Playwright profile, so it is NOT a
+    # route when that profile is logged out: 2026-12-01 it was printed here,
+    # then blocked on ESPN 401. Without the profile, the route is the tab.
     espn_file = (
-        "submit_claims.py --submit"
+        "submit_claims.py --submit (add --espn-http to post without the tab)"
         if pw
-        else "submit_claims.py --submit --espn-http" if espn_cookie else tab
+        else "tab_snippet.py espn -> " + tab + " — then VERIFY pending"
     )
     yahoo_read = (
-        "Yahoo API"
+        f"Yahoo API — {api_pools}"
         if yahoo_api
         else (
             "--yahoo-browser"
             if pw
-            else "refresh_league_pools.py (debug Chrome)" if cdp else tab
+            else "refresh_league_pools.py --source cdp (debug Chrome)" if cdp else tab
         )
     )
-    yahoo_file = "submit_claims.py --submit" if pw else tab + " — then VERIFY pending"
+    yahoo_file = (
+        "submit_claims.py --submit"
+        if pw
+        else "Yahoo's own add form in the " + tab + " — then VERIFY pending"
+    )
     return [
         f"ESPN  read: {espn_read}",
         f"ESPN  file: {espn_file}",
@@ -252,6 +261,46 @@ def check_board(season: int, week: int) -> Check:
         f"no week {week} Gold board (cron failed or not run)",
         "python scripts/waiver_preflight.py --build-board",
     )
+
+
+POOL_FILES = (
+    "la_liga_2026_roster.txt",
+    "la_liga_2026_all_rostered.txt",
+    "feetball_2026_roster.txt",
+    "feetball_2026_all_rostered.txt",
+)
+POOL_MAX_AGE_H = 12
+
+
+def check_pools(
+    now: Optional[dt.datetime] = None, draft_dir: Optional[Path] = None
+) -> Check:
+    """ESPN/Yahoo roster + pool files must be from today, not from last month.
+
+    2026-12-01 and 2026-12-15 both ran on files read 2026-11-24: the first
+    report listed three players already dropped and missed two adds.
+    """
+    now = now or dt.datetime.now()
+    base = draft_dir or (REPO_ROOT / "data" / "draft")
+    stale = []
+    for name in POOL_FILES:
+        f = base / name
+        if not f.exists():
+            stale.append(f"{name} missing")
+            continue
+        age_h = (
+            now - dt.datetime.fromtimestamp(f.stat().st_mtime)
+        ).total_seconds() / 3600
+        if age_h > POOL_MAX_AGE_H:
+            stale.append(f"{name} {age_h / 24:.0f}d old")
+    if stale:
+        return Check(
+            "pools",
+            False,
+            "; ".join(stale),
+            "python scripts/refresh_league_pools.py --league all (API, no browser)",
+        )
+    return Check("pools", True, f"ESPN/Yahoo pool files under {POOL_MAX_AGE_H}h old")
 
 
 def check_yahoo() -> Check:
@@ -388,7 +437,18 @@ def build_board(season: int, week: int, run: Callable = subprocess.run) -> bool:
         print("  $", " ".join(Path(c).name if i == 0 else c for i, c in enumerate(cmd)))
         r = run(cmd, cwd=REPO_ROOT, capture_output=True, text=True)
         if r.returncode != 0:
-            print("    FAILED:", (r.stderr or r.stdout)[-400:])
+            tail = (r.stderr or r.stdout)[-400:]
+            if "scripts/bronze_ingestion_simple.py" in cmd:
+                # An upstream pull that fails leaves last run's Bronze file in
+                # place (schedules, rosters and depth charts are committed).
+                # 2026-12-15: a dead schedule URL stopped the whole build here
+                # although the schedule on disk was fine.
+                print(
+                    f"    WARN: {cmd[-1]} pull failed, building on the copy "
+                    f"already on disk: {tail.strip().splitlines()[-1] if tail.strip() else ''}"
+                )
+                continue
+            print("    FAILED:", tail)
             return False
     return bool(board_files(season, week))
 
@@ -428,8 +488,31 @@ def main(argv: Optional[list] = None) -> int:
         check_ledger(today),
         check_yahoo(),
         check_espn_cookies(season),
-        check_debug_chrome(),
     ]
+    pools = check_pools()
+    if not pools.ok and args.build_board and checks[-1].ok and checks[-2].ok:
+        # Same spirit as the board: when the files are stale and both APIs
+        # answer, refresh them here instead of printing a chore.
+        print("Refreshing the ESPN/Yahoo pool files ...")
+        r = subprocess.run(
+            [
+                sys.executable,
+                "scripts/refresh_league_pools.py",
+                "--league",
+                "all",
+                "--week",
+                str(week),
+                "--season",
+                str(season),
+            ],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+        )
+        if r.returncode != 0:
+            print("    FAILED:", (r.stderr or r.stdout)[-300:])
+        pools = check_pools()
+    checks += [pools, check_debug_chrome()]
     if not args.skip_browser:
         checks.append(check_playwright(season))
 

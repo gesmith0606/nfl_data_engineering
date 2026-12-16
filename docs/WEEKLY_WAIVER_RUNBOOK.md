@@ -24,11 +24,14 @@ Mantis is dynasty: judge claims on dynasty value + age + path to a role (see the
 $602 of $1000 (league median $42) on backup-QB/RB streamers — don't repeat it.
 
 ## 2. Refresh the exact free-agent pools
-**One command** (Chrome started with `--remote-debugging-port=9222 --user-data-dir=<profile>`,
-logged into ESPN + Yahoo, one tab open on each site):
+**One command, no browser** (ESPN over the `.env` cookies, Yahoo over the read-only API;
+`waiver_preflight.py --build-board` runs it for you when the files are over 12h old):
 ```bash
 python scripts/refresh_league_pools.py --league all --week N
 ```
+`--source cdp` is the older route (Chrome started with `--remote-debugging-port=9222
+--user-data-dir=<profile>`, logged into ESPN + Yahoo, one tab open on each site); it is the
+only one that carries Yahoo's own DEF/K projections.
 Writes every `data/draft/{la_liga,feetball}_2026_*` pool file below plus the gitignored
 `data/external/espn/la_liga_2026_league.json` for `league_context.py --espn-json`.
 Manual fallback (no debug Chrome) — read the sites with claude-in-chrome as below.
@@ -284,6 +287,9 @@ week's points left on the bench.
    browser tab — same three guards (SWID present, we own the teamId, the add is still at its
    dry-run status), same return shape. It has only been exercised against stubs, so **file one
    real claim with it under supervision before trusting it**; the browser remains the default.
+   It is NOT browserless end to end: the pre-check and the read-back still go through the
+   Playwright profile, so with that profile logged out it blocks (2026-12-01, ESPN 401) and the
+   route is the Chrome tab (`tab_snippet.py espn`). Preflight prints the route that works.
 
 2. Dry run (sends nothing):
    `python scripts/submit_claims.py --claims data/draft/claims_week<N>.yaml`.

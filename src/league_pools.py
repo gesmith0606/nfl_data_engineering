@@ -118,7 +118,10 @@ def espn_pool_files(
     return {
         f"{league}_{season}_roster.txt": (
             f"# {league} {season} (ESPN, teamId={my_team_id}) — read {day} by scripts/refresh_league_pools.py.\n"
-            "# K/DST are not scored by waiver_wire.py.\n" + "\n".join(mine) + "\n"
+            "# K/DST are not scored by waiver_wire.py.\n"
+            + (f"# Also rostered: {', '.join(my_dst)}\n" if my_dst else "")
+            + "\n".join(mine)
+            + "\n"
         ),
         f"{league}_{season}_all_rostered.txt": "\n".join(lines_all) + "\n",
         f"{league}_{season}_league_rosters.txt": "\n".join(league_lines) + "\n",
@@ -155,6 +158,13 @@ def yahoo_pool_files(
     roster = (
         f"# {league} {season} (Yahoo, {team_path}) — read {day} by scripts/refresh_league_pools.py.\n"
         + (f"# IR slot: {', '.join(ir)}\n" if ir else "")
+        + (
+            "# Also rostered: "
+            + ", ".join(r["name"] for r in my_rows if r.get("slot") in ("K", "DEF"))
+            + "\n"
+            if any(r.get("slot") in ("K", "DEF") for r in my_rows)
+            else ""
+        )
         + "\n".join(r["name"] for r in skill)
         + "\n"
     )
@@ -181,6 +191,37 @@ def yahoo_pool_files(
         f"{league}_{season}_roster.txt": roster,
         f"{league}_{season}_available.txt": "\n".join(avail_lines) + "\n",
         f"{league}_{season}_dstk_pool.txt": "\n".join(pool) + "\n",
+    }
+
+
+def yahoo_league_files(
+    team_rosters: Mapping[str, Sequence[Mapping[str, Any]]],
+    league: str,
+    season: int = 2026,
+) -> Dict[str, str]:
+    """Every Yahoo team's roster -> the exact free-agent pool and the trade file.
+
+    Args:
+        team_rosters: ``{team name: [{"name", "position"}]}`` for all teams, as
+            read from the Yahoo API (the page scrape only ever saw our own team,
+            so Yahoo had an ``available`` top-25 list and no exact pool).
+
+    Returns:
+        ``<league>_<season>_all_rostered.txt`` (one name per line, K/DEF left
+        out like the ESPN file) and ``<league>_<season>_league_rosters.txt``
+        (``name|pos|team``, the format ``trade_scan.py`` reads).
+    """
+    rostered: List[str] = []
+    lines: List[str] = []
+    for team, rows in team_rosters.items():
+        for r in rows:
+            if r.get("position") in ("K", "DEF") or not r.get("name"):
+                continue
+            rostered.append(r["name"])
+            lines.append(f"{r['name']}|{r.get('position', '')}|{team}")
+    return {
+        f"{league}_{season}_all_rostered.txt": "\n".join(rostered) + "\n",
+        f"{league}_{season}_league_rosters.txt": "\n".join(lines) + "\n",
     }
 
 

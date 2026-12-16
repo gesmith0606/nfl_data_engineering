@@ -129,6 +129,20 @@ class TestNFLDataAdapter:
         mock_mod.import_schedules.assert_called_once()
 
     @patch.object(NFLDataAdapter, "_import_nfl")
+    def test_fetch_schedules_falls_back_when_primary_source_fails(self, mock_nfl):
+        """habitatring.com 404 (Dec 2026) must not empty the schedule."""
+        mock_mod = MagicMock()
+        mock_mod.import_schedules.side_effect = OSError("HTTP Error 404: Not Found")
+        mock_nfl.return_value = mock_mod
+        mirror = pd.DataFrame({"season": [2025, 2026, 2026], "game_id": [1, 2, 3]})
+
+        with patch("src.nfl_data_adapter.pd.read_csv", return_value=mirror) as rc:
+            df = NFLDataAdapter().fetch_schedules([2026])
+
+        assert list(df["game_id"]) == [2, 3]
+        assert "nflverse" in rc.call_args[0][0]
+
+    @patch.object(NFLDataAdapter, "_import_nfl")
     def test_fetch_returns_empty_on_invalid_season(self, mock_nfl):
         adapter = NFLDataAdapter()
         df = adapter.fetch_ngs([1990], stat_type="passing")

@@ -72,7 +72,8 @@ def test_espn_pool_files():
         today=DAY,
     )
     roster = files["la_liga_2026_roster.txt"].splitlines()
-    assert roster[2:] == ["Brock Purdy", "Mike Evans"]
+    assert roster[2] == "# Also rostered: Bears D/ST"
+    assert roster[3:] == ["Brock Purdy", "Mike Evans"]
     assert files["la_liga_2026_all_rostered.txt"].split() == [
         "Brock",
         "Purdy",
@@ -149,3 +150,69 @@ def test_refresh_espn_writes_files_from_cdp(tmp_path, monkeypatch):
     assert json.loads((tmp_path / "espn" / "la_liga_2026_league.json").read_text())[
         "teams"
     ]
+
+
+# ---------------------------------------------------------------------------
+# API source (week 15 2026: pool files were three weeks stale, rebuilt by hand)
+# ---------------------------------------------------------------------------
+
+
+def test_yahoo_league_files_give_an_exact_pool_and_the_trade_format():
+    from src.league_pools import yahoo_league_files
+
+    files = yahoo_league_files(
+        {
+            "The Oracle": [
+                {"name": "Jordan Love", "position": "QB"},
+                {"name": "Browns", "position": "DEF"},
+            ],
+            "Teez Nutz": [{"name": "Bijan Robinson", "position": "RB"}],
+        },
+        "feetball",
+    )
+    assert files["feetball_2026_all_rostered.txt"] == "Jordan Love\nBijan Robinson\n"
+    assert "Bijan Robinson|RB|Teez Nutz" in files["feetball_2026_league_rosters.txt"]
+    assert "Browns" not in files["feetball_2026_all_rostered.txt"]
+
+
+def test_roster_files_name_the_k_and_dst_that_hold_a_spot():
+    files = yahoo_pool_files(
+        [
+            {"slot": "QB", "name": "Jordan Love", "status": ""},
+            {"slot": "IR", "name": "Jalen Hurts", "status": ""},
+            {"slot": "K", "name": "Cairo Santos", "status": ""},
+            {"slot": "DEF", "name": "Browns", "status": ""},
+        ],
+        {},
+        "feetball",
+        15,
+        "/f1/658684/10",
+    )
+    roster = files["feetball_2026_roster.txt"]
+    assert "# IR slot: Jalen Hurts" in roster
+    assert "# Also rostered: Cairo Santos, Browns" in roster
+
+
+def test_refresh_yahoo_api_reads_every_team_without_a_browser(tmp_path, monkeypatch):
+    mod = _load_script()
+    monkeypatch.setattr(mod, "DRAFT_DIR", tmp_path)
+    from src import yahoo_league, yahoo_oauth
+
+    monkeypatch.setattr(yahoo_oauth, "YahooOAuth", lambda: object())
+    monkeypatch.setattr(
+        yahoo_league, "fetch_yahoo_json", lambda path, oauth: {"name": "Team " + path}
+    )
+
+    def rows(node):
+        if "players;status=A" in node["name"]:
+            return [{"name": "Chiefs", "position": "DEF", "slot": ""}]
+        return [
+            {"name": "Jordan Love", "position": "QB", "slot": "QB"},
+            {"name": "Jets", "position": "DEF", "slot": "BN"},
+        ]
+
+    monkeypatch.setattr(yahoo_league, "parse_team_roster", rows)
+    mod.refresh_yahoo_api("feetball", 15, 2026)
+    assert "MINE|DEF|NYJ|" in (tmp_path / "feetball_2026_dstk_pool.txt").read_text()
+    assert "DEF|KC|" in (tmp_path / "feetball_2026_dstk_pool.txt").read_text()
+    assert (tmp_path / "feetball_2026_all_rostered.txt").read_text().count("\n") == 10

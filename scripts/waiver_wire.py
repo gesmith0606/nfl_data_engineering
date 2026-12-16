@@ -57,6 +57,7 @@ from src import (  # noqa: E402
     config,
     league_context,
     sleeper_http,
+    waiver_news_gaps,
     waiver_rank,
     waiver_record,
 )
@@ -1055,6 +1056,71 @@ RESERVE_ALLOWS = {
 }
 
 
+#: Look-back for "does the local news say anything about him".
+NEWS_GAP_DAYS = 5
+_PLAYER_NEWS: List[Any] = []
+
+
+def _player_news() -> Any:
+    """``scripts/player_news.py`` as a module (its Bronze article reader)."""
+    if not _PLAYER_NEWS:
+        spec = importlib.util.spec_from_file_location(
+            "player_news", REPO_ROOT / "scripts" / "player_news.py"
+        )
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)  # type: ignore[union-attr]
+        _PLAYER_NEWS.append(mod)
+    return _PLAYER_NEWS[0]
+
+
+def file_roster_mechanics(
+    roster_file: Path, roster_size: int, platform: str
+) -> List[str]:
+    """Open-spot accounting for an ESPN/Yahoo roster read from a file.
+
+    Counts every name in the file (D/ST and K lines never resolve against the
+    Sleeper registry, so resolved ids undercount) and leaves out the players the
+    ``# IR slot: a, b`` header names, because an IR player does not hold a
+    roster spot. Week 15 2026: Feetball had 19 names, 3 of them on IR, against
+    16 spots; the old count compared 19 with the 10 starting slots, printed
+    "0 open", and two claims were planned with a drop Yahoo did not require.
+
+    Args:
+        roster_file: One name per line, ``#`` comments allowed.
+        roster_size: Starters plus bench, IR excluded (sum of the roster shape).
+        platform: ``espn`` / ``yahoo``, for the IR line.
+
+    Returns:
+        Printable lines in the same ``(N open`` form the sanity gate parses.
+    """
+    names: List[str] = []
+    ir: List[str] = []
+    for raw in roster_file.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if line.lower().startswith("# ir slot:"):
+            ir = [n.strip() for n in line.split(":", 1)[1].split(",") if n.strip()]
+        elif line.lower().startswith("# also rostered:"):
+            # K and D/ST are kept out of the scored list but hold a spot.
+            names += [n.strip() for n in line.split(":", 1)[1].split(",") if n.strip()]
+        elif line and not line.startswith("#"):
+            names.append(line)
+    on_ir = {n.lower() for n in ir}
+    held = sum(1 for n in names if n.lower() not in on_ir)
+    open_spots = max(0, roster_size - held)
+    ir_note = (
+        f"IR slot holds {len(ir)}: {', '.join(ir)}"
+        if ir
+        else "no '# IR slot:' line in the file, so IR players count against the roster"
+    )
+    return [
+        f"  active {held}/{roster_size}"
+        f" ({open_spots} open — a claim needs a drop when 0)"
+        f" | {ir_note} | from {roster_file.name}",
+        f"  IR accepts: unknown on {platform} — confirm on the site before "
+        "using an IR slot (Step 4b)",
+    ]
+
+
 def roster_mechanics(
     league: Mapping[str, Any],
     my_roster: Mapping[str, Any],
@@ -1466,15 +1532,9 @@ def main(argv: Optional[list] = None) -> int:
         # before naming a drop, and a report that omits it entirely makes that
         # rule unfollowable while the gate warned about it every single week.
         shape = config.ROSTER_CONFIGS[preset["roster"]]
-        active_slots = sum(v for k, v in shape.items() if k != "BN")
-        mechanics = [
-            f"  active {min(len(mine), active_slots)}/{active_slots}"
-            f" ({max(0, active_slots - len(mine))} open"
-            f" — a claim needs a drop when 0) | roster {len(mine)}"
-            f"/{sum(shape.values())} from {args.roster_file.name}",
-            f"  IR accepts: unknown on {platform} — confirm on the site before "
-            "using an IR slot (Step 4b)",
-        ]
+        mechanics = file_roster_mechanics(
+            args.roster_file, sum(shape.values()), platform
+        )
     available: Optional[Set[str]] = (
         roster_ids_from_file(args.available_file, by_name)
         if args.available_file
@@ -2053,6 +2113,21 @@ def main(argv: Optional[list] = None) -> int:
         print("\n-- Most added on Sleeper (48h) still available --")
         for r in hot:
             print(line(r))
+
+    # What the local news cannot explain: a market move with no article behind
+    # it, above all one on a team-mate of a player we own (src/waiver_news_gaps).
+    try:
+        docs = _player_news().load_docs(NEWS_GAP_DAYS)
+
+        def _articles(name: str) -> int:
+            return len(_player_news().about(docs, (), name))
+
+        gaps = waiver_news_gaps.find_gaps(fas, my_rows, starters, _articles)
+    except Exception as exc:  # noqa: BLE001 - never lose the report to this
+        gaps = []
+        print(f"\n  WARN: news-gap check did not run ({exc})")
+    for gap_line in waiver_news_gaps.render(gaps, NEWS_GAP_DAYS):
+        print(gap_line)
 
     unscored = [
         registry.get(s, {}).get("full_name") or s for s in mine if row(s) is None

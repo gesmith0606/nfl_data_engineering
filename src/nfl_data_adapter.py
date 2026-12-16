@@ -420,7 +420,31 @@ class NFLDataAdapter:
         if not seasons:
             return pd.DataFrame()
         nfl = self._import_nfl()
-        return self._safe_call("fetch_schedules", nfl.import_schedules, seasons)
+        df = self._safe_call("fetch_schedules", nfl.import_schedules, seasons)
+        if df is not None and not df.empty:
+            return df
+        # nfl_data_py reads habitatring.com/games.csv, which started returning
+        # 404 in December 2026 and failed the Tuesday cron two weeks running.
+        # The nflverse release mirror serves the same file.
+        logger.warning(
+            "fetch_schedules: primary source empty, falling back to %s",
+            self._SCHEDULES_FALLBACK_URL,
+        )
+        return self._safe_call(
+            "fetch_schedules (nflverse fallback)",
+            self._read_schedules_fallback,
+            seasons,
+        )
+
+    _SCHEDULES_FALLBACK_URL = (
+        "https://github.com/nflverse/nflverse-data/releases/download/"
+        "schedules/games.csv"
+    )
+
+    def _read_schedules_fallback(self, seasons: List[int]) -> pd.DataFrame:
+        """Read the nflverse schedule mirror, filtered to *seasons*."""
+        df = pd.read_csv(self._SCHEDULES_FALLBACK_URL)
+        return df[df["season"].isin(seasons)]
 
     def fetch_weekly_data(
         self, seasons: List[int], columns: Optional[List[str]] = None

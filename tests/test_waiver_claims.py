@@ -855,11 +855,19 @@ def test_yahoo_reserved_form_names_the_stage_it_wanted(fake_sites, monkeypatch):
     # 2026-11-10: stage-2 POST came back as the form, no claim. The verdict
     # stays UNKNOWN (never auto-confirm) but now says what Yahoo asked for.
     sub, _ = fake_sites
-    posted = {"status": 200, "path": "/f1/658684/10/addplayer", "messages": [],
-              "form_again": True, "sent_stage": "2", "stage": "3",
-              "buttons": ["Submit Claim"], "heading": "Confirm Transaction"}
-    monkeypatch.setattr(ws, "yahoo_form",
-                        lambda *a, **k: {"found": True, "posted": posted})
+    posted = {
+        "status": 200,
+        "path": "/f1/658684/10/addplayer",
+        "messages": [],
+        "form_again": True,
+        "sent_stage": "2",
+        "stage": "3",
+        "buttons": ["Submit Claim"],
+        "heading": "Confirm Transaction",
+    }
+    monkeypatch.setattr(
+        ws, "yahoo_form", lambda *a, **k: {"found": True, "posted": posted}
+    )
     c = wc.CheckedClaim(
         _claim("Tyler Shough", "Sam Darnold", 2, league="feetball"),
         wc.Player("Tyler Shough", "41825", wc.WAIVERS),
@@ -1344,3 +1352,57 @@ def test_an_explicit_faab_unblocks_pricing_without_a_login():
     # The cap is a quarter of the budget, which is what the override moves.
     assert ww.suggest_bid(None, [40], 10, 58, 7)[0] == 14
     assert ww.suggest_bid(None, [40], 10, 200, 7)[0] == 48
+
+
+# ---------------------------------------------------------------------------
+# Yahoo: an empty roster spot serves two submit buttons (2026-12-01, 2026-12-15)
+# ---------------------------------------------------------------------------
+
+_TWO_BUTTONS = [
+    ["submit_add_drop", "Add Chiefs now, don't drop anyone"],
+    ["submit_drop_player", "Create claim to Add this player and drop another player"],
+]
+
+
+def _yahoo_button_choice(submits, dpid):
+    """Run the snippet's own button-selection lines under node."""
+    import json as _json
+    import shutil
+    import subprocess
+
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    js = ws.YAHOO_FORM_JS
+    pick = js[js.index(" const noDrop") : js.index(" if (!sub) { out.error")]
+    prog = (
+        f"const submits = {_json.dumps(submits)}; const A = {_json.dumps({'dpid': dpid})};\n"
+        f"{pick}\nconsole.log(JSON.stringify(sub || null));"
+    )
+    res = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert res.returncode == 0, res.stderr
+    return _json.loads(res.stdout)
+
+
+def test_yahoo_no_drop_claim_picks_the_dont_drop_button():
+    assert _yahoo_button_choice(_TWO_BUTTONS, None)[0] == "submit_add_drop"
+
+
+def test_yahoo_claim_with_a_drop_never_picks_the_dont_drop_button():
+    assert _yahoo_button_choice(_TWO_BUTTONS, "470.p.100020")[0] == "submit_drop_player"
+
+
+def test_yahoo_full_roster_still_finds_its_single_button():
+    one = [
+        [
+            "submit_drop_player",
+            "Create claim to Add this player and drop another player",
+        ]
+    ]
+    assert _yahoo_button_choice(one, "470.p.100020")[0] == "submit_drop_player"
+    assert _yahoo_button_choice(one, None) is None
+
+
+def test_yahoo_claim_check_accepts_the_waiver_heading_for_the_no_drop_button():
+    js = ws.YAHOO_FORM_JS
+    assert "/claim/i.test(sub[1] + ' ' + out.heading)" in js
+    assert js.index("out.heading = ") < js.index("A.expect_claim && !(out.faab")

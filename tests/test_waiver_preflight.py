@@ -37,8 +37,9 @@ class TestYahooClassify:
 class TestRoutes:
     def test_everything_dead_falls_back_to_the_chrome_tab_and_says_verify(self):
         r = "\n".join(pf.routes({}))
-        assert "ESPN  file: claude-in-chrome" in r
-        assert "Yahoo file: claude-in-chrome" in r and "VERIFY" in r
+        assert "ESPN  file: tab_snippet.py espn -> claude-in-chrome" in r
+        assert "Yahoo file: Yahoo's own add form in the claude-in-chrome" in r
+        assert r.count("VERIFY") == 2
         assert "Mantis file: George in the Sleeper app" in r
 
     def test_playwright_up_uses_the_scripts(self):
@@ -50,9 +51,20 @@ class TestRoutes:
         r = "\n".join(pf.routes({"playwright": True, "yahoo_api": True}))
         assert "Yahoo read: Yahoo API" in r
 
-    def test_espn_cookies_enable_http_filing_without_a_browser(self):
+    def test_espn_cookies_alone_do_not_make_http_filing_a_route(self):
+        """--espn-http still pre-checks through Playwright (blocked 2026-12-01)."""
         r = "\n".join(pf.routes({"espn_cookies": True}))
+        file_line = next(x for x in r.splitlines() if x.startswith("ESPN  file"))
+        assert "--espn-http" not in file_line
+        assert "tab_snippet.py espn" in file_line and "VERIFY" in file_line
+
+    def test_http_filing_is_offered_once_the_profile_is_logged_in(self):
+        r = "\n".join(pf.routes({"espn_cookies": True, "playwright": True}))
         assert "--espn-http" in r
+
+    def test_api_reads_name_the_browserless_pool_refresh(self):
+        r = "\n".join(pf.routes({"espn_cookies": True, "yahoo_api": True}))
+        assert r.count("refresh_league_pools.py --source api") == 2
 
 
 class TestLedger:
@@ -101,16 +113,55 @@ class TestBoard:
         assert cmds[-1][1] == "scripts/generate_projections.py"
         assert cmds[-1][cmds[-1].index("--week") + 1] == "10"
 
-    def test_build_stops_at_the_first_failure(self, monkeypatch):
+    def test_build_stops_at_the_first_silver_or_gold_failure(self, monkeypatch):
         calls = []
 
         def fake_run(cmd, **_):
             calls.append(cmd)
-            return SimpleNamespace(returncode=1, stderr="boom", stdout="")
+            bronze = "scripts/bronze_ingestion_simple.py" in cmd
+            return SimpleNamespace(
+                returncode=0 if bronze else 1, stderr="boom", stdout=""
+            )
 
         monkeypatch.setattr(pf, "board_files", lambda s, w: [])
         assert pf.build_board(2026, 10, run=fake_run) is False
-        assert len(calls) == 1
+        assert len(calls) == 7  # six Bronze pulls, then the first Silver step
+
+    def test_a_failed_bronze_pull_does_not_stop_the_build(self, monkeypatch):
+        """2026-12-15: a dead schedule URL killed a build the disk could finish."""
+        calls = []
+
+        def fake_run(cmd, **_):
+            calls.append(cmd)
+            failed = cmd[-1] == "schedules"
+            return SimpleNamespace(
+                returncode=int(failed), stderr="HTTP Error 404", stdout=""
+            )
+
+        monkeypatch.setattr(pf, "board_files", lambda s, w: ["board.parquet"])
+        assert pf.build_board(2026, 15, run=fake_run) is True
+        assert calls[-1][1] == "scripts/generate_projections.py"
+
+
+class TestPools:
+    def test_fresh_files_pass(self, tmp_path):
+        for n in pf.POOL_FILES:
+            (tmp_path / n).write_text("x")
+        assert pf.check_pools(draft_dir=tmp_path).ok
+
+    def test_three_week_old_files_fail_and_name_the_fix(self, tmp_path):
+        import datetime as dt
+
+        for n in pf.POOL_FILES:
+            (tmp_path / n).write_text("x")
+        c = pf.check_pools(
+            now=dt.datetime.now() + dt.timedelta(days=21), draft_dir=tmp_path
+        )
+        assert not c.ok and "21d old" in c.detail
+        assert "refresh_league_pools.py" in c.fix
+
+    def test_a_missing_file_fails(self, tmp_path):
+        assert "missing" in pf.check_pools(draft_dir=tmp_path).detail
 
     def test_board_files_reads_padded_and_unpadded_dirs(self, tmp_path, monkeypatch):
         monkeypatch.setattr(pf, "GOLD", tmp_path)

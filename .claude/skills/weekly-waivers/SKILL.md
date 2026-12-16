@@ -33,7 +33,7 @@ not yet worth the pipeline. Read the failing check as the finding it is, not as 
 step down the tier it is calibrated (ranks 6-10 vs 11-20: claims +1.94, reality +1.88); at the
 top it claims three times the gap that exists (ranks 1-5 vs 6-10: claims +1.12, reality +0.37).
 So **the board's #1 waiver name is not meaningfully better than its #5-10** -- treat the top ten
-as one candidate set and break the tie on role, snaps and news, which is what Step 3c does. It
+as one candidate set and break the tie on role, snaps and news, which is what Steps 3c-3d do. It
 is not a position (WR loses in Mantis and gains in La Liga) and not inactives (85% vs 84% played).
 
 Only 2026 weeks 2-7 are eligible, because every 2024 and 2025 board on disk was written *after*
@@ -67,8 +67,13 @@ Infrastructure fixes go AFTER the claims are filed, or into a separate session.
 python scripts/waiver_preflight.py --build-board
 ```
 One screen: git freshness, the week's Gold board (built locally when the Tuesday cron
-failed), last week's unresolved claims, Yahoo API token, ESPN cookies, debug Chrome, and the
-Playwright login — then the ROUTE to use per site for reading and for filing. Follow the
+failed), last week's unresolved claims, Yahoo API token, ESPN cookies, the ESPN/Yahoo pool
+files (`pools`: refreshed here over the APIs when older than 12h — they sat three weeks stale
+through weeks 13 and 15), debug Chrome, and the Playwright login — then the ROUTE to use per
+site for reading and for filing. A failed Bronze pull no longer stops the board build (it
+builds on the copy on disk and says so). The ESPN file route is `submit_claims.py` only when
+the Playwright profile is logged in — `--espn-http` posts over HTTPS but still pre-checks
+through that profile, so without it the route is the Chrome tab. Follow the
 routes it prints; do not probe the dead ones again. If `last_claims` is FAIL, resolve last
 week's outcomes first (`check_pending_claims.py`, or read the site): a claim that did not
 land changes this week's needs (week 9: Allgeier/Minshew never landed and the week-10 plan
@@ -111,12 +116,20 @@ bid, and what we added/dropped recently (do not re-buy a player we just cut, do 
 repeat a churn pattern that already failed).
 
 ## Step 3 — Waiver reports (runbook §2-3)
-Refresh the ESPN/Yahoo pool files first — one command, from a debug-port Chrome logged
-into both sites (`chrome --remote-debugging-port=9222 --user-data-dir=<profile>`):
-`python scripts/refresh_league_pools.py --league all --week N` (also writes the ESPN
-league JSON for `league_context.py --league la_liga --espn-json data/external/espn/la_liga_2026_league.json`).
-If no debug Chrome is up, fall back to reading the sites with claude-in-chrome. Then run `scripts/waiver_wire.py`
-per league. **For a `"dynasty": True` preset (Mantis), read the "dynasty targets"
+Refresh the ESPN/Yahoo pool files first — one command, **no browser**:
+`python scripts/refresh_league_pools.py --league all --week N` reads ESPN over the `.env`
+cookies and Yahoo over the read-only API (every team, so Feetball gets an exact
+`all_rostered` file too), and also writes the ESPN league JSON for
+`league_context.py --league la_liga --espn-json data/external/espn/la_liga_2026_league.json`.
+Preflight `--build-board` already runs it when the files are stale. The Yahoo API has no
+site projection, so the Feetball DEF/K pool has blank SITE values in this mode;
+`--source cdp` (debug-port Chrome) is the older route and still carries them. Never run a
+report on a roster file you have not refreshed today. Then run `scripts/waiver_wire.py`
+per league with `--roster-file data/draft/<league>_2026_roster.txt --rostered-file
+data/draft/<league>_2026_all_rostered.txt`. **Read the "Roster mechanics" line for ESPN/Yahoo
+too**: it now counts K and D/ST and leaves IR players out, so `1 open` means the claim needs
+NO drop (week 15: Feetball had a free spot the old count hid, and two claims were planned
+with a drop Yahoo never asked for). **For a `"dynasty": True` preset (Mantis), read the "dynasty targets"
 section FIRST and treat the weekly blend as secondary** — that list is sorted by market
 value, which is the axis the league is actually played on. Reading past it to the
 weekly table produced a 2026-10-21 recommendation of the lowest-value asset on the
@@ -222,7 +235,35 @@ for byes. A DEF-for-DEF swap costs no roster spot, so it is nearly free value.
 Loveland) are never drop candidates, and young players on cheap slots carry keeper
 value. Check the drop against the pickup's projected edge only after that.
 
-## Step 3c — READ the news for the shortlist (don't count flags)
+## Step 3c — Look up what the local news cannot explain (mandatory, before any table)
+The local feed is ingested once a day (12:00 UTC) from five sources and reads injuries and
+practice notes. It does **not** see a contract standoff, a retirement hint, a sideline
+blow-up, a trade request or a benching — and anything after the morning ingest is invisible
+until tomorrow. Week 15 2026: Bucky Irving (George's Mantis RB1) posted apparent retirement
+hints on a Tuesday morning; zero local articles, no Sleeper tag, and a claims table went out
+without a word about him. George: *"this is the type of stuff you need to be thinking about."*
+
+Every report now prints **`-- LOOK UP BEFORE ADVISING --`**. Clear every line of it with a web
+search (**extended mode, today's date in the query**) before you present anything:
+
+1. **`ADDS BEHIND MY PLAYER`** — a free agent with 100k+ adds who shares a team AND position
+   with a player on our roster. Search OUR player first, by name, for today. This is the line
+   that would have caught Irving (Sean Tucker, 1.3M adds, tagged a Gainwell rental). The gate
+   repeats it as `add-spike`.
+2. **`ADDS, NO NEWS`** — a 100k+ add with no local article. Find out whose role he inherits
+   and why now. An adds number is a market that knows something; the RENTAL tag is the tool's
+   guess at who, and it guessed the wrong team-mate that week.
+3. **`MY STARTERS, NO NEWS`** — every starter with no local article in five days. Search each
+   one once per run, in every league, for off-field news as well as health.
+
+Also treat the header count as a signal: `news-thin` fires under 10 flags league-wide. Three
+flags in a playoff week is a thin feed, not a quiet week.
+
+Report what you found and what is still unconfirmed, then size the move to George's read —
+he judged the Irving posts a contract-year money play, and that call is his to make. Your job
+is that he hears about it from you, first, with the facts.
+
+## Step 3d — READ the news for the shortlist (don't count flags)
 Once the board is down to the 3-5 candidates a claim actually comes down to:
 ```bash
 python scripts/player_news.py "Roschon Johnson" "Dalton Schultz" --days 5
@@ -299,7 +340,8 @@ python scripts/sanity_check_waivers.py --league <league> --week N
 Exits 1 on any CRITICAL. Each check is a correction that had to be made by hand this
 season: nothing on a bye recommended, no real money on a role the news says is ENDING,
 no bid over a quarter of the budget or above the room's own record, every bid backed by
-`[demand]` history, a fresh board, roster mechanics present. **If it fails, fix the
+`[demand]` history, a fresh board, roster mechanics present, and (since week 15) `add-spike`
+and `news-thin` — both WARN, both mean "you have not finished Step 3c". **If it fails, fix the
 cause — do not present the report with a note.** Gold projections have been gated since
 v7.0; this is the same idea for advice.
 
@@ -370,7 +412,13 @@ them in the same tab first: the add's `kona_player_info` status is WAIVERS/FREEA
 drop's `onTeamId` is ours (ESPN); Yahoo's `--check-only` lists `drops` (the drop must be in it). ESPN
 ids + the current `scoringPeriodId` come from `kona_player_info` / `mStatus` in the same tab;
 Yahoo ids from the player links on the Players page (`/players/<id>`). ESPN returns
-`transaction.status: PENDING` on success. **Yahoo is multi-stage** (hidden `stage=2`): on
+`transaction.status: PENDING` on success. **Yahoo with an open roster spot** serves two
+buttons ("Add X now, don't drop anyone" and "Create claim to Add this player and drop
+another player"); the snippet now picks by the button's text, so a no-drop claim (omit
+`--drop`) and a claim with a drop each reach the right one. On a waiver player the no-drop
+button plus the bid box IS a waiver claim — filed that way by hand on 2026-12-01 and
+2026-12-15, both read back as `Waiver N`. A fallback filed with no drop behind a first claim
+that fills the last spot fails on its own, which is what you want. **Yahoo is multi-stage** (hidden `stage=2`): on
 2026-11-10 the stage-2 POST came back as the form again with no pending claim — now the result
 names the stage/buttons Yahoo sent back. Treat any re-served form as UNKNOWN, record it, never
 re-post, and have George finish that one claim by hand; then capture what his screen showed

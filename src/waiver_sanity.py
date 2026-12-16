@@ -42,6 +42,11 @@ ROSTER_RE = re.compile(
 DROPS_RE = re.compile(r"Drop candidates \([^)]*\):\s*(?P<names>.+?)\s*$", re.M)
 IR_ACCEPTS_RE = re.compile(r"IR accepts: (?P<accepts>.+)$", re.M)
 NEWS_RE = re.compile(r"NEWS = Gold sentiment, (?P<flags>\d+) flags for week")
+#: Under this many flags the keyword feed is too thin to read as "quiet".
+NEWS_THIN = 10
+ADD_SPIKE_RE = re.compile(
+    r"ADDS BEHIND MY PLAYER: (?P<who>.+?) \d+k adds.*?as YOUR (?P<mine>[^:]+):"
+)
 
 CRITICAL = "CRITICAL"
 WARN = "WARN"
@@ -348,6 +353,31 @@ def check_report(
                 "news-source",
                 "Gold sentiment produced 0 flags this week — the pipeline "
                 "fails open, so treat this as unknown, not as quiet news",
+            )
+        )
+    elif int(m.group("flags")) < NEWS_THIN:
+        # Week 15 2026: "3 flags" was read as a quiet week on the morning a
+        # starter hinted at retiring. A handful of keyword flags is not coverage.
+        out.append(
+            Finding(
+                WARN,
+                "news-thin",
+                f"only {m.group('flags')} Gold sentiment flags league-wide — "
+                "search the web for your starters and the claim shortlist "
+                "before advising; this is not a quiet week, it is a thin feed",
+            )
+        )
+
+    # 4g. The market moved behind one of our own players and nothing here says
+    # why. That is the report's one way of seeing off-field news.
+    for spike in ADD_SPIKE_RE.finditer(text):
+        out.append(
+            Finding(
+                WARN,
+                "add-spike",
+                f"{spike.group('who').strip()} — heavy adds on a team-mate of "
+                f"your {spike.group('mine').strip()}; look him up before any "
+                "claims table",
             )
         )
 

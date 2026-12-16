@@ -10,8 +10,14 @@ league rosters, DEF/K pool) — the exact files waiver_wire.py, stream_dst_k.py 
 trade_scan.py read — plus, for ESPN, ``data/external/espn/<league>_<season>_league.json``
 (gitignored) for ``league_context.py --espn-json``.
 
-Needs a Chrome started with remote debugging and logged into ESPN and Yahoo
-(same setup as the ESPN draft co-pilot):
+Default source is the APIs (``--source api``): ESPN over the ``ESPN_S2`` /
+``ESPN_SWID`` cookies and Yahoo over the read-only OAuth grant, both from
+``.env``. No browser. Yahoo's API carries no site projection, so the DEF/K pool
+has blank SITE values in that mode (stream_dst_k.py still has Sleeper + Vegas);
+in exchange it reads every team, so Yahoo gets an exact ``all_rostered`` file.
+
+``--source cdp`` is the older route. It needs a Chrome started with remote
+debugging and logged into ESPN and Yahoo (same setup as the ESPN draft co-pilot):
 
     chrome --remote-debugging-port=9222 --user-data-dir=<separate profile>
 
@@ -23,6 +29,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Dict, Optional
@@ -30,11 +37,19 @@ from typing import Dict, Optional
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
+try:  # the API source reads its credentials from .env
+    from dotenv import load_dotenv
+
+    load_dotenv(REPO_ROOT / ".env")
+except ImportError:  # pragma: no cover - dotenv is in requirements.txt
+    pass
+
 from src import config  # noqa: E402
 from src.espn_draft_page import ChromeDraftPage  # noqa: E402
 from src.league_pools import (  # noqa: E402
     espn_pool_files,
     first_projection,
+    yahoo_league_files,
     yahoo_pool_files,
 )
 
@@ -142,6 +157,141 @@ def refresh_yahoo(league: str, week: int, season: int, cdp_url: str) -> None:
     )
 
 
+def _espn_get(url: str, cookies: Dict[str, str], params=None, flt=None) -> dict:
+    import requests
+
+    r = requests.get(
+        url,
+        params=params,
+        cookies=cookies,
+        headers={"x-fantasy-filter": json.dumps(flt)} if flt else {},
+        timeout=30,
+    )
+    r.raise_for_status()
+    return r.json()
+
+
+def _week_proj(player: dict, week: int) -> Optional[float]:
+    for s in player.get("stats") or []:
+        if s.get("statSourceId") == 1 and s.get("scoringPeriodId") == week:
+            return s.get("appliedTotal")
+    return None
+
+
+def refresh_espn_api(league: str, week: int, season: int) -> None:
+    """ESPN pool files over the .env cookies: no browser, no debug port."""
+    from src import espn_league
+
+    preset = config.LEAGUE_PRESETS[league]
+    cookies = espn_league.cookies_from_env()
+    if not cookies:
+        sys.exit("ESPN_S2 / ESPN_SWID are not set in .env (or use --source cdp)")
+    base = (
+        f"{espn_league.ESPN_API_BASE}/seasons/{season}/segments/0/leagues/"
+        f"{preset['league_id']}"
+    )
+    payload = _espn_get(
+        base, cookies, [("view", v) for v in ("mSettings", "mTeam", "mRoster")]
+    )
+    tx: list = []
+    for w in range(0, week + 1):
+        got = _espn_get(base, cookies, {"view": "mTransactions2", "scoringPeriodId": w})
+        tx += [
+            t
+            for t in got.get("transactions") or []
+            if t.get("type") not in ("ROSTER", "DRAFT")
+        ]
+    payload["transactions"] = tx
+    dst = {
+        "players": {
+            "filterStatus": {"value": ["FREEAGENT", "WAIVERS", "ONTEAM"]},
+            "filterSlotIds": {"value": [16]},
+            "limit": 40,
+            "sortPercOwned": {"sortPriority": 1, "sortAsc": False},
+        }
+    }
+    rows = (
+        _espn_get(
+            base, cookies, {"scoringPeriodId": week, "view": "kona_player_info"}, dst
+        ).get("players")
+        or []
+    )
+    team = MY_TEAM[league]
+    fa_dst = [
+        (r["player"]["fullName"], _week_proj(r["player"], week))
+        for r in rows
+        if r.get("status") in ("FREEAGENT", "WAIVERS")
+    ]
+    my_dst = {
+        r["player"]["fullName"]: _week_proj(r["player"], week)
+        for r in rows
+        if r.get("onTeamId") == team
+    }
+    ESPN_JSON_DIR.mkdir(parents=True, exist_ok=True)
+    out = ESPN_JSON_DIR / f"{league}_{season}_league.json"
+    out.write_text(json.dumps(payload), encoding="utf-8")
+    print(f"  wrote {out.relative_to(REPO_ROOT)} (league_context.py --espn-json)")
+    _write(
+        espn_pool_files(
+            payload,
+            team,
+            league,
+            week,
+            fa_dst=fa_dst,
+            my_dst_proj=my_dst,
+            season=season,
+        )
+    )
+
+
+def refresh_yahoo_api(league: str, week: int, season: int, teams: int = 10) -> None:
+    """Yahoo pool files over the read-only OAuth grant: every team, no browser."""
+    from src import yahoo_league
+    from src.yahoo_oauth import YahooOAuth
+
+    preset = config.LEAGUE_PRESETS[league]
+    lid, me = str(preset["league_id"]), MY_TEAM[league]
+    oauth = YahooOAuth()
+    rosters: Dict[str, list] = {}
+    for tid in range(1, int(preset.get("teams") or teams) + 1):
+        node = yahoo_league.fetch_yahoo_json(
+            f"/team/{yahoo_league.team_key(lid, str(tid))}/roster", oauth
+        )
+        rows = yahoo_league.parse_team_roster(node) if node else []
+        if not rows:
+            sys.exit(
+                f"Yahoo team {tid} returned no roster — run "
+                "`python scripts/yahoo_auth.py --check` (or use --source cdp)"
+            )
+        found = re.search(r'"name": "([^"]+)"', json.dumps(node))
+        rosters[found.group(1) if found else f"team {tid}"] = rows
+        if tid == me:
+            mine = rows
+    avail: Dict[str, list] = {}
+    for pos in ("QB", "RB", "WR", "TE", "DEF", "K"):
+        node = yahoo_league.fetch_yahoo_json(
+            f"/league/nfl.l.{lid}/players;status=A;position={pos};sort=AR;count=25",
+            oauth,
+        )
+        rows = yahoo_league.parse_team_roster(node) if node else []
+        avail[pos] = [{"name": r["name"], "proj": None} for r in rows]
+    # A benched K/DEF reports slot BN; file it under its position so it lands
+    # in the DEF/K pool as MINE and out of the scored skill list.
+    my_rows = [
+        {
+            "slot": r["position"] if r["position"] in ("K", "DEF") else r["slot"],
+            "name": r["name"],
+            "status": "",
+        }
+        for r in mine
+    ]
+    files = yahoo_pool_files(
+        my_rows, avail, league, week, f"/f1/{lid}/{me}", season=season
+    )
+    files.update(yahoo_league_files(rosters, league, season))
+    _write(files)
+
+
 def main(argv: Optional[list] = None) -> int:
     ap = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
@@ -149,6 +299,13 @@ def main(argv: Optional[list] = None) -> int:
     ap.add_argument("--league", required=True, choices=["la_liga", "feetball", "all"])
     ap.add_argument("--week", type=int, help="NFL week (default: upcoming)")
     ap.add_argument("--season", type=int, default=2026)
+    ap.add_argument(
+        "--source",
+        choices=["api", "cdp"],
+        default="api",
+        help="api = ESPN cookies + Yahoo OAuth from .env, no browser (default); "
+        "cdp = the logged-in debug-port Chrome",
+    )
     ap.add_argument("--cdp-url", default="http://127.0.0.1:9222")
     args = ap.parse_args(argv)
 
@@ -165,7 +322,10 @@ def main(argv: Optional[list] = None) -> int:
 
     for league in ["la_liga", "feetball"] if args.league == "all" else [args.league]:
         print(f"{league} (week {week}):")
-        if config.LEAGUE_PRESETS[league]["platform"] == "espn":
+        espn = config.LEAGUE_PRESETS[league]["platform"] == "espn"
+        if args.source == "api":
+            (refresh_espn_api if espn else refresh_yahoo_api)(league, week, args.season)
+        elif espn:
             refresh_espn(league, week, args.season, args.cdp_url)
         else:
             refresh_yahoo(league, week, args.season, args.cdp_url)
