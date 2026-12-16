@@ -1406,3 +1406,27 @@ def test_yahoo_claim_check_accepts_the_waiver_heading_for_the_no_drop_button():
     js = ws.YAHOO_FORM_JS
     assert "/claim/i.test(sub[1] + ' ' + out.heading)" in js
     assert js.index("out.heading = ") < js.index("A.expect_claim && !(out.faab")
+    # the first heading on the live page is the nav ("Home"), not the form's
+    assert ".find(t => /claim|waiver/i.test(t))" in js
+
+
+def test_yahoo_heading_lookup_skips_the_nav_heading():
+    """Live page 2026-12-15: h1 'Home', then h2 'Claim Player From Waivers'."""
+    import json as _json
+    import shutil
+    import subprocess
+
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    js = ws.YAHOO_FORM_JS
+    start = js.index(" out.heading = ")
+    line = js[start : js.index(";", js.index(".slice(0, 80)", start)) + 1]
+    prog = (
+        "const txt = n => n; const out = {};\n"
+        "const d = {querySelectorAll: () => "
+        + _json.dumps(["Home", "Claim Player From Waivers", "Player to Add"])
+        + "};\n" + line + "\nconsole.log(out.heading);"
+    )
+    res = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert res.returncode == 0, res.stderr
+    assert res.stdout.strip() == "Claim Player From Waivers"

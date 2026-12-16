@@ -224,7 +224,11 @@ YAHOO_FORM_JS = r"""(async (A) => {
    ? (submits.find(s => !noDrop(s) && /drop/i.test(s[1])) || submits.find(s => !noDrop(s)))
    : (submits.find(noDrop) || submits.find(([, t]) => !/drop/i.test(t)));
  if (!sub) { out.error = 'no matching submit button'; return JSON.stringify(out); }
- out.heading = txt(d.querySelector('h1, h2, h3')).slice(0, 80);
+ // The page's first heading is the site nav ("Home"); the one that says what
+ // this form does is further down ("Claim Player From Waivers"). Verified on
+ // the live form 2026-12-15, where the first-heading version refused a claim.
+ out.heading = ([...d.querySelectorAll('h1, h2, h3')].map(txt)
+   .find(t => /claim|waiver/i.test(t)) || '').slice(0, 80);
  if (out.action !== `/f1/${A.lid}/${A.team}/addplayer`) {
    out.error = `form posts to ${out.action}, not to our team`;
    return JSON.stringify(out);
