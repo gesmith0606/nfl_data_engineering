@@ -1,19 +1,19 @@
-# feetball 2026 (Yahoo, /f1/658684/10) — read LIVE 2026-11-17 ~21:50 via claude-in-chrome (replaces the 11-10 read: Darnold dropped, Malik Washington added Nov 14).
-# IR slot: Jacory Croskey-Merritt, Jalen Hurts
+# feetball 2026 (Yahoo, /f1/658684/10) — read 2026-12-15 by scripts/refresh_league_pools.py.
+# IR slot: Jadarian Price, A.J. Brown, Jalen Hurts
+# Also rostered: Cairo Santos, Browns, Jets
 Jordan Love
-Derrick Henry
 Christian McCaffrey
+Derrick Henry
 Justin Jefferson
-Ladd McConkey
-Garrett Wilson
-Brenton Strange
-Ashton Jeanty
-Colston Loveland
 Luther Burden III
-A.J. Brown
+Ladd McConkey
+Cade Otton
+Ashton Jeanty
 Emeka Egbuka
-Devaughn Vele
-Malik Washington
-Jadarian Price
 Jacory Croskey-Merritt
+Colston Loveland
+Garrett Wilson
+Cam Ward
+Jadarian Price
+A.J. Brown
 Jalen Hurts

@@ -1,19 +1,49 @@
-# Feetball W11 DEF/K pool — read LIVE from Yahoo 2026-11-17 (Yahoo week-11 projections)
-MINE|DEF|NYG|5.30
-MINE|K|Tyler Bass|10.42
-DEF|BUF|9.24
-DEF|DET|9.12
-DEF|CHI|8.46
-DEF|SF|7.43
-DEF|NYJ|7.38
-DEF|PHI|7.35
-DEF|CIN|7.13
-DEF|CAR|6.81
-DEF|DAL|6.74
-DEF|LV|5.62
-K|Ka'imi Fairbairn|10.99
-K|Cairo Santos|9.97
-K|Wil Lutz|9.44
-K|Chris Boswell|9.44
-K|Cameron Dicker|9.00
-K|Ryan Fitzgerald|8.89
+# feetball 2026 (Yahoo) DEF/K pool — MINE + available (status=A) with Yahoo's own week-15 projection.
+# Read 2026-12-15 by scripts/refresh_league_pools.py. MINE projections are not on the team page -> blank.
+MINE|K|Cairo Santos|
+MINE|DEF|CLE|
+MINE|DEF|NYJ|
+DEF|CHI|
+DEF|CIN|
+DEF|KC|
+DEF|GB|
+DEF|NE|
+DEF|WAS|
+DEF|DET|
+DEF|BUF|
+DEF|CAR|
+DEF|NYG|
+DEF|IND|
+DEF|LV|
+DEF|LAC|
+DEF|NO|
+DEF|ATL|
+DEF|TEN|
+DEF|MIA|
+DEF|ARI|
+DEF|DAL|
+K|Jason Sanders|
+K|Ka'imi Fairbairn|
+K|Matt Gay|
+K|Drew Stevens|
+K|Chris Boswell|
+K|Andre Szmyt|
+K|Chase McLaughlin|
+K|Dominic Zvada|
+K|Chad Ryland|
+K|Wil Lutz|
+K|Trey Smack|
+K|Joey Slye|
+K|Ryan Fitzgerald|
+K|Cameron Dicker|
+K|Andy Borregales|
+K|Jake Elliott|
+K|Daniel Carlson|
+K|Tyler Loop|
+K|Nick Folk|
+K|Brandon McManus|
+K|Riley Patterson|
+K|Charlie Smyth|
+K|Harrison Mevis|
+K|Zane Gonzalez|
+K|Jake Moody|

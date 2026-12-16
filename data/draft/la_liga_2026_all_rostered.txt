@@ -1,20 +1,32 @@
-# la_liga 2026 (ESPN) — every OTHER team's rostered players, read LIVE 2026-11-17 via claude-in-chrome (mRoster, other 11 teams)
+James Cook III
+Derrick Henry
+Tee Higgins
+Rashee Rice
+Tyler Warren
+Mike Evans
+Brock Purdy
+Keenan Allen
+Braelon Allen
+Devaughn Vele
+Emmett Johnson
+Ty Johnson
+Pat Bryant
+Kaelon Black
 Ja'Marr Chase
 Ashton Jeanty
 Breece Hall
 Ladd McConkey
-Jadarian Price
 Matthew Golden
-Dallas Goedert
 Trevor Lawrence
 Denzel Boston
 Jared Goff
-Tyler Allgeier
 Germie Bernard
-49ers D/ST
 Brenton Strange
 Zach Charbonnet
-Jaguars D/ST
+Josh Cameron
+Brian Thomas Jr.
+AJ Barner
+Ameer Abdullah
 Saquon Barkley
 Chase Brown
 Zay Flowers
@@ -27,25 +39,23 @@ Alec Pierce
 Jordan Mason
 Dylan Sampson
 Woody Marks
-Jaleel McLaughlin
 KC Concepcion
 Makai Lemon
-Packers D/ST
+Mike Gesicki
 Jaxon Smith-Njigba
 Josh Allen
 DeVonta Smith
 Davante Adams
-David Montgomery
 Rico Dowdle
 Rachaad White
 Kyle Monangai
-Steelers D/ST
 T.J. Hockenson
 Jonah Coleman
-Lions D/ST
 Chris Rodriguez Jr.
-Konata Mumpfield
 Corey Kiner
+Darren Waller
+Jaylen Wright
+Sione Vaki
 Bijan Robinson
 Jeremiyah Love
 Kyren Williams
@@ -57,7 +67,6 @@ Patrick Mahomes
 Mark Andrews
 Brian Robinson Jr.
 Tank Dell
-Chiefs D/ST
 Chris Bell
 Mack Hollins
 C.J. Stroud
@@ -66,18 +75,15 @@ Amon-Ra St. Brown
 Kenneth Walker III
 Chris Olave
 Colston Loveland
-MarShawn Lloyd
 Parker Washington
 Dak Prescott
 Stefon Diggs
 Mike Washington Jr.
-Texans D/ST
 Tre Tucker
-Kendre Miller
-Tyreek Hill
 Tyler Higbee
-Rams D/ST
-Bears D/ST
+Samaje Perine
+Austin Ekeler
+Fernando Mendoza
 Justin Jefferson
 Omarion Hampton
 Garrett Wilson
@@ -92,7 +98,6 @@ Hunter Henry
 Adonai Mitchell
 Jordan Love
 Pierre Strong Jr.
-Commanders D/ST
 Elijah Mitchell
 Christian McCaffrey
 A.J. Brown
@@ -105,11 +110,9 @@ Isaiah Likely
 Josh Downs
 Jacory Croskey-Merritt
 Khalil Shakir
-Ravens D/ST
 Alvin Kamara
 Malachi Fields
-Chig Okonkwo
-Ryan Flournoy
+Cam Ward
 Puka Nacua
 Drake London
 Trey McBride
@@ -119,29 +122,26 @@ Carnell Tate
 Jaylen Warren
 Kenny Gainwell
 George Kittle
-Wan'Dale Robinson
 Travis Kelce
 Bo Nix
 Tyler Shough
-Browns D/ST
 Calvin Ridley
 Justice Hill
+Devin Singletary
 CeeDee Lamb
 Quinshon Judkins
 Cam Skattebo
 Rome Odunze
-TreVeyon Henderson
 Kyle Pitts Sr.
 Caleb Williams
 Blake Corum
 Deebo Samuel Sr.
-Seahawks D/ST
 Matthew Stafford
-Kaelon Black
-Seth McGowan
 Caleb Douglas
-Devin Singletary
-Colby Parkinson
+RJ Harvey
+Emanuel Wilson
+Shedeur Sanders
+Marvin Harrison Jr.
 Jonathan Taylor
 Nico Collins
 George Pickens
@@ -152,12 +152,9 @@ Jalen Coker
 Dalton Kincaid
 Bryce Young
 Ollie Gordon II
-J.J. McCarthy
 Brandon Aiyuk
-Buccaneers D/ST
-Bills D/ST
-Pat Bryant
-Kaleb Johnson
+Eli Raridon
+Cade Otton
 Jahmyr Gibbs
 Brock Bowers
 Javonte Williams
@@ -165,12 +162,10 @@ Luther Burden III
 DJ Moore
 Justin Herbert
 Rhamondre Stevenson
-Broncos D/ST
-Keaton Mitchell
 Jordyn Tyson
-Vikings D/ST
-DeMario Douglas
 Antonio Williams
 Kirk Cousins
-Fernando Mendoza
 Treylon Burks
+Konata Mumpfield
+Tyler Allgeier
+Isiah Pacheco

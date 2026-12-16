@@ -1,155 +1,158 @@
-Josh Allen|QB|Josh Jacobs Gently Jabs
-Jahmyr Gibbs|RB|I Love Rice
-Bijan Robinson|RB|Teez Nutz
-Jayden Daniels|QB|Murtaugh & Riggs
-Joe Burrow|QB|Nico$uave
-Dak Prescott|QB|Achane Smokin'
-Jalen Hurts|QB|The Oracle
-Lamar Jackson|QB|Crazy Eddie's Everything Goes
-Drake Maye|QB|One Giant Mess
-Ja'Marr Chase|WR|Nico$uave
-Jaxson Dart|QB|Josh Jacobs Gently Jabs
-Trevor Lawrence|QB|I Love Rice
-Patrick Mahomes|QB|Crazy Eddie's Everything Goes
-Jared Goff|QB|Murtaugh & Riggs
-Christian McCaffrey|RB|The Oracle
-Caleb Williams|QB|Teez Nutz
-Justin Herbert|QB|Teez Nutz
-Puka Nacua|WR|Achane Smokin'
-Bo Nix|QB|I Love Lamb
-Jonathan Taylor|RB|One Giant Mess
 Brock Purdy|QB|I Love Lamb
-Amon-Ra St. Brown|WR|Murtaugh & Riggs
-Matthew Stafford|QB|Nico$uave
-Tyler Shough|QB|One Giant Mess
-Jaxon Smith-Njigba|WR|I Love Lamb
-De'Von Achane|RB|Achane Smokin'
-James Cook III|RB|Achane Smokin'
-CeeDee Lamb|WR|I Love Lamb
-Derrick Henry|RB|The Oracle
-Justin Jefferson|WR|Crazy Eddie's Everything Goes
-Drake London|WR|Teez Nutz
-Chase Brown|RB|Murtaugh & Riggs
-George Pickens|WR|Achane Smokin'
-Saquon Barkley|RB|Josh Jacobs Gently Jabs
-Kenneth Walker|RB|Crazy Eddie's Everything Goes
-Josh Jacobs|RB|Josh Jacobs Gently Jabs
-Ashton Jeanty|RB|The Oracle
-Omarion Hampton|RB|Josh Jacobs Gently Jabs
-Jeremiyah Love|RB|I Love Lamb
-Kyren Williams|RB|I Love Rice
-Tee Higgins|WR|Teez Nutz
-Nico Collins|WR|Nico$uave
-Javonte Williams|RB|Teez Nutz
-Zay Flowers|WR|Murtaugh & Riggs
-A.J. Brown|WR|The Oracle
-Breece Hall|RB|Murtaugh & Riggs
-Rashee Rice|WR|I Love Rice
-Cam Skattebo|RB|I Love Lamb
-Chris Olave|WR|Nico$uave
-Trey McBride|TE|Nico$uave
-DeVonta Smith|WR|I Love Rice
-Terry McLaurin|WR|Teez Nutz
-David Montgomery|RB|One Giant Mess
-Travis Etienne Jr.|RB|Crazy Eddie's Everything Goes
-D'Andre Swift|RB|Murtaugh & Riggs
-TreVeyon Henderson|RB|Crazy Eddie's Everything Goes
-Tetairoa McMillan|WR|Josh Jacobs Gently Jabs
-Brock Bowers|TE|Teez Nutz
-Davante Adams|WR|Josh Jacobs Gently Jabs
-Malik Nabers|WR|One Giant Mess
-Jaylen Waddle|WR|Crazy Eddie's Everything Goes
-Jaylen Warren|RB|Nico$uave
-Bucky Irving|RB|I Love Rice
-Alec Pierce|WR|I Love Rice
-Luther Burden III|WR|The Oracle
-Jameson Williams|WR|Crazy Eddie's Everything Goes
-Garrett Wilson|WR|The Oracle
-Quinshon Judkins|RB|Achane Smokin'
-Chuba Hubbard|RB|Nico$uave
-Jadarian Price|RB|The Oracle
-Rhamondre Stevenson|RB|Teez Nutz
-Emeka Egbuka|WR|The Oracle
-Rico Dowdle|RB|Murtaugh & Riggs
-Tyler Warren|TE|Crazy Eddie's Everything Goes
-Ladd McConkey|WR|The Oracle
-Bhayshul Tuten|RB|Crazy Eddie's Everything Goes
-Colston Loveland|TE|The Oracle
-Mike Evans|WR|Josh Jacobs Gently Jabs
-Rome Odunze|WR|I Love Lamb
-Christian Watson|WR|I Love Lamb
-DJ Moore|WR|One Giant Mess
-Tony Pollard|RB|Nico$uave
-Kyle Monangai|RB|The Oracle
-DK Metcalf|WR|Murtaugh & Riggs
 Aaron Jones Sr.|RB|I Love Lamb
-RJ Harvey|RB|One Giant Mess
-Kenny Gainwell|RB|I Love Lamb
-Tucker Kraft|TE|Crazy Eddie's Everything Goes
-Sam LaPorta|TE|I Love Rice
-Josh Downs|WR|Teez Nutz
-Jayden Reed|WR|I Love Lamb
-Parker Washington|WR|Murtaugh & Riggs
-Chris Godwin Jr.|WR|Murtaugh & Riggs
+Kenneth Walker III|RB|I Love Lamb
+Jaxon Smith-Njigba|WR|I Love Lamb
+Christian Watson|WR|I Love Lamb
+Rome Odunze|WR|I Love Lamb
 Harold Fannin Jr.|TE|I Love Lamb
-Courtland Sutton|WR|Josh Jacobs Gently Jabs
-Blake Corum|RB|Teez Nutz
-Kyle Pitts Sr.|TE|One Giant Mess
-Rachaad White|RB|I Love Lamb
-J.K. Dobbins|RB|Josh Jacobs Gently Jabs
-Marvin Harrison Jr.|WR|Josh Jacobs Gently Jabs
-Carnell Tate|WR|One Giant Mess
-Michael Wilson|WR|Crazy Eddie's Everything Goes
-Brian Thomas Jr.|WR|The Oracle
-Travis Kelce|TE|Murtaugh & Riggs
-Romeo Doubs|WR|I Love Lamb
-Michael Pittman Jr.|WR|Teez Nutz
-Jacory Croskey-Merritt|RB|The Oracle
-Jordan Addison|WR|One Giant Mess
-Mark Andrews|TE|Nico$uave
-Jordyn Tyson|WR|Achane Smokin'
+Jonathan Taylor|RB|I Love Lamb
+CeeDee Lamb|WR|I Love Lamb
 Jakobi Meyers|WR|I Love Lamb
-Quentin Johnston|WR|The Oracle
-Xavier Worthy|WR|Crazy Eddie's Everything Goes
-Khalil Shakir|WR|Nico$uave
-Jordan Mason|RB|I Love Rice
-Stefon Diggs|WR|Murtaugh & Riggs
-Jake Ferguson|TE|Josh Jacobs Gently Jabs
-Dallas Goedert|TE|Achane Smokin'
-Wan'Dale Robinson|WR|Nico$uave
-Jonathon Brooks|RB|Nico$uave
-Matthew Golden|WR|One Giant Mess
-Chris Rodriguez Jr.|RB|Teez Nutz
-George Kittle|TE|Josh Jacobs Gently Jabs
-KC Concepcion Jr.|WR|I Love Rice
-Jalen Coker|WR|I Love Rice
-Isaiah Likely|TE|One Giant Mess
-Dalton Kincaid|TE|Teez Nutz
-Makai Lemon|WR|Achane Smokin'
-Juwan Johnson|TE|I Love Rice
-Tyjae Spears|RB|Nico$uave
-Woody Marks|RB|One Giant Mess
+Alvin Kamara|RB|I Love Lamb
+Romeo Doubs|WR|I Love Lamb
+Cam Skattebo|RB|I Love Lamb
+Sione Vaki|RB|I Love Lamb
+Jeremiyah Love|RB|I Love Lamb
+Trevor Lawrence|QB|Coker is bad mmmkay
+Bucky Irving|RB|Coker is bad mmmkay
+James Cook III|RB|Coker is bad mmmkay
+Malik Nabers|WR|Coker is bad mmmkay
+DeVonta Smith|WR|Coker is bad mmmkay
+George Pickens|WR|Coker is bad mmmkay
+Isaiah Likely|TE|Coker is bad mmmkay
+Jahmyr Gibbs|RB|Coker is bad mmmkay
+Jonah Coleman|RB|Coker is bad mmmkay
+Rashee Rice|WR|Coker is bad mmmkay
+Sam LaPorta|TE|Coker is bad mmmkay
+Jalen Coker|WR|Coker is bad mmmkay
+Kyren Williams|RB|Coker is bad mmmkay
+J.J. McCarthy|QB|Coker is bad mmmkay
+Woody Marks|RB|Coker is bad mmmkay
+Puka Nacua|WR|Coker is bad mmmkay
+Alec Pierce|WR|Coker is bad mmmkay
+Joe Burrow|QB|Nico$uave
+Tony Pollard|RB|Nico$uave
+Chuba Hubbard|RB|Nico$uave
+Ja'Marr Chase|WR|Nico$uave
+Chris Olave|WR|Nico$uave
+Nico Collins|WR|Nico$uave
+Trey McBride|TE|Nico$uave
+Jaylen Warren|RB|Nico$uave
+Pat Freiermuth|TE|Nico$uave
+Kyle Pitts Sr.|TE|Nico$uave
+Caleb Douglas|WR|Nico$uave
+C.J. Stroud|QB|Nico$uave
+Marvin Harrison Jr.|WR|Nico$uave
+Caleb Williams|QB|Teez Nutz
+Bijan Robinson|RB|Teez Nutz
+Rhamondre Stevenson|RB|Teez Nutz
+Josh Downs|WR|Teez Nutz
+Drake London|WR|Teez Nutz
+Tee Higgins|WR|Teez Nutz
+Brock Bowers|TE|Teez Nutz
+Blake Corum|RB|Teez Nutz
+Ollie Gordon II|RB|Teez Nutz
+Javonte Williams|RB|Teez Nutz
+Chig Okonkwo|TE|Teez Nutz
 Deebo Samuel Sr.|WR|Teez Nutz
-Denzel Boston|WR|Achane Smokin'
-Kenyon Sadiq|TE|Murtaugh & Riggs
-Zach Charbonnet|RB|Josh Jacobs Gently Jabs
-Tyler Allgeier|RB|Achane Smokin'
-Keaton Mitchell|RB|Murtaugh & Riggs
-Braelon Allen|RB|I Love Rice
-Antonio Williams|WR|Achane Smokin'
-Chris Bell|WR|Achane Smokin'
-Adonai Mitchell|WR|I Love Rice
-Tank Dell|WR|Murtaugh & Riggs
+Dalton Kincaid|TE|Teez Nutz
+Braelon Allen|RB|Teez Nutz
+Joe Milton|QB|Teez Nutz
+Josh Allen|QB|Donation Danny
+Zach Charbonnet|RB|Donation Danny
+Josh Jacobs|RB|Donation Danny
+Tetairoa McMillan|WR|Donation Danny
+Mike Evans|WR|Donation Danny
+Konata Mumpfield|WR|Donation Danny
+George Kittle|TE|Donation Danny
+Saquon Barkley|RB|Donation Danny
+Omarion Hampton|RB|Donation Danny
+Khalil Shakir|WR|Donation Danny
+T.J. Hockenson|TE|Donation Danny
+Kaelon Black|RB|Donation Danny
+Kirk Cousins|QB|Donation Danny
+Samaje Perine|RB|Donation Danny
+Davante Adams|WR|Donation Danny
+Patrick Mahomes|QB|Crazy Eddie's Everything Goes
+Bhayshul Tuten|RB|Crazy Eddie's Everything Goes
+Tyler Allgeier|RB|Crazy Eddie's Everything Goes
+Jameson Williams|WR|Crazy Eddie's Everything Goes
+Xavier Worthy|WR|Crazy Eddie's Everything Goes
+Jaylen Waddle|WR|Crazy Eddie's Everything Goes
+Tucker Kraft|TE|Crazy Eddie's Everything Goes
+Travis Etienne Jr.|RB|Crazy Eddie's Everything Goes
+Tyler Warren|TE|Crazy Eddie's Everything Goes
 Darnell Mooney|WR|Crazy Eddie's Everything Goes
+Roschon Johnson|RB|Crazy Eddie's Everything Goes
+TreVeyon Henderson|RB|Crazy Eddie's Everything Goes
+Kyle Monangai|RB|Crazy Eddie's Everything Goes
+Courtland Sutton|WR|Crazy Eddie's Everything Goes
+Brandon Aiyuk|WR|Crazy Eddie's Everything Goes
+Michael Wilson|WR|Crazy Eddie's Everything Goes
+Lamar Jackson|QB|Crazy Eddie's Everything Goes
 Tank Bigsby|RB|Crazy Eddie's Everything Goes
-Jonah Coleman|RB|I Love Rice
-Mike Washington Jr.|RB|Achane Smokin'
-Devaughn Vele|WR|The Oracle
-Tyreek Hill|WR|One Giant Mess
-Pat Bryant|WR|Josh Jacobs Gently Jabs
-De'Zhaun Stribling|WR|Achane Smokin'
-MarShawn Lloyd|RB|Josh Jacobs Gently Jabs
-Dontayvion Wicks|WR|Achane Smokin'
-Caleb Douglas|WR|I Love Rice
-Kaelon Black|RB|One Giant Mess
-James Conner|RB|Josh Jacobs Gently Jabs
+Jared Goff|QB|Murtaugh & Riggs
+Chase Brown|RB|Murtaugh & Riggs
+D'Andre Swift|RB|Murtaugh & Riggs
+Amon-Ra St. Brown|WR|Murtaugh & Riggs
+Zay Flowers|WR|Murtaugh & Riggs
+Stefon Diggs|WR|Murtaugh & Riggs
+Travis Kelce|TE|Murtaugh & Riggs
+Breece Hall|RB|Murtaugh & Riggs
+Dylan Sampson|RB|Murtaugh & Riggs
+DJ Moore|WR|Murtaugh & Riggs
+Jayden Daniels|QB|Murtaugh & Riggs
+Tank Dell|WR|Murtaugh & Riggs
+Justice Hill|RB|Murtaugh & Riggs
+Josh Cameron|WR|Murtaugh & Riggs
+Parker Washington|WR|Murtaugh & Riggs
+David Montgomery|RB|Murtaugh & Riggs
+Bo Nix|QB|One Giant Mess
+Jordan Mason|RB|One Giant Mess
+Rico Dowdle|RB|One Giant Mess
+Matthew Golden|WR|One Giant Mess
+KC Concepcion Jr.|WR|One Giant Mess
+DK Metcalf|WR|One Giant Mess
+Mike Gesicki|TE|One Giant Mess
+Carnell Tate|WR|One Giant Mess
+Rachaad White|RB|One Giant Mess
+Ryan Flournoy|WR|One Giant Mess
+Tre Tucker|WR|One Giant Mess
+Jordan Addison|WR|One Giant Mess
+Hunter Henry|TE|One Giant Mess
+Kaleb Johnson|RB|One Giant Mess
+RJ Harvey|RB|One Giant Mess
+Fernando Mendoza|QB|Send Me Offers
+Emmett Johnson|RB|Send Me Offers
+Max Hurleman|WR,RB|Send Me Offers
+Germie Bernard|WR|Send Me Offers
+Jordyn Tyson|WR|Send Me Offers
+Denzel Boston|WR|Send Me Offers
+Brenton Strange|TE|Send Me Offers
+Makai Lemon|WR|Send Me Offers
+Quinshon Judkins|RB|Send Me Offers
+Dak Prescott|QB|Send Me Offers
+Malachi Fields|WR|Send Me Offers
+Chris Bell|WR|Send Me Offers
+Mike Washington Jr.|RB|Send Me Offers
+Omar Cooper Jr.|WR|Send Me Offers
+Seth McGowan|RB|Send Me Offers
+Kenny Gainwell|RB|Send Me Offers
+Antonio Williams|WR|Send Me Offers
+De'Zhaun Stribling|WR|Send Me Offers
+Jordan Love|QB|The Oracle
+Christian McCaffrey|RB|The Oracle
+Derrick Henry|RB|The Oracle
+Justin Jefferson|WR|The Oracle
+Luther Burden III|WR|The Oracle
+Ladd McConkey|WR|The Oracle
+Cade Otton|TE|The Oracle
+Ashton Jeanty|RB|The Oracle
+Emeka Egbuka|WR|The Oracle
+Jacory Croskey-Merritt|RB|The Oracle
+Colston Loveland|TE|The Oracle
+Garrett Wilson|WR|The Oracle
+Cam Ward|QB|The Oracle
+Jadarian Price|RB|The Oracle
+A.J. Brown|WR|The Oracle
+Jalen Hurts|QB|The Oracle
