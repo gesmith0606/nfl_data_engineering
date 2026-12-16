@@ -1430,3 +1430,105 @@ def test_yahoo_heading_lookup_skips_the_nav_heading():
     res = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
     assert res.returncode == 0, res.stderr
     assert res.stdout.strip() == "Claim Player From Waivers"
+
+
+# ---------------------------------------------------------------------------
+# Yahoo files a claim in two posts (found live 2026-12-15): stage 2, then the
+# same form back at stage 3 with our bid echoed; posting that creates the claim
+# ---------------------------------------------------------------------------
+
+_YAHOO_HARNESS = r"""
+const mkForm = (stage, bid, action) => ({
+  getAttribute: () => action,
+  querySelector: sel => sel === 'input[name=faab]' ? {value: String(bid)}
+    : sel === 'input[name=stage]' ? {value: String(stage)} : null,
+  querySelectorAll: sel => sel === 'input[name=dpid]' ? []
+    : sel.startsWith('input[type=submit]') ? [
+        {name: 'submit_add_drop', value: "Add Packers now, don't drop anyone"},
+        {name: 'submit_drop_player',
+         value: 'Create claim to Add this player and drop another player'}]
+    : sel === 'input[type=hidden]' ? [{name: 'stage', value: String(stage)},
+                                      {name: 'apid', value: '100009'}]
+    : [],
+});
+const mkDoc = form => ({
+  getElementById: () => form,
+  querySelector: () => ({textContent: 'Home'}),
+  querySelectorAll: sel => sel === 'h1, h2, h3'
+    ? [{textContent: 'Home'}, {textContent: 'Claim Player From Waivers'}] : [],
+});
+const ACTION = '/f1/658684/10/addplayer';
+const docs = {
+  get: mkDoc(mkForm(2, 0, ACTION)),
+  confirm: mkDoc(mkForm(3, SCENARIO.echo, SCENARIO.action || ACTION)),
+  done: mkDoc(null),
+};
+const posts = [];
+globalThis.DOMParser = class { parseFromString(key) { return docs[key]; } };
+globalThis.fetch = async (url, opts) => {
+  if (!opts || opts.method !== 'POST') return {status: 200, text: async () => 'get'};
+  posts.push(opts.body);
+  const key = SCENARIO.replies[posts.length - 1];
+  return {status: 200, url: 'https://x' + ACTION, text: async () => key};
+};
+"""
+
+
+def _run_yahoo_snippet(scenario, bid=4):
+    import json as _json
+    import shutil
+    import subprocess
+
+    if not shutil.which("node"):
+        pytest.skip("node not installed")
+    args = {
+        "lid": "658684",
+        "team": 10,
+        "apid": "100009",
+        "dpid": "",
+        "faab": bid,
+        "submit": True,
+        "expect_claim": True,
+    }
+    prog = (
+        f"const SCENARIO = {_json.dumps(scenario)};\n{_YAHOO_HARNESS}\n"
+        "(async () => { const res = await "
+        + ws.YAHOO_FORM_JS.replace("__ARGS__", _json.dumps(args))
+        + "; console.log(JSON.stringify({res: JSON.parse(res), posts})); })();"
+    )
+    out = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert out.returncode == 0, out.stderr
+    return _json.loads(out.stdout)
+
+
+def test_yahoo_confirm_stage_is_posted_once_and_files_the_claim():
+    got = _run_yahoo_snippet({"echo": 4, "replies": ["confirm", "done"]})
+    assert len(got["posts"]) == 2
+    assert "stage=2" in got["posts"][0] and "stage=3" in got["posts"][1]
+    assert all("faab=4" in b and "submit_add_drop=" in b for b in got["posts"])
+    posted = got["res"]["posted"]
+    assert posted["posts"] == 2 and posted["form_again"] is False
+
+
+def test_yahoo_single_post_success_sends_nothing_more():
+    got = _run_yahoo_snippet({"echo": 4, "replies": ["done"]})
+    assert len(got["posts"]) == 1 and got["res"]["posted"]["form_again"] is False
+
+
+def test_yahoo_confirm_is_refused_when_the_echoed_bid_is_not_ours():
+    got = _run_yahoo_snippet({"echo": 40, "replies": ["confirm", "done"]})
+    assert len(got["posts"]) == 1, "a form showing another bid must not be confirmed"
+    assert got["res"]["posted"]["form_again"] is True
+    assert got["res"]["posted"]["stage"] == "3"
+
+
+def test_yahoo_confirm_is_refused_when_the_form_posts_somewhere_else():
+    got = _run_yahoo_snippet(
+        {"echo": 4, "action": "/f1/658684/3/addplayer", "replies": ["confirm", "done"]}
+    )
+    assert len(got["posts"]) == 1
+
+
+def test_yahoo_never_posts_a_third_time():
+    got = _run_yahoo_snippet({"echo": 4, "replies": ["confirm", "confirm", "done"]})
+    assert len(got["posts"]) == 2 and got["res"]["posted"]["form_again"] is True

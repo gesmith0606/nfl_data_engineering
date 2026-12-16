@@ -239,28 +239,56 @@ YAHOO_FORM_JS = r"""(async (A) => {
    out.error = 'Yahoo no longer offers a waiver claim for this player';
    return JSON.stringify(out);
  }
- const fd = new URLSearchParams();
- for (const i of f.querySelectorAll('input[type=hidden]')) {
-   fd.append(i.name, i.value);
- }
- if (A.dpid) fd.append('dpid', A.dpid);
- if (out.faab) fd.append('faab', String(A.faab));
- fd.append(sub[0], sub[1]);
- const p = await fetch(f.getAttribute('action'), {method: 'POST',
-   credentials: 'include',
-   headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-   body: fd.toString()});
- const pd = P.parseFromString(await p.text(), 'text/html');
- const again = pd.getElementById('add-drop-players-form');
  const stageOf = form => ((form && form.querySelector('input[name=stage]')) || {}).value || null;
+ const send = async form => {
+   const fd = new URLSearchParams();
+   for (const i of form.querySelectorAll('input[type=hidden]')) {
+     fd.append(i.name, i.value);
+   }
+   if (A.dpid) fd.append('dpid', A.dpid);
+   if (out.faab) fd.append('faab', String(A.faab));
+   fd.append(sub[0], sub[1]);
+   const p = await fetch(form.getAttribute('action'), {method: 'POST',
+     credentials: 'include',
+     headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+     body: fd.toString()});
+   return {p, doc: P.parseFromString(await p.text(), 'text/html')};
+ };
+ let {p, doc: pd} = await send(f);
+ let again = pd.getElementById('add-drop-players-form');
+ let posts = 1;
+ const sent_stage = stageOf(f);
+ // Yahoo confirms a claim in two posts: the stage-2 post comes back as the same
+ // form at stage 3 with our bid echoed in it, and posting THAT files the claim.
+ // 2026-11-10 the snippet stopped at the re-served form and no claim existed;
+ // 2026-12-15 the confirm post was sent by hand from the tab and the claim
+ // appeared as "Waiver 2". Sent once, and only when the reply is unmistakably
+ // the confirm page for this same request: stage went up, it still posts to
+ // our team, it still offers the button we pressed, and the bid it shows is
+ // ours. Anything else is left for a human, exactly as before.
+ const confirmable = form => {
+   if (!form) return false;
+   const shown = (form.querySelector('input[name=faab]') || {}).value;
+   const offers = [...form.querySelectorAll('input[type=submit], button[type=submit]')]
+     .some(b => b.name === sub[0] && (b.value || txt(b)) === sub[1]);
+   return Number(stageOf(form)) === Number(sent_stage) + 1
+     && (form.getAttribute('action') || '').split('?')[0] === out.action
+     && offers
+     && (!out.faab || String(shown) === String(A.faab));
+ };
+ if (confirmable(again)) {
+   ({p, doc: pd} = await send(again));
+   again = pd.getElementById('add-drop-players-form');
+   posts = 2;
+ }
  out.posted = {status: p.status, path: new URL(p.url).pathname,
                messages: notes(pd),
                form_again: !!again,
-               // 2026-11-10: Yahoo re-served the form after a stage-2 POST and no
-               // claim appeared. Report what came back so the next unclear
-               // outcome says which stage/buttons Yahoo wanted (e.g. a stage-3
-               // confirm page) instead of being silent. Never auto-submitted.
-               sent_stage: stageOf(f),
+               // How many posts were sent (2 = the confirm stage was needed),
+               // and what came back if the form is STILL there: an unclear
+               // outcome must say which stage/buttons Yahoo wanted.
+               posts,
+               sent_stage,
                stage: stageOf(again),
                buttons: again ? [...again.querySelectorAll('input[type=submit], button[type=submit]')]
                  .map(b => b.value || txt(b)).filter(Boolean).slice(0, 4) : [],

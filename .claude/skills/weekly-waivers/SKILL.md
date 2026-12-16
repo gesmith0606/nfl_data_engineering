@@ -418,11 +418,15 @@ another player"); the snippet now picks by the button's text, so a no-drop claim
 `--drop`) and a claim with a drop each reach the right one. On a waiver player the no-drop
 button plus the bid box IS a waiver claim — filed that way by hand on 2026-12-01 and
 2026-12-15, both read back as `Waiver N`. A fallback filed with no drop behind a first claim
-that fills the last spot fails on its own, which is what you want. **Yahoo is multi-stage** (hidden `stage=2`): on
-2026-11-10 the stage-2 POST came back as the form again with no pending claim — now the result
-names the stage/buttons Yahoo sent back. Treat any re-served form as UNKNOWN, record it, never
-re-post, and have George finish that one claim by hand; then capture what his screen showed
-after "Create claim" so the confirm stage can be wired and fixture-tested.
+that fills the last spot fails on its own, which is what you want. **Yahoo files a claim in two posts**
+(hidden `stage=2`, then the same form back at `stage=3` with the bid echoed, and posting that
+creates the claim). The snippet now sends that confirm post itself, once, and only when the
+reply is unmistakably the confirm page for the same request: stage went up by one, it still
+posts to our team, it still offers the button we pressed, and the bid it shows is ours.
+**Proven end to end 2026-12-15**: Packers DEF $4 no-drop was cancelled and re-filed through
+`tab_snippet.py yahoo`, came back `posts: 2, form_again: false`, and the team page showed it
+as `Waiver 2`. A result with `form_again: true` is still UNKNOWN: record it, never re-post,
+read the team page. `--force` is needed to re-file an add the ledger already holds.
 
 Tool-output gotcha: claude-in-chrome truncates a returned string at ~1 KB, so stash big reads
 on `window.__x` and return them in `slice()`s (rosters ~2.5 KB = 3 slices); return compact
