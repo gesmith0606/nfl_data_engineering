@@ -1,6 +1,6 @@
 # ELITE Grading Report — Season 2026 Week 14
 
-*Generated*: 2026-12-16T02:21:19Z  
+*Generated*: 2026-12-16T02:38:31Z  
 *Scoring*: HALF_PPR  
 *Filter*: cons >= 5.0 pts, weeks 3-18, positions: QB, RB, WR, TE
 
