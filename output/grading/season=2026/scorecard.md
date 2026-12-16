@@ -2,17 +2,17 @@
 
 Published board vs Sleeper (consensus) vs trailing-3-game average, matched player-weeks (played, consensus >= 5, on our board). Gap = ours - Sleeper MAE (positive = we are worse).
 
-Week 8, 9, 10, 12: no published board - excluded from every number below.
+Week 8, 9, 10, 12, 14: no published board - excluded from every number below.
 
 ## By position (all weeks pooled)
 
 | Pos | n elig | missing | fallback | n | MAE ours | MAE Sleeper | MAE t3 | gap | gap (no fallback) | gap (miss=0) | rho ours | rho Sleeper | rho t3 | band cov | SD ratio |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | 230 | 6 | 1 | 224 | 6.22 | 5.88 | 6.68 | +0.341 | +0.342 | +0.568 | 0.236 | 0.380 | 0.202 | 0.66 | 1.19 |
-| RB | 355 | 12 | 0 | 343 | 5.58 | 5.39 | 5.98 | +0.187 | +0.187 | +0.371 | 0.506 | 0.532 | 0.449 | 0.50 | 1.08 |
-| WR | 500 | 14 | 5 | 486 | 5.25 | 5.16 | 5.62 | +0.095 | +0.085 | +0.264 | 0.360 | 0.400 | 0.316 | 0.42 | 0.86 |
-| TE | 209 | 5 | 0 | 204 | 4.88 | 4.77 | 5.60 | +0.108 | +0.108 | +0.222 | 0.241 | 0.215 | 0.074 | 0.44 | 1.41 |
-| ALL | 1294 | 37 | 6 | 1257 | 5.45 | 5.29 | 5.90 | +0.166 | +0.162 | +0.341 | 0.336 | 0.382 | 0.260 | 0.49 | 1.01 |
+| QB | 258 | 6 | 3 | 252 | 6.35 | 5.97 | 6.95 | +0.386 | +0.399 | +0.588 | 0.204 | 0.340 | 0.164 | 0.67 | 1.20 |
+| RB | 398 | 14 | 2 | 384 | 5.50 | 5.22 | 6.04 | +0.280 | +0.282 | +0.477 | 0.499 | 0.543 | 0.444 | 0.54 | 1.08 |
+| WR | 562 | 15 | 7 | 547 | 5.30 | 5.24 | 5.66 | +0.065 | +0.055 | +0.217 | 0.362 | 0.399 | 0.321 | 0.47 | 0.85 |
+| TE | 233 | 5 | 2 | 228 | 4.87 | 4.71 | 5.39 | +0.165 | +0.167 | +0.266 | 0.245 | 0.254 | 0.128 | 0.46 | 1.40 |
+| ALL | 1451 | 40 | 14 | 1411 | 5.47 | 5.28 | 5.95 | +0.197 | +0.196 | +0.362 | 0.327 | 0.384 | 0.264 | 0.52 | 1.01 |
 
 ## By week (all positions)
 
@@ -26,6 +26,7 @@ Week 8, 9, 10, 12: no published board - excluded from every number below.
 | 6 | 142 | 1 | 0 | 5.50 | 5.32 | 5.53 | +0.183 | +0.183 | +0.224 |
 | 7 | 141 | 1 | 0 | 5.24 | 5.09 | 5.24 | +0.155 | +0.155 | +0.237 |
 | 11 | 149 | 4 | 6 | 4.65 | 4.52 | 5.49 | +0.130 | +0.100 | +0.293 |
+| 13 | 157 | 3 | 8 | 5.65 | 5.19 | 6.34 | +0.454 | +0.486 | +0.540 |
 
 ## Week x position
 
@@ -63,18 +64,23 @@ Week 8, 9, 10, 12: no published board - excluded from every number below.
 | 11 | RB | 39 | 3 | 5.10 | 4.89 | 6.09 | +0.69 | 0.595 | 0.617 |
 | 11 | WR | 58 | 0 | 4.65 | 4.32 | 5.45 | +1.01 | 0.487 | 0.568 |
 | 11 | TE | 24 | 0 | 3.21 | 3.56 | 3.42 | +0.57 | 0.475 | 0.629 |
+| 13 | QB | 28 | 0 | 7.43 | 6.68 | 9.18 | +0.55 | -0.051 | 0.016 |
+| 13 | RB | 41 | 2 | 4.87 | 3.81 | 6.59 | +1.16 | 0.448 | 0.633 |
+| 13 | WR | 61 | 1 | 5.68 | 5.85 | 5.93 | -0.18 | 0.379 | 0.390 |
+| 13 | TE | 24 | 0 | 4.80 | 4.15 | 3.64 | +1.12 | 0.276 | 0.570 |
 
 ## Board rows by projection_source
 
-| week | hybrid | consensus_fallback |
-|---|---|---|
-| 1 | 608 | 0 |
-| 2 | 357 | 0 |
-| 3 | 359 | 0 |
-| 4 | 362 | 0 |
-| 5 | 358 | 0 |
-| 6 | 384 | 0 |
-| 7 | 376 | 0 |
-| 11 | 363 | 20 |
+| week | hybrid | consensus_fallback | heuristic |
+|---|---|---|---|
+| 1 | 608 | 0 | 0 |
+| 2 | 357 | 0 | 0 |
+| 3 | 359 | 0 | 0 |
+| 4 | 362 | 0 | 0 |
+| 5 | 358 | 0 | 0 |
+| 6 | 384 | 0 | 0 |
+| 7 | 376 | 0 | 0 |
+| 11 | 363 | 20 | 0 |
+| 13 | 256 | 9 | 112 |
 
 Definitions: MAE/bias pool matched rows. rho = mean of within (week, position) Spearman, groups of >= 10 (`src/consensus_metrics.py`). `gap (miss=0)` scores eligible players with no board row as 0. `consensus_fallback` rows carry Sleeper's own number, so `gap` flatters us by their share; `gap (no fallback)` drops them from both sides. band cov = share with floor <= actual <= ceiling. SD ratio = SD(ours)/SD(Sleeper) on matched rows. t3 columns skip players with no prior game (n_t3 in the CSV).
