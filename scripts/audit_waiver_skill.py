@@ -26,6 +26,13 @@ from typing import Callable, List, Optional, Sequence
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
+try:  # ESPN cookies / Yahoo credentials live in .env; a missing dotenv is fine
+    from dotenv import load_dotenv
+
+    load_dotenv(REPO_ROOT / ".env")
+except ImportError:  # pragma: no cover - python-dotenv is in requirements.txt
+    pass
+
 OUR_LEAGUES = ("mantis", "la_liga", "feetball")
 #: Paste-file arguments each non-Sleeper league needs to produce a board.
 LEAGUE_ARGS = {

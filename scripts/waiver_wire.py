@@ -52,6 +52,13 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
+try:  # ESPN cookies / Yahoo credentials live in .env; a missing dotenv is fine
+    from dotenv import load_dotenv
+
+    load_dotenv(REPO_ROOT / ".env")
+except ImportError:  # pragma: no cover - python-dotenv is in requirements.txt
+    pass
+
 from src import (  # noqa: E402
     clearing_model,
     config,
@@ -411,19 +418,36 @@ def espn_player_moves(
         ``({}, 0, {}, empty frame)`` on any failure.
     """
     try:
-        from src import waiver_sites as ws
+        from src import espn_league
 
-        page = ws.site_page(shared_browser(), "espn", str(league_id), team_id)
-        payload = ws.espn_fetch_league(
-            page, season, str(league_id), ["mSettings", "mTeam", "mRoster"]
-        )
+        cookies = espn_league.cookies_from_env()
+        if cookies:
+            # The .env cookies read the same payload with no browser. This used
+            # to go through the Playwright profile only, so with that profile
+            # logged out (weeks 13 and 15 2026) La Liga got no bid history and
+            # no computed bids although the cookies were valid all along.
+            def fetch(views: List[str], wk: Optional[int] = None) -> Dict[str, Any]:
+                return espn_league.fetch_league(
+                    int(league_id),
+                    season,
+                    views=views,
+                    cookies=cookies,
+                    scoring_period=wk,
+                )
+
+        else:
+            from src import waiver_sites as ws
+
+            page = ws.site_page(shared_browser(), "espn", str(league_id), team_id)
+
+            def fetch(views: List[str], wk: Optional[int] = None) -> Dict[str, Any]:
+                return ws.espn_fetch_league(page, season, str(league_id), views, wk)
+
+        payload = fetch(["mSettings", "mTeam", "mRoster"])
         payload["transactions"] = [
             t
             for wk in range(0, through_period + 1)
-            for t in ws.espn_fetch_league(
-                page, season, str(league_id), ["mTransactions2"], wk
-            ).get("transactions")
-            or []
+            for t in fetch(["mTransactions2"], wk).get("transactions") or []
         ]
         _teams, tx = league_context.espn_context(payload, team_id, registry)
         # mSettings + mTeam are already in this payload, so our remaining FAAB
@@ -1056,6 +1080,13 @@ RESERVE_ALLOWS = {
 }
 
 
+def _espn_cookies_present() -> bool:
+    """True when the .env ESPN cookies can read the league without a browser."""
+    from src import espn_league
+
+    return bool(espn_league.cookies_from_env())
+
+
 #: Look-back for "does the local news say anything about him".
 NEWS_GAP_DAYS = 5
 _PLAYER_NEWS: List[Any] = []
@@ -1614,7 +1645,7 @@ def main(argv: Optional[list] = None) -> int:
             for pos in SKILL_POSITIONS:
                 if thin_at(r, registry, pos, need.get(pos, 0), playing or None):
                     rivals_by_pos.setdefault(pos, []).append(st["median"])
-    elif platform == "espn" and args.espn_browser:
+    elif platform == "espn" and (args.espn_browser or _espn_cookies_present()):
         moves, my_faab, espn_payload, espn_tx = espn_player_moves(
             str(preset["league_id"]),
             season,

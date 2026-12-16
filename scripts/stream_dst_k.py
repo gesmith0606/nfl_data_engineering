@@ -34,6 +34,13 @@ import pandas as pd
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
+try:  # ESPN cookies / Yahoo credentials live in .env; a missing dotenv is fine
+    from dotenv import load_dotenv
+
+    load_dotenv(REPO_ROOT / ".env")
+except ImportError:  # pragma: no cover - python-dotenv is in requirements.txt
+    pass
+
 from src import config, sleeper_http  # noqa: E402
 from src.sleeper_player_map import load_sleeper_players, normalize_name  # noqa: E402
 from src.streaming import (  # noqa: E402
