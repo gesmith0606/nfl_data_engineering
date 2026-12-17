@@ -1,0 +1,553 @@
+{
+  "fetch_run_id": "5788799e-8b02-42ee-9931-9129da0e5541",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-17T12:13:22.320177+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "5a690796-dbe4-4ecd-b887-8956598dbb27",
+      "url": "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/",
+      "title": "Drew Allar, Will Howard or the 2027 NFL Draft? Welcome to the Steelers' increasingly complicated QB future",
+      "body_text": "With the top quarterback prospects potentially out of reach, Pittsburgh needs to know more about its in-house options",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-17T12:08:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Drew Allar",
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0041565",
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "9de654e2-05d7-4c23-9106-6ea11912b676",
+      "url": "https://www.cbssports.com/nfl/news/week-15-super-bowl-stock-report-playoff-picture-seahawks-rams/",
+      "title": "Week 15 Super Bowl stock report: Seahawks return to dominant form, Rams fade into darkness",
+      "body_text": "We assess the NFL title race after Week 14 and identify three upcoming games that could reshape the Super Bowl picture",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-17T12:04:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "cc42d4cc-a23b-4cb6-b704-29128d97603e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+      "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+      "body_text": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-17T00:37:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving",
+        "Bucs Trevor",
+        "Mike Evans",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0039361",
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "74f96edd-07e2-4b6f-97fe-0159335e94d6",
+      "url": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
+      "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
+      "body_text": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-16T22:50:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Pro Bowl",
+        "Bears Detroit"
+      ],
+      "resolved_player_ids": [
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "f3c36fe7-7707-4398-9276-c9447baf0d88",
+      "url": "https://www.cbssports.com/nfl/news/suspended-cardinals-executive-ryan-gold-charged-with-felony-gambling/",
+      "title": "Cardinals exec Ryan Gold expected to be charged with felony related to gambling, per report",
+      "body_text": "Arizona's director of college scouting is scheduled to plead guilty on Jan. 19 following an NFL investigation into leaked draft picks and prohibited bets",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-16T21:04:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ryan Gold"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "d07f81f4-3ca6-42cc-9f61-7c85a61c9585",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
+      "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
+      "body_text": "These six players have given themselves a chance at earning good money this offseason",
+      "author": "Joel Corry",
+      "published_at": "2026-12-16T20:59:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2c7e2a4b-7cb3-42d1-8afa-a0a260a59bc7",
+      "url": "https://www.cbssports.com/nfl/news/steelers-ravens-pittsburgh-nfls-king-dumpster-fire-losses-baltimore-could-further-prove-it/",
+      "title": "'Freaky Friday' NFL-edition: Steelers are king of dumpster-fire losses, Ravens could further prove it",
+      "body_text": "You won't believe the Steelers' record in these types of games ... unless you're a Steelers fan",
+      "author": "Douglas Clawson",
+      "published_at": "2026-12-16T18:59:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Freaky Friday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "574ca45c-1715-4288-b9f0-3a517ef730a0",
+      "url": "https://www.cbssports.com/nfl/news/bucky-irving-retirement-speculation-buccaneers-message-football-future/",
+      "title": "Bucky Irving retirement speculation grows as Buccaneers star shares message about football future",
+      "body_text": "The 24-year-old Buccaneers star fueled retirement speculation with an emotional Instagram message after a series of cryptic social media posts",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-16T17:56:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "32478115-8ca2-441a-b864-db7726d49547",
+      "url": "https://www.cbssports.com/nfl/news/predicting-full-14-team-nfl-playoff-field-bills-afc-nfc/",
+      "title": "Predicting full 14-team NFL playoff field heading into Week 15: Bills earn AFC's top seed, Bears win NFC North",
+      "body_text": "With four weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "author": "John Breech",
+      "published_at": "2026-12-16T17:27:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North With",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "3182985d-86a4-42cf-836f-635cc3805e19",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-predictions-best-bets-cowboys-rams-2026/",
+      "title": "NFL Week 15 picks, predictions, best bets: Rams drive nail in Cowboys coffin, Bears make a road statement",
+      "body_text": "Tyler Sullivan picks every game on the Week 15 schedule, including five locks against the spread",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-16T15:19:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyler Sullivan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5aa3ca52-1fbc-4a67-b9b8-3709f179dd00",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
+      "title": "Prisco's Week 15 NFL picks: Bills outlast Bears, Vikings tackle Lions in NFC North matchup",
+      "body_text": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-16T14:55:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "9ff7f3ec-809d-4a8f-ac43-10806b430300",
+      "url": "https://www.cbssports.com/betting/news/browns-vs-giants-nfl-odds-trends-parlay-historic-matchup-of-bounce-back-playoff-contenders-sunday-on-cbs/",
+      "title": "Browns vs. Giants NFL odds, trends, parlay: Historic matchup of bounce-back playoff contenders Sunday on CBS",
+      "body_text": "NFL history of sorts will be made Sunday when the Browns visit the Giants on CBS",
+      "author": "Matt Severance",
+      "published_at": "2026-12-16T14:16:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "87804a36-240e-4321-9f40-94d4a263fa03",
+      "url": "https://www.cbssports.com/college-football/news/texas-tech-loses-qb-days-before-cfp-kicks-off-buccaneers-bucky-irving-might-be-retiring/",
+      "title": "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
+      "body_text": "Plus the top 50 NBA trade candidates",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-16T14:04:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Texas Tech",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "615ada56-99ef-467d-9c16-d7c3b53f0562",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-upset-picks-while-shedeur-sanders-bills-broncos/",
+      "title": "NFL Week 15 upset picks: While Shedeur Sanders stays hot, Bills, Broncos could be in trouble",
+      "body_text": "The Bills, Broncos and Rams headline five Week 15 favorites who could be vulnerable as several dangerous underdogs look to shake up the NFL playoff picture",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-16T13:48:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "While Shedeur",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "01dd4495-75ef-4ef3-95db-c5c58b4e74f0",
+      "url": "https://www.cbssports.com/nfl/news/is-bucky-irving-retiring-buccaneers-running-back-cryptic-messages-barry-sanders-instagam/",
+      "title": "Is Bucky Irving retiring? Buccaneers star running back posts cryptic messages on social media",
+      "body_text": "Irving's posts appear to suggest that he is seriously considering walking away from football.",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-16T13:23:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Is Bucky"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "c6b7b601-798c-4617-8894-5dab2a9d7b23",
+      "url": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
+      "title": "NFL QB Power Rankings Week 15: Brock Purdy's historic surge continues as Patrick Mahomes struggles",
+      "body_text": "Brock Purdy continues his historic run atop the rankings, while Patrick Mahomes struggles and several quarterbacks make dramatic moves entering Week 15",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-16T12:16:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Brock Purdy",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0033873"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "48a5c9d3-1dd4-4161-a9d1-a361bcb33319",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-steelers-browns/",
+      "title": "AFC playoff picture: Ranking wild card contenders as Steelers, Browns battle for final postseason spot",
+      "body_text": "The AFC North could send three teams to the playoffs, but Pittsburgh and Cleveland are not safe just yet",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-16T11:52:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "93b1a846-80c6-4a4d-8c9c-a5de49ea8779",
+      "url": "https://www.cbssports.com/nfl/news/deion-sanders-shedeur-sanders-nfl-cleveland-browns-2026/",
+      "title": "Deion Sanders gets emotional about Shedeur's NFL success, recalls painful criticism before draft",
+      "body_text": "As Shedeur Sanders blossoms into a potential franchise quarterback in Cleveland, his father hasn't forgotten the criticism that preceded his son's NFL arrival",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T22:59:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Deion Sanders",
+        "As Shedeur"
+      ],
+      "resolved_player_ids": [
+        "00-0014324"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "cef0c153-dfd1-414a-a2c0-c61244bb1406",
+      "url": "https://www.cbssports.com/nfl/news/texans-claim-christian-barmore-waivers-patriots/",
+      "title": "Texans reportedly claim Christian Barmore off waivers as Houston looks to fix struggling defense",
+      "body_text": "Christian Barmore is headed to Houston just one day after his surprising release from New England, giving the Texans a potentially valuable addition to their struggling defense",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T22:04:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Barmore",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0036981"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "ad65941f-51d5-4d2f-b390-699b6c2222a3",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/",
+      "title": "Seven NFL teams can clinch a playoff berth in Week 15: Here are all 17 possible scenarios",
+      "body_text": "Only one NFL team has clinched a playoff berth so far, but that could change dramatically in Week 15 with seven more teams in position to punch their tickets",
+      "author": "John Breech",
+      "published_at": "2026-12-15T21:28:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "23354c8e-21fa-4784-84d3-57528e79ff9a",
+      "url": "https://www.cbssports.com/nfl/news/patriots-a-j-brown-ineligible-return-regular-season-offseason-trade-ages-poorly-wrs-injuries/",
+      "title": "Patriots' A.J. Brown ineligible to return in regular season: Offseason trade ages poorly due to WR's injuries",
+      "body_text": "The Patriots made a roster move that blocked Brown from returning unless they make the playoffs",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T21:11:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "5f4b1307-7acc-4f1d-9748-e98a96ecca53",
+      "url": "https://www.cbssports.com/nfl/news/nfl-head-coach-hot-seat-rankings-kellen-moore-feeling-heat-entering-week-15/",
+      "title": "NFL head coach hot seat rankings: Kellen Moore among coaches who are feeling the heat entering Week 15",
+      "body_text": "Moore is one of eight head coaches who might be coaching for his job",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-15T22:49:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kellen Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0029234"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "8a3c06fc-b722-440b-a728-db2c15599162",
+      "url": "https://www.cbssports.com/nfl/news/vikings-blake-cashman-frustrated-lack-contract-extension-minnesota-pay-keep/",
+      "title": "Vikings' Blake Cashman 'frustrated' with lack of contract extension: What would Minnesota pay to keep him?",
+      "body_text": "A career year has Cashman in line for a multi-million dollar pay bump",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T20:36:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Blake Cashman"
+      ],
+      "resolved_player_ids": [
+        "00-0035276"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "e0de79f2-c0c2-436a-a57d-39283945145a",
+      "url": "https://www.cbssports.com/nfl/news/sean-mcvay-retirement-rumors-speculation-rams-coach-might-call-it-quits/",
+      "title": "Sean McVay retirement rumors: Why there's speculation that Rams coach might call it quits after 2026 season",
+      "body_text": "A looming roster rebuild, Matthew Stafford's uncertain future and potential interest from TV networks could push the 40-year-old away from the sideline",
+      "author": "John Breech",
+      "published_at": "2026-12-15T19:07:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "ff9bc03b-28e4-4c13-ae73-82f12f655981",
+      "url": "https://www.cbssports.com/nfl/news/heisman-jeremiah-smiths-dream-come-true-playing-cousin-geno-new-york/",
+      "title": "Could we see Heisman winner Jeremiah Smith's 'dream come true' by playing with his cousin, Geno, in New York?",
+      "body_text": "The Jets have the draft capital to make a significant trade up to get the star wide receiver",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-15T18:52:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "New York",
+        "The Jets"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "827d56fc-bd8a-4e6c-ba58-cd8e8400e8c2",
+      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-long-term-qb-what-stats-film-offseason-decision/",
+      "title": "Can Shedeur Sanders be the Browns long-term answer at QB? What the stats, film say amid big offseason decision",
+      "body_text": "Browns general manager Andrew Berry has built a strong football infrastructure in spite of Deshaun Watson albatross, but is Sanders the missing piece at QB?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-15T18:56:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Shedeur",
+        "Andrew Berry",
+        "Deshaun Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0033537"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0190e7b5-73cd-4e13-99e2-5b98dcc75097",
+      "url": "https://www.cbssports.com/nfl/news/dk-metcalf-travis-hunter-confrontation-steelers-jaguars-2026/",
+      "title": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
+      "body_text": "Metcalf confronted Hunter following Pittsburgh's 27-9 loss to Jacksonville, but the Jaguars rookie wasn't particularly bothered by the veteran receiver's warning",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-15T16:49:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "1f11b7b2-3490-4f01-91ee-31467a492c23",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-done-dirty-broncos-jaguars-debut/",
+      "title": "J.K. Dobbins says he was 'done dirty' by the Broncos after scoring in Jaguars debut",
+      "body_text": "Dobbins says he wanted more of an opportunity in Denver",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-15T15:15:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a4cfbfe4-f1dd-4421-8800-55388d557d53",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-score-predictions-bears-shock-bills-buffalo-browns-giant-upset/",
+      "title": "NFL Week 15 picks and score predictions: Bears shock Bills in Buffalo, Browns pull off Giant-sized upset",
+      "body_text": "Here's your weekly dose of John Breech's NFL picks",
+      "author": "John Breech",
+      "published_at": "2026-12-15T17:49:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Breech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ae1c1c6f-f487-4669-a97f-380df49056d0",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-seahawks-rams-packers/",
+      "title": "NFL playoff picture: Ranking NFC wild card contenders with Seahawks ascending; Rams, Packers stumbling",
+      "body_text": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-15T15:12:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "ec39dbe8-74ed-41cf-a41d-c6ef9fc146e5",
+      "url": "https://www.cbssports.com/nfl/news/week-14-lessons-josh-allen-still-superman-might-have-be-seahawks-rounding-form/",
+      "title": "Week 14 lessons: Josh Allen can still be Superman, and he might have to be, plus Seahawks rounding into form",
+      "body_text": "Also, another mid-round rookie wide receiver is impressing",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-15T15:37:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "f83e756b-b493-401e-9860-d1306f225208",
+      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-jaguars-win-steelers-nfl-mnf-dante-moore-oregon-cfp-upset/",
+      "title": "Trevor Lawrence injury clouds Jaguars' big win; Dante Moore staying at Oregon; ranking CFP upset potential",
+      "body_text": "Plus, NBA trade season is about to heat up in a big way",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-15T13:54:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Dante Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "1d398d22-253f-481a-9371-4dd90fa17de7",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-nfl-week-15-power-rankings-broncos-afc/",
+      "title": "Prisco's NFL Week 15 Power Rankings: Broncos keep winning, control destiny for top seed in AFC",
+      "body_text": "Pete Prisco shares his Week 15 Power Rankings for the 2026 NFL season, including the Chiefs dropping four spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-15T09:00:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "dc939d22-d6d6-4e67-8dda-7c924839df8e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-49ers-nfc-west-afc-nfc-wild-card-race/",
+      "title": "NFL playoff picture, standings: 49ers clinch NFC West, clarity arrives in AFC wild card race",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-15T05:41:00+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1910e62f-dfe4-4558-88db-dc0c0580be76",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+      "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+      "body_text": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-15T04:45:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "8add8c35-c523-48fe-b0bc-e3e4b6eabf16",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+      "title": "NFL Week 14 grades for every team: Steelers get 'D' in blowout Monday night loss, Browns earn 'A-' for big win",
+      "body_text": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+      "author": "John Breech",
+      "published_at": "2026-12-15T04:20:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    }
+  ]
+}

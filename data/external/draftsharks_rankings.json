@@ -1,6 +1,6 @@
 {
   "source": "draftsharks",
-  "fetched_at": "2026-12-16T12:14:57.199452+00:00",
+  "fetched_at": "2026-12-17T12:13:47.620372+00:00",
   "players": [
     {
       "player_name": "Jahmyr Gibbs",
@@ -24,16 +24,16 @@
       "rank": 3
     },
     {
-      "player_name": "Christian McCaffrey",
+      "player_name": "Kenneth Walker III",
       "position": "RB",
-      "team": "SF",
+      "team": "KC",
       "external_rank": 4,
       "rank": 4
     },
     {
-      "player_name": "Kenneth Walker III",
+      "player_name": "Christian McCaffrey",
       "position": "RB",
-      "team": "KC",
+      "team": "SF",
       "external_rank": 5,
       "rank": 5
     },
@@ -59,30 +59,30 @@
       "rank": 8
     },
     {
-      "player_name": "CeeDee Lamb",
+      "player_name": "Amon-Ra St. Brown",
       "position": "WR",
-      "team": "DAL",
+      "team": "DET",
       "external_rank": 9,
       "rank": 9
     },
     {
-      "player_name": "Amon-Ra St. Brown",
+      "player_name": "CeeDee Lamb",
       "position": "WR",
-      "team": "DET",
+      "team": "DAL",
       "external_rank": 10,
       "rank": 10
-    },
-    {
-      "player_name": "Christian Watson",
-      "position": "WR",
-      "team": "GB",
-      "external_rank": 11,
-      "rank": 11
     },
     {
       "player_name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
+      "external_rank": 11,
+      "rank": 11
+    },
+    {
+      "player_name": "Christian Watson",
+      "position": "WR",
+      "team": "GB",
       "external_rank": 12,
       "rank": 12
     },
@@ -94,30 +94,30 @@
       "rank": 13
     },
     {
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "external_rank": 14,
+      "rank": 14
+    },
+    {
       "player_name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "external_rank": 14,
-      "rank": 14
+      "external_rank": 15,
+      "rank": 15
     },
     {
       "player_name": "Justin Jefferson",
       "position": "WR",
       "team": "MIN",
-      "external_rank": 15,
-      "rank": 15
+      "external_rank": 16,
+      "rank": 16
     },
     {
       "player_name": "Zay Flowers",
       "position": "WR",
       "team": "BAL",
-      "external_rank": 16,
-      "rank": 16
-    },
-    {
-      "player_name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
       "external_rank": 17,
       "rank": 17
     },
@@ -136,44 +136,44 @@
       "rank": 19
     },
     {
-      "player_name": "Bucky Irving",
-      "position": "RB",
-      "team": "TB",
-      "external_rank": 20,
-      "rank": 20
-    },
-    {
       "player_name": "Jonathan Taylor",
       "position": "RB",
       "team": "IND",
-      "external_rank": 21,
-      "rank": 21
+      "external_rank": 20,
+      "rank": 20
     },
     {
       "player_name": "Drake London",
       "position": "WR",
       "team": "ATL",
-      "external_rank": 22,
-      "rank": 22
+      "external_rank": 21,
+      "rank": 21
     },
     {
       "player_name": "Josh Allen",
       "position": "QB",
       "team": "BUF",
-      "external_rank": 23,
-      "rank": 23
+      "external_rank": 22,
+      "rank": 22
     },
     {
       "player_name": "Josh Jacobs",
       "position": "RB",
       "team": "GB",
-      "external_rank": 24,
-      "rank": 24
+      "external_rank": 23,
+      "rank": 23
     },
     {
       "player_name": "Javonte Williams",
       "position": "RB",
       "team": "DAL",
+      "external_rank": 24,
+      "rank": 24
+    },
+    {
+      "player_name": "Tony Pollard",
+      "position": "RB",
+      "team": "TEN",
       "external_rank": 25,
       "rank": 25
     },
@@ -192,23 +192,23 @@
       "rank": 27
     },
     {
-      "player_name": "Tony Pollard",
-      "position": "RB",
-      "team": "TEN",
-      "external_rank": 28,
-      "rank": 28
-    },
-    {
       "player_name": "Brock Bowers",
       "position": "TE",
       "team": "LVR",
-      "external_rank": 29,
-      "rank": 29
+      "external_rank": 28,
+      "rank": 28
     },
     {
       "player_name": "D'Andre Swift",
       "position": "RB",
       "team": "CHI",
+      "external_rank": 29,
+      "rank": 29
+    },
+    {
+      "player_name": "Blake Corum",
+      "position": "RB",
+      "team": "LAR",
       "external_rank": 30,
       "rank": 30
     },
@@ -220,30 +220,30 @@
       "rank": 31
     },
     {
-      "player_name": "Blake Corum",
-      "position": "RB",
-      "team": "LAR",
-      "external_rank": 32,
-      "rank": 32
-    },
-    {
       "player_name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "external_rank": 33,
-      "rank": 33
+      "external_rank": 32,
+      "rank": 32
     },
     {
       "player_name": "Trey McBride",
       "position": "TE",
       "team": "ARI",
-      "external_rank": 34,
-      "rank": 34
+      "external_rank": 33,
+      "rank": 33
     },
     {
       "player_name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
+      "external_rank": 34,
+      "rank": 34
+    },
+    {
+      "player_name": "Jonah Coleman",
+      "position": "RB",
+      "team": "DEN",
       "external_rank": 35,
       "rank": 35
     },
@@ -255,37 +255,37 @@
       "rank": 36
     },
     {
-      "player_name": "Jonah Coleman",
-      "position": "RB",
-      "team": "DEN",
-      "external_rank": 37,
-      "rank": 37
-    },
-    {
       "player_name": "George Kittle",
       "position": "TE",
       "team": "SF",
-      "external_rank": 38,
-      "rank": 38
+      "external_rank": 37,
+      "rank": 37
     },
     {
       "player_name": "Isaiah Likely",
       "position": "TE",
       "team": "NYG",
-      "external_rank": 39,
-      "rank": 39
+      "external_rank": 38,
+      "rank": 38
     },
     {
       "player_name": "D.J. Moore",
       "position": "WR",
       "team": "BUF",
-      "external_rank": 40,
-      "rank": 40
+      "external_rank": 39,
+      "rank": 39
     },
     {
       "player_name": "Mike Evans",
       "position": "WR",
       "team": "SF",
+      "external_rank": 40,
+      "rank": 40
+    },
+    {
+      "player_name": "Jameson Williams",
+      "position": "WR",
+      "team": "DET",
       "external_rank": 41,
       "rank": 41
     },
@@ -297,37 +297,37 @@
       "rank": 42
     },
     {
-      "player_name": "Jameson Williams",
-      "position": "WR",
-      "team": "DET",
-      "external_rank": 43,
-      "rank": 43
-    },
-    {
       "player_name": "Ashton Jeanty",
       "position": "RB",
       "team": "LVR",
-      "external_rank": 44,
-      "rank": 44
+      "external_rank": 43,
+      "rank": 43
     },
     {
       "player_name": "Garrett Wilson",
       "position": "WR",
       "team": "NYJ",
-      "external_rank": 45,
-      "rank": 45
+      "external_rank": 44,
+      "rank": 44
     },
     {
       "player_name": "Jalen Coker",
       "position": "WR",
       "team": "CAR",
+      "external_rank": 45,
+      "rank": 45
+    },
+    {
+      "player_name": "Bhayshul Tuten",
+      "position": "RB",
+      "team": "JAC",
       "external_rank": 46,
       "rank": 46
     },
     {
-      "player_name": "DeVonta Smith",
-      "position": "WR",
-      "team": "PHI",
+      "player_name": "Harold Fannin Jr.",
+      "position": "TE",
+      "team": "CLE",
       "external_rank": 47,
       "rank": 47
     },
@@ -339,9 +339,9 @@
       "rank": 48
     },
     {
-      "player_name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team": "CLE",
+      "player_name": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
       "external_rank": 49,
       "rank": 49
     },
@@ -353,58 +353,58 @@
       "rank": 50
     },
     {
-      "player_name": "Bhayshul Tuten",
-      "position": "RB",
-      "team": "JAC",
-      "external_rank": 51,
-      "rank": 51
-    },
-    {
       "player_name": "Travis Kelce",
       "position": "TE",
       "team": "KC",
-      "external_rank": 52,
-      "rank": 52
+      "external_rank": 51,
+      "rank": 51
     },
     {
       "player_name": "KC Concepcion",
       "position": "WR",
       "team": "CLE",
-      "external_rank": 53,
-      "rank": 53
+      "external_rank": 52,
+      "rank": 52
     },
     {
       "player_name": "Caleb Williams",
       "position": "QB",
       "team": "CHI",
-      "external_rank": 54,
-      "rank": 54
+      "external_rank": 53,
+      "rank": 53
     },
     {
       "player_name": "T.J. Hockenson",
       "position": "TE",
       "team": "MIN",
-      "external_rank": 55,
-      "rank": 55
+      "external_rank": 54,
+      "rank": 54
     },
     {
       "player_name": "Rhamondre Stevenson",
       "position": "RB",
       "team": "NE",
-      "external_rank": 56,
-      "rank": 56
+      "external_rank": 55,
+      "rank": 55
     },
     {
       "player_name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
-      "external_rank": 57,
-      "rank": 57
+      "external_rank": 56,
+      "rank": 56
     },
     {
       "player_name": "Omarion Hampton",
       "position": "RB",
       "team": "LAC",
+      "external_rank": 57,
+      "rank": 57
+    },
+    {
+      "player_name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
       "external_rank": 58,
       "rank": 58
     },
@@ -423,16 +423,16 @@
       "rank": 60
     },
     {
-      "player_name": "Tyler Warren",
-      "position": "TE",
-      "team": "IND",
+      "player_name": "Ollie Gordon II",
+      "position": "RB",
+      "team": "MIA",
       "external_rank": 61,
       "rank": 61
     },
     {
-      "player_name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
+      "player_name": "Tyler Warren",
+      "position": "TE",
+      "team": "IND",
       "external_rank": 62,
       "rank": 62
     },
@@ -444,51 +444,51 @@
       "rank": 63
     },
     {
+      "player_name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "external_rank": 64,
+      "rank": 64
+    },
+    {
       "player_name": "Jordan Love",
       "position": "QB",
       "team": "GB",
-      "external_rank": 64,
-      "rank": 64
+      "external_rank": 65,
+      "rank": 65
     },
     {
       "player_name": "Cameron Skattebo",
       "position": "RB",
       "team": "NYG",
-      "external_rank": 65,
-      "rank": 65
+      "external_rank": 66,
+      "rank": 66
+    },
+    {
+      "player_name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "external_rank": 67,
+      "rank": 67
     },
     {
       "player_name": "Davante Adams",
       "position": "WR",
       "team": "LAR",
-      "external_rank": 66,
-      "rank": 66
-    },
-    {
-      "player_name": "Jacory Croskey-Merritt",
-      "position": "RB",
-      "team": "WAS",
-      "external_rank": 67,
-      "rank": 67
+      "external_rank": 68,
+      "rank": 68
     },
     {
       "player_name": "Kyren Williams",
       "position": "RB",
       "team": "LAR",
-      "external_rank": 68,
-      "rank": 68
+      "external_rank": 69,
+      "rank": 69
     },
     {
       "player_name": "Chase Brown",
       "position": "RB",
       "team": "CIN",
-      "external_rank": 69,
-      "rank": 69
-    },
-    {
-      "player_name": "Deebo Samuel",
-      "position": "WR",
-      "team": "SF",
       "external_rank": 70,
       "rank": 70
     },
@@ -500,30 +500,30 @@
       "rank": 71
     },
     {
+      "player_name": "Emeka Egbuka",
+      "position": "WR",
+      "team": "TB",
+      "external_rank": 72,
+      "rank": 72
+    },
+    {
       "player_name": "Jeremiyah Love",
       "position": "RB",
       "team": "ARI",
-      "external_rank": 72,
-      "rank": 72
+      "external_rank": 73,
+      "rank": 73
     },
     {
       "player_name": "Braelon Allen",
       "position": "RB",
       "team": "NYJ",
-      "external_rank": 73,
-      "rank": 73
+      "external_rank": 74,
+      "rank": 74
     },
     {
       "player_name": "Travis Etienne",
       "position": "RB",
       "team": "NO",
-      "external_rank": 74,
-      "rank": 74
-    },
-    {
-      "player_name": "Emeka Egbuka",
-      "position": "WR",
-      "team": "TB",
       "external_rank": 75,
       "rank": 75
     },
@@ -535,16 +535,16 @@
       "rank": 76
     },
     {
-      "player_name": "RJ Harvey",
-      "position": "RB",
-      "team": "DEN",
+      "player_name": "Deebo Samuel",
+      "position": "WR",
+      "team": "SF",
       "external_rank": 77,
       "rank": 77
     },
     {
-      "player_name": "Dalton Kincaid",
-      "position": "TE",
-      "team": "BUF",
+      "player_name": "RJ Harvey",
+      "position": "RB",
+      "team": "DEN",
       "external_rank": 78,
       "rank": 78
     },
@@ -556,65 +556,65 @@
       "rank": 79
     },
     {
+      "player_name": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
+      "external_rank": 80,
+      "rank": 80
+    },
+    {
       "player_name": "Dak Prescott",
       "position": "QB",
       "team": "DAL",
-      "external_rank": 80,
-      "rank": 80
+      "external_rank": 81,
+      "rank": 81
     },
     {
       "player_name": "Woody Marks",
       "position": "RB",
       "team": "HOU",
-      "external_rank": 81,
-      "rank": 81
+      "external_rank": 82,
+      "rank": 82
     },
     {
       "player_name": "Kyle Monangai",
       "position": "RB",
       "team": "CHI",
-      "external_rank": 82,
-      "rank": 82
+      "external_rank": 83,
+      "rank": 83
     },
     {
       "player_name": "Jordan Addison",
       "position": "WR",
       "team": "MIN",
-      "external_rank": 83,
-      "rank": 83
+      "external_rank": 84,
+      "rank": 84
     },
     {
       "player_name": "Khalil Shakir",
       "position": "WR",
       "team": "BUF",
-      "external_rank": 84,
-      "rank": 84
+      "external_rank": 85,
+      "rank": 85
     },
     {
       "player_name": "Josh Downs",
       "position": "WR",
       "team": "KC",
-      "external_rank": 85,
-      "rank": 85
+      "external_rank": 86,
+      "rank": 86
     },
     {
       "player_name": "Jared Goff",
       "position": "QB",
       "team": "DET",
-      "external_rank": 86,
-      "rank": 86
+      "external_rank": 87,
+      "rank": 87
     },
     {
       "player_name": "Justice Hill",
       "position": "RB",
       "team": "BAL",
-      "external_rank": 87,
-      "rank": 87
-    },
-    {
-      "player_name": "D.K. Metcalf",
-      "position": "WR",
-      "team": "PIT",
       "external_rank": 88,
       "rank": 88
     },
@@ -626,9 +626,9 @@
       "rank": 89
     },
     {
-      "player_name": "Jakobi Meyers",
+      "player_name": "D.K. Metcalf",
       "position": "WR",
-      "team": "JAC",
+      "team": "PIT",
       "external_rank": 90,
       "rank": 90
     },
@@ -640,30 +640,30 @@
       "rank": 91
     },
     {
+      "player_name": "Jakobi Meyers",
+      "position": "WR",
+      "team": "JAC",
+      "external_rank": 92,
+      "rank": 92
+    },
+    {
       "player_name": "Jordyn Tyson",
       "position": "WR",
       "team": "NO",
-      "external_rank": 92,
-      "rank": 92
+      "external_rank": 93,
+      "rank": 93
     },
     {
       "player_name": "Cameron Ward",
       "position": "QB",
       "team": "TEN",
-      "external_rank": 93,
-      "rank": 93
+      "external_rank": 94,
+      "rank": 94
     },
     {
       "player_name": "Patrick Mahomes",
       "position": "QB",
       "team": "KC",
-      "external_rank": 94,
-      "rank": 94
-    },
-    {
-      "player_name": "Jaylen Waddle",
-      "position": "WR",
-      "team": "DEN",
       "external_rank": 95,
       "rank": 95
     },
@@ -682,30 +682,30 @@
       "rank": 97
     },
     {
-      "player_name": "J.K. Dobbins",
-      "position": "RB",
-      "team": "JAC",
+      "player_name": "Anthony Richardson",
+      "position": "QB",
+      "team": "IND",
       "external_rank": 98,
       "rank": 98
     },
     {
-      "player_name": "Anthony Richardson",
-      "position": "QB",
-      "team": "IND",
+      "player_name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "JAC",
       "external_rank": 99,
       "rank": 99
+    },
+    {
+      "player_name": "Jaylen Waddle",
+      "position": "WR",
+      "team": "DEN",
+      "external_rank": 100,
+      "rank": 100
     },
     {
       "player_name": "Tyler Allgeier",
       "position": "RB",
       "team": "ARI",
-      "external_rank": 100,
-      "rank": 100
-    },
-    {
-      "player_name": "Rashee Rice",
-      "position": "WR",
-      "team": "KC",
       "external_rank": 101,
       "rank": 101
     },
@@ -717,23 +717,23 @@
       "rank": 102
     },
     {
-      "player_name": "Omar Cooper Jr.",
+      "player_name": "Rashee Rice",
       "position": "WR",
-      "team": "NYJ",
+      "team": "KC",
       "external_rank": 103,
       "rank": 103
-    },
-    {
-      "player_name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "external_rank": 104,
-      "rank": 104
     },
     {
       "player_name": "Kaelon Black",
       "position": "RB",
       "team": "SF",
+      "external_rank": 104,
+      "rank": 104
+    },
+    {
+      "player_name": "Omar Cooper Jr.",
+      "position": "WR",
+      "team": "NYJ",
       "external_rank": 105,
       "rank": 105
     },
@@ -745,157 +745,157 @@
       "rank": 106
     },
     {
-      "player_name": "Keenan Allen",
-      "position": "WR",
-      "team": "SF",
+      "player_name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
       "external_rank": 107,
       "rank": 107
     },
     {
-      "player_name": "Rico Dowdle",
+      "player_name": "Bucky Irving",
       "position": "RB",
-      "team": "PIT",
+      "team": "TB",
       "external_rank": 108,
       "rank": 108
-    },
-    {
-      "player_name": "Kirk Cousins",
-      "position": "QB",
-      "team": "MIN",
-      "external_rank": 109,
-      "rank": 109
-    },
-    {
-      "player_name": "Tre Tucker",
-      "position": "WR",
-      "team": "LVR",
-      "external_rank": 110,
-      "rank": 110
-    },
-    {
-      "player_name": "Chris Bell",
-      "position": "WR",
-      "team": "MIA",
-      "external_rank": 111,
-      "rank": 111
     },
     {
       "player_name": "Baker Mayfield",
       "position": "QB",
       "team": "TB",
-      "external_rank": 113,
+      "external_rank": 109,
+      "rank": 109
+    },
+    {
+      "player_name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "external_rank": 110,
+      "rank": 110
+    },
+    {
+      "player_name": "Kirk Cousins",
+      "position": "QB",
+      "team": "MIN",
+      "external_rank": 111,
+      "rank": 111
+    },
+    {
+      "player_name": "Tre Tucker",
+      "position": "WR",
+      "team": "LVR",
+      "external_rank": 112,
       "rank": 112
     },
     {
-      "player_name": "Harrison Wallace III",
+      "player_name": "Keenan Allen",
       "position": "WR",
-      "team": "ARI",
-      "external_rank": 114,
+      "team": "SF",
+      "external_rank": 113,
       "rank": 113
-    },
-    {
-      "player_name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "team": "HOU",
-      "external_rank": 115,
-      "rank": 114
     },
     {
       "player_name": "Dylan Sampson",
       "position": "RB",
       "team": "CLE",
-      "external_rank": 116,
-      "rank": 115
+      "external_rank": 114,
+      "rank": 114
     },
     {
       "player_name": "Jayden Daniels",
       "position": "QB",
       "team": "WAS",
+      "external_rank": 115,
+      "rank": 115
+    },
+    {
+      "player_name": "Harrison Wallace III",
+      "position": "WR",
+      "team": "ARI",
       "external_rank": 117,
       "rank": 116
-    },
-    {
-      "player_name": "Ryan Flournoy",
-      "position": "WR",
-      "team": "DAL",
-      "external_rank": 118,
-      "rank": 117
-    },
-    {
-      "player_name": "Brenton Strange",
-      "position": "TE",
-      "team": "JAC",
-      "external_rank": 119,
-      "rank": 118
-    },
-    {
-      "player_name": "Denzel Boston",
-      "position": "WR",
-      "team": "CLE",
-      "external_rank": 121,
-      "rank": 119
-    },
-    {
-      "player_name": "Tre Harris",
-      "position": "WR",
-      "team": "LAC",
-      "external_rank": 122,
-      "rank": 120
     },
     {
       "player_name": "Chigoziem Okonkwo",
       "position": "TE",
       "team": "WAS",
+      "external_rank": 118,
+      "rank": 117
+    },
+    {
+      "player_name": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "external_rank": 119,
+      "rank": 118
+    },
+    {
+      "player_name": "Brenton Strange",
+      "position": "TE",
+      "team": "JAC",
+      "external_rank": 120,
+      "rank": 119
+    },
+    {
+      "player_name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "external_rank": 121,
+      "rank": 120
+    },
+    {
+      "player_name": "Denzel Boston",
+      "position": "WR",
+      "team": "CLE",
       "external_rank": 123,
       "rank": 121
-    },
-    {
-      "player_name": "Emanuel Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "external_rank": 124,
-      "rank": 122
-    },
-    {
-      "player_name": "Justin Herbert",
-      "position": "QB",
-      "team": "LAC",
-      "external_rank": 125,
-      "rank": 123
-    },
-    {
-      "player_name": "Konata Mumpfield",
-      "position": "WR",
-      "team": "LAR",
-      "external_rank": 126,
-      "rank": 124
-    },
-    {
-      "player_name": "Pat Freiermuth",
-      "position": "TE",
-      "team": "PIT",
-      "external_rank": 127,
-      "rank": 125
     },
     {
       "player_name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "external_rank": 128,
-      "rank": 126
+      "external_rank": 124,
+      "rank": 122
     },
     {
       "player_name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
-      "external_rank": 130,
-      "rank": 127
+      "external_rank": 125,
+      "rank": 123
+    },
+    {
+      "player_name": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "external_rank": 126,
+      "rank": 124
     },
     {
       "player_name": "Mike Washington Jr.",
       "position": "RB",
       "team": "LVR",
-      "external_rank": 131,
+      "external_rank": 127,
+      "rank": 125
+    },
+    {
+      "player_name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "external_rank": 128,
+      "rank": 126
+    },
+    {
+      "player_name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "external_rank": 129,
+      "rank": 127
+    },
+    {
+      "player_name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LAR",
+      "external_rank": 130,
       "rank": 128
     },
     {
@@ -906,269 +906,269 @@
       "rank": 129
     },
     {
-      "player_name": "Bryce Young",
+      "player_name": "Justin Herbert",
       "position": "QB",
-      "team": "CAR",
+      "team": "LAC",
       "external_rank": 133,
       "rank": 130
     },
     {
-      "player_name": "Cade Otton",
-      "position": "TE",
-      "team": "TB",
+      "player_name": "Bryce Young",
+      "position": "QB",
+      "team": "CAR",
       "external_rank": 134,
       "rank": 131
     },
     {
-      "player_name": "Adonai Mitchell",
+      "player_name": "Tre Harris",
       "position": "WR",
-      "team": "NYJ",
-      "external_rank": 138,
+      "team": "LAC",
+      "external_rank": 135,
       "rank": 132
-    },
-    {
-      "player_name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "external_rank": 140,
-      "rank": 133
     },
     {
       "player_name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "external_rank": 141,
+      "external_rank": 139,
+      "rank": 133
+    },
+    {
+      "player_name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
+      "external_rank": 140,
       "rank": 134
     },
     {
-      "player_name": "Nathaniel Dell",
+      "player_name": "Chris Bell",
       "position": "WR",
-      "team": "HOU",
-      "external_rank": 143,
+      "team": "MIA",
+      "external_rank": 141,
       "rank": 135
     },
     {
-      "player_name": "Xavier Hutchinson",
+      "player_name": "Malachi Fields",
       "position": "WR",
-      "team": "HOU",
-      "external_rank": 144,
+      "team": "NYG",
+      "external_rank": 143,
       "rank": 136
-    },
-    {
-      "player_name": "Zonovan Knight",
-      "position": "RB",
-      "team": "ARI",
-      "external_rank": 145,
-      "rank": 137
     },
     {
       "player_name": "Jonathon Brooks",
       "position": "RB",
       "team": "CAR",
-      "external_rank": 146,
+      "external_rank": 144,
+      "rank": 137
+    },
+    {
+      "player_name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "external_rank": 147,
       "rank": 138
+    },
+    {
+      "player_name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "external_rank": 148,
+      "rank": 139
     },
     {
       "player_name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
       "external_rank": 152,
-      "rank": 139
+      "rank": 140
+    },
+    {
+      "player_name": "Nathaniel Dell",
+      "position": "WR",
+      "team": "HOU",
+      "external_rank": 154,
+      "rank": 141
     },
     {
       "player_name": "Devaughn Vele",
       "position": "WR",
       "team": "NO",
-      "external_rank": 153,
-      "rank": 140
-    },
-    {
-      "player_name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
       "external_rank": 155,
-      "rank": 141
+      "rank": 142
     },
     {
       "player_name": "Tyrone Tracy Jr.",
       "position": "RB",
       "team": "NYG",
-      "external_rank": 157,
-      "rank": 142
+      "external_rank": 156,
+      "rank": 143
     },
     {
       "player_name": "TreVeyon Henderson",
       "position": "RB",
       "team": "NE",
       "external_rank": 158,
-      "rank": 143
+      "rank": 144
     },
     {
       "player_name": "Fernando Mendoza",
       "position": "QB",
       "team": "LVR",
-      "external_rank": 160,
-      "rank": 144
+      "external_rank": 159,
+      "rank": 145
     },
     {
       "player_name": "Kyle Pitts",
       "position": "TE",
       "team": "ATL",
-      "external_rank": 163,
-      "rank": 145
-    },
-    {
-      "player_name": "Seth McGowan",
-      "position": "RB",
-      "team": "IND",
-      "external_rank": 164,
+      "external_rank": 162,
       "rank": 146
     },
     {
       "player_name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "external_rank": 171,
+      "external_rank": 169,
       "rank": 147
     },
     {
       "player_name": "Bo Nix",
       "position": "QB",
       "team": "DEN",
-      "external_rank": 177,
+      "external_rank": 174,
       "rank": 148
+    },
+    {
+      "player_name": "Seth McGowan",
+      "position": "RB",
+      "team": "IND",
+      "external_rank": 178,
+      "rank": 149
     },
     {
       "player_name": "Audric Estime",
       "position": "RB",
       "team": "NO",
       "external_rank": 179,
-      "rank": 149
+      "rank": 150
     },
     {
       "player_name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
       "external_rank": 180,
-      "rank": 150
+      "rank": 151
+    },
+    {
+      "player_name": "Zonovan Knight",
+      "position": "RB",
+      "team": "ARI",
+      "external_rank": 181,
+      "rank": 152
+    },
+    {
+      "player_name": "Michael Mayer",
+      "position": "TE",
+      "team": "LVR",
+      "external_rank": 183,
+      "rank": 153
     },
     {
       "player_name": "Germie Bernard",
       "position": "WR",
       "team": "PIT",
-      "external_rank": 183,
-      "rank": 151
+      "external_rank": 185,
+      "rank": 154
     },
     {
       "player_name": "Cyrus Allen",
       "position": "WR",
       "team": "KC",
-      "external_rank": 184,
-      "rank": 152
+      "external_rank": 186,
+      "rank": 155
     },
     {
       "player_name": "Kimani Vidal",
       "position": "RB",
       "team": "LAC",
       "external_rank": 192,
-      "rank": 153
+      "rank": 156
     },
     {
       "player_name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
       "external_rank": 193,
-      "rank": 154
-    },
-    {
-      "player_name": "Michael Mayer",
-      "position": "TE",
-      "team": "LVR",
-      "external_rank": 199,
-      "rank": 155
+      "rank": 157
     },
     {
       "player_name": "Josh Cameron",
       "position": "WR",
       "team": "JAC",
-      "external_rank": 201,
-      "rank": 156
+      "external_rank": 204,
+      "rank": 158
     },
     {
       "player_name": "Will Reichard",
       "position": "K",
       "team": "MIN",
-      "external_rank": 203,
-      "rank": 157
-    },
-    {
-      "player_name": "Demario Douglas",
-      "position": "WR",
-      "team": "NE",
-      "external_rank": 207,
-      "rank": 158
-    },
-    {
-      "player_name": "Cam Little",
-      "position": "K",
-      "team": "JAC",
-      "external_rank": 209,
+      "external_rank": 206,
       "rank": 159
     },
     {
-      "player_name": "Colston Loveland",
-      "position": "TE",
-      "team": "CHI",
-      "external_rank": 211,
+      "player_name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "external_rank": 209,
       "rank": 160
-    },
-    {
-      "player_name": "Jason Myers",
-      "position": "K",
-      "team": "SEA",
-      "external_rank": 212,
-      "rank": 161
-    },
-    {
-      "player_name": "Jake Bates",
-      "position": "K",
-      "team": "DET",
-      "external_rank": 213,
-      "rank": 162
-    },
-    {
-      "player_name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
-      "external_rank": 216,
-      "rank": 163
-    },
-    {
-      "player_name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "external_rank": 220,
-      "rank": 164
-    },
-    {
-      "player_name": "Jack Bech",
-      "position": "WR",
-      "team": "LVR",
-      "external_rank": 221,
-      "rank": 165
     },
     {
       "player_name": "Tyjae Spears",
       "position": "RB",
       "team": "TEN",
-      "external_rank": 222,
+      "external_rank": 211,
+      "rank": 161
+    },
+    {
+      "player_name": "Cam Little",
+      "position": "K",
+      "team": "JAC",
+      "external_rank": 212,
+      "rank": 162
+    },
+    {
+      "player_name": "Demario Douglas",
+      "position": "WR",
+      "team": "NE",
+      "external_rank": 213,
+      "rank": 163
+    },
+    {
+      "player_name": "Colston Loveland",
+      "position": "TE",
+      "team": "CHI",
+      "external_rank": 215,
+      "rank": 164
+    },
+    {
+      "player_name": "Jake Bates",
+      "position": "K",
+      "team": "DET",
+      "external_rank": 217,
+      "rank": 165
+    },
+    {
+      "player_name": "Jason Myers",
+      "position": "K",
+      "team": "SEA",
+      "external_rank": 218,
       "rank": 166
     },
     {
-      "player_name": "Makai Lemon",
-      "position": "WR",
-      "team": "PHI",
-      "external_rank": 223,
+      "player_name": "Brandon Aubrey",
+      "position": "K",
+      "team": "DAL",
+      "external_rank": 220,
       "rank": 167
     },
     {
@@ -1182,84 +1182,84 @@
       "player_name": "Elic Ayomanor",
       "position": "WR",
       "team": "TEN",
-      "external_rank": 225,
+      "external_rank": 226,
       "rank": 169
     },
     {
-      "player_name": "Geno Smith",
+      "player_name": "Malik Willis",
       "position": "QB",
-      "team": "NYJ",
-      "external_rank": 227,
+      "team": "MIA",
+      "external_rank": 228,
       "rank": 170
     },
     {
       "player_name": "Cairo Santos",
       "position": "K",
       "team": "CHI",
-      "external_rank": 228,
+      "external_rank": 233,
       "rank": 171
     },
     {
       "player_name": "Brandon McManus",
       "position": "K",
       "team": "LAR",
-      "external_rank": 234,
+      "external_rank": 235,
       "rank": 172
     },
     {
       "player_name": "Trey Smack",
       "position": "K",
       "team": "GB",
-      "external_rank": 240,
+      "external_rank": 242,
       "rank": 173
     },
     {
       "player_name": "Ka'imi Fairbairn",
       "position": "K",
       "team": "HOU",
-      "external_rank": 241,
+      "external_rank": 243,
       "rank": 174
     },
     {
       "player_name": "Xavier Worthy",
       "position": "WR",
       "team": "KC",
-      "external_rank": 246,
+      "external_rank": 247,
       "rank": 175
-    },
-    {
-      "player_name": "Evan McPherson",
-      "position": "K",
-      "team": "CIN",
-      "external_rank": 249,
-      "rank": 176
-    },
-    {
-      "player_name": "Malik Willis",
-      "position": "QB",
-      "team": "MIA",
-      "external_rank": 254,
-      "rank": 177
-    },
-    {
-      "player_name": "Tyler Bass",
-      "position": "K",
-      "team": "BUF",
-      "external_rank": 257,
-      "rank": 178
     },
     {
       "player_name": "Chase McLaughlin",
       "position": "K",
       "team": "TB",
-      "external_rank": 260,
+      "external_rank": 250,
+      "rank": 176
+    },
+    {
+      "player_name": "Evan McPherson",
+      "position": "K",
+      "team": "CIN",
+      "external_rank": 251,
+      "rank": 177
+    },
+    {
+      "player_name": "Makai Lemon",
+      "position": "WR",
+      "team": "PHI",
+      "external_rank": 254,
+      "rank": 178
+    },
+    {
+      "player_name": "Tyler Bass",
+      "position": "K",
+      "team": "BUF",
+      "external_rank": 258,
       "rank": 179
     },
     {
       "player_name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "external_rank": 262,
+      "external_rank": 261,
       "rank": 180
     },
     {
@@ -1270,17 +1270,17 @@
       "rank": 181
     },
     {
-      "player_name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "external_rank": 268,
-      "rank": 182
-    },
-    {
       "player_name": "Hunter Henry",
       "position": "TE",
       "team": "NE",
-      "external_rank": 274,
+      "external_rank": 267,
+      "rank": 182
+    },
+    {
+      "player_name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "external_rank": 269,
       "rank": 183
     },
     {
@@ -1294,7 +1294,7 @@
       "player_name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "external_rank": 294,
+      "external_rank": 292,
       "rank": 185
     },
     {

@@ -1,0 +1,107 @@
+{
+  "fetch_run_id": "b9014ce0-fa98-496b-9e28-2c25e4238a84",
+  "source": "rotowire",
+  "fetched_at": "2026-12-17T12:13:30.135642+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl653598",
+      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "permalink": "",
+      "title": "Jeremiyah Love: Limited practice Wednesday",
+      "body_text": "Love (ankle) practiced in a limited fashion Wednesday, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-16T04:05:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jeremiyah Love",
+        "Wednesday Love",
+        "Darren Urban"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "nfl653595",
+      "url": "https://www.rotowire.com//football/player/adonai-mitchell-17668",
+      "permalink": "",
+      "title": "Adonai Mitchell: Limited practice session Wednesday",
+      "body_text": "Mitchell (hip) was limited at practice Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-16T03:45:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Adonai Mitchell",
+        "Wednesday Mitchell"
+      ],
+      "resolved_player_ids": [
+        "00-0039890"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl653592",
+      "url": "https://www.rotowire.com//football/player/bhayshul-tuten-18524",
+      "permalink": "",
+      "title": "Bhayshul Tuten: Limited on Wednesday's report",
+      "body_text": "Tuten (ankle/foot) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-16T03:23:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bhayshul Tuten"
+      ],
+      "resolved_player_ids": [
+        "00-0040719"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "nfl653591",
+      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "permalink": "",
+      "title": "Trevor Lawrence: Officially a 'DNP' on Wednesday",
+      "body_text": "Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-16T03:18:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Wednesday Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl653590",
+      "url": "https://www.rotowire.com//football/player/parker-washington-16690",
+      "permalink": "",
+      "title": "Parker Washington: Officially limited in Wednesday's practice",
+      "body_text": "Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-16T03:16:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Parker Washington"
+      ],
+      "resolved_player_ids": [
+        "00-0038606"
+      ],
+      "team_hint": "JAX"
+    }
+  ]
+}
