@@ -1,0 +1,89 @@
+{
+  "fetch_run_id": "44785fc3-d239-4991-a680-4d4dc0f9c587",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-18T12:14:38.431873+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653839",
+      "url": "https://www.rotowire.com//football/player/ladd-mcconkey-17724",
+      "title": "Ladd McConkey: Three catches, fumble in loss",
+      "body_text": "McConkey secured three of four targets for 33 yards and lost a fumble in the Chargers' 31-21 loss to the 49ers on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-17T09:15:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653838",
+      "url": "https://www.rotowire.com//football/player/keenan-allen-8627",
+      "title": "Keenan Allen: Two catches in Week 15 win",
+      "body_text": "Allen brought in two of three targets for 13 yards in the 49ers' 31-21 win over the Chargers on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-17T09:10:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Keenan Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0030279"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653837",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "title": "Deebo Samuel: Aggravates shoulder injury",
+      "body_text": "Samuel aggravated his right shoulder injury during Thursday's win at the Chargers, but head coach Kyle Shanahan wasn't concerned about it afterward, Vic Tafur of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-17T09:03:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Deebo Samuel",
+        "Kyle Shanahan",
+        "Vic Tafur",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653836",
+      "url": "https://www.rotowire.com//football/player/george-kittle-11892",
+      "title": "George Kittle: Back in end zone in Week 15 win",
+      "body_text": "Kittle brought in four of six targets for 38 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "George Kittle"
+      ],
+      "resolved_player_ids": [
+        "00-0033288"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl653835",
+      "url": "https://www.rotowire.com//football/player/omarion-hampton-18445",
+      "title": "Omarion Hampton: Totals 66 scrimmage yards in loss",
+      "body_text": "Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-17T08:56:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Omarion Hampton"
+      ],
+      "resolved_player_ids": [
+        "00-0040666"
+      ],
+      "team_hint": "SF"
+    }
+  ]
+}

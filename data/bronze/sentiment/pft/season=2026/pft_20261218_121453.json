@@ -1,0 +1,592 @@
+{
+  "fetch_run_id": "4db854cb-dc4b-4d4c-af22-0cdbb7c054d2",
+  "source": "pft",
+  "fetched_at": "2026-12-18T12:14:53.449383+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
+      "permalink": "",
+      "title": "Aaron Donald: Comeback hasn't been what I expected, just want to finish strong",
+      "body_text": "When Aaron Donald decided to come out of retirement this summer, there were a lot of predictions that his return and the addition of Myles Garrett would make the Rams the team to beat this season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T12:06:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Aaron Donald",
+        "When Aaron",
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-ill-check-other-scores-but-we-have-to-focus-on-winning",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-ill-check-other-scores-but-we-have-to-focus-on-winning",
+      "permalink": "",
+      "title": "Dak Prescott: I'll check other scores, but we have to focus on winning",
+      "body_text": "The Cowboys have done plenty of damage to their playoff hopes over their first 13 games and any remaining hope of advancing to the postseason could be snuffed out on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T11:44:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dak Prescott",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-aggravated-his-shoulder-injury-late-on-thursday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-aggravated-his-shoulder-injury-late-on-thursday-night",
+      "permalink": "",
+      "title": "Deebo Samuel aggravated his shoulder injury late on Thursday night",
+      "body_text": "San Francisco 49ers wide receiver Deebo Samuel aggravated his shoulder injury in Thursday night's win over the Chargers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T10:56:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deebo Samuel",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-ive-never-heard-a-stadium-as-loud-for-the-road-team-as-49ers-fans-made-sofi",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-ive-never-heard-a-stadium-as-loud-for-the-road-team-as-49ers-fans-made-sofi",
+      "permalink": "",
+      "title": "Kyle Shanahan: I've never heard a stadium as loud for the road team as 49ers fans made SoFi",
+      "body_text": "The Chargers had to use silent counts all night on their home field because of the huge influx of 49ers fans in the stands.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T10:02:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Shanahan",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-could-miss-a-couple-weeks-with-another-achilles-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-could-miss-a-couple-weeks-with-another-achilles-injury",
+      "permalink": "",
+      "title": "Mike Evans could miss a couple weeks with another Achilles injury",
+      "body_text": "Evans had been dealing with tendinitis in his right Achilles, but hurt his left Achilles on Thursday night.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T09:37:50+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "permalink": "",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T09:00:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-roll-to-31-21-win-over-chargers",
+      "permalink": "",
+      "title": "Thursday Night Football: 49ers roll to 31-21 win over Chargers",
+      "body_text": "San Francisco is now 13-1 with the inside track to the NFC's No. 1 seed for the 2026 postseason.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T04:31:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Chargers San"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-has-nothing-to-say-about-his-altercation-with-travis-hunter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-has-nothing-to-say-about-his-altercation-with-travis-hunter",
+      "permalink": "",
+      "title": "DK Metcalf has nothing to say about his altercation with Travis Hunter",
+      "body_text": "Monday night's game between the Steelers and the Jaguars included the exchange of various pleasantries by Pittsburgh receiver DK Metcalf and Jacksonville cornerback Travis Hunter, both during and after the contest.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T04:14:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-to-return-with-achilles-injury",
+      "permalink": "",
+      "title": "Mike Evans questionable to return with Achilles injury",
+      "body_text": "The 49ers are well on their way to their 13th victory of the season.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T03:45:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-judge-issues-tro-allowing-texas-tech-qb-thomas-castellanos-to-play",
+      "permalink": "",
+      "title": "Texas judge issues TRO allowing Texas Tech QB Thomas Castellanos to play",
+      "body_text": "College football programs hate the chaos that comes from hand-picked judges who issue injunctions that subvert NCAA rules.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T03:39:06+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Texas Tech",
+        "Thomas Castellanos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/khalil-mack-strip-sack-ends-49ers-red-zone-scoring-streak",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/khalil-mack-strip-sack-ends-49ers-red-zone-scoring-streak",
+      "permalink": "",
+      "title": "Khalil Mack strip-sack ends 49ers red zone scoring streak",
+      "body_text": "San Francisco had scored on its first 49 red zone possessions this season, but a big play from Mack put an end to that streak.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T03:22:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Khalil Mack",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [
+        "00-0031040"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-takes-job-as-high-school-defensive-coordinator",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-takes-job-as-high-school-defensive-coordinator",
+      "permalink": "",
+      "title": "C.J. Gardner-Johnson takes job as high-school defensive coordinator",
+      "body_text": "Free-agent safety C.J.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T03:18:01+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-lead-chargers-21-7-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-49ers-lead-chargers-21-7-at-halftime",
+      "permalink": "",
+      "title": "Thursday Night Football: 49ers lead Chargers 21-7 at halftime",
+      "body_text": "Brock Purdy threw for 212 yards with two touchdowns and an interception in the first half.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T02:51:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers",
+      "permalink": "",
+      "title": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
+      "body_text": "Purdy hit Mike Evans for a 42-yard gain before connecting with Kyle Juzczcyk for the score.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T03:08:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brock Purdy",
+        "Chargers Purdy",
+        "Mike Evans",
+        "Kyle Juzczcyk"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-gives-49ers-21-7-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-second-td-pass-gives-49ers-21-7-lead",
+      "permalink": "",
+      "title": "Brock Purdy's second TD pass gives 49ers 21-7 lead",
+      "body_text": "Purdy hit George Kittle for the tight end's 11th touchdown of the season.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T02:10:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brock Purdy",
+        "George Kittle"
+      ],
+      "resolved_player_ids": [
+        "00-0037834",
+        "00-0033288"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kaelon-black-puts-49ers-back-on-top-with-8-yard-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kaelon-black-puts-49ers-back-on-top-with-8-yard-td",
+      "permalink": "",
+      "title": "Kaelon Black puts 49ers back on top with 8-yard TD",
+      "body_text": "San Francisco now has a 14-7 lead over Los Angeles late in the first quarter of Thursday night's game.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T01:52:47+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kaelon Black",
+        "San Francisco",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-broadcast-partners-join-in-effort-to-block-new-damages-trial-in-sunday-ticket-case",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-broadcast-partners-join-in-effort-to-block-new-damages-trial-in-sunday-ticket-case",
+      "permalink": "",
+      "title": "NFL broadcast partners join in effort to block new damages trial in Sunday Ticket case",
+      "body_text": "As the NFL tries to get an appeals court to reconsider the recent decision to order a new trial on damages in the Sunday Ticket antitrust class action, the league is getting support from the companies that pay billions for the privilege of televising pro football games.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-17T15:02:09+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Sunday Ticket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-chris-boswell-injured-steelers-worked-out-three-kickers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-chris-boswell-injured-steelers-worked-out-three-kickers",
+      "permalink": "",
+      "title": "With Chris Boswell injured, Steelers worked out three kickers",
+      "body_text": "As the Steelers prepare to host the Ravens in what could be a low-scoring game, every point will matter.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T01:46:47+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "With Chris"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-avoids-sack-finds-charlie-kolar-for-1-yard-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-avoids-sack-finds-charlie-kolar-for-1-yard-td",
+      "permalink": "",
+      "title": "Justin Herbert avoids sack, finds Charlie Kolar for 1-yard TD",
+      "body_text": "Herbert made a terrific play to tie Thursday night's game with the 49ers at 7-7 midway through the first quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T01:44:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Justin Herbert",
+        "Charlie Kolar"
+      ],
+      "resolved_player_ids": [
+        "00-0036355",
+        "00-0038046"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession",
+      "permalink": "",
+      "title": "Christian McCaffrey scores 50-yard TD after Chargers fumble opening possession",
+      "body_text": "The 49ers have gotten off to a hot start on Thursday night.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T01:32:49+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers",
+      "permalink": "",
+      "title": "Thursday Night Football: Mike Evans, Deebo Samuel active for 49ers-Chargers",
+      "body_text": "While they were listed as questionable, Evans and Samuel will both play for the NFC West champion 49ers.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T23:56:49+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Mike Evans",
+        "Deebo Samuel",
+        "Chargers While"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-good-to-go-demarcus-lawrence-out-for-seahawks-vs-eagles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-good-to-go-demarcus-lawrence-out-for-seahawks-vs-eagles",
+      "permalink": "",
+      "title": "Quenton Nelson good to go, DeMarcus Lawrence out for Seahawks vs. Eagles",
+      "body_text": "Seahawks left guard Quenton Nelson will play on Saturday against the Eagles.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-17T23:02:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Quenton Nelson",
+        "Eagles Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0034342"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-officially-dnp-thursday-parker-washington-upgraded-to-full",
+      "permalink": "",
+      "title": "Trevor Lawrence officially DNP Thursday, Parker Washington upgraded to full",
+      "body_text": "At this point in the week, things are trending toward Quinn Ewers making his first start for the Jaguars when they play the Texans on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T22:29:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Parker Washington",
+        "Quinn Ewers"
+      ],
+      "resolved_player_ids": [
+        "00-0036971",
+        "00-0038606",
+        "00-0040234"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-elevate-s-jalen-stroman-for-thursday-vs-chargers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-elevate-s-jalen-stroman-for-thursday-vs-chargers",
+      "permalink": "",
+      "title": "49ers elevate S Jalen Stroman for Thursday vs. Chargers",
+      "body_text": "The 49ers have made one roster move ahead of Thursday night’s game against the Chargers.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T22:13:01+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jalen Stroman",
+        "Chargers The"
+      ],
+      "resolved_player_ids": [
+        "00-0041362"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
+      "permalink": "",
+      "title": "Chargers activate S Derwin James before Thursday's game vs. 49ers",
+      "body_text": "The Chargers will get a boost to their defense for Thursday night's game against the 49ers.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T22:01:04+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derwin James",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0034790"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-limited-again-in-thursday-practice-says-ankle-feels-really-good",
+      "permalink": "",
+      "title": "Jahmyr Gibbs limited again in Thursday practice, says ankle feels \"really good\"",
+      "body_text": "Lions running back Jahmyr Gibbs missed a game for the first time since his rookie season when the Lions defeated the Titans last weekend.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T21:54:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-joe-burrow-to-injury-report-as-limited-in-thursdays-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-joe-burrow-to-injury-report-as-limited-in-thursdays-practice",
+      "permalink": "",
+      "title": "Bengals add Joe Burrow to injury report as limited in Thursday's practice",
+      "body_text": "Burrow was not listed on Wednesday's report but was limited with an injury to his ribs in the second practice of the week.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T21:29:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-downplays-his-sideline-interaction-with-mason-rudolph",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-downplays-his-sideline-interaction-with-mason-rudolph",
+      "permalink": "",
+      "title": "DK Metcalf downplays his sideline interaction with Mason Rudolph",
+      "body_text": "Monday night's game between the Steelers and the Jaguars included images of receiver DK Metcalf giving a verbal tongue lashing to quarterback Mason Rudolph after Rudolph threw a pass that was intercepted by Jaguars cornerback Travis Hunter.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-17T21:16:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mason Rudolph",
+        "Travis Hunter"
+      ],
+      "resolved_player_ids": [
+        "00-0034771",
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-ruled-out-wont-return-vs-seahawks-on-saturday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-ruled-out-wont-return-vs-seahawks-on-saturday",
+      "permalink": "",
+      "title": "Dallas Goedert ruled out, won't return vs. Seahawks on Saturday",
+      "body_text": "The Eagles once again have a lengthy injury report as they enter the weekend for Saturday's matchup against the Seahawks.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T21:13:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dallas Goedert",
+        "Saturday The"
+      ],
+      "resolved_player_ids": [
+        "00-0034351"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-on-hamstring-injury-i-think-ill-be-alright",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-on-hamstring-injury-i-think-ill-be-alright",
+      "permalink": "",
+      "title": "Patrick Mahomes on hamstring injury: I think I'll be alright",
+      "body_text": "Chiefs quarterback Patrick Mahomes will not be using his hamstring injury as an excuse for his performance.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-17T20:28:48+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    }
+  ]
+}
