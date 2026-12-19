@@ -1,0 +1,807 @@
+{
+  "fetch_run_id": "3cd17a69-6147-4c2c-aa38-932a81b20578",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-19T12:13:10.293403+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "32faf675-195f-4b19-9f21-74a1006aff2d",
+      "url": "https://sports.yahoo.com/nfl/article/seattle-seahawks-vs-philadelphia-eagles-how-to-watch-the-saturday-nfl-game-plus-tv-channel-and-streaming-info-120500053.html",
+      "title": "Seattle Seahawks vs. Philadelphia Eagles: How to watch the Saturday NFL game, plus TV channel and streaming info",
+      "body_text": "How to watch today's Seahawks vs. Eagles game.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-19T12:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Seattle Seahawks",
+        "Philadelphia Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "59d279a9-077b-4c87-b042-fb3e3f4e7222",
+      "url": "https://sports.yahoo.com/nfl/article/chicago-bears-vs-buffalo-bills-how-to-watch-tonights-nfl-game-tv-channel-start-time-where-to-stream-and-more-114200034.html",
+      "title": "Chicago Bears vs. Buffalo Bills: How to watch tonight's NFL game, TV channel, start time, where to stream and more",
+      "body_text": "Find out how to watch the Bears vs. Bills game this Saturday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-19T11:42:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chicago Bears",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "91183f1d-d604-352a-8cba-520ead2cc364",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-two-no-1-113600828.html",
+      "title": "Bengals News: Two No. 1 QBs set to Duel on Sunday",
+      "body_text": "Two former No.1 quarterback picks face-off on Sunday afternoon.",
+      "author": "",
+      "published_at": "2026-12-19T11:36:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Sunday Two"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "3ae6f44e-e6b3-358e-b4e2-636768ed9bc2",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-pace-break-113027762.html",
+      "title": "Jaxon Smith-Njigba on pace to break Calvin Johnson's NFL receiving record",
+      "body_text": "Jaxon Smith-Njigba is on pace to have a historic season. How many yards does he need to pass Calvin Johnson? Here's what to know.",
+      "author": "",
+      "published_at": "2026-12-19T11:30:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0025389"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "313cc13c-de03-3b2f-aa45-8bf5e712ee44",
+      "url": "https://sports.yahoo.com/nfl/articles/trey-hendrickson-season-ending-could-113000516.html",
+      "title": "Trey Hendrickson’s season ending could impact Bengals’ comp pick",
+      "body_text": "Something to watch.",
+      "author": "",
+      "published_at": "2026-12-19T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "73367102-83b2-3f60-94de-5fe8ffbb19e7",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-full-day-113000047.html",
+      "title": "Cleveland Browns news: A full day of football fun",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 19 edition of the Saturday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-19T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Saturday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0abacc43-64fb-36eb-abec-8607923b4734",
+      "url": "https://sports.yahoo.com/nfl/articles/happened-jalen-hurts-latest-updates-110235828.html",
+      "title": "What happened to Jalen Hurts? Latest updates as Eagles team doctor takes leave",
+      "body_text": "Here's everything you need to know about Jalen Hurts' health.",
+      "author": "",
+      "published_at": "2026-12-19T11:02:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jalen Hurts"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "8556685a-aa21-394a-a963-ab956c473a8e",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-clinching-scenarios-playoff-picture-110219654.html",
+      "title": "Bills clinching scenarios, playoff picture entering NFL Week 15",
+      "body_text": "The Bills have a chance to become the first AFC team to clinch a playoff berth in Week 15. Here's what it will take for Josh Allen and Co. to do so.",
+      "author": "",
+      "published_at": "2026-12-19T11:02:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bills",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "9d91d501-b1a0-309e-8454-957eb70ad772",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-welcome-playoff-110000522.html",
+      "title": "NY Giants news: Welcome to the playoff race, Schmitz, Sills likely to start Sunday, more",
+      "body_text": "New York Giants headlines for Saturday.",
+      "author": "",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "f88e5ae7-d1af-3941-ab23-533ad9d02630",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-news-era-ravens-steelers-110000480.html",
+      "title": "Ravens news: a new era of the Ravens-Steelers rivalry",
+      "body_text": "Rounding up the latest news and analysis about the Baltimore Ravens.",
+      "author": "",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Baltimore Ravens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "0d02f8e0-e936-322f-9c4f-b16ab9439b9e",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-15-105929494.html",
+      "title": "What NFL games are on today? Week 15 TV channels, Saturday schedule, results",
+      "body_text": "The NFL Week 15 schedule features two Saturday games, including a potential Super Bowl preview between the Chicago Bears and Buffalo Bills.",
+      "author": "",
+      "published_at": "2026-12-19T10:59:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl",
+        "Chicago Bears",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "beae03fe-d1f9-3daf-a173-e7ab1f8f3103",
+      "url": "https://sports.yahoo.com/nfl/articles/maxx-crosby-leads-nfl-defensive-103641219.html",
+      "title": "Maxx Crosby leads all NFL defensive ends in snaps played, QB hurries",
+      "body_text": "When the Ravens nixed a trade with the Raiders for defensive end Maxx Crosby, the reason given was that Baltimore's medical staff had concerns about Crosby's surgically repaired knee.",
+      "author": "",
+      "published_at": "2026-12-19T10:36:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Maxx Crosby"
+      ],
+      "resolved_player_ids": [
+        "00-0034973"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f5f4df4d-2fb9-354d-b799-2b6caa3368f0",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-bills-mafia-day-100000408.html",
+      "title": "Golden Nuggets: Bills Mafia for a day",
+      "body_text": "Your daily San Francisco 49ers news for Saturday, December 19th, 2026",
+      "author": "",
+      "published_at": "2026-12-19T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Bills Mafia",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "92750b36-e5be-37da-9bef-0d04bff89e79",
+      "url": "https://sports.yahoo.com/nfl/articles/vikes-views-ya-got-bears-090400369.html",
+      "title": "Vikes Views: Who Ya Got? Bears at Bills",
+      "body_text": "The Chicago Bears hit the road to face the Buffalo Bills on Saturday night. Most of the Vikings faithful will have their eyes on this game rather than the College Football Playoff, and for good reason. The Bears sit atop the NFC North at 11-2, and both Minnesota and Detroit are lurking at 10-3 ahead […]",
+      "author": "",
+      "published_at": "2026-12-19T09:04:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikes Views",
+        "Ya Got",
+        "Bills The",
+        "Chicago Bears",
+        "Buffalo Bills",
+        "College Football",
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "12dfb7c7-ed21-3463-8eaa-c92de6a64569",
+      "url": "https://sports.yahoo.com/nfl/articles/hunt-greenard-eagles-turn-rookie-070000977.html",
+      "title": "With Hunt and Greenard out, Eagles will turn to rookie edge rushers vs. Seahawks",
+      "body_text": "Some unfamiliar numbers will be lining up against the Seahawks on Saturday.",
+      "author": "",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "With Hunt",
+        "Seahawks Some"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "13c2bd7f-308c-4cb5-9157-d31f68b08e4a",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-rb-blueprint-for-week-15-205309914.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' RB Blueprint for Week 15",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the RB position in Week 15.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-16T20:53:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ea36ab49-7d88-36fb-9ccd-341b8adc639d",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-york-jets-face-051844437.html",
+      "title": "NFL predictions: New York Jets face the Arizona Cardinals as another lost season winds down",
+      "body_text": "The Jets are on the road against the Arizona Cardinals on Sunday",
+      "author": "",
+      "published_at": "2026-12-19T05:18:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Arizona Cardinals",
+        "The Jets"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "37bcc979-18d7-4c52-a12c-b4a37b95094d",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-qbtedefk-blueprint-for-week-15-162157493.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 15",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the onesie positions in Week 15.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-17T16:21:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "97e9d53c-e9d5-42cb-a981-12b31bab1819",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-rankings-hayden-winks-wr-blueprint-for-week-15-193215849.html",
+      "title": "Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 15",
+      "body_text": "Fantasy football analyst Hayden Winks lays out the blueprint for the WR position for Week 15.",
+      "author": "Hayden Winks",
+      "published_at": "2026-12-17T19:32:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "e44358a8-1599-35f9-a815-caf06d386fc5",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-debuting-injury-necessitated-offensive-040958981.html",
+      "title": "Giants debuting injury-necessitated offensive line shake-up against Browns",
+      "body_text": "One major change to the continuity on the Giants offensive line was going to be challenging enough.",
+      "author": "",
+      "published_at": "2026-12-19T04:09:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Browns One"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "33825163-b4d9-3057-b154-3fb205077947",
+      "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-addresses-speculation-over-024148919.html",
+      "title": "Sean McVay addresses speculation over future with Rams",
+      "body_text": "Sean McVay remains focused on finishing out the Los Angeles Rams' season.",
+      "author": "",
+      "published_at": "2026-12-19T02:41:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Rams Sean",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "183ec92f-6b74-3d9f-adff-f3bca98891eb",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-fans-ready-answer-abdul-021922771.html",
+      "title": "Giants fans are ready to answer Abdul Carter’s call to action — and lose their voices",
+      "body_text": "Message received, Abdul Carter.",
+      "author": "",
+      "published_at": "2026-12-19T02:19:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Abdul Carter"
+      ],
+      "resolved_player_ids": [
+        "00-0040677"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "41082ee1-8576-33d9-916e-c8351b2449c1",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/former-nfl-qb-derek-carr-021454705.html",
+      "title": "Former NFL QB Derek Carr named head coach of California high school team",
+      "body_text": "Former NFL quarterback Derek Carr has been named football coach at Clovis North High School in Fresno, California.",
+      "author": "",
+      "published_at": "2026-12-19T02:14:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Derek Carr",
+        "Clovis North",
+        "High School"
+      ],
+      "resolved_player_ids": [
+        "00-0031280"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "72e9395d-619e-36e3-bf43-fbba9497b75a",
+      "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-laughs-off-dad-015645250.html",
+      "title": "Cam Skattebo laughs off dad’s deleted Giants post — but doesn’t completely disagree",
+      "body_text": "If Cam Skattebo’s father were the Giants offensive coordinator, the play sheet would look something like “24 blast, 26 blast and 28 toss-pass.”",
+      "author": "",
+      "published_at": "2026-12-19T01:56:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "If Cam"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "bba582b2-9543-375d-9303-89da7cfa39b2",
+      "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-saints-final-injury-014201098.html",
+      "title": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+      "body_text": "The Tampa Bay Buccaneers have released their final injury report ahead of Sunday’s divisional matchup against the New Orleans Saints, officially ruling out three players. As expected, running back Bucky Irving (ankle/personal) will not play Sunday following a week filled with uncertainty surrounding his future in the NFL. Head coach Todd Bowles issued another statement […]",
+      "author": "",
+      "published_at": "2026-12-19T01:42:01+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bucky Irving",
+        "Antoine Winfield Jr",
+        "The Tampa",
+        "Bay Buccaneers",
+        "New Orleans",
+        "Todd Bowles"
+      ],
+      "resolved_player_ids": [
+        "00-0039361",
+        "00-0036411"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "e8795a33-6ade-34e5-a60c-5963363b4831",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-york-giants-012610473.html",
+      "title": "Cleveland Browns vs. New York Giants Week 15 TV Map",
+      "body_text": "See which cities get to watch the Browns vs. Giants game on television this week.",
+      "author": "",
+      "published_at": "2026-12-19T01:26:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "New York",
+        "Giants Week",
+        "Map See"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "474dfd0f-a3f6-3a92-93f8-3d37583d8ed0",
+      "url": "https://sports.yahoo.com/nfl/articles/5-quick-hitters-big-blue-012212264.html",
+      "title": "5 quick hitters with Big Blue View: What do the Giants have in J.J. McCarthy and Cam Skattebo?",
+      "body_text": "We ask about the Giants’ success with J.J. McCarthy filling in, what fans think of Cam Skattebo, how the Browns can attack them, and more.",
+      "author": "",
+      "published_at": "2026-12-19T01:22:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Big Blue",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "6db86588-2cd4-3131-87c4-cb897f5437f9",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-tried-poach-pk-justin-010349625.html",
+      "title": "Giants tried to poach PK Justin Tucker from the Kansas City Chiefs",
+      "body_text": "Report indicate Giants’ interest fored Chiefs to add Tucker to their 53-man roster.",
+      "author": "",
+      "published_at": "2026-12-19T01:03:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Justin Tucker",
+        "Kansas City",
+        "Chiefs Report"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7d758925-aa9d-3b07-a0db-9cbc018b3a0e",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-vs-giants-week-15-010103094.html",
+      "title": "Browns vs. Giants Week 15 picks: Cleveland and New York are both getting respect",
+      "body_text": "The Browns and Giants are both in playoff contention for the final month of the season — who will win?",
+      "author": "",
+      "published_at": "2026-12-19T01:01:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Giants Week",
+        "New York",
+        "The Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "01b2cc44-891a-3edd-b469-29e997ed6511",
+      "url": "https://sports.yahoo.com/nfl/articles/five-more-good-questions-pride-010000977.html",
+      "title": "Five (More) Good Questions with Pride of Detroit",
+      "body_text": "Another sit-down with the enemy",
+      "author": "",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Good Questions",
+        "Detroit Another"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "53d609e9-87ea-352e-8ba2-2538759975f6",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-vs-bills-watch-odds-010000894.html",
+      "title": "Bears vs. Bills: How to Watch, Odds, Previews, Milestones and More",
+      "body_text": "Here’s everything you need to know about the Bears-Bills game, including a few milestones the Bears could hit!",
+      "author": "",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "More Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "772cb277-9cd1-3356-a0d9-3fc25c1f7482",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-15-010000330.html",
+      "title": "Miami Dolphins Discussion: Week 15 Game Vs Green Bay Packers Predictions Edition",
+      "body_text": "We ask our fellow Phins fans for their takes/prediction on the home game this coming Sunday against the Gay Bay Packers.",
+      "author": "",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Vs Green",
+        "Bay Packers",
+        "Predictions Edition",
+        "Gay Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "0c407d56-d3ed-3ff2-893a-d93d115eac66",
+      "url": "https://sports.yahoo.com/nfl/articles/survey-results-seahawks-fans-back-005812318.html",
+      "title": "Survey results: Seahawks fans back Jaxon Smith-Njigba to break Megatron’s yardage record",
+      "body_text": "Records are made to be broken, and fans believe Jaxon Smith-Njigba will break Calvin Johnson’s receiving record this year.",
+      "author": "",
+      "published_at": "2026-12-19T00:58:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0025389"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "e801d889-a6d9-3f44-b4a2-028f1bb880d3",
+      "url": "https://sports.yahoo.com/nfl/articles/game-day-feed-topic-jeanty-003300507.html",
+      "title": "Game day FEED Topic: Can Jeanty, Washington have success again?",
+      "body_text": "Week 11 was the best the Raiders have run the ball all season, but can they replicate the effort in Week 15?",
+      "author": "",
+      "published_at": "2026-12-19T00:33:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Can Jeanty"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "16ca11f6-dbbc-3f79-8614-c57486c94b3f",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-fans-decide-big-2027-003000423.html",
+      "title": "Cowboys fans decide on a big 2027 free agent question",
+      "body_text": "What will the Cowboys decide on Porter Jr. and Pickens?",
+      "author": "",
+      "published_at": "2026-12-19T00:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5f7067f5-d2b6-3f16-bee5-d40896bf1089",
+      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-looking-forward-mean-001624585.html",
+      "title": "Myles Garrett looking forward to ‘mean mugging’ with a win over Cowboys",
+      "body_text": "Myles Garrett speaks about his family.Myles Garrett, despite being listed as questionable, is expected to suit up against the Cowboys on Sunday. He likely has had this game circled on...",
+      "author": "",
+      "published_at": "2026-12-19T00:16:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "Cowboys Myles"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "447ba1fe-3815-3684-91c8-c2c8838a1122",
+      "url": "https://sports.yahoo.com/nfl/articles/313-pound-jowon-briggs-latest-001148938.html",
+      "title": "313-pound Jowon Briggs is the latest standout on Jets defense",
+      "body_text": "Only four NFL teams have recorded more sacks than the Jets’ 37 this season, and rookie quarterback hunter David Bailey is not the only reason.",
+      "author": "",
+      "published_at": "2026-12-19T00:11:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jowon Briggs",
+        "David Bailey"
+      ],
+      "resolved_player_ids": [
+        "00-0039431"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "1585c7fd-6399-3ff6-85f3-5acc6316ba6d",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/nfl-unveils-super-bowl-61-000824933.html",
+      "title": "NFL unveils Super Bowl 61 Girls High School Flag Football Showcase roster",
+      "body_text": "The NFL, in collaboration with USA TODAY Sports, has selected 40 girls flag football standouts for its Super Bowl 61 high school showcase.",
+      "author": "",
+      "published_at": "2026-12-19T00:08:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl",
+        "Girls High",
+        "School Flag",
+        "Football Showcase"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "700c246b-99b2-3cfb-8705-03a612fa7453",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-week-15-000823235.html",
+      "title": "Bills vs. Bears in Week 15 should bring plenty of fireworks",
+      "body_text": "Buffalo Rumblings has some pressing questions for Windy City Gridiron ahead of Buffalo Bills vs. Chicago Bears in Week 15",
+      "author": "",
+      "published_at": "2026-12-19T00:08:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Rumblings",
+        "Windy City",
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e429aa66-c4d5-3b11-8a25-fa8d94de9260",
+      "url": "https://sports.yahoo.com/betting/articles/confidence-level-rams-face-cowboys-000700864.html",
+      "title": "What is your confidence level as Rams face Cowboys?",
+      "body_text": "The Rams face the Cowboys as fans are losing confidence",
+      "author": "",
+      "published_at": "2026-12-19T00:07:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "116ad467-3029-3c52-a804-b7f62a0c6754",
+      "url": "https://sports.yahoo.com/nfl/articles/5-bills-watch-vs-bears-000000796.html",
+      "title": "5 Bills to watch vs. Bears",
+      "body_text": "Can the Bills make it a perfect 4-0 against the best division in football?",
+      "author": "",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears Can"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "b62804d2-d709-38f2-aa38-a1149a48f5e2",
+      "url": "https://sports.yahoo.com/nfl/articles/david-bailey-impressed-jets-nears-235840482.html",
+      "title": "David Bailey has impressed Jets as he nears NFL history — but his focus hasn’t wavered",
+      "body_text": "Jets teammate Harrison Phillips believes David Bailey might already be the “best defensive player in the NFL.&quot;",
+      "author": "",
+      "published_at": "2026-12-18T23:58:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Bailey",
+        "Harrison Phillips"
+      ],
+      "resolved_player_ids": [
+        "00-0034782"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "7b486012-0fb6-304f-ba75-d36436002d1b",
+      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-miss-week-15-235022683.html",
+      "title": "Trevor Lawrence to miss Week 15 with concussion in Jaguars crusher",
+      "body_text": "The Jaguars will have to try to clinch the AFC South without Trevor Lawrence.",
+      "author": "",
+      "published_at": "2026-12-18T23:50:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "f7dcb37c-b4ad-3848-8181-0f5cbdc3efba",
+      "url": "https://sports.yahoo.com/nfl/articles/caleb-douglas-cleared-week-15-234312730.html",
+      "title": "Caleb Douglas cleared for Week 15 against the Packers",
+      "body_text": "Caleb Douglas will be on hand for the Dolphins in Week 15.",
+      "author": "",
+      "published_at": "2026-12-18T23:43:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Douglas",
+        "Packers Caleb"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "58c24e88-fa8c-35ca-9bff-b2ef7d4bb91f",
+      "url": "https://sports.yahoo.com/nfl/articles/indianapolis-colts-injury-report-week-233821039.html",
+      "title": "Indianapolis Colts Injury Report: Week 15 Who’s In and Who’s Out",
+      "body_text": "Indianapolis Colts injury report",
+      "author": "",
+      "published_at": "2026-12-18T23:38:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Indianapolis Colts",
+        "Injury Report",
+        "Out Indianapolis"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "c8836c3e-159e-3af9-9054-983e5d2ff72d",
+      "url": "https://sports.yahoo.com/nfl/articles/friday-night-happy-hour-ravens-233000821.html",
+      "title": "Friday Night Happy Hour: Ravens week edition",
+      "body_text": "Welcome to the weekend.",
+      "author": "",
+      "published_at": "2026-12-18T23:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Friday Night",
+        "Happy Hour"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "141377ed-aad2-3c17-8773-1eb67db9b3ad",
+      "url": "https://sports.yahoo.com/nfl/articles/josh-jacobs-off-injury-report-232811397.html",
+      "title": "Josh Jacobs off the injury report for Week 15",
+      "body_text": "Josh Jacobs will be active for the Packers in Week 15.",
+      "author": "",
+      "published_at": "2026-12-18T23:28:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Jacobs"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "87a52430-c24b-3b41-81f9-3e4490d11b2b",
+      "url": "https://sports.yahoo.com/nfl/articles/kyren-williams-set-face-cowboys-231029883.html",
+      "title": "Kyren Williams set to face the Cowboys in Week 15",
+      "body_text": "The Rams will have Kyren Williams when they hit the field in Week 15.",
+      "author": "",
+      "published_at": "2026-12-18T23:10:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kyren Williams",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "346e0ed6-a735-3ab8-9283-da35f25b3278",
+      "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-off-injury-report-230744448.html",
+      "title": "Matthew Stafford off the injury report for Week 15",
+      "body_text": "Matthew Stafford faces the Cowboys' defense in Week 15.",
+      "author": "",
+      "published_at": "2026-12-18T23:07:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4ef56e96-551c-3f11-affd-f1db9a5e7b88",
+      "url": "https://sports.yahoo.com/nfl/articles/konata-mumpfield-set-play-week-230214496.html",
+      "title": "Konata Mumpfield set to play in Week 15",
+      "body_text": "Konata Mumpfield all set for Week 15 against the Rams.",
+      "author": "",
+      "published_at": "2026-12-18T23:02:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Konata Mumpfield"
+      ],
+      "resolved_player_ids": [
+        "00-0040590"
+      ],
+      "team_hint": "LA"
+    }
+  ]
+}

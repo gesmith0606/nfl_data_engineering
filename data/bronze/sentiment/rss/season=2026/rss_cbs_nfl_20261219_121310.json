@@ -1,0 +1,587 @@
+{
+  "fetch_run_id": "3cd17a69-6147-4c2c-aa38-932a81b20578",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-19T12:13:10.764879+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "706de56b-b325-4eec-9d03-ec02aadbd819",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "body_text": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-19T05:29:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Myles Garrett",
+        "The Jacksonville",
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0033868",
+        "00-0036971"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "8d5d44f5-8577-4593-8575-11aa2998340c",
+      "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
+      "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
+      "body_text": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-18T23:00:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "64a96afd-c99e-4e6b-a4c8-b4bad70bca80",
+      "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/",
+      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+      "body_text": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-19T00:37:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Josh Allen",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "08671b77-4a87-4b43-8a3b-8c04a303e129",
+      "url": "https://www.cbssports.com/nfl/news/ravens-place-trey-hendrickson-on-injured-reserve-2026-season/",
+      "title": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
+      "body_text": "Hendrickson's injury brings a disappointing first season in Baltimore to an end as the Ravens continue to struggle through an injury-riddled 2026 campaign",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-18T20:19:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "88fabb58-d1c7-4f2f-9894-c79a217356d9",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+      "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+      "body_text": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+      "author": "Joel Corry",
+      "published_at": "2026-12-18T20:04:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "f1c39eaa-739e-47a5-ac37-c5e5791cbc63",
+      "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
+      "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+      "body_text": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
+      "author": "John Breech",
+      "published_at": "2026-12-18T17:30:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tom Brady",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0019596"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "568c244b-5d62-4fe0-ab1e-f44f95c0ae95",
+      "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
+      "title": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
+      "body_text": "Brian Flores' aggressive defense has increasingly frustrated Jared Goff, and Detroit must find answers with three starting offensive linemen sidelined for a pivotal NFC North matchup",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-18T17:00:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Jared",
+        "Brian Flores",
+        "Jared Goff"
+      ],
+      "resolved_player_ids": [
+        "00-0033106"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "7a3d3cbe-6467-4752-a710-ebf809ddb3fc",
+      "url": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
+      "title": "Buccaneers' Bucky Irving says he's 'not a football player no more,' will not play vs. Saints in Week 15",
+      "body_text": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-18T16:46:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving",
+        "The Buccaneers",
+        "Instagram Live"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "37084af7-a1aa-4151-ba08-269264f0cabc",
+      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/",
+      "title": "Trevor Lawrence injury update: Jaguars QB ruled out vs. Texans with concussion; Quinn Ewers to start",
+      "body_text": "Trevor Lawrence remains in concussion protocol and will miss Jacksonville's matchup with Houston, giving Quinn Ewers the start as the Jaguars look to clinch the AFC South",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-18T15:57:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Quinn Ewers"
+      ],
+      "resolved_player_ids": [
+        "00-0036971",
+        "00-0040234"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "f49ef160-2133-41fc-823c-5c3888cf7201",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-week-15-saturday-nfl-slate/",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Week 15 Saturday NFL slate",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Saturday's NFL games",
+      "author": "Will Brinson",
+      "published_at": "2026-12-18T15:50:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "a9499e0b-1642-4291-b7a6-b9810df2dfa6",
+      "url": "https://www.cbssports.com/nfl/news/49ers-vs-chargers-bad-beat-kyle-shanahan-questions-missed-call/",
+      "title": "49ers vs. Chargers: Wild finish flips spread, total as Kyle Shanahan questions missed call",
+      "body_text": "A late blocked field goal helped the Chargers pull off an improbable backdoor cover against the 49ers",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-18T15:46:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "f0517039-e015-4784-a9b7-d35c8db20415",
+      "url": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
+      "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
+      "body_text": "CBS and TNT have an incredible lineup of big-time games Saturday, and I have a six-leg parlay to make it even more interesting",
+      "author": "Matt Severance",
+      "published_at": "2026-12-18T16:37:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Epic Saturday",
+        "Texas Tech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0b8e202b-89aa-43b0-acc3-b890190708e1",
+      "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/",
+      "title": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
+      "body_text": "Commanders GM Adam Peters says the team has no timetable for Aiyuk's return as the former All-Pro continues working toward his first NFL appearance since 2024",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-18T14:50:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Brandon Aiyuk",
+        "Adam Peters"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "29cff7d8-b96f-4895-8a17-edd647579b69",
+      "url": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+      "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+      "body_text": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-19T05:39:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Caleb Williams",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0039918"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "8a1f0d1b-12c6-4a09-a35f-8dbb7f206558",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-bold-predictions-patrick-mahomes-shedeur-sanders/",
+      "title": "NFL Week 15 bold predictions: Patrick Mahomes makes unwanted history, Giants silence Shedeur Sanders",
+      "body_text": "Patrick Mahomes could make unwanted history, Shedeur Sanders faces a reality check and two rookies could deliver stunning performances in Week 15",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-18T14:29:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0040668"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "5970887c-e32f-4e02-851a-20968c28f6cd",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
+      "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
+      "body_text": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-19T05:40:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Josh Allen",
+        "East Jordan"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0034857"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "d051ca90-653e-40f7-a2f6-046d61603bd4",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
+      "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
+      "body_text": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-18T13:46:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "College Football",
+        "Thomas Castellanos",
+        "Mike Evans",
+        "Kawhi Leonard",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0039361"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "560bad67-95f3-4eb4-a836-d83267e87556",
+      "url": "https://www.cbssports.com/nfl/news/defensive-tackles-bears-jeffery-simmons-leading-pass-rush-revolution/",
+      "title": "Earthmovers and shakers: Jeffery Simmons and heavyweights leading a pass rush revolution",
+      "body_text": "Elite defensive tackles are the new championship blueprint the Bears and the rest of the league are following",
+      "author": "Douglas Clawson",
+      "published_at": "2026-12-18T13:16:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeffery Simmons"
+      ],
+      "resolved_player_ids": [
+        "00-0035643"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "ab4867db-3fc5-4bb8-a3d6-723d6d26165e",
+      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
+      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
+      "body_text": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-18T22:22:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Should Dak",
+        "Would Prescott"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5e2fb35d-d43a-4d82-8b3b-9a6285d3479e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+      "title": "NFL Week 15 expert picks, best bets, odds: Bears or Bills in Buffalo? Can Vikings get revenge vs. Lions?",
+      "body_text": "CBSSports.com and SportsLine break down every single NFL game in Week 15 table",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-19T00:39:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "268c653c-fc0f-4002-a24f-995004e972a4",
+      "url": "https://www.cbssports.com/nfl/news/nfl-odds-picks-predictions-bears-rams-part-of-week-15-parlays-for-favorites-underdogs/",
+      "title": "NFL odds, picks, predictions: Bears, Rams part of Week 15 parlays for favorites, underdogs",
+      "body_text": "SportsLine football expert Mike Tierney breaks down his top parlays for Week 14 NFL games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-18T12:45:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Tierney"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "197a4a96-8fd2-4454-bd52-e627c83e637d",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-best-bets-bills-bears-joe-burrow-bengals/",
+      "title": "NFL Week 15 best bets: Lots of points in Bills-Bears, Joe Burrow goes off as Bengals grab back-to-back wins",
+      "body_text": "Plus, picks for every game this week",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-19T05:35:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "d2a8918b-b89e-4f24-b17e-93b218a96a08",
+      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "body_text": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-18T04:53:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "3b029f50-0229-4fd2-90c0-e24cf707cb5e",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-49ers-vs-chargers-nfl-week-15-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for 49ers vs. Chargers, NFL Week 15 Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades and predictions on Week 15 Thursday Night Football",
+      "author": "James Holliman",
+      "published_at": "2026-12-18T00:14:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "737925a2-5a83-41dc-932f-efb881e7c8c8",
+      "url": "https://www.cbssports.com/betting/news/chargers-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+      "title": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-17T23:08:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Los Angeles",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "ea8a2025-6764-4b06-8801-5c3302859618",
+      "url": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
+      "title": "Chargers vs. 49ers prediction: Can LA build off last week's strong showing as it faces NFC West champs?",
+      "body_text": "Justin Herbert looks to stay hot against the best team in the NFC.",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-17T22:33:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Justin Herbert"
+      ],
+      "resolved_player_ids": [
+        "00-0036355"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "cc2268ac-f970-4018-822d-bf96a0e51dba",
+      "url": "https://www.cbssports.com/betting/news/49ers-vs-chargers-odds-picks-prediction-nfl-week-15-best-bets-player-props-for-thursday-night-football/",
+      "title": "49ers vs. Chargers odds, picks, prediction: NFL Week 15 best bets, player props for Thursday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 15",
+      "author": "Will Brinson",
+      "published_at": "2026-12-17T22:22:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "78bcd7b0-39f7-42f1-8321-45bed5ef4715",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/",
+      "title": "Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-17T20:30:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "73747be1-072e-4beb-ab3f-0637aaf8055d",
+      "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
+      "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
+      "body_text": "The Super Bowl could be a family affair",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-17T20:04:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Super"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "cea39fde-cd7d-4d5d-a72d-556e56fff939",
+      "url": "https://www.cbssports.com/nfl/news/giants-bench-kicker-bizarre-issue-one-glaring-weakness-couldnt-fix/",
+      "title": "Giants forced to bench their kicker over bizarre issue: One glaring weakness the team couldn't fix",
+      "body_text": "All eight of Dominc Zvada's missed kicks this season had one thing in common",
+      "author": "John Breech",
+      "published_at": "2026-12-17T20:26:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dominc Zvada"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "12f23d70-1940-4f7c-abb3-9e108d41275d",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
+      "title": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 17",
+      "author": "John Breech",
+      "published_at": "2026-12-19T05:36:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "5b22c2d2-d6a3-4b52-8373-a359458e0368",
+      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-can-absolutely-be-browns-qb-2026-nfl/",
+      "title": "Why there's growing belief that Shedeur Sanders can 'absolutely' be the Browns' answer at QB",
+      "body_text": "After a string of impressive performances, Sanders is changing perceptions around the league and potentially altering Cleveland's plans at quarterback",
+      "author": "Matt Zenitz",
+      "published_at": "2026-12-17T16:22:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "15035075-ae1f-4531-bcf0-f6a7dea2bab5",
+      "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-nfl-week-15-commander-nfc-east-bucs-bucky-irving/",
+      "title": "It wouldn't shock me if ... for NFL Week 15: Commanders overtake NFC East, Bucs fine without Bucky Irving",
+      "body_text": "Our five bold calls for Week 15 include both the Rams and Broncos getting caught looking toward Week 16",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-17T13:53:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "2cbf06c7-2d7d-4eb8-bc9e-1f655a627f59",
+      "url": "https://www.cbssports.com/nfl/news/bills-bears-showdown-tops-nfl-week-15-expert-picks-best-ufc-moments-fighters-of-2026/",
+      "title": "Bills-Bears showdown tops NFL Week 15 expert picks; best UFC moments, fighters of 2026",
+      "body_text": "Plus, Texas Tech is playing game of chicken with CFP",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-17T13:45:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Texas Tech"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "bb741efb-36c9-4064-bc9f-247089736785",
+      "url": "https://www.cbssports.com/nfl/news/rams-2027-offseason-overhaul-matthew-stafford-sean-mcvay-nfl-draft/",
+      "title": "Rams could face massive offseason overhaul: Matthew Stafford, Sean McVay among biggest questions",
+      "body_text": "Matthew Stafford's and Sean McVay's potential departure could turn a lost 2026 season into the end of an era in Los Angeles",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-17T13:31:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "1b079f4f-153c-4263-afcb-ce79968b2281",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-playoff-picture-2026-postseason/",
+      "title": "NFL Week 15 playoff picture: Five games that could dramatically alter postseason chances",
+      "body_text": "The dek should establish the playoff implications and explain why the projections make this analysis different from a standard Week 15 preview",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-17T13:11:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

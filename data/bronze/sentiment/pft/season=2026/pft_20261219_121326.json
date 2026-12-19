@@ -1,0 +1,591 @@
+{
+  "fetch_run_id": "52b11328-f36d-427b-ba91-018cd8b74728",
+  "source": "pft",
+  "fetched_at": "2026-12-19T12:13:26.080108+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-leads-all-nfl-defensive-ends-in-snaps-played-qb-hurries",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-leads-all-nfl-defensive-ends-in-snaps-played-qb-hurries",
+      "permalink": "",
+      "title": "Maxx Crosby leads all NFL defensive ends in snaps played, QB hurries",
+      "body_text": "When the Ravens nixed a trade with the Raiders for defensive end Maxx Crosby, the reason given was that Baltimore's medical staff had concerns about Crosby's surgically repaired knee.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-19T10:36:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Maxx Crosby"
+      ],
+      "resolved_player_ids": [
+        "00-0034973"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain",
+      "permalink": "",
+      "title": "Eric Bieniemy: Travis Kelce's sideline conduct was wrong, he needs to behave like a captain",
+      "body_text": "The Chiefs' offensive coordinator says the star tight end was out of line with his actions on the sideline on Sunday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-19T09:32:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Eric Bieniemy",
+        "Travis Kelce",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating",
+      "permalink": "",
+      "title": "In Week 14, Sam Darnold was third Seahawks quarterback with a perfect passer rating",
+      "body_text": "As the 8-5 Seahawks make the final push for a playoff berth, their starting quarterback has worked through his early-season struggles.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-19T04:26:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "In Week",
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers",
+      "permalink": "",
+      "title": "Kyle Shanahan opens the door to working out kickers",
+      "body_text": "After 49ers kicker Eddy Piñeiro missed two more kicks on Thursday night, the team has opened the door to potentially exploring alternatives.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-19T00:28:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-loses-appeal-of-texas-tech-qb-thomas-castellanos-ruling",
+      "permalink": "",
+      "title": "NCAA loses appeal of Texas Tech QB Thomas Castellanos ruling",
+      "body_text": "Appeal denied.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-19T00:16:38+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Texas Tech",
+        "Thomas Castellanos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-gives-matt-lafleur-a-vote-of-confidence-says-blame-the-players",
+      "permalink": "",
+      "title": "Micah Parsons gives Matt LaFleur a vote of confidence, says blame the players",
+      "body_text": "The Packers can't win for losing, literally.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-18T23:47:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Micah Parsons",
+        "The Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0036932"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+      "permalink": "",
+      "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+      "body_text": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T22:46:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Riley Patterson",
+        "Tyler Loop",
+        "Steelers The"
+      ],
+      "resolved_player_ids": [
+        "00-0036816",
+        "00-0040074"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable",
+      "permalink": "",
+      "title": "Texans rule out two, list six as questionable",
+      "body_text": "Unlike the Jaguars, the Texans will have their quarterback.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-18T22:44:20+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-questionable-to-play-in-green-bay",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-questionable-to-play-in-green-bay",
+      "permalink": "",
+      "title": "Malik Willis questionable to play in Green Bay",
+      "body_text": "Dolphins quarterback Malik Willis has played games in Green Bay in the past, but it remains unclear if he'll be playing in the one scheduled for this weekend.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T21:25:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Malik Willis",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets",
+      "permalink": "",
+      "title": "Cardinals list Jeremiyah Love as questionable to face Jets",
+      "body_text": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T22:01:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jeremiyah Love",
+        "Jets Cardinals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-waive-wr-beaux-collins",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-waive-wr-beaux-collins",
+      "permalink": "",
+      "title": "Falcons waive WR Beaux Collins",
+      "body_text": "The Falcons have made a change at receiver.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T21:29:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Beaux Collins",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0040432"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game",
+      "permalink": "",
+      "title": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
+      "body_text": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T21:46:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Michael Dansby",
+        "Maxen Hook",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0040910",
+        "00-0040026"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-list-antonio-williams-as-questionable-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-list-antonio-williams-as-questionable-for-sunday",
+      "permalink": "",
+      "title": "Commanders list Antonio Williams as questionable for Sunday",
+      "body_text": "The Commanders are leaving the door open for rookie wide receiver Antonio Williams to return to the lineup against the Falcons.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T21:40:29+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Antonio Williams",
+        "Sunday The"
+      ],
+      "resolved_player_ids": [
+        "00-0036188"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-k-michael-badgley-to-the-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-k-michael-badgley-to-the-practice-squad",
+      "permalink": "",
+      "title": "Steelers sign K Michael Badgley to the practice squad",
+      "body_text": "The Steelers added a veteran kicker to their practice squad on Friday as insurance against Chris Boswell's back injury.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T21:31:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Michael Badgley",
+        "The Steelers",
+        "Chris Boswell"
+      ],
+      "resolved_player_ids": [
+        "00-0031136"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-boswell-listed-as-questionable-for-the-steelers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-boswell-listed-as-questionable-for-the-steelers",
+      "permalink": "",
+      "title": "Chris Boswell listed as questionable for the Steelers",
+      "body_text": "Chris Boswell remained a limited participant in practice on Friday and the Steelers are uncertain if their kicker will be ready to go against the Ravens on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T20:32:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Boswell",
+        "Steelers Chris"
+      ],
+      "resolved_player_ids": [
+        "00-0031136"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
+      "permalink": "",
+      "title": "Troy Aikman's Sports Broadcasting Hall of Fame speech snubs Joe Buck",
+      "body_text": "The ongoing drama regarding ESPN's Troy Aikman and Joe Buck has largely been fueled by things said.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T21:11:20+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Troy Aikman",
+        "Sports Broadcasting",
+        "Joe Buck"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-will-be-back-in-the-lions-backfield-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-will-be-back-in-the-lions-backfield-sunday-night",
+      "permalink": "",
+      "title": "Jahmyr Gibbs will be back in the Lions' backfield Sunday night",
+      "body_text": "Gibbs is off the injury report for the Lions' trip to Minnesota.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T21:07:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-off-injury-report-set-to-return-vs-texans-on-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-off-injury-report-set-to-return-vs-texans-on-sunday",
+      "permalink": "",
+      "title": "Parker Washington off injury report, set to return vs. Texans on Sunday",
+      "body_text": "The Jaguars will officially have their leading receiver back when they play the Texans on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T21:02:06+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Parker Washington",
+        "Sunday The"
+      ],
+      "resolved_player_ids": [
+        "00-0038606"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evanss-new-achilles-injury-doesnt-seem-as-bad-as-previous-one",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evanss-new-achilles-injury-doesnt-seem-as-bad-as-previous-one",
+      "permalink": "",
+      "title": "Mike Evans's new Achilles injury \"didn't seem as bad\" as previous one",
+      "body_text": "Head coach Kyle Shanahan also had an update on wide receiver Deebo Samuel's shoulder injury.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T20:45:36+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Evans",
+        "Kyle Shanahan",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-trent-mcduffie-myles-garrett-to-play-sunday-vs-cowboys",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-trent-mcduffie-myles-garrett-to-play-sunday-vs-cowboys",
+      "permalink": "",
+      "title": "Rams expect Trent McDuffie, Myles Garrett to play Sunday vs. Cowboys",
+      "body_text": "The Rams should have two of their key defensive players when they play the Cowboys on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T20:50:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett",
+        "Cowboys The"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-files-emergency-appeal-to-keep-texas-tech-qb-thomas-castellanos-from-playing",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-files-emergency-appeal-to-keep-texas-tech-qb-thomas-castellanos-from-playing",
+      "permalink": "",
+      "title": "NCAA files emergency appeal to keep Texas Tech QB Thomas Castellanos from playing",
+      "body_text": "Last night's item regarding the TRO that allows Texas Tech quarterback Thomas Castellanos to play against Miami in Saturday night's College Football Playoff game finished with this statement regarding the NCAA's options: \"The easiest path would be to pursue an emergency appeal to a court not consisting of judges voted into (and possibly out of) office by the folks who live in Lubbock.\"",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T20:47:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Texas Tech",
+        "Thomas Castellanos",
+        "College Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-on-speculation-about-coaching-future-theres-no-news-there",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-on-speculation-about-coaching-future-theres-no-news-there",
+      "permalink": "",
+      "title": "Sean McVay on speculation about coaching future: \"There's no news there\"",
+      "body_text": "With the Rams’ season not going as planned, speculation has once again popped up that Sean McVay could depart after 2026 for the broadcasting booth.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T20:36:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-t-j-hockenson-as-questionable-for-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-t-j-hockenson-as-questionable-for-sunday-night",
+      "permalink": "",
+      "title": "Vikings list T.J. Hockenson as questionable for Sunday night",
+      "body_text": "The Vikings only issued one injury designation for Sunday night's game against the Lions.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T19:23:28+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season",
+      "permalink": "",
+      "title": "Trey Hendrickson heads to IR with elbow injury, ending his season",
+      "body_text": "Trey Hendrickson’s first season with the Ravens has come to an early close.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T18:58:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trey Hendrickson"
+      ],
+      "resolved_player_ids": [
+        "00-0033935"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-giants-have-no-comment-on-latest-reporting-on-steve-tisch-and-jeffrey-epstein",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-giants-have-no-comment-on-latest-reporting-on-steve-tisch-and-jeffrey-epstein",
+      "permalink": "",
+      "title": "NFL, Giants have no comment on latest reporting on Steve Tisch and Jeffrey Epstein",
+      "body_text": "Last weekend, the New York Times published a new report regarding Jeffrey Epstein.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-18T18:50:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Steve Tisch",
+        "Jeffrey Epstein",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-questionable-quinshon-judkins-out-for-browns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-questionable-quinshon-judkins-out-for-browns",
+      "permalink": "",
+      "title": "Denzel Boston questionable, Quinshon Judkins out for Browns",
+      "body_text": "The Browns will remain without running back Quinshon Judkins in Sunday's game against the Giants, but they hope to have wide receiver Denzel Boston in the lineup.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T18:27:46+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Denzel Boston",
+        "Quinshon Judkins",
+        "Browns The"
+      ],
+      "resolved_player_ids": [
+        "00-0040784"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-confirms-brandon-aiyuk-wont-play-in-week-15-the-guy-is-working-his-ass-off",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-confirms-brandon-aiyuk-wont-play-in-week-15-the-guy-is-working-his-ass-off",
+      "permalink": "",
+      "title": "Dan Quinn confirms Brandon Aiyuk won't play in Week 15: \"The guy is working his ass off\"",
+      "body_text": "Brandon Aiyuk's Commanders debut won't happen in Week 15.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T18:08:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dan Quinn",
+        "Brandon Aiyuk"
+      ],
+      "resolved_player_ids": [
+        "00-0036261"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-is-good-to-go-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-is-good-to-go-for-sunday",
+      "permalink": "",
+      "title": "Joe Burrow is good to go for Sunday",
+      "body_text": "Bengals quarterback Joe Burrow was limited in practice on Thursday, but the team doesn't expect him to have any limitations on Sunday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-18T17:53:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Burrow",
+        "Sunday Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-likely-to-return-sunday-vs-vikings-but-isiah-pachecos-ankle-is-a-concern",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-likely-to-return-sunday-vs-vikings-but-isiah-pachecos-ankle-is-a-concern",
+      "permalink": "",
+      "title": "Jahmyr Gibbs likely to return Sunday vs. Vikings, but Isiah Pacheco's ankle is a concern",
+      "body_text": "Head coach Dan Campbell told reporters on Friday that he doesn't foresee anything keeping Gibbs from playing in Week 15.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-18T17:46:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Isiah Pacheco",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0037197",
+        "00-0002565"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-had-his-eighth-career-100-yard-receiving-game-on-thursday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-had-his-eighth-career-100-yard-receiving-game-on-thursday-night",
+      "permalink": "",
+      "title": "Christian McCaffrey had his eighth career 100-yard receiving game on Thursday night",
+      "body_text": "Christian McCaffrey was Thursday night's leading receiver, catching seven passes for 113 yards and a touchdown in the 49ers' win over the Chargers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-18T17:34:47+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    }
+  ]
+}

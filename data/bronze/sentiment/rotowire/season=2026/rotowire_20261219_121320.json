@@ -1,0 +1,108 @@
+{
+  "fetch_run_id": "ad8ac12b-59a2-4b73-9a64-2226aa591c33",
+  "source": "rotowire",
+  "fetched_at": "2026-12-19T12:13:20.573587+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl653943",
+      "url": "https://www.rotowire.com//football/player/caleb-douglas-19343",
+      "permalink": "",
+      "title": "Caleb Douglas: Good to go against Green Bay",
+      "body_text": "Douglas (quadriceps) does not have an injury designation for Sunday's game against the Packers. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-18T04:05:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Caleb Douglas",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "nfl653920",
+      "url": "https://www.rotowire.com//football/player/brock-bowers-17693",
+      "permalink": "",
+      "title": "Brock Bowers: Cleared for Sunday's game",
+      "body_text": "Bowers (ankle) doesn't carry an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-18T02:24:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brock Bowers",
+        "Sam Warren",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "nfl653913",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "permalink": "",
+      "title": "Deebo Samuel: Should avoid long-term absence",
+      "body_text": "Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-18T01:58:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deebo Samuel",
+        "Mike Evans",
+        "Nick Wagoner"
+      ],
+      "resolved_player_ids": [
+        "00-0035719",
+        "00-0031408"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "nfl653909",
+      "url": "https://www.rotowire.com//football/player/harold-fannin-18472",
+      "permalink": "",
+      "title": "Harold Fannin: Cleared to play Sunday",
+      "body_text": "Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-18T01:37:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Harold Fannin",
+        "Sunday Fannin",
+        "Chris Easterling",
+        "Akron Beacon"
+      ],
+      "resolved_player_ids": [
+        "00-0040663"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "nfl653907",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "permalink": "",
+      "title": "Tommy DeVito: Limited at practice again",
+      "body_text": "DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-18T01:35:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    }
+  ]
+}
