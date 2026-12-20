@@ -445,9 +445,12 @@ def _weekly_board_set_problem(week_dir: Path) -> Optional[str]:
     carries a season/week that contradicts the ``season=/week=`` partition
     (null cells are tolerated: readers fill them from the partition).
     """
+    import math
     import re
 
-    import pandas as pd
+    # pyarrow only, not pandas: the CI gate installs pyarrow alone, and
+    # pandas 1.5 beside pyarrow 21 aborts at interpreter exit on Python 3.11.
+    import pyarrow.parquet as pq
 
     pattern = re.compile(r"^projections_half_ppr_(\d{8}_\d{6})\.parquet$")
     stamps = sorted(
@@ -474,15 +477,27 @@ def _weekly_board_set_problem(week_dir: Path) -> Optional[str]:
 
     ids = {}
     for fmt, path in paths.items():
-        df = pd.read_parquet(path)
-        if "player_id" not in df.columns:
+        # ParquetFile, not read_table: read_table infers season=/week= from the
+        # path and fails to merge it with the file's own season column.
+        pf = pq.ParquetFile(path)
+        names = pf.schema_arrow.names
+        if "player_id" not in names:
             return f"{path.name} has no player_id column"
-        ids[fmt] = set(df["player_id"].astype(str))
+        cols = ["player_id"] + [c for c in ("season", "week") if c in names]
+        table = pf.read(columns=cols)
+        ids[fmt] = {str(v) for v in table.column("player_id").to_pylist()}
         for col in ("season", "week"):
-            if col not in df.columns or col not in partition:
+            if col not in names or col not in partition:
                 continue
-            vals = pd.to_numeric(df[col], errors="coerce").dropna().astype(int)
-            bad = sorted(set(vals) - {partition[col]})
+            vals = set()
+            for v in table.column(col).to_pylist():
+                try:
+                    num = float(v)
+                except (TypeError, ValueError):
+                    continue  # null or unreadable: readers fill from the partition
+                if not math.isnan(num):
+                    vals.add(int(num))
+            bad = sorted(vals - {partition[col]})
             if bad:
                 return (
                     f"{path.name} has {col} {bad}, partition is "
@@ -502,7 +517,8 @@ def check_schedule_results_cover_player_weeks() -> CheckResult:
     """Dynamic check: the latest schedule must carry scores for every regular-season
     week that the latest player weekly stats already cover (a lagging schedule
     makes game logs show an unknown result)."""
-    import pandas as pd
+    # pyarrow only: see _weekly_board_set_problem.
+    import pyarrow.parquet as pq
 
     check_id = "schedule_results_cover_player_weeks"
 
@@ -519,23 +535,29 @@ def check_schedule_results_cover_player_weeks() -> CheckResult:
             passed=True,
             message="schedule or player weekly missing; skipped",
         )
-    sched = pd.read_parquet(sched_f)
-    if "game_type" in sched.columns:
-        sched = sched[sched["game_type"] == "REG"]
-    pw = pd.read_parquet(pw_f, columns=["week"])
-    max_week = int(pw["week"].max())
-    pending = sched[
-        (sched["week"] <= max_week)
-        & (sched["home_score"].isna() | sched["away_score"].isna())
+
+    def unscored(v: object) -> bool:
+        return v is None or v != v  # None or NaN
+
+    sched = pq.ParquetFile(sched_f).read().to_pylist()
+    if sched and "game_type" in sched[0]:
+        sched = [g for g in sched if g["game_type"] == "REG"]
+    pw_weeks = pq.ParquetFile(pw_f).read(columns=["week"]).column("week").to_pylist()
+    max_week = int(max(w for w in pw_weeks if w is not None))
+    pending = [
+        g
+        for g in sched
+        if g["week"] <= max_week
+        and (unscored(g["home_score"]) or unscored(g["away_score"]))
     ]
-    if pending.empty:
+    if not pending:
         return CheckResult(
             id=check_id,
             tier="WARN",
             passed=True,
             message=f"{sched_f.name} has results through week {max_week}",
         )
-    weeks = sorted(int(w) for w in pending["week"].unique())
+    weeks = sorted({int(g["week"]) for g in pending})
     return CheckResult(
         id=check_id,
         tier="WARN",
