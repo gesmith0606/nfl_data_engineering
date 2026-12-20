@@ -150,7 +150,15 @@ def _sh(args: Sequence[str], timeout: int = 900) -> str:
 
 def _report(league: str, week: int) -> str:
     return _sh(
-        ["scripts/waiver_wire.py", "--league", league, "--week", str(week), "--no-gate"]
+        [
+            "scripts/waiver_wire.py",
+            "--league",
+            league,
+            "--week",
+            str(week),
+            "--no-gate",
+            "--no-record",
+        ]
         + LEAGUE_ARGS[league]
     )
 
@@ -178,7 +186,14 @@ def build_checks(week: int) -> List[Check]:
             "python scripts/waiver_wire.py --league mantis --week N | grep -- '-- Sanity'",
             lambda: "-- Sanity --"
             in _sh(
-                ["scripts/waiver_wire.py", "--league", "mantis", "--week", str(week)]
+                [
+                    "scripts/waiver_wire.py",
+                    "--league",
+                    "mantis",
+                    "--week",
+                    str(week),
+                    "--no-record",
+                ]
             ),
             live=True,
         ),
@@ -282,7 +297,14 @@ def build_checks(week: int) -> List[Check]:
             lambda: all(
                 "-- Sanity --"
                 in _sh(
-                    ["scripts/waiver_wire.py", "--league", lg, "--week", str(week)]
+                    [
+                        "scripts/waiver_wire.py",
+                        "--league",
+                        lg,
+                        "--week",
+                        str(week),
+                        "--no-record",
+                    ]
                     + LEAGUE_ARGS[lg]
                 )
                 for lg in OUR_LEAGUES

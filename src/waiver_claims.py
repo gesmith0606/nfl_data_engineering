@@ -80,6 +80,11 @@ class Claim:
     priority: int
     add_id: Optional[str] = None
     drop_id: Optional[str] = None
+    #: What the report computed before anyone edited it (None: hand-written).
+    model_bid: Optional[int] = None
+    #: Who moved the bid or drop off the model's, and why.
+    edited_by: Optional[str] = None
+    reason: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -197,6 +202,9 @@ def load_claims(path: Path, leagues: Iterable[str]) -> List[Claim]:
             "priority",
             "add_id",
             "drop_id",
+            "model_bid",
+            "edited_by",
+            "reason",
         }
         if unknown:
             raise ClaimsFileError(f"{where}: unknown keys {sorted(unknown)}")
@@ -222,6 +230,15 @@ def load_claims(path: Path, leagues: Iterable[str]) -> List[Claim]:
                 priority=_int(priority, "priority", where),
                 add_id=_opt_id(row.get("add_id")),
                 drop_id=_opt_id(row.get("drop_id")),
+                model_bid=(
+                    _int(row["model_bid"], "model_bid", where)
+                    if row.get("model_bid") is not None
+                    else None
+                ),
+                edited_by=(
+                    str(row["edited_by"]).strip() if row.get("edited_by") else None
+                ),
+                reason=str(row["reason"]).strip() if row.get("reason") else None,
             )
         )
     return claims

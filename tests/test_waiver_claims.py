@@ -1532,3 +1532,23 @@ def test_yahoo_confirm_is_refused_when_the_form_posts_somewhere_else():
 def test_yahoo_never_posts_a_third_time():
     got = _run_yahoo_snippet({"echo": 4, "replies": ["confirm", "confirm", "done"]})
     assert len(got["posts"]) == 2 and got["res"]["posted"]["form_again"] is True
+
+
+def test_load_claims_keeps_the_model_bid_and_the_edit_as_fields(tmp_path):
+    """A human edit used to live in a YAML comment, which no replay can read."""
+    path = _claims(
+        tmp_path,
+        "claims:\n"
+        "  - {league: feetball, add: Chiefs, bid: 12, model_bid: 4,"
+        " edited_by: George, reason: pay up for the Chiefs}\n"
+        "  - {league: feetball, add: Packers, bid: 4}\n",
+    )
+    edited, plain = wc.load_claims(path, LEAGUES)
+    assert (edited.bid, edited.model_bid) == (12, 4)
+    assert (edited.edited_by, edited.reason) == ("George", "pay up for the Chiefs")
+    assert (plain.model_bid, plain.edited_by, plain.reason) == (None, None, None)
+    with pytest.raises(wc.ClaimsFileError, match="whole number"):
+        wc.load_claims(
+            _claims(tmp_path, "- {league: feetball, add: X, bid: 1, model_bid: 1.5}\n"),
+            LEAGUES,
+        )

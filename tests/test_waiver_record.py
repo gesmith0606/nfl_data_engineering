@@ -224,3 +224,41 @@ def test_candidate_row_carries_the_clearing_models_reading_of_the_bid():
     assert c["bid_ceiling"] == 50 and 0 < c["p_contested"] < 1
     # a row the clearing model never priced (ESPN/Yahoo) simply has none
     assert wr.candidate_row("WR", 1, _row())["bid_p_win"] is None
+
+
+# ---- capture gaps found by the decision replay (2026-12-20) -----------------
+
+
+def test_a_record_written_after_the_decision_cutoff_is_a_rerun_not_advice():
+    from src import waiver_decisions as wd
+
+    w1 = 1788840000000  # 2026-09-08 04:00 UTC, the Tuesday before week 1
+    # week 15 cutoff = Wednesday 2026-12-16 04:00 UTC
+    assert wr.record_purpose("2026-12-16T02:24:04+00:00", 15, w1) == "live"
+    # a Thursday rerun after Wednesday's waivers processed, before any kickoff
+    assert wr.record_purpose("2026-12-17T12:00:00+00:00", 15, w1) == "rerun"
+    # every week-7 record on disk in December was written like this one
+    assert wr.record_purpose("2026-12-16T02:11:11+00:00", 7, w1) == "rerun"
+    assert wr.record_purpose("2026-10-20T22:00:00+00:00", 7, None) == "unknown"
+    # a naive stamp is read as UTC, as file_freshness reads file stamps
+    assert wr.record_purpose("2026-12-16T02:11:11", 7, w1) == "rerun"
+    # the same boundary the decision replay classifies records by
+    for stamp in ("2026-12-16T03:59:59+00:00", "2026-12-16T04:00:00+00:00"):
+        cut = wd.decision_cutoff(15, w1)
+        replay = wd.classify_record(stamp, cut)
+        assert (replay == "archived") == (wr.record_purpose(stamp, 15, w1) == "live")
+
+
+def test_pool_rows_keep_every_free_agent_and_stay_json_safe():
+    fas = [_row(), _row(sid="2", name="C D", blend=float("nan"), adds=np.int64(7))]
+    pool = wr.pool_rows(fas)
+    assert [p["sid"] for p in pool] == ["1", "2"]
+    assert pool[1]["blend"] is None and pool[1]["adds_48h"] == 7
+    json.dumps(pool)
+
+
+def test_decision_period_names_the_week_or_admits_it_cannot(monkeypatch):
+    season, week = wr.decision_period(dt.date(2026, 12, 15))
+    assert (season, week) == (2026, 15)
+    monkeypatch.setattr(wr, "REPO_ROOT", Path("/nonexistent"))
+    assert wr.decision_period(dt.date(2026, 12, 15)) == (None, None)

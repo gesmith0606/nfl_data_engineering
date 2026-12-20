@@ -47,6 +47,7 @@ sys.path.insert(0, str(REPO_ROOT))
 from src import config  # noqa: E402
 from src import fantasy_browser as fb  # noqa: E402
 from src import waiver_claims as wc  # noqa: E402
+from src import waiver_record  # noqa: E402
 from src import waiver_sites as ws  # noqa: E402
 
 MY_LEAGUES = ("mantis", "la_liga", "feetball")
@@ -63,8 +64,13 @@ LEDGER_DAYS = 6
 def ledger_append(league: str, c: wc.CheckedClaim, verdict: str, msg: str = "") -> None:
     """Record one POST attempt / outcome."""
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
+    season, week = waiver_record.decision_period()
     row = {
         "ts": datetime.now().isoformat(timespec="seconds"),
+        "season": season,
+        "week": week,
+        "priority": c.claim.priority,
+        "model_bid": c.claim.model_bid,
         "league": league,
         "add": c.add.name,
         "add_id": str(c.add.pid),

@@ -42,6 +42,11 @@ WINDOWS = (1, 2, 4)
 #: Waivers run Wednesday morning; the report is read Tuesday evening. 22h after
 #: a Tuesday-00:00-ET week start is Tuesday 18:00 ET (17:00 in standard time).
 CUTOFF_HOURS = 22
+#: The decision cutoff: Wednesday 04:00 UTC of the waiver week, after the
+#: Tuesday-evening read and before any site processes claims (Sleeper ~08:00
+#: UTC, ESPN ~07-09 UTC). A report written after it cannot have been the advice
+#: acted on. The one definition: waiver_record and waiver_decisions import it.
+DECISION_CUTOFF_HOURS = 24
 #: A rival claim within this of ours is a claim for the same processing run.
 CONTEST_MS = 2 * DAY_MS
 
@@ -99,6 +104,11 @@ def nfl_week(ts_ms: int, week1_start: int) -> int:
 def week_cutoff(week: int, week1_start: int) -> int:
     """Tuesday evening of ``week``: what the report could have seen."""
     return week1_start + (week - 1) * WEEK_MS + CUTOFF_HOURS * 3_600_000
+
+
+def decision_cutoff(week: int, week1_start: int) -> int:
+    """Wednesday 04:00 UTC of ``week``'s waiver run (``DECISION_CUTOFF_HOURS``)."""
+    return week1_start + (week - 1) * WEEK_MS + DECISION_CUTOFF_HOURS * 3_600_000
 
 
 def rostered_at(
