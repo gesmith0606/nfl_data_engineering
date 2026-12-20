@@ -555,7 +555,10 @@ export function SleeperLeagueView() {
 
       {/* Active league home */}
       {activeLeague(connected, activeLeagueId) && step.kind === 'idle' && (
+        // Keyed by league: switching leagues remounts the whole home, so no
+        // state (report, week, horizon, in-flight results) crosses leagues.
         <LeagueHome
+          key={activeLeague(connected, activeLeagueId)!.league_id}
           league={activeLeague(connected, activeLeagueId)!}
           onDisconnect={() => handleDisconnect(activeLeague(connected, activeLeagueId)!.league_id)}
         />
@@ -582,13 +585,17 @@ function LeagueHome({
   const [report, setReport] = useState<RosterReportResponse | null>(null);
   const [prep, setPrep] = useState<LeagueDraftPrepResponse | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  // Roster-report failure only: My Week and Waiver Targets own their own
+  // fetches, so one failed request never blanks the tabs that did load.
+  const [reportError, setReportError] = useState<string | null>(null);
   const [tab, setTab] = useState<'myweek' | 'report' | 'waivers'>('myweek');
 
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
-    setError(null);
+    setReportError(null);
+    setReport(null);
+    setPrep(null);
 
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
 
@@ -606,7 +613,7 @@ function LeagueHome({
       .catch((err: unknown) => {
         if (!cancelled) {
           const msg = err instanceof Error ? err.message : String(err);
-          setError(`Failed to load league data: ${msg}`);
+          setReportError(`Failed to load the roster report: ${msg}`);
         }
       })
       .finally(() => {
@@ -618,9 +625,11 @@ function LeagueHome({
     };
   }, [league.league_id, league.user_id, league.season]);
 
-  const isEmptyRoster = !report || report.roster_size === 0;
-  const isMatchFailure =
-    report !== null && report.roster_size === 0 && report.unmatched_player_ids.length > 0;
+  const isEmptyRoster = report !== null && report.roster_size === 0;
+  const isMatchFailure = isEmptyRoster && report.unmatched_player_ids.length > 0;
+  // Tabs need a roster — or a failed roster report, whose tabs still load
+  // their own data (My Week, Waiver Targets) independently.
+  const showTabs = reportError !== null || (report !== null && report.roster_size > 0);
   // Draft prep keys off the league's DRAFT status, not roster emptiness —
   // dynasty rosters carry players year-round, so an empty roster can't be
   // the pre-draft signal. Empty-roster (redraft) leagues stay covered as a
@@ -669,7 +678,7 @@ function LeagueHome({
           for either tab; DraftPrepView owns the whole panel then). Content
           renders below, gated the same way it always was — during loading
           `report` is still null so `isEmptyRoster` naturally hides this. */}
-      {!isEmptyRoster && (
+      {showTabs && (
         <div className='sticky top-0 z-10 bg-background'>
           <Tabs value={tab} onValueChange={(v) => setTab(v as 'myweek' | 'report' | 'waivers')}>
             <TabsList className={WC_TABS_LIST}>
@@ -689,14 +698,14 @@ function LeagueHome({
 
       <DataLoadReveal loading={loading} skeleton={<TableSkeleton rows={8} />}>
         <div className='space-y-4'>
-          {error && (
+          {reportError && tab === 'report' && (
             <BroadcastPanel railColor='var(--danger)' className='p-4'>
-              <p className={`text-sm ${DANGER_TEXT}`}>{error}</p>
+              <p className={`text-sm ${DANGER_TEXT}`}>{reportError}</p>
             </BroadcastPanel>
           )}
 
           {/* Match-failure warning — roster exists but projections couldn't be matched */}
-          {!error && isMatchFailure && report && (
+          {isMatchFailure && report && (
             <BroadcastPanel railColor='var(--wc-yellow,#ffd84d)' className='space-y-2 p-6 text-center'>
               <p className={`text-sm font-medium ${WARN_TEXT}`}>Roster Found — Projections Pending</p>
               <p className='text-sm text-muted-foreground'>
@@ -709,8 +718,8 @@ function LeagueHome({
 
           {/* Draft-prep panel — league draft status is pre_draft/drafting
               (dynasty rosters stay populated, so roster emptiness can't gate this) */}
-          {!error && showDraftPrep && prep && <DraftPrepView prep={prep} />}
-          {!error && showDraftPrep && !prep && (
+          {showDraftPrep && prep && <DraftPrepView prep={prep} />}
+          {showDraftPrep && !prep && (
             <BroadcastPanel
               railColor='var(--wc-yellow,#ffd84d)'
               className='space-y-2 border-dashed p-6 text-center'
@@ -723,16 +732,16 @@ function LeagueHome({
 
           {/* My Week tab — weekly command center; owns its own fetch so the
               week selector can refetch without reloading the whole view */}
-          {!error && !isEmptyRoster && tab === 'myweek' && (
+          {showTabs && tab === 'myweek' && (
             <MyWeekView league={league} onShowReport={() => setTab('report')} />
           )}
 
           {/* Roster report tab */}
-          {!error && !isEmptyRoster && tab === 'report' && report && <RosterReportView report={report} />}
+          {showTabs && tab === 'report' && report && <RosterReportView report={report} />}
 
           {/* Waivers tab — owns its fetch so Retry / horizon switches don't
               reload the whole view */}
-          {!error && !isEmptyRoster && tab === 'waivers' && <WaiversView league={league} />}
+          {showTabs && tab === 'waivers' && <WaiversView league={league} />}
         </div>
       </DataLoadReveal>
     </div>
