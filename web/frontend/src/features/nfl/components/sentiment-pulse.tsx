@@ -35,6 +35,19 @@ import { formatRelativeTime } from '@/lib/format-relative-time';
 import { getTeamColor } from '@/lib/nfl/team-colors';
 import { SUCCESS_TEXT, DANGER_TEXT } from '@/lib/nfl/semantic-colors';
 import { FadeIn, HoverLift, PressScale, Stagger } from '@/lib/motion-primitives';
+import { getSeasonPhase } from '@/lib/nfl/season-phase';
+import { itemBadges } from './news-feed';
+
+/**
+ * Phase-aware framing for the News page and this panel (replaces a fixed
+ * "heading into the season", which read wrong from September on).
+ */
+export function newsPhaseCopy(date: Date = new Date()): string {
+  const phase = getSeasonPhase(date);
+  if (phase === 'in-season') return 'for this week of the NFL season';
+  if (phase === 'draft-prep') return 'heading into the season';
+  return 'through the NFL offseason';
+}
 
 const WINDOWS: { id: SentimentWindow; label: string }[] = [
   { id: 'day', label: 'Day' },
@@ -89,7 +102,7 @@ function StoryRow({ story }: { story: TopStory }) {
           {story.published_at && <span>{formatRelativeTime(story.published_at)}</span>}
           {story.player_name && <span>{story.player_name}</span>}
           <TeamChip team={story.team} />
-          {story.event_flags.map((f) => (
+          {itemBadges(story).map((f) => (
             <Badge
               key={f}
               variant='outline'
@@ -233,7 +246,7 @@ export function SentimentPulse() {
             </CardTitle>
             <CardDescription>
               Live top stories and player sentiment rankings from the news
-              feeds — heading into the {new Date().getFullYear()} season.
+              feeds — {newsPhaseCopy()}.
             </CardDescription>
           </div>
           <div className='flex items-center gap-[var(--space-2)]'>
