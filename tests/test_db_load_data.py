@@ -53,3 +53,24 @@ def test_upsert_binds_scalar_season_week_despite_duplicate_aliases():
     assert by_col["week"] == 15 and type(by_col["week"]) is int
     assert by_col["scoring_format"] == "half_ppr"
     assert all(not isinstance(v, (pd.Series, list, tuple)) for v in values)
+
+
+def test_projection_board_follows_the_shared_selector(tmp_path):
+    import pytest
+
+    for n in (
+        "projections_half_ppr_20261216_100000.parquet",
+        "projections_ppr_20261216_100000.parquet",
+    ):
+        (tmp_path / n).write_bytes(b"")
+    assert ld._projection_board(tmp_path, "ppr").name.startswith("projections_ppr_")
+    # A Sunday refresh rewrote half_ppr but the ppr derivation failed: the
+    # older ppr board is stale and must not be loaded.
+    (tmp_path / "projections_half_ppr_20261220_100000.parquet").write_bytes(b"")
+    assert ld._projection_board(tmp_path, "half_ppr").name.endswith(
+        "20261220_100000.parquet"
+    )
+    with pytest.raises(FileNotFoundError, match="stale"):
+        ld._projection_board(tmp_path, "ppr")
+    with pytest.raises(FileNotFoundError):
+        ld._projection_board(tmp_path, "standard")

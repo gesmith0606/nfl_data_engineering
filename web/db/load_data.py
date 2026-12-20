@@ -24,7 +24,9 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(_PROJECT_ROOT))
+sys.path.insert(0, str(_PROJECT_ROOT / "src"))
 
+from board_selection import missing_board_reason, scoring_board  # noqa: E402
 from web.api.config import GOLD_PREDICTIONS_DIR, GOLD_PROJECTIONS_DIR  # noqa: E402
 
 logger = logging.getLogger(__name__)
@@ -46,6 +48,22 @@ def _latest_parquet(directory: Path, prefix: str = "") -> Path:
     if not parquets:
         raise FileNotFoundError(f"No {prefix}*.parquet files in {directory}")
     return parquets[-1]
+
+
+def _projection_board(week_dir: Path, scoring: str) -> Path:
+    """The board the API would serve for *scoring*, by the shared selector.
+
+    Same rules as the Parquet backend (``board_selection.scoring_board``): a
+    derived ppr/standard board older than the newest half_ppr board is stale
+    and refused, and a legacy partition with unscoped files is still readable.
+    """
+    board = scoring_board(week_dir, scoring)
+    if board is None:
+        raise FileNotFoundError(
+            f"No servable {scoring} board in {week_dir}: "
+            f"{missing_board_reason(week_dir, scoring)}"
+        )
+    return board
 
 
 # ---------------------------------------------------------------------------
@@ -268,7 +286,7 @@ def main() -> None:
             week_dir = (
                 GOLD_PROJECTIONS_DIR / f"season={args.season}" / f"week={args.week}"
             )
-            pq = _latest_parquet(week_dir, f"projections_{args.scoring}_")
+            pq = _projection_board(week_dir, args.scoring)
             logger.info("Loading projections from %s", pq)
             df = pd.read_parquet(pq)
             n = _upsert_projections(conn, df, args.scoring, args.season, args.week)
