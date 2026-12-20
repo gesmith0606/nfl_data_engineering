@@ -18,12 +18,20 @@ import { getTeamFullName } from '@/lib/nfl/team-meta';
 import { ApiError } from '@/lib/nfl/api';
 import { Stagger, HoverLift, FadeIn } from '@/lib/motion-primitives';
 import { cn } from '@/lib/utils';
-import { gamesQueryOptions, gameSeasonsQueryOptions } from '../../api/queries';
+import {
+  currentWeekQueryOptions,
+  gamesQueryOptions,
+  gameSeasonsQueryOptions
+} from '../../api/queries';
+import {
+  TOTAL_WEEKS,
+  candidateSlate,
+  clampWeek,
+  defaultSlate,
+  slateHasScores
+} from './default-slate';
 import type { GameResult } from '../../api/types';
 
-const DEFAULT_SEASON = 2025;
-const DEFAULT_WEEK = 1;
-const TOTAL_WEEKS = 18;
 
 /** Format "2025-09-07" → "Sep 7, 2025". */
 function formatGameDate(date: string | null): string {
@@ -196,25 +204,47 @@ function GameCardSkeleton() {
 }
 
 export function GameResultsGrid() {
-  const [season, setSeason] = useQueryState(
-    'season',
-    parseAsInteger.withDefault(DEFAULT_SEASON)
-  );
-  const [rawWeek, setWeek] = useQueryState(
-    'week',
-    parseAsInteger.withDefault(DEFAULT_WEEK)
-  );
-  // Clamp hand-edited URLs (?week=99) into the valid range — the backend
-  // 422s outside 1..18 and that should never reach the network.
-  const week = Math.min(Math.max(rawWeek, 1), TOTAL_WEEKS);
+  // Explicit URL selections (?season=&week=) always win; the default only
+  // fills the gaps from the site's current (season, week).
+  const [urlSeason, setSeason] = useQueryState('season', parseAsInteger);
+  const [urlWeek, setWeek] = useQueryState('week', parseAsInteger);
 
   const { data: seasonsData } = useQuery(gameSeasonsQueryOptions());
-  const { data, isLoading, isError, error } = useQuery(gamesQueryOptions(season, week));
+  const { data: cw, isError: cwError } = useQuery(currentWeekQueryOptions());
+  const availableSeasons = seasonsData?.seasons ?? [];
+
+  // If the current-week endpoint is down, open on the newest season's last week.
+  const latestSeason = Math.max(0, ...availableSeasons.map((s) => s.season));
+  const current =
+    cw ?? (cwError && latestSeason > 0 ? { season: latestSeason, week: 18 } : undefined);
+  const candidate = candidateSlate(
+    current,
+    availableSeasons.map((s) => s.season)
+  );
+  const needsDefault = urlSeason === null || urlWeek === null;
+  const { data: candidateData, isFetched: candidateFetched } = useQuery({
+    ...gamesQueryOptions(candidate?.season ?? 0, candidate?.week ?? 1),
+    enabled: !!candidate && needsDefault
+  });
+  const fallback = candidate
+    ? defaultSlate(candidate, slateHasScores(candidateData?.games))
+    : undefined;
+  // Don't flash the unplayed week while the candidate probe is in flight.
+  const defaultReady = !needsDefault || (!!candidate && candidateFetched);
+
+  const season = urlSeason ?? fallback?.season ?? candidate?.season ?? cw?.season ?? 0;
+  // Clamp hand-edited URLs (?week=99) into the valid range — the backend
+  // 422s outside 1..18 and that should never reach the network.
+  const week = clampWeek(urlWeek ?? fallback?.week ?? 1);
+
+  const { data, isLoading: gamesLoading, isError, error } = useQuery({
+    ...gamesQueryOptions(season, week),
+    enabled: season > 0 && defaultReady
+  });
+  const isLoading = gamesLoading || !defaultReady;
 
   const isNotFound =
     isError && error instanceof ApiError && error.status === 404;
-
-  const availableSeasons = seasonsData?.seasons ?? [];
 
   return (
     <div className='space-y-[var(--gap-stack)]'>
@@ -230,7 +260,7 @@ export function GameResultsGrid() {
           <SelectContent>
             {(availableSeasons.length > 0
               ? availableSeasons.map((s) => s.season)
-              : [DEFAULT_SEASON]
+              : [season]
             ).map((s) => (
               <SelectItem key={s} value={String(s)}>
                 {s}

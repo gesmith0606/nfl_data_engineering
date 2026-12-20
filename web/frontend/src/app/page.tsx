@@ -145,8 +145,8 @@ export default function MarketingHome() {
             homeTeam='BUF'
             awayScore={27}
             homeScore={24}
-            clockTab={'OUR LINE  KC −2.5'}
-            detail={['Wk 1 · SNF', 'Edge: High']}
+            clockTab='EXAMPLE · NOT A LIVE PICK'
+            detail={['Sample graphic', 'Illustrative']}
             ribbon='see every prediction →'
             ribbonHref='/dashboard/predictions'
           />
@@ -158,7 +158,7 @@ export default function MarketingHome() {
             homeTeam='BUF'
             awayScore={27}
             homeScore={24}
-            detail={['Wk 1', 'Edge High']}
+            detail={['Example', 'Not live']}
           />
         </div>
 
@@ -384,10 +384,13 @@ export default function MarketingHome() {
           no demonstrated edge against the spread.
         </SectionSub>
         <div className='mt-12 flex flex-wrap justify-center gap-x-10 gap-y-8'>
-          <Scorebug compact awayTeam='DET' homeTeam='KC' awayScore={31} homeScore={27} detail={['Edge', 'High']} />
-          <Scorebug compact awayTeam='CIN' homeTeam='BUF' awayScore={24} homeScore={21} detail={['Edge', 'Med']} />
-          <Scorebug compact awayTeam='PHI' homeTeam='DAL' awayScore={28} homeScore={20} detail={['Edge', 'High']} />
+          <Scorebug compact awayTeam='DET' homeTeam='KC' awayScore={31} homeScore={27} detail={['Example', 'Illustrative']} />
+          <Scorebug compact awayTeam='CIN' homeTeam='BUF' awayScore={24} homeScore={21} detail={['Example', 'Illustrative']} />
+          <Scorebug compact awayTeam='PHI' homeTeam='DAL' awayScore={28} homeScore={20} detail={['Example', 'Illustrative']} />
         </div>
+        <p className='mt-6 text-center text-sm text-[#9aa3b8]'>
+          Example scorebugs — illustrative, not live picks or results.
+        </p>
         <div className='mt-10'>
           <Link
             href='/dashboard/predictions'
