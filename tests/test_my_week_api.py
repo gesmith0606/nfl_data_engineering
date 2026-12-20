@@ -170,6 +170,8 @@ def _wk(
         "projected_ceiling": round(pts * 1.4, 1),
         "injury_status": injury,
         "is_bye_week": bye,
+        # Set by the real loader from the board's filename.
+        "published_format": "half_ppr",
     }
 
 
@@ -676,3 +678,165 @@ class TestWaiversHorizon:
 
     def test_user_not_in_league_is_404(self):
         assert _get_waivers({"user_id": "NOBODY"}).status_code == 404
+
+
+# ---------------------------------------------------------------------------
+# Review fixes: week resolution, published points, team codes
+# ---------------------------------------------------------------------------
+
+_FULL_PPR_LEAGUE: Dict[str, Any] = {
+    **_LEAGUE,
+    "scoring_settings": {**_HALF_PPR_SETTINGS, "rec": 1.0},
+}
+
+
+def _with_patched_current_week(cw: Any = None, exc: Optional[Exception] = None):
+    kwargs: Dict[str, Any] = {"side_effect": exc} if exc else {"return_value": cw}
+    return patch("web.api.routers.sleeper_user._get_current_week", **kwargs)
+
+
+class TestWeekResolution:
+    """Only a live schedule week inside 1-18 counts as the current week."""
+
+    @pytest.mark.parametrize("source", ["fallback", "projections-fallback"])
+    def test_same_season_fallback_is_not_a_current_week(self, source):
+        # Offseason: get_current_week names the last week with data, same season.
+        cw = CurrentWeekResponse(season=SEASON, week=15, source=source)
+        with _with_patched_current_week(cw):
+            my_week = _get_my_week({"week": None}).json()
+            waivers = _get_waivers({"week": None}).json()
+            explicit = _get_waivers({"week": None, "horizon": "week"}).json()
+        assert my_week["mode"] == "preseason"
+        assert my_week["week"] is None
+        assert waivers["horizon"] == "season"
+        assert waivers["mode"] == "season"
+        assert explicit["mode"] == "unavailable"
+        assert explicit["unavailable_reason"] == "no_current_week"
+
+    def test_postseason_schedule_week_is_not_a_weekly_board(self):
+        cw = CurrentWeekResponse(season=SEASON, week=20, source="schedule")
+        with _with_patched_current_week(cw):
+            data = _get_waivers({"week": None}).json()
+        assert data["horizon"] == "season"
+
+    def test_resolution_failure_is_retryable_unavailable(self):
+        with _with_patched_current_week(exc=FileNotFoundError("no schedule")):
+            waivers = _get_waivers({"week": None}).json()
+            my_week = _get_my_week({"week": None}).json()
+        # Not the offseason: no season list, and the caller is told to retry.
+        assert waivers["horizon"] == "week"
+        assert waivers["mode"] == "unavailable"
+        assert waivers["unavailable_reason"] == "week_resolution_failed"
+        assert waivers["retryable"] is True
+        assert waivers["targets"] == []
+        assert my_week["mode"] == "preseason"
+        assert "try again" in my_week["message"]
+
+
+def _published_only_weekly_df() -> pd.DataFrame:
+    """Board plus two free agents whose published points differ from their stats.
+
+    - Malik Willis: consensus_fallback row, 11.3 published, NO stat lines.
+    - Jaylen Warren: anchored row, 15.0 published, stat lines worth 10.0
+      half-PPR (4 receptions).
+    """
+    rows = [dict(r) for r in _WEEKLY_ROWS]
+    willis = _wk("00-0201", "M.Willis", "QB", "MIA", 0.0)
+    willis.update(
+        projected_points=11.3,
+        projected_floor=6.8,
+        projected_ceiling=16.4,
+        rushing_yards=0.0,
+        projection_source="consensus_fallback",
+    )
+    warren = _wk("00-0202", "J.Warren", "RB", "PIT", 10.0, receptions=4.0)
+    warren.update(projected_points=15.0, projected_floor=9.0, projected_ceiling=21.0)
+    rows += [willis, warren]
+    return pd.DataFrame(rows)
+
+
+def _published_registry() -> Dict[str, Any]:
+    reg = dict(_REGISTRY)
+    reg["F4"] = _reg("Malik Willis", "QB", "MIA", "00-0201")
+    reg["F5"] = _reg("Jaylen Warren", "RB", "PIT", "00-0202")
+    return reg
+
+
+class TestPublishedPointsKept:
+    """League re-score = published points + scoring difference on the stats."""
+
+    def _targets(self, league: Dict[str, Any]) -> Dict[str, Dict[str, Any]]:
+        # The router caches the re-scored board per league id; these tests
+        # swap scoring under one id, so start each call cold.
+        import web.api.routers.sleeper_user as mod
+
+        mod._CACHE.clear()
+        data = _get_waivers(
+            league=league,
+            registry=_published_registry(),
+            weekly_df=_published_only_weekly_df(),
+        ).json()
+        return {t["player_name"]: t for t in data["targets"]}
+
+    def test_row_without_stat_lines_keeps_published_points(self):
+        for league in (_LEAGUE, _FULL_PPR_LEAGUE):
+            willis = self._targets(league)["Malik Willis"]
+            assert willis["projected_points"] == pytest.approx(11.3)
+            assert willis["ceiling"] == pytest.approx(16.4)
+
+    def test_published_points_plus_scoring_difference(self):
+        # Half-PPR league = the board's format: published number unchanged.
+        assert self._targets(_LEAGUE)["Jaylen Warren"][
+            "projected_points"
+        ] == pytest.approx(15.0)
+        # Full PPR adds 4 rec x 0.5 = +2.0 to the PUBLISHED 15.0 (not to the
+        # 10.0 the stat lines rebuild to); bands scale by 17/15.
+        warren = self._targets(_FULL_PPR_LEAGUE)["Jaylen Warren"]
+        assert warren["projected_points"] == pytest.approx(17.0)
+        assert warren["ceiling"] == pytest.approx(23.8)
+
+    def test_my_week_uses_the_same_points(self):
+        data = _get_my_week(
+            league=_FULL_PPR_LEAGUE,
+            registry=_published_registry(),
+            weekly_df=_published_only_weekly_df(),
+        ).json()
+        by_name = {t["player_name"]: t for t in data["waiver_targets"]}
+        assert by_name["Malik Willis"]["projected_points"] == pytest.approx(11.3)
+        assert by_name["Jaylen Warren"]["projected_points"] == pytest.approx(17.0)
+
+
+class TestTeamCodeAliases:
+    """Sleeper's LAR and the boards' LA are the same team."""
+
+    def _registry(self) -> Dict[str, Any]:
+        reg = dict(_REGISTRY)
+        reg["F6"] = _reg("Blake Corum", "RB", "LAR", "00-0301")
+        return reg
+
+    def test_rams_free_agent_survives_weekly_tiebreak(self):
+        rows = [dict(r) for r in _WEEKLY_ROWS]
+        rows.append(_wk("00-0301", "B.Corum", "RB", "LA", 12.0))
+        kwargs = dict(registry=self._registry(), weekly_df=pd.DataFrame(rows))
+        assert "Blake Corum" in _names(_get_waivers(**kwargs).json())
+        my_week = _get_my_week(**kwargs).json()
+        assert "Blake Corum" in {t["player_name"] for t in my_week["waiver_targets"]}
+
+    def test_rams_free_agent_survives_season_tiebreak(self):
+        season_df = pd.concat(
+            [
+                _make_season_df(),
+                pd.DataFrame([_season_row("Blake Corum", "RB", "LA", 120.0)]),
+            ],
+            ignore_index=True,
+        )
+        data = _get_waivers(
+            {"horizon": "season"}, registry=self._registry(), season_df=season_df
+        ).json()
+        assert "Blake Corum" in _names(data)
+
+    def test_different_teams_still_rejected(self):
+        rows = [dict(r) for r in _WEEKLY_ROWS]
+        rows.append(_wk("00-0301", "B.Corum", "RB", "DEN", 12.0))
+        data = _get_waivers(registry=self._registry(), weekly_df=pd.DataFrame(rows))
+        assert "Blake Corum" not in _names(data.json())

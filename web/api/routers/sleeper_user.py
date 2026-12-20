@@ -13,16 +13,22 @@ from __future__ import annotations
 import logging
 import math
 import os
+import re
 import time
+from pathlib import Path
 from typing import Any, Dict, Iterator, List, Literal, NamedTuple, Optional, Tuple
 
 import pandas as pd
 from fastapi import APIRouter, HTTPException, Query, Response
 
-from src.config import SENTIMENT_CONFIG
+from src.config import SCORING_CONFIGS, SENTIMENT_CONFIG
 from src.draft_models import PickEvent
 from src.projection_store import load_latest_preseason
-from src.league_scoring import score_with_settings, unmodeled_offense_keys
+from src.league_scoring import (
+    score_with_settings,
+    scoring_from_format,
+    unmodeled_offense_keys,
+)
 from src.roster_optimizer import drop_candidates, optimal_lineup
 from src.sleeper_http import (
     fetch_sleeper_json,
@@ -64,6 +70,7 @@ from ..models.schemas import (
     WaiversResponse,
 )
 from ..services.projection_service import _latest_parquet
+from ..services.team_roster_service import canonical_team
 from ..services.team_roster_service import get_current_week as _get_current_week
 
 logger = logging.getLogger(__name__)
@@ -1004,9 +1011,14 @@ def league_waivers(
                 detail=f"position must be one of {sorted(_SKILL_POSITIONS)}",
             )
 
-    resolved_week = _resolve_week(ctx, week) if horizon != "season" else None
-    if horizon == "week" or (horizon is None and resolved_week is not None):
-        return _weekly_waivers(league_id, user_id, ctx, resolved_week, pos_filter)
+    if horizon != "season":
+        resolved_week, week_failed = _resolve_week(ctx, week)
+        # A failed week lookup is not an offseason: answer the week horizon
+        # with a retryable "unavailable" rather than season numbers.
+        if horizon == "week" or resolved_week is not None or week_failed:
+            return _weekly_waivers(
+                league_id, user_id, ctx, resolved_week, pos_filter, week_failed
+            )
 
     projections = _require_league_projections(
         league_id, ctx.use_season, ctx.scoring_settings
@@ -1051,8 +1063,9 @@ def league_waivers(
         # Team-aware tiebreak: if both player and stored row have known teams
         # and they differ, the lookup hit belongs to a same-name player on a
         # different team — skip to avoid mis-attribution.
-        player_team = str(meta.get("team") or "").upper()
-        stored_team = base_row.get("_team", "")
+        # Canonical codes on both sides: Sleeper says LAR, our boards say LA.
+        player_team = canonical_team(str(meta.get("team") or ""))
+        stored_team = canonical_team(str(base_row.get("_team") or ""))
         if player_team and stored_team and player_team != stored_team:
             continue
         if pos_filter and str(meta.get("position") or "").upper() != pos_filter:
@@ -1137,6 +1150,7 @@ def _weekly_waivers(
     ctx: "_LeagueContext",
     week: Optional[int],
     position: Optional[str],
+    week_failed: bool = False,
 ) -> WaiversResponse:
     """``/waivers`` week horizon: My Week's ranking, or a typed unavailable result."""
     rosters = _cached_rosters(league_id)
@@ -1157,6 +1171,14 @@ def _weekly_waivers(
             roster_positions=ctx.roster_positions,
         )
 
+    if week is None and week_failed:
+        return _unavailable(
+            "week_resolution_failed",
+            "Couldn't determine the current NFL week right now, so there is no "
+            "weekly waiver list. Try again shortly; season-long numbers are "
+            "not substituted.",
+            True,
+        )
     if week is None:
         return _unavailable(
             "no_current_week",
@@ -1216,6 +1238,10 @@ _WEEKLY_STAT_RENAMES: Dict[str, str] = {
 _OUT_STATUSES = frozenset({"OUT", "IR", "PUP", "NFI", "SUSPENDED"})
 
 
+#: ``projections_<format>_<timestamp>.parquet`` -> the format the board was published in.
+_BOARD_FORMAT_RE = re.compile(r"projections_(half_ppr|ppr|standard)_")
+
+
 def _load_weekly_projections(season: int, week: int) -> Optional[pd.DataFrame]:
     """Load the weekly Gold projections parquet for ``(season, week)``.
 
@@ -1245,6 +1271,10 @@ def _load_weekly_projections(season: int, week: int) -> Optional[pd.DataFrame]:
     )
     if "recent_team" in df.columns and "team" not in df.columns:
         df = df.rename(columns={"recent_team": "team"})
+    # The scoring format the board's projected_points were published in —
+    # the league re-score adds only the difference from it.
+    fmt = _BOARD_FORMAT_RE.match(Path(parquet_path).name)
+    df["published_format"] = fmt.group(1) if fmt else None
     return df
 
 
@@ -1253,11 +1283,16 @@ def _league_weekly_projections(
 ) -> Optional[pd.DataFrame]:
     """Return weekly projections re-scored for a league, TTL-cached.
 
-    Re-scores ``projected_points`` under the league's ``scoring_settings`` and
-    scales ``projected_floor`` / ``projected_ceiling`` by the same per-player
-    ratio so the bands stay consistent with the re-scored point estimate.
-    K/DST rows (no modeled stat columns) keep their preset points rather than
-    being zeroed by the re-score.
+    Keeps the PUBLISHED ``projected_points`` and adds only the scoring
+    difference computed on the stat lines — ``published + (league rules - the
+    format the board was published in)`` — the same rule as
+    ``src.lineup_setter.score_ours(adjust_published=True)``. Rebuilding the
+    points from the stat lines would throw away what the board did after
+    them (anchors, consensus fallback, dispersion shrink) and zero rows with
+    no stat lines. Rows with no known published format fall back to that
+    rebuild, as in the lineup tool. K/DST rows keep their published points.
+    ``projected_floor`` / ``projected_ceiling`` scale by the same per-player
+    ratio so the bands stay consistent with the point estimate.
     """
     key = f"league_weekly:{league_id}:{season}:{week}"
     cached = _cache_get(key)
@@ -1267,15 +1302,33 @@ def _league_weekly_projections(
     if df is None or df.empty:
         return None
     if scoring_settings and "projected_points" in df.columns:
-        base = df["projected_points"].astype(float).copy()
-        df = score_with_settings(df, scoring_settings)
+        df = df.copy()
+        published = df["projected_points"].astype(float)
+        stats = df.assign(projected_points=0.0)
+        league_pts = score_with_settings(stats, scoring_settings)[
+            "projected_points"
+        ].astype(float)
+        rescored = league_pts
+        if "published_format" in df.columns:
+            fmt = df["published_format"]
+            was = pd.Series(float("nan"), index=df.index)
+            for name in fmt.dropna().unique():
+                if name in SCORING_CONFIGS:
+                    mask = fmt == name
+                    was[mask] = score_with_settings(
+                        stats.loc[mask], scoring_from_format(name)
+                    )["projected_points"].astype(float)
+            # No stat lines -> no scoring difference -> published points.
+            known = fmt.isin(list(SCORING_CONFIGS)) & published.notna()
+            adj = published + (league_pts - was).fillna(0.0)
+            rescored = adj.where(known, league_pts).clip(lower=0).round(1)
         if "position" in df.columns:
             unmodeled = df["position"].astype(str).str.upper().isin(("K", "DST", "DEF"))
-            df.loc[unmodeled, "projected_points"] = base[unmodeled]
-        rescored = df["projected_points"].astype(float)
+            rescored = rescored.where(~unmodeled, published)
+        df["projected_points"] = rescored
         ratio = pd.Series(1.0, index=df.index)
-        nonzero = base > 0
-        ratio[nonzero] = rescored[nonzero] / base[nonzero]
+        nonzero = published > 0
+        ratio[nonzero] = rescored[nonzero] / published[nonzero]
         for col in ("projected_floor", "projected_ceiling"):
             if col in df.columns:
                 df[col] = (df[col].astype(float) * ratio).round(1)
@@ -1376,22 +1429,38 @@ _MY_WEEK_WAIVER_LIMIT = 10
 _WAIVERS_LIMIT = 20
 
 
-def _resolve_week(ctx: "_LeagueContext", week: Optional[int]) -> Optional[int]:
-    """Return ``week`` or, when omitted, the current NFL week for the season.
+def _resolve_week(
+    ctx: "_LeagueContext", week: Optional[int]
+) -> Tuple[Optional[int], bool]:
+    """Return ``(week, resolution_failed)`` for a weekly request.
 
-    ``None`` when no week falls inside ``ctx.use_season`` (offseason /
-    preseason) or the schedule can't be read — callers must then say so
-    rather than substitute season-long numbers.
+    An explicit ``week`` wins. Otherwise only a LIVE schedule resolution
+    (``source == "schedule"``) for ``ctx.use_season`` inside regular-season
+    weeks 1-18 counts as the current week: ``get_current_week``'s offseason
+    answers (``projections-fallback`` / ``fallback``) name the last week that
+    has data, not a week in progress, so they resolve to ``None`` — the
+    offseason. ``resolution_failed`` is ``True`` only when the lookup itself
+    raised, so callers can say "try again" instead of "no week in progress".
     """
     if week is not None:
-        return week
+        return week, False
     try:
         cw = _get_current_week()
-        if int(cw.season) == ctx.use_season and cw.week is not None:
-            return int(cw.week)
-    except Exception:  # pragma: no cover — schedule data unavailable
+    except Exception:
         logger.warning("Current-week resolution failed", exc_info=True)
-    return None
+        return None, True
+    if (
+        cw.source == "schedule"
+        and int(cw.season) == ctx.use_season
+        and cw.week is not None
+        and 1 <= int(cw.week) <= _REG_SEASON_WEEKS
+    ):
+        return int(cw.week), False
+    return None, False
+
+
+#: Regular-season weeks a weekly board can exist for.
+_REG_SEASON_WEEKS = 18
 
 
 class _WeeklyRosterView(NamedTuple):
@@ -1494,8 +1563,9 @@ def _rank_weekly_free_agents(
         if row is None:
             continue
         # Team-aware tiebreak — same-name/same-position collisions on other teams.
-        player_team = str(meta.get("team") or "").upper()
-        row_team = str(row.get("team") or "").upper()
+        # Canonical codes on both sides: Sleeper says LAR, our boards say LA.
+        player_team = canonical_team(str(meta.get("team") or ""))
+        row_team = canonical_team(str(row.get("team") or ""))
         if player_team and row_team and player_team != row_team:
             continue
         enriched = dict(row)
@@ -1543,6 +1613,7 @@ def _preseason_my_week(
     user_id: str,
     ctx: "_LeagueContext",
     week: Optional[int],
+    message: Optional[str] = None,
 ) -> MyWeekResponse:
     """Empty-payload preseason response with an explicit explanation."""
     return MyWeekResponse(
@@ -1551,7 +1622,8 @@ def _preseason_my_week(
         season=ctx.use_season,
         week=week,
         mode="preseason",
-        message=(
+        message=message
+        or (
             f"Weekly projections for the {ctx.use_season} season aren't "
             "published yet — My Week goes live once the regular season starts. "
             "Until then, use the Roster Report for season-long lineup advice."
@@ -1598,9 +1670,20 @@ def league_my_week(
     """
     ctx = _build_league_context(league_id, season)
 
-    resolved_week = _resolve_week(ctx, week)
+    resolved_week, week_failed = _resolve_week(ctx, week)
     if resolved_week is None:
-        return _preseason_my_week(league_id, user_id, ctx, None)
+        return _preseason_my_week(
+            league_id,
+            user_id,
+            ctx,
+            None,
+            message=(
+                "Couldn't determine the current NFL week right now — try "
+                "again shortly."
+                if week_failed
+                else None
+            ),
+        )
 
     # --- weekly projections re-scored for the league -------------------------
     weekly = _league_weekly_projections(

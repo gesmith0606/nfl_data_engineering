@@ -1160,7 +1160,9 @@ function buildWaiverColumns(horizon: WaiverHorizon, week: number | null): Broadc
       key: 'player',
       header: 'Player',
       sticky: true,
-      accessor: (t) => playerCell(t.player_name, t.position, t.team)
+      // Weekly rows carry this week's injury/bye flags — show them like My Week.
+      accessor: (t) =>
+        playerCell(t.player_name, t.position, t.team, weekly ? <MyWeekStatusBadges p={t} /> : undefined)
     },
     {
       key: 'pts',

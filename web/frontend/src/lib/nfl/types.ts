@@ -379,7 +379,7 @@ export interface WaiversResponse {
   week: number | null
   position: string | null
   message: string | null
-  unavailable_reason: 'no_current_week' | 'weekly_board_missing' | null
+  unavailable_reason: 'no_current_week' | 'weekly_board_missing' | 'week_resolution_failed' | null
   /** True when retrying later may produce a weekly list. */
   retryable: boolean
   roster_positions: string[]

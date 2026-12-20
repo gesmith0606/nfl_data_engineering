@@ -1807,7 +1807,10 @@ class WaiversResponse(BaseModel):
         None, description="Human-readable explanation when mode == 'unavailable'"
     )
     unavailable_reason: Optional[str] = Field(
-        None, description="'no_current_week' or 'weekly_board_missing'"
+        None,
+        description=(
+            "'no_current_week', 'weekly_board_missing' or 'week_resolution_failed'"
+        ),
     )
     retryable: bool = Field(
         False, description="True when retrying later may produce a weekly list"
