@@ -289,3 +289,19 @@ def test_espn_write_flags_a_move_it_cannot_express(sl, monkeypatch, capsys):
     out = capsys.readouterr().out
     assert rc == 1 and submitted == []
     assert "BLOCKED" in out and "MYSTERY_SLOT" in out
+
+
+def _sentiment_file(root: Path, season: int, week: int, player_id: str) -> None:
+    d = root / f"season={season}" / f"week={week:02d}"
+    d.mkdir(parents=True)
+    pd.DataFrame(
+        {"player_id": [player_id], "is_ruled_out": [True], "is_questionable": [False]}
+    ).to_parquet(d / "sentiment_multipliers_20261220_121305.parquet", index=False)
+
+
+def test_sentiment_flags_never_borrow_another_weeks_file(sl, tmp_path, monkeypatch):
+    """A replay or early-week run must not show week 14's (or a future week's) flags."""
+    monkeypatch.setattr(sl, "SENTIMENT", tmp_path / "sentiment")
+    _sentiment_file(tmp_path / "sentiment", 2026, 14, "00-0001")
+    assert sl.sentiment_flags(2026, 15) == {}
+    assert sl.sentiment_flags(2026, 14) == {"00-0001": "ruled_out"}

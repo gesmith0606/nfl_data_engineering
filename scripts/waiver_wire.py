@@ -2049,8 +2049,8 @@ def main(argv: Optional[list] = None) -> int:
             f"weeks + ${args.usd_per_dyn:g}/dynasty-value unit); the most any rival "
             f"has left to bid is ${max_rival_left}"
         )
-    # The same file set_lineups.sentiment_flags read: this week's, else the
-    # latest of any week (so a stale file is still dated, not skipped).
+    # The same file set_lineups.sentiment_flags read: this week's only (no
+    # other week's file, so the age is never that of flags we did not use).
     _news_files = sorted(
         glob.glob(
             str(
@@ -2060,8 +2060,6 @@ def main(argv: Optional[list] = None) -> int:
                 / "*.parquet"
             )
         )
-    ) or sorted(
-        glob.glob(str(set_lineups.SENTIMENT / "season=*" / "week=*" / "*.parquet"))
     )
     extra_notes: List[str] = []
     if clearing is not None:

@@ -316,6 +316,79 @@ class TestMultiPattern(unittest.TestCase):
         self.assertFalse(kelce.is_questionable)
 
 
+class TestSubjectBinding(unittest.TestCase):
+    """A status event belongs to its clause's subject, not every name nearby.
+
+    Two players in one sentence used to share whatever pattern the sentence
+    matched. The two real 2026 week-15 cases below both zeroed a player who
+    was healthy (Ewers: the starter; Evans: questionable only).
+    """
+
+    def setUp(self) -> None:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        self.extractor = RuleExtractor()
+
+    def _by_name(self, title: str, body: str = "") -> dict:
+        signals = self.extractor.extract({"title": title, "body_text": body})
+        return {s.player_name: s for s in signals}
+
+    def test_yahoo_ewers_starts_because_lawrence_is_out(self) -> None:
+        # Yahoo RSS 9a267c92-b454-394f-9c45-b23cd56c0892, verbatim.
+        by_name = self._by_name(
+            "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor "
+            "Lawrence concussion",
+            "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting "
+            "quarterback after Trevor Lawrence was ruled out due to a "
+            "concussion. Get to know Ewers.",
+        )
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        ewers = by_name.get("Quinn Ewers")
+        self.assertFalse(ewers is not None and ewers.is_ruled_out)
+
+    def test_pft_evans_questionable_lenoir_ruled_out(self) -> None:
+        # PFT headline, 2026-12-17, verbatim.
+        by_name = self._by_name(
+            "Mike Evans questionable, Deommodore Lenoir ruled out for "
+            "Thursday night",
+            "The 49ers have released their final injury report for Thursday "
+            "night's game against the Chargers.",
+        )
+        evans = by_name["Mike Evans"]
+        self.assertTrue(evans.is_questionable)
+        self.assertFalse(evans.is_ruled_out)
+        lenoir = by_name["Deommodore Lenoir"]
+        self.assertTrue(lenoir.is_ruled_out)
+
+    def test_reversed_lawrence_out_so_ewers_starts(self) -> None:
+        by_name = self._by_name("Trevor Lawrence is ruled out, so Quinn Ewers starts")
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        ewers = by_name.get("Quinn Ewers")
+        self.assertFalse(ewers is not None and ewers.is_ruled_out)
+
+    def test_reversed_ewers_starts_with_lawrence_ruled_out(self) -> None:
+        by_name = self._by_name("Quinn Ewers will start with Trevor Lawrence ruled out")
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        ewers = by_name["Quinn Ewers"]
+        self.assertFalse(ewers.is_ruled_out)
+        self.assertTrue(ewers.is_usage_boost)
+
+    def test_reversed_lenoir_ruled_out_semicolon_evans_questionable(self) -> None:
+        by_name = self._by_name(
+            "Deommodore Lenoir has been ruled out; Mike Evans is questionable"
+        )
+        self.assertTrue(by_name["Deommodore Lenoir"].is_ruled_out)
+        self.assertFalse(by_name["Deommodore Lenoir"].is_questionable)
+        self.assertTrue(by_name["Mike Evans"].is_questionable)
+        self.assertFalse(by_name["Mike Evans"].is_ruled_out)
+
+    def test_single_player_sentence_still_extracts(self) -> None:
+        by_name = self._by_name(
+            "Mike Evans, who hurt his hamstring Sunday, has been ruled out."
+        )
+        self.assertTrue(by_name["Mike Evans"].is_ruled_out)
+
+
 class TestPlayerSignalFormat(unittest.TestCase):
     """Verify signals match the PlayerSignal dataclass from extractor.py."""
 
