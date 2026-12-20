@@ -1388,7 +1388,7 @@ export async function POST(req: Request) {
 
       getMyWaiverTargets: tool({
         description:
-          "Get the best available free agents in the user's connected league, ranked by projection under the league's exact scoring. Each target notes which current starter they would upgrade over, or 'depth' otherwise. Use for waiver-wire and 'who should I pick up' questions — unlike generic rankings, these players are confirmed unrostered in their league.",
+          "Get the best available free agents in the user's connected league under the league's exact scoring. Default horizon='week': THIS WEEK's pick-ups ranked by league-scored weekly projection (projected_points) for the returned week — the same list as the site's My Week. horizon='season' is season-long research ranked by projected_season_points; use it only when the user asks about rest-of-season or dynasty value, and say it is a season ranking. Each target notes which current starter they would upgrade over, or 'depth' otherwise. These players are confirmed unrostered in their league. If the result has available=false, tell the user the weekly list is unavailable and why — do not substitute season or generic rankings as a this-week answer.",
         inputSchema: z.object({
           leagueId: z
             .string()
@@ -1397,44 +1397,103 @@ export async function POST(req: Request) {
               'Sleeper league_id — omit to use the primary connected league'
             ),
           position: z
-            .enum(['QB', 'RB', 'WR', 'TE', 'K'])
+            .enum(['QB', 'RB', 'WR', 'TE'])
             .optional()
-            .describe('Filter targets to one position')
+            .describe(
+              'Filter targets to one position (applied server-side before the top-20 cut)'
+            ),
+          horizon: z
+            .enum(['week', 'season'])
+            .default('week')
+            .describe(
+              "'week' for who to pick up this week (default); 'season' for season-long research"
+            )
         }),
-        execute: async ({ leagueId, position }) => {
+        execute: async ({ leagueId, position, horizon }) => {
           const league = resolveLeague(leagueId);
           if (!league) {
             return { found: false, message: noLeagueMessage };
           }
           type WaiversPayload = {
+            horizon: 'week' | 'season';
+            mode: 'weekly' | 'season' | 'unavailable';
+            season: number | null;
+            week: number | null;
+            position: string | null;
+            message: string | null;
+            unavailable_reason: string | null;
+            retryable: boolean;
             targets: Array<{
               player_name: string | null;
               position: string | null;
               team: string | null;
+              projected_points: number | null;
               projected_season_points: number | null;
-              vorp: number | null;
+              injury_status: string | null;
+              is_bye_week: boolean;
+              is_out: boolean;
               upgrades_over: string | null;
               upgrade_slot: string | null;
             }>;
           };
-          const params = new URLSearchParams({ user_id: league.user_id });
+          const params = new URLSearchParams({
+            user_id: league.user_id,
+            horizon
+          });
           if (league.season) params.set('season', league.season);
+          if (position) params.set('position', position);
           const result = await fastapiGet<WaiversPayload>(
             `/api/league/${encodeURIComponent(league.league_id)}/waivers?${params}`
           );
           if (!result.ok) {
             return { found: false, message: result.message };
           }
-          const targets = position
-            ? result.data.targets.filter((t) => t.position === position)
-            : result.data.targets;
-          return {
+          const data = result.data;
+          const base = {
             found: true,
             league_id: league.league_id,
             league_name: league.league_name,
             scoring_format: league.scoring_format_label,
+            horizon: data.horizon,
+            season: data.season,
+            week: data.week,
+            position: data.position
+          };
+          if (data.mode === 'unavailable') {
+            return {
+              ...base,
+              available: false,
+              reason: data.unavailable_reason,
+              retryable: data.retryable,
+              message: data.message,
+              targets: [],
+              target_count: 0
+            };
+          }
+          const weekly = data.horizon === 'week';
+          const targets = data.targets.map((t) => ({
+            player_name: t.player_name,
+            position: t.position,
+            team: t.team,
+            ...(weekly
+              ? {
+                  projected_points: t.projected_points,
+                  injury_status: t.injury_status,
+                  is_bye_week: t.is_bye_week,
+                  is_out: t.is_out
+                }
+              : { projected_season_points: t.projected_season_points }),
+            upgrades_over: t.upgrades_over,
+            upgrade_slot: t.upgrade_slot
+          }));
+          return {
+            ...base,
+            available: true,
             targets,
-            target_count: targets.length
+            target_count: targets.length,
+            note: weekly
+              ? `projected_points are league-scored projections for week ${data.week} of ${data.season} only.`
+              : 'projected_season_points are season-long totals (research, not a this-week answer).'
           };
         }
       }),

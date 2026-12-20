@@ -343,7 +343,11 @@ export interface RosterReportResponse {
   unmatched_player_ids: string[]
 }
 
-/** A single free-agent waiver target. */
+/**
+ * A single free-agent waiver target. Season-horizon targets fill
+ * `projected_season_points` / `vorp`; week-horizon targets fill
+ * `projected_points` / `floor` / `ceiling` and the injury/bye flags.
+ */
 export interface WaiverTarget {
   sleeper_player_id: string
   player_name: string | null
@@ -351,14 +355,33 @@ export interface WaiverTarget {
   team: string | null
   projected_season_points: number | null
   vorp: number | null
+  projected_points: number | null
+  floor: number | null
+  ceiling: number | null
+  injury_status: string | null
+  is_bye_week: boolean
+  is_out: boolean
   upgrades_over: string | null
   upgrade_slot: string | null
 }
+
+export type WaiverHorizon = 'week' | 'season'
 
 /** Response for GET /api/league/{league_id}/waivers. */
 export interface WaiversResponse {
   league_id: string
   user_id: string
+  /** The question answered: one NFL week's pick-ups, or season research. */
+  horizon: WaiverHorizon
+  /** 'unavailable' = weekly list asked for but the week's board is missing. */
+  mode: 'weekly' | 'season' | 'unavailable'
+  season: number | null
+  week: number | null
+  position: string | null
+  message: string | null
+  unavailable_reason: 'no_current_week' | 'weekly_board_missing' | null
+  /** True when retrying later may produce a weekly list. */
+  retryable: boolean
   roster_positions: string[]
   targets: WaiverTarget[]
 }

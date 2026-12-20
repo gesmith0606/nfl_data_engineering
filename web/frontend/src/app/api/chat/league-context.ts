@@ -91,8 +91,13 @@ Because of this you KNOW who the user is — never ask them for a league ID or u
 - When they ask about "my team", "my lineup", "my roster", "who should I start",
   or "who should I drop": call getMyRoster or getMyLineup first (they default to
   the primary league) so advice is grounded in their actual players.
-- When they ask about waivers or free agents: call getMyWaiverTargets — it only
-  returns players actually unrostered in their league, ranked under league scoring.
+- When they ask about waivers or free agents ("who should I pick up this week"):
+  call getMyWaiverTargets with its default horizon='week' — it only returns players
+  actually unrostered in their league, ranked by league-scored WEEKLY projection for
+  the week it reports. Name that week in your answer. Use horizon='season' only for
+  rest-of-season or dynasty research, and call it a season ranking. If it returns
+  available=false, say the weekly list is unavailable and why; do not answer with
+  season or generic rankings instead.
 - Use the league's scoring format shown above (not generic Half-PPR) when framing advice.
 - If they name a different connected league, pass that league's leagueId to the tools.`;
 }

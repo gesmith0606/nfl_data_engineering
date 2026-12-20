@@ -72,6 +72,7 @@ import type {
   SleeperLeague,
   SleeperUser,
   StarterSlot,
+  WaiverHorizon,
   WaiverTarget,
   WaiversResponse
 } from '@/lib/nfl/types';
@@ -579,7 +580,6 @@ function LeagueHome({
   onDisconnect: () => void;
 }) {
   const [report, setReport] = useState<RosterReportResponse | null>(null);
-  const [waivers, setWaivers] = useState<WaiversResponse | null>(null);
   const [prep, setPrep] = useState<LeagueDraftPrepResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -594,14 +594,12 @@ function LeagueHome({
 
     Promise.all([
       fetchLeagueRosterReport(league.league_id, league.user_id, seasonYear),
-      fetchLeagueWaivers(league.league_id, league.user_id, seasonYear),
       // Draft prep is best-effort: its absence must not take down the view.
       fetchLeagueDraftPrep(league.league_id, league.user_id, seasonYear).catch(() => null)
     ])
-      .then(([r, w, p]) => {
+      .then(([r, p]) => {
         if (!cancelled) {
           setReport(r);
-          setWaivers(w);
           setPrep(p);
         }
       })
@@ -732,8 +730,9 @@ function LeagueHome({
           {/* Roster report tab */}
           {!error && !isEmptyRoster && tab === 'report' && report && <RosterReportView report={report} />}
 
-          {/* Waivers tab */}
-          {!error && !isEmptyRoster && tab === 'waivers' && waivers && <WaiversView waivers={waivers} />}
+          {/* Waivers tab — owns its fetch so Retry / horizon switches don't
+              reload the whole view */}
+          {!error && !isEmptyRoster && tab === 'waivers' && <WaiversView league={league} />}
         </div>
       </DataLoadReveal>
     </div>
@@ -1154,47 +1153,150 @@ function RosterReportView({ report }: { report: RosterReportResponse }) {
 // Waivers view
 // ---------------------------------------------------------------------------
 
-const waiverColumns: BroadcastColumn<WaiverTarget>[] = [
-  {
-    key: 'player',
-    header: 'Player',
-    sticky: true,
-    accessor: (t) => playerCell(t.player_name, t.position, t.team)
-  },
-  {
-    key: 'pts',
-    header: 'Pts',
-    align: 'right',
-    cellClassName: `font-semibold tabular-nums ${SUCCESS_TEXT}`,
-    accessor: (t) => fmtPts(t.projected_season_points)
-  },
-  {
-    key: 'note',
-    header: '',
-    accessor: (t) =>
-      t.upgrades_over ? (
-        <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
-          upgrades over {t.upgrades_over}
-        </span>
-      ) : (
-        <span className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>depth</span>
-      )
-  }
-];
+function buildWaiverColumns(horizon: WaiverHorizon, week: number | null): BroadcastColumn<WaiverTarget>[] {
+  const weekly = horizon === 'week';
+  return [
+    {
+      key: 'player',
+      header: 'Player',
+      sticky: true,
+      accessor: (t) => playerCell(t.player_name, t.position, t.team)
+    },
+    {
+      key: 'pts',
+      header: weekly ? (week ? `Wk ${week} Pts` : 'Week Pts') : 'Season Pts',
+      align: 'right',
+      cellClassName: `font-semibold tabular-nums ${SUCCESS_TEXT}`,
+      accessor: (t) => fmtPts(weekly ? t.projected_points : t.projected_season_points)
+    },
+    {
+      key: 'note',
+      header: '',
+      accessor: (t) =>
+        t.upgrades_over ? (
+          <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
+            upgrades over {t.upgrades_over}
+          </span>
+        ) : (
+          <span className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>depth</span>
+        )
+    }
+  ];
+}
 
-function WaiversView({ waivers }: { waivers: WaiversResponse }) {
+/**
+ * Waiver Targets tab. In season the backend answers for the current week
+ * with the same ranking My Week uses; season-long research is a separate,
+ * explicitly labelled horizon. A missing weekly board shows an unavailable
+ * state with Retry — never a season list standing in for the week.
+ */
+function WaiversView({ league }: { league: ConnectedLeague }) {
+  const [data, setData] = useState<WaiversResponse | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  // undefined = backend default (this week in season, season otherwise)
+  const [horizon, setHorizon] = useState<WaiverHorizon | undefined>(undefined);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    setLoading(true);
+    setError(null);
+    const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
+    fetchLeagueWaivers(league.league_id, league.user_id, seasonYear, horizon)
+      .then((d) => {
+        if (!cancelled) setData(d);
+      })
+      .catch((err: unknown) => {
+        if (!cancelled) {
+          const msg = err instanceof Error ? err.message : String(err);
+          setError(`Failed to load waiver targets: ${msg}`);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [league.league_id, league.user_id, league.season, horizon, attempt]);
+
+  const retry = () => setAttempt((n) => n + 1);
+
   return (
-    <div className='space-y-2'>
-      <div className='text-xs text-muted-foreground'>
-        Top {waivers.targets.length} available free agents ranked by league-scored season projection
-      </div>
-      <BroadcastTable
-        columns={waiverColumns}
-        rows={waivers.targets}
-        getRowId={(t) => t.sleeper_player_id}
-        emptyMessage='No waiver targets available. All projected players may already be rostered.'
-      />
-    </div>
+    <DataLoadReveal loading={loading} skeleton={<TableSkeleton rows={8} />}>
+      {error ? (
+        <BroadcastPanel railColor='var(--danger)' className='space-y-3 p-4'>
+          <p className={`text-sm ${DANGER_TEXT}`}>{error}</p>
+          <Button type='button' variant='outline' size='sm' onClick={retry} className={`min-h-[44px] ${WC_OUTLINE_BUTTON}`}>
+            Retry
+          </Button>
+        </BroadcastPanel>
+      ) : !data ? null : data.mode === 'unavailable' ? (
+        <BroadcastPanel railColor='var(--wc-yellow,#ffd84d)' className='space-y-3 p-6 text-center'>
+          <p className='text-sm font-medium'>
+            {data.week ? `Week ${data.week} waiver targets unavailable` : 'Weekly waiver targets unavailable'}
+          </p>
+          <p className='text-sm text-muted-foreground'>
+            {data.message ?? 'Weekly projections are not available for this week yet.'}
+          </p>
+          <div className='flex flex-wrap justify-center gap-2'>
+            {data.retryable && (
+              <Button type='button' variant='outline' size='sm' onClick={retry} className={`min-h-[44px] ${WC_OUTLINE_BUTTON}`}>
+                Retry
+              </Button>
+            )}
+            <Button
+              type='button'
+              variant='outline'
+              size='sm'
+              onClick={() => setHorizon('season')}
+              className={`min-h-[44px] ${WC_OUTLINE_BUTTON}`}
+            >
+              View season-long research instead
+            </Button>
+          </div>
+        </BroadcastPanel>
+      ) : (
+        <div className='space-y-2'>
+          <div className='flex flex-wrap items-center justify-between gap-2'>
+            <div className='text-xs text-muted-foreground'>
+              {data.horizon === 'week'
+                ? `Top ${data.targets.length} available free agents for Week ${data.week ?? '?'}, ranked by league-scored weekly projection`
+                : `Season-long research: top ${data.targets.length} available free agents ranked by league-scored season projection — not a this-week answer`}
+            </div>
+            {data.horizon === 'season' && horizon === 'season' && (
+              <Button
+                type='button'
+                variant='outline'
+                size='sm'
+                onClick={() => setHorizon(undefined)}
+                className={`min-h-[44px] ${WC_OUTLINE_BUTTON}`}
+              >
+                Back to this week
+              </Button>
+            )}
+            {data.horizon === 'week' && (
+              <Button
+                type='button'
+                variant='outline'
+                size='sm'
+                onClick={() => setHorizon('season')}
+                className={`min-h-[44px] ${WC_OUTLINE_BUTTON}`}
+              >
+                Season-long research
+              </Button>
+            )}
+          </div>
+          <BroadcastTable
+            columns={buildWaiverColumns(data.horizon, data.week)}
+            rows={data.targets}
+            getRowId={(t) => t.sleeper_player_id}
+            emptyMessage='No waiver targets available. All projected players may already be rostered.'
+          />
+        </div>
+      )}
+    </DataLoadReveal>
   );
 }
 
