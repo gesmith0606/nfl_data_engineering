@@ -29,6 +29,7 @@ import pandas as pd
 # src/ is importable via the web.api package bootstrap (web/api/__init__.py) --
 # same convention game_service.py uses for game_archive.
 from game_archive import get_player_game_log
+from board_selection import generated_at
 from board_selection import scoring_board as _shared_scoring_board
 
 from ..config import (
@@ -61,7 +62,8 @@ def _comparison_delta(row) -> Optional[float]:
 class ProjectionMetaInfo:
     """Upstream metadata for a projection read.
 
-    ``data_as_of`` is the ISO 8601 UTC mtime of the most recent parquet for
+    ``data_as_of`` is the ISO 8601 UTC generation time (filename timestamp,
+    else mtime) of the most recent parquet for
     the requested ``(season, week)``. ``source_path`` is the project-relative
     path to that parquet. Both are ``None`` when the PostgreSQL backend
     served the query (no filesystem origin).
@@ -139,9 +141,14 @@ def _project_relative(path: Path) -> str:
         return str(path)
 
 
-def _iso_utc(mtime: float) -> str:
-    """Convert a POSIX mtime to an ISO 8601 UTC timestamp."""
-    return datetime.fromtimestamp(mtime, tz=timezone.utc).isoformat()
+def _data_as_of(path: Path) -> Optional[str]:
+    """ISO 8601 UTC generation time of *path*: its filename timestamp, else mtime.
+
+    mtime alone is wrong in deployment: a fresh clone stamps every file with
+    clone time.
+    """
+    ts = generated_at(path)
+    return ts.isoformat() if ts is not None else None
 
 
 # ---------------------------------------------------------------------------
@@ -165,23 +172,10 @@ def _weekly_file_is_stale(parquet_path: Path) -> bool:
     build time, so mtime equals build time and would make every committed
     file — however old its contents — look fresh.
     """
-    file_ts: Optional[datetime] = None
-    m = _FILENAME_TS_RE.search(parquet_path.name)
-    if m:
-        try:
-            file_ts = datetime.strptime(m.group(1), "%Y%m%d_%H%M%S").replace(
-                tzinfo=timezone.utc
-            )
-        except ValueError:
-            file_ts = None
+    file_ts = generated_at(parquet_path)
     if file_ts is None:
-        try:
-            file_ts = datetime.fromtimestamp(
-                parquet_path.stat().st_mtime, tz=timezone.utc
-            )
-        except OSError:
-            # File vanished between discovery and stat — treat as stale.
-            return True
+        # File vanished between discovery and stat — treat as stale.
+        return True
     age = datetime.now(tz=timezone.utc) - file_ts
     return age > timedelta(days=WEEKLY_STALENESS_THRESHOLD_DAYS)
 
@@ -468,7 +462,7 @@ def get_projection_meta(
             return ProjectionMetaInfo(
                 season=season,
                 week=week,
-                data_as_of=_iso_utc(preseason_path.stat().st_mtime),
+                data_as_of=_data_as_of(preseason_path),
                 source_path=_project_relative(preseason_path),
                 source="preseason_fallback",
                 latest_available_week=latest_week,
@@ -479,11 +473,10 @@ def get_projection_meta(
             season=season, week=week, data_as_of=None, source_path=None
         )
 
-    mtime = parquet_path.stat().st_mtime
     return ProjectionMetaInfo(
         season=season,
         week=week,
-        data_as_of=_iso_utc(mtime),
+        data_as_of=_data_as_of(parquet_path),
         source_path=_project_relative(parquet_path),
     )
 
@@ -539,7 +532,7 @@ def get_latest_week(season: int) -> ProjectionMetaInfo:
 
     best_week: Optional[int] = None
     best_path: Optional[Path] = None
-    best_mtime: float = -1.0
+    best_as_of: Optional[str] = None
     for week_dir in season_dir.glob("week=*"):
         try:
             week_num = int(week_dir.name.split("=", 1)[1])
@@ -549,14 +542,13 @@ def get_latest_week(season: int) -> ProjectionMetaInfo:
         if parquet_path is None:
             continue
         if best_week is None or week_num > best_week:
-            try:
-                mtime = parquet_path.stat().st_mtime
-            except OSError:
+            as_of = _data_as_of(parquet_path)
+            if as_of is None:
                 # Race: file deleted between glob and stat. Skip silently.
                 continue
             best_week = week_num
             best_path = parquet_path
-            best_mtime = mtime
+            best_as_of = as_of
 
     if best_week is None or best_path is None:
         return _latest_week_preseason_fallback(season)
@@ -564,7 +556,7 @@ def get_latest_week(season: int) -> ProjectionMetaInfo:
     return ProjectionMetaInfo(
         season=season,
         week=best_week,
-        data_as_of=_iso_utc(best_mtime),
+        data_as_of=best_as_of,
         source_path=_project_relative(best_path),
     )
 
@@ -585,14 +577,10 @@ def _latest_week_preseason_fallback(season: int) -> ProjectionMetaInfo:
         return ProjectionMetaInfo(
             season=season, week=None, data_as_of=None, source_path=None  # type: ignore[arg-type]
         )
-    try:
-        mtime: Optional[float] = preseason_path.stat().st_mtime
-    except OSError:
-        mtime = None
     return ProjectionMetaInfo(
         season=season,
         week=1,
-        data_as_of=_iso_utc(mtime) if mtime is not None else None,
+        data_as_of=_data_as_of(preseason_path),
         source_path=_project_relative(preseason_path),
         # Future-safe: LatestWeekResponse doesn't serialise source today,
         # but if it ever does this path must not claim to be "weekly".

@@ -8,11 +8,12 @@ Supports two data backends:
 
 import logging
 from dataclasses import dataclass
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
 import pandas as pd
+
+from board_selection import generated_at
 
 from ..config import GOLD_PREDICTIONS_DIR
 from ..db import get_connection, is_db_enabled
@@ -34,8 +35,13 @@ class PredictionMetaInfo:
     source_path: Optional[str]
 
 
-def _iso_utc(mtime: float) -> str:
-    return datetime.fromtimestamp(mtime, tz=timezone.utc).isoformat()
+def _data_as_of(path: Path) -> Optional[str]:
+    """ISO 8601 UTC generation time: filename timestamp, else mtime.
+
+    mtime alone is wrong in deployment (a fresh clone stamps every file).
+    """
+    ts = generated_at(path)
+    return ts.isoformat() if ts is not None else None
 
 
 def _project_relative(path: Path) -> str:
@@ -150,9 +156,7 @@ def get_predictions(season: int, week: int) -> pd.DataFrame:
             logger.debug("Using PostgreSQL backend for predictions")
             return _get_predictions_db(season, week)
         except Exception as exc:
-            logger.warning(
-                "PostgreSQL read failed (%s); falling back to Parquet", exc
-            )
+            logger.warning("PostgreSQL read failed (%s); falling back to Parquet", exc)
     logger.debug("Using Parquet backend for predictions")
     return _get_predictions_parquet(season, week)
 
@@ -231,15 +235,14 @@ def get_latest_week(season: Optional[int] = None) -> PredictionMetaInfo:
             parquet_path = _latest_parquet(week_dir)
             if parquet_path is None:
                 continue
-            try:
-                mtime = parquet_path.stat().st_mtime
-            except OSError:
+            as_of = _data_as_of(parquet_path)
+            if as_of is None:
                 continue
 
             candidate = PredictionMetaInfo(
                 season=season_num,
                 week=week_num,
-                data_as_of=_iso_utc(mtime),
+                data_as_of=as_of,
                 source_path=_project_relative(parquet_path),
             )
             if best is None or (candidate.season, candidate.week or 0) > (

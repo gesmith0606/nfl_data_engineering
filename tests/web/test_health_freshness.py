@@ -9,7 +9,6 @@ import pytest
 
 from web.api.routers import health_freshness
 from web.api.routers.health_freshness import (
-    FreshDataset,
     FreshnessResponse,
     age_in_hours,
     extract_timestamp_from_filename,
@@ -60,9 +59,7 @@ def test_age_in_hours():
 def test_extract_timestamp_from_filename():
     """Test filename timestamp extraction."""
     # Valid timestamp
-    dt = extract_timestamp_from_filename(
-        "projections_20260606_123045.parquet"
-    )
+    dt = extract_timestamp_from_filename("projections_20260606_123045.parquet")
     assert dt is not None
     assert dt.year == 2026
     assert dt.month == 6
@@ -111,8 +108,13 @@ def test_freshness_no_data_in_season(tmp_data_root, monkeypatch):
     assert resp.sentiment.stale is True
 
 
-def test_freshness_recent_projections(tmp_data_root):
-    """Test freshness when projections are recent."""
+def test_freshness_recent_projections(tmp_data_root, monkeypatch):
+    """Test freshness when projections are recent (off-season flat scan).
+
+    Pinned off-season: in season the check reads the expected week's board
+    instead (see the finding-9 tests below).
+    """
+    monkeypatch.setattr(health_freshness, "is_in_season", lambda: False)
     # Create a fresh projection file
     now = datetime.now(tz=timezone.utc)
     filename = f"projections_{now.strftime('%Y%m%d_%H%M%S')}.parquet"
@@ -134,6 +136,7 @@ def test_freshness_recent_projections(tmp_data_root):
 
 def test_freshness_stale_projections_preseason(tmp_data_root, monkeypatch):
     """Test staleness detection in preseason (7-day threshold)."""
+
     # Fake the season check to be preseason (April)
     def fake_is_in_season():
         return False
@@ -164,40 +167,32 @@ def test_freshness_stale_projections_preseason(tmp_data_root, monkeypatch):
 
 
 def test_freshness_stale_projections_in_season(tmp_data_root, monkeypatch):
-    """Test staleness detection in-season (26-hour threshold)."""
+    """In season the expected week's board goes stale after one weekly cycle.
 
-    def fake_is_in_season():
-        return True
-
-    monkeypatch.setattr(
-        "web.api.routers.health_freshness.is_in_season",
-        fake_is_in_season,
+    The board is published weekly (Tuesday cron), so the threshold is 8 days,
+    not the 26h used for daily datasets.
+    """
+    monkeypatch.setattr(health_freshness, "is_in_season", lambda: True)
+    today = datetime.now(tz=timezone.utc).date()
+    _write_schedule(
+        tmp_data_root,
+        today.year,
+        {14: today - timedelta(days=6), 15: today + timedelta(days=2)},
     )
-
-    # Create projection file 27 hours old
-    old_time = datetime.now(tz=timezone.utc) - timedelta(hours=27)
-    filename = f"projections_{old_time.strftime('%Y%m%d_%H%M%S')}.parquet"
-    proj_file = tmp_data_root / "gold" / "projections" / filename
-
-    proj_file.write_bytes(b"PAR1")
-    import os
-
-    os.utime(proj_file, (old_time.timestamp(), old_time.timestamp()))
+    old_time = datetime.now(tz=timezone.utc) - timedelta(days=9)
+    _write_weekly_boards(tmp_data_root, today.year, 15, old_time)
 
     resp = get_freshness()
 
     assert resp.projections.age_hours is not None
-    assert resp.projections.age_hours > 26  # > 26 hours
+    assert resp.projections.age_hours > 8 * 24
     assert resp.projections.stale is True
     assert resp.overall_stale is True
 
 
 def test_freshness_rankings_json(tmp_data_root):
     """Test rankings freshness detection on JSON files."""
-    now = datetime.now(tz=timezone.utc)
-    rankings_file = (
-        tmp_data_root / "external" / "sleeper_rankings.json"
-    )
+    rankings_file = tmp_data_root / "external" / "sleeper_rankings.json"
 
     rankings_file.write_text(json.dumps({"test": "data"}))
 
@@ -239,24 +234,24 @@ def test_freshness_sentiment_non_blocking_in_season(tmp_data_root, monkeypatch):
         fake_is_in_season,
     )
 
-    # Add fresh projections and predictions to pass blocking thresholds
+    # Add fresh projections and predictions for the expected week to pass
+    # the blocking thresholds.
     now = datetime.now(tz=timezone.utc)
-
-    proj_file = (
-        tmp_data_root
-        / "gold"
-        / "projections"
-        / f"proj_{now.strftime('%Y%m%d_%H%M%S')}.parquet"
+    today = now.date()
+    _write_schedule(
+        tmp_data_root,
+        today.year,
+        {14: today - timedelta(days=6), 15: today + timedelta(days=2)},
     )
-    proj_file.write_bytes(b"PAR1")
-
-    pred_file = (
+    _write_weekly_boards(tmp_data_root, today.year, 15, now)
+    _touch(
         tmp_data_root
         / "gold"
         / "predictions"
+        / f"season={today.year}"
+        / "week=15"
         / f"pred_{now.strftime('%Y%m%d_%H%M%S')}.parquet"
     )
-    pred_file.write_bytes(b"PAR1")
 
     rank_file = tmp_data_root / "external" / "sleeper_rankings.json"
     rank_file.write_text("{}")
@@ -296,8 +291,9 @@ def test_freshness_generated_at_is_recent(tmp_data_root):
     assert delta < 1.0
 
 
-def test_freshness_multiple_files_picks_newest(tmp_data_root):
-    """Test that multiple files are scanned and newest is selected."""
+def test_freshness_multiple_files_picks_newest(tmp_data_root, monkeypatch):
+    """Test that multiple files are scanned and newest is selected (off-season)."""
+    monkeypatch.setattr(health_freshness, "is_in_season", lambda: False)
     # Create 3 projection files at different times
     base_time = datetime.now(tz=timezone.utc)
 
@@ -355,3 +351,209 @@ def test_freshness_endpoint_integration():
         dataset = data[dataset_name]
         assert "age_hours" in dataset or dataset["age_hours"] is None
         assert isinstance(dataset["stale"], bool)
+
+
+# ---------------------------------------------------------------------------
+# Audit 2026-12-20 finding 9: in season, check the EXPECTED week's board, and
+# measure each dataset against its own job's cadence.
+# ---------------------------------------------------------------------------
+
+
+def _write_schedule(root: Path, season: int, weeks: dict) -> None:
+    """Write a minimal schedule parquet: {week: gameday (date)}."""
+    import pandas as pd
+
+    sched_dir = root / "bronze" / "schedules" / f"season={season}"
+    sched_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(
+        {
+            "game_type": ["REG"] * len(weeks),
+            "week": list(weeks),
+            "gameday": [d.isoformat() for d in weeks.values()],
+        }
+    ).to_parquet(sched_dir / "schedules_20260801_000000.parquet", index=False)
+
+
+def _touch(path: Path, mtime: Optional[datetime] = None) -> Path:
+    import os
+
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(b"PAR1")
+    if mtime is not None:
+        os.utime(path, (mtime.timestamp(), mtime.timestamp()))
+    return path
+
+
+def _ts(dt: datetime) -> str:
+    return dt.strftime("%Y%m%d_%H%M%S")
+
+
+@pytest.fixture
+def in_season_week15(tmp_data_root, monkeypatch):
+    """In season; the schedule says week 15 is the upcoming week."""
+    monkeypatch.setattr(health_freshness, "is_in_season", lambda: True)
+    today = datetime.now(tz=timezone.utc).date()
+    season = today.year
+    _write_schedule(
+        tmp_data_root,
+        season,
+        {14: today - timedelta(days=6), 15: today + timedelta(days=2)},
+    )
+    return season
+
+
+def _write_weekly_boards(root: Path, season: int, week: int, made: datetime) -> None:
+    week_dir = root / "gold" / "projections" / f"season={season}" / f"week={week}"
+    for fmt in ("half_ppr", "ppr", "standard"):
+        _touch(week_dir / f"projections_{fmt}_{_ts(made)}.parquet")
+
+
+def test_fresh_clone_reports_expected_weekly_board_not_preseason(
+    tmp_data_root, in_season_week15
+):
+    """A newer preseason file must not stand in for the week's board.
+
+    Fresh-clone layout: every file shares one mtime (clone time). The weekly
+    board for the expected week is 3 days old by its filename; the preseason
+    file was written today. The check must report the weekly board, aged by
+    its filename timestamp.
+    """
+    now = datetime.now(tz=timezone.utc)
+    clone_time = now
+    season = in_season_week15
+    made = now - timedelta(days=3)
+    week_dir = tmp_data_root / "gold" / "projections" / f"season={season}" / "week=15"
+    for fmt in ("half_ppr", "ppr", "standard"):
+        _touch(week_dir / f"projections_{fmt}_{_ts(made)}.parquet", clone_time)
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "projections"
+        / "preseason"
+        / f"season={season}"
+        / f"season_proj_half_ppr_{_ts(now)}.parquet",
+        clone_time,
+    )
+
+    resp = get_freshness()
+
+    assert resp.projections.newest_file == f"projections_half_ppr_{_ts(made)}.parquet"
+    assert 71 < resp.projections.age_hours < 73
+    # Weekly cadence: a 3-day-old board for the expected week is on time.
+    assert resp.projections.stale is False
+
+
+def test_missing_expected_weekly_board_is_stale_despite_fresh_preseason(
+    tmp_data_root, in_season_week15
+):
+    """Week 14's board exists, week 15's doesn't: stale, never masked."""
+    now = datetime.now(tz=timezone.utc)
+    season = in_season_week15
+    _write_weekly_boards(tmp_data_root, season, 14, now - timedelta(days=6))
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "projections"
+        / "preseason"
+        / f"season={season}"
+        / f"season_proj_half_ppr_{_ts(now)}.parquet"
+    )
+
+    resp = get_freshness()
+
+    assert resp.projections.stale is True
+    assert resp.projections.newest_file is None
+    assert resp.projections.age_hours is None
+    assert "week 15" in (resp.projections.detail or "")
+    assert resp.overall_stale is True
+
+
+def test_missing_derived_format_is_stale(tmp_data_root, in_season_week15):
+    """half_ppr published but ppr/standard missing for the week: stale."""
+    now = datetime.now(tz=timezone.utc)
+    season = in_season_week15
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "projections"
+        / f"season={season}"
+        / "week=15"
+        / f"projections_half_ppr_{_ts(now)}.parquet"
+    )
+
+    resp = get_freshness()
+
+    assert resp.projections.stale is True
+    assert "ppr" in (resp.projections.detail or "")
+
+
+def test_weekly_predictions_three_days_old_not_stale(tmp_data_root, in_season_week15):
+    """Predictions run weekly (Tuesday cron): 3 days old is on schedule."""
+    made = datetime.now(tz=timezone.utc) - timedelta(days=3)
+    season = in_season_week15
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "predictions"
+        / f"season={season}"
+        / "week=15"
+        / f"predictions_{_ts(made)}.parquet"
+    )
+
+    resp = get_freshness()
+
+    assert resp.predictions.stale is False
+    assert 71 < resp.predictions.age_hours < 73
+
+
+def test_weekly_predictions_zero_padded_week_dir(tmp_data_root, in_season_week15):
+    """Prediction partitions exist as both week=7 and week=07."""
+    made = datetime.now(tz=timezone.utc) - timedelta(days=1)
+    season = in_season_week15
+    today = made.date() + timedelta(days=1)
+    _write_schedule(
+        tmp_data_root,
+        season,
+        {6: today - timedelta(days=6), 7: today + timedelta(days=2)},
+    )
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "predictions"
+        / f"season={season}"
+        / "week=07"
+        / f"predictions_{_ts(made)}.parquet"
+    )
+    assert get_freshness().predictions.stale is False
+
+
+def test_weekly_predictions_for_previous_week_only_is_stale(
+    tmp_data_root, in_season_week15
+):
+    """A fresh file for the wrong week does not satisfy the expected week."""
+    made = datetime.now(tz=timezone.utc) - timedelta(hours=1)
+    season = in_season_week15
+    _touch(
+        tmp_data_root
+        / "gold"
+        / "predictions"
+        / f"season={season}"
+        / "week=14"
+        / f"predictions_{_ts(made)}.parquet"
+    )
+
+    assert get_freshness().predictions.stale is True
+
+
+def test_daily_dataset_30h_old_in_season_is_stale(tmp_data_root, in_season_week15):
+    """Odds/sentiment are daily jobs: 30h without a file is stale."""
+    old = datetime.now(tz=timezone.utc) - timedelta(hours=30)
+    _touch(
+        tmp_data_root / "bronze" / "odds_api" / "snapshots" / f"odds_{_ts(old)}.parquet"
+    )
+    _touch(tmp_data_root / "gold" / "sentiment" / f"sentiment_{_ts(old)}.parquet")
+
+    resp = get_freshness()
+
+    assert resp.odds.stale is True
+    assert resp.sentiment.stale is True

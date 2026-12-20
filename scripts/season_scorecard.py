@@ -36,13 +36,11 @@ survives past the CI run that produced it.
 from __future__ import annotations
 
 import argparse
-import datetime as dt
 import glob
 import logging
 import os
 import sys
 from typing import Iterable, List, Optional, Tuple
-from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
@@ -54,9 +52,12 @@ for _p in (os.path.join(_ROOT, "src"), _ROOT):
         sys.path.insert(0, _p)
 
 from board_selection import (  # noqa: E402
+    consensus_snapshots,
     filename_timestamp,
     missing_board_reason,
+    pick_snapshot,
     scoring_board,
+    team_kickoffs_utc,
 )
 from consensus_metrics import CONSENSUS_MIN_PTS, CONSENSUS_POSITIONS  # noqa: E402
 from game_archive import _load_schedules  # noqa: E402
@@ -68,7 +69,6 @@ MIN_GROUP_FOR_SPEARMAN = (
     10  # same floor as consensus_metrics.compute_spearman_rank_corr
 )
 POS_ORDER = CONSENSUS_POSITIONS + ["ALL"]
-_ET = ZoneInfo("America/New_York")  # nflverse schedule times are US Eastern wall clock
 PUBLISHED_SUBDIR = "projections"
 
 
@@ -114,52 +114,6 @@ def load_board(
     return df
 
 
-def consensus_snapshots(
-    data_root: str, season: int, week: int, scoring: str, source: str = "sleeper"
-) -> List[pd.DataFrame]:
-    """Every Silver consensus snapshot for a week, oldest capture first.
-
-    Each frame is ``player_id, week, consensus, consensus_capture_utc``. The capture
-    time is the source rows' ``projected_at`` (when the source was fetched), not the
-    Silver filename: Silver files are re-processed later (2026 weeks 1-3 were all
-    rewritten on 09-23 from captures taken before each week's games).
-    """
-    out = []
-    pat = os.path.join(
-        data_root,
-        "silver",
-        "external_projections",
-        f"season={season}",
-        f"week={week:02d}",
-        "*.parquet",
-    )
-    for f in sorted(glob.glob(pat)):
-        df = pd.read_parquet(f)
-        if "source" in df.columns:
-            df = df[df["source"] == source]
-        if "scoring_format" in df.columns:
-            df = df[df["scoring_format"] == scoring]
-        df = df.dropna(subset=["player_id"])
-        if df.empty:
-            continue
-        if "projected_at" in df.columns and df["projected_at"].notna().any():
-            captured = pd.to_datetime(
-                df["projected_at"], utc=True, errors="coerce"
-            ).max()
-        else:
-            ts = filename_timestamp(f)
-            captured = pd.Timestamp(ts) if ts else pd.NaT
-        if pd.isna(captured):
-            logger.warning("%s: no capture time, ignored", f)
-            continue
-        df = df.rename(columns={"projected_points": "consensus"})
-        df = df.sort_values("consensus", ascending=False).drop_duplicates("player_id")
-        df["week"] = week
-        df["consensus_capture_utc"] = captured
-        out.append(df[["player_id", "week", "consensus", "consensus_capture_utc"]])
-    return sorted(out, key=lambda d: d["consensus_capture_utc"].iloc[0])
-
-
 def load_consensus(
     data_root: str,
     season: int,
@@ -171,53 +125,6 @@ def load_consensus(
     """Latest consensus snapshot captured before ``as_of`` (latest overall when None)."""
     snaps = consensus_snapshots(data_root, season, week, scoring, source)
     return pick_snapshot(snaps, as_of)
-
-
-def pick_snapshot(
-    snaps: List[pd.DataFrame], as_of: Optional[pd.Timestamp]
-) -> pd.DataFrame:
-    """Newest snapshot whose capture time is strictly before ``as_of``."""
-    ok = [
-        s for s in snaps if as_of is None or s["consensus_capture_utc"].iloc[0] < as_of
-    ]
-    return (
-        ok[-1]
-        if ok
-        else pd.DataFrame(
-            columns=["player_id", "week", "consensus", "consensus_capture_utc"]
-        )
-    )
-
-
-def team_kickoffs_utc(schedule: pd.DataFrame, week: int) -> dict:
-    """``team -> kickoff (UTC)`` for ``week``.
-
-    nflverse ``gameday``/``gametime`` are US Eastern wall-clock times; ZoneInfo applies
-    EDT or EST for that date, so a September 13:00 is 17:00Z and a December one 18:00Z.
-    A game row without a readable date/time is skipped (its players are excluded).
-    """
-    out = {}
-    if schedule is None or schedule.empty:
-        return out
-    for row in schedule[schedule["week"] == week].itertuples(index=False):
-        try:
-            day = dt.date.fromisoformat(str(row.gameday)[:10])
-            hh, mm = str(row.gametime).split(":")[:2]
-            ko = dt.datetime(day.year, day.month, day.day, int(hh), int(mm), tzinfo=_ET)
-        except (ValueError, TypeError, AttributeError):
-            logger.warning(
-                "week %s %s@%s: unreadable kickoff (%r %r)",
-                week,
-                row.away_team,
-                row.home_team,
-                row.gameday,
-                row.gametime,
-            )
-            continue
-        ts = pd.Timestamp(ko).tz_convert("UTC")
-        out[str(row.home_team)] = ts
-        out[str(row.away_team)] = ts
-    return out
 
 
 def load_actuals(data_root: str, season: int, scoring: str) -> pd.DataFrame:

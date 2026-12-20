@@ -111,9 +111,7 @@ class TestFallbackTriggers:
     def test_missing_weekly_file_falls_back_to_preseason(self, gold_dir):
         _write_preseason(gold_dir, CURRENT_YEAR)
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Preseason QB", "Preseason RB"}
 
@@ -121,9 +119,7 @@ class TestFallbackTriggers:
         _write_weekly(gold_dir, CURRENT_YEAR, 1, stale=True)
         _write_preseason(gold_dir, CURRENT_YEAR)
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert "Preseason QB" in set(df["player_name"])
         assert "Weekly QB" not in set(df["player_name"])
@@ -132,26 +128,20 @@ class TestFallbackTriggers:
         _write_weekly(gold_dir, CURRENT_YEAR, 1, stale=False)
         _write_preseason(gold_dir, CURRENT_YEAR)
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Weekly QB", "Weekly RB"}
 
     def test_stale_weekly_without_preseason_serves_stale_file(self, gold_dir):
         _write_weekly(gold_dir, CURRENT_YEAR, 1, stale=True)
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Weekly QB", "Weekly RB"}
 
     def test_missing_weekly_without_preseason_raises(self, gold_dir):
         with pytest.raises(FileNotFoundError):
-            ps.get_projections(
-                season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-            )
+            ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
 
 class TestHistoricalSeasonsExempt:
@@ -159,9 +149,7 @@ class TestHistoricalSeasonsExempt:
         _write_weekly(gold_dir, PAST_SEASON, 10, stale=True)
         _write_preseason(gold_dir, PAST_SEASON)
 
-        df = ps.get_projections(
-            season=PAST_SEASON, week=10, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=PAST_SEASON, week=10, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Weekly QB", "Weekly RB"}
 
@@ -169,9 +157,7 @@ class TestHistoricalSeasonsExempt:
         _write_preseason(gold_dir, PAST_SEASON)
 
         with pytest.raises(FileNotFoundError):
-            ps.get_projections(
-                season=PAST_SEASON, week=10, scoring_format="half_ppr"
-            )
+            ps.get_projections(season=PAST_SEASON, week=10, scoring_format="half_ppr")
 
 
 # ---------------------------------------------------------------------------
@@ -183,9 +169,7 @@ class TestFallbackResponseShape:
     def test_fallback_normalizes_to_weekly_schema(self, gold_dir):
         _write_preseason(gold_dir, CURRENT_YEAR)
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         # projected_season_points renamed; season/week stamped from request
         assert "projected_points" in df.columns
@@ -258,9 +242,7 @@ class TestLatestParquetSelection:
         os.utime(old, (clone_time, clone_time))
         os.utime(new, (clone_time, clone_time))
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Preseason QB", "Preseason RB"}
 
@@ -279,8 +261,86 @@ class TestLatestParquetSelection:
             week_dir / "projections_standard_20260612_110000.parquet", index=False
         )
 
-        df = ps.get_projections(
-            season=CURRENT_YEAR, week=1, scoring_format="half_ppr"
-        )
+        df = ps.get_projections(season=CURRENT_YEAR, week=1, scoring_format="half_ppr")
 
         assert set(df["player_name"]) == {"Weekly QB", "Weekly RB"}
+
+
+# ---------------------------------------------------------------------------
+# Audit 2026-12-20 finding 9: data_as_of comes from the filename timestamp,
+# not mtime (a fresh clone gives every file the clone-time mtime).
+# ---------------------------------------------------------------------------
+
+
+def _clone_mtime(*paths: Path) -> None:
+    clone_time = time.time()
+    for p in paths:
+        os.utime(p, (clone_time, clone_time))
+
+
+class TestDataAsOfFromFilename:
+    def test_projection_meta_weekly(self, gold_dir):
+        week_dir = gold_dir / f"season={CURRENT_YEAR}" / "week=3"
+        week_dir.mkdir(parents=True)
+        path = week_dir / "projections_half_ppr_20261216_023816.parquet"
+        _weekly_df(CURRENT_YEAR, 3).to_parquet(path, index=False)
+        _clone_mtime(path)
+
+        meta = ps.get_projection_meta(CURRENT_YEAR, 3, "half_ppr")
+
+        assert meta.data_as_of == "2026-12-16T02:38:16+00:00"
+
+    def test_projection_meta_preseason_fallback(self, gold_dir):
+        path = _write_preseason(gold_dir, CURRENT_YEAR)
+        _clone_mtime(path)
+
+        meta = ps.get_projection_meta(CURRENT_YEAR, 1)
+
+        assert meta.source == "preseason_fallback"
+        assert meta.data_as_of == "2026-06-12T15:20:45+00:00"
+
+    def test_latest_week(self, gold_dir):
+        week_dir = gold_dir / f"season={CURRENT_YEAR}" / "week=15"
+        week_dir.mkdir(parents=True)
+        path = week_dir / "projections_half_ppr_20261216_023816.parquet"
+        _weekly_df(CURRENT_YEAR, 15).to_parquet(path, index=False)
+        _clone_mtime(path)
+
+        meta = ps.get_latest_week(CURRENT_YEAR)
+
+        assert meta.week == 15
+        assert meta.data_as_of == "2026-12-16T02:38:16+00:00"
+
+    def test_latest_week_preseason(self, gold_dir):
+        path = _write_preseason(gold_dir, CURRENT_YEAR)
+        _clone_mtime(path)
+
+        meta = ps.get_latest_week(CURRENT_YEAR)
+
+        assert meta.data_as_of == "2026-06-12T15:20:45+00:00"
+
+    def test_falls_back_to_mtime_without_name_timestamp(self, gold_dir):
+        week_dir = gold_dir / f"season={CURRENT_YEAR}" / "week=2"
+        week_dir.mkdir(parents=True)
+        path = week_dir / "projections.parquet"
+        _weekly_df(CURRENT_YEAR, 2).to_parquet(path, index=False)
+        os.utime(path, (1_700_000_000, 1_700_000_000))
+
+        meta = ps.get_projection_meta(CURRENT_YEAR, 2)
+
+        assert meta.data_as_of == "2023-11-14T22:13:20+00:00"
+
+    def test_prediction_latest_week(self, tmp_path, monkeypatch):
+        from web.api.services import prediction_service as pred
+
+        week_dir = tmp_path / "predictions" / "season=2026" / "week=15"
+        week_dir.mkdir(parents=True)
+        path = week_dir / "predictions_20261216_023816.parquet"
+        path.write_bytes(b"PAR1")
+        _clone_mtime(path)
+        monkeypatch.setattr(pred, "GOLD_PREDICTIONS_DIR", tmp_path / "predictions")
+
+        meta = pred.get_latest_week(2026)
+
+        assert meta.week == 15
+        assert meta.data_as_of == "2026-12-16T02:38:16+00:00"

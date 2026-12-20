@@ -4,8 +4,7 @@ Scans local data directories for newest artifacts and reports age in hours.
 Supports pytest fixture override for testability.
 """
 
-import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import List, Optional, Tuple
 
@@ -131,10 +130,15 @@ class FreshDataset(BaseModel):
     age_hours: Optional[float] = Field(
         None, description="Hours since newest artifact. None if no data."
     )
-    stale: bool = Field(
-        description="True if age exceeds threshold or no data exists."
-    )
+    stale: bool = Field(description="True if age exceeds threshold or no data exists.")
     newest_file: Optional[str] = Field(None, description="Path/name of newest file.")
+    detail: Optional[str] = Field(
+        None,
+        description=(
+            "What was checked, for weekly datasets in season: the expected "
+            "(season, week) and any missing scoring formats."
+        ),
+    )
 
 
 class FreshnessResponse(BaseModel):
@@ -145,9 +149,7 @@ class FreshnessResponse(BaseModel):
     rankings: FreshDataset = Field(description="External rankings freshness.")
     odds: FreshDataset = Field(description="Live odds captures freshness.")
     sentiment: FreshDataset = Field(description="Sentiment signals freshness.")
-    overall_stale: bool = Field(
-        description="True if any BLOCKING dataset is stale."
-    )
+    overall_stale: bool = Field(description="True if any BLOCKING dataset is stale.")
     generated_at: str = Field(description="ISO 8601 timestamp of this report.")
 
 
@@ -167,7 +169,14 @@ def is_in_season() -> bool:
 # ---------------------------------------------------------------------------
 
 _PRESEASON_H: float = 168.0  # 7 days
-_IN_SEASON_H: float = 26.0   # ~1 day + buffer
+_IN_SEASON_H: float = 26.0  # daily jobs: ~1 day + buffer
+#: Weekly jobs (weekly-pipeline.yml, Tuesday 09:00 UTC; sunday-refresh.yml
+#: re-publishes projections Sunday): one cycle plus a day of grace.
+_WEEKLY_H: float = 8 * 24.0
+#: The expected week flips to W+1 once week W's last game date has passed
+#: (Tuesday), hours before the Tuesday 09:00 UTC run publishes W+1. Resolve the
+#: week as of yesterday so that window reads week W instead of "missing".
+_WEEKLY_PUBLISH_GRACE = timedelta(days=1)
 
 
 class _DatasetConfig:
@@ -184,6 +193,10 @@ class _DatasetConfig:
             ``None`` means non-blocking off-season.
         blocking: When ``True`` this dataset's stale flag is included in
             ``overall_stale``.
+        weekly: When ``True`` the dataset is published per NFL week; in season
+            the check reads the expected week's partition only, so a newer
+            file elsewhere in the tree (e.g. a daily preseason board) can
+            never stand in for a missing weekly publication.
     """
 
     __slots__ = (
@@ -193,6 +206,7 @@ class _DatasetConfig:
         "in_season_threshold",
         "preseason_threshold",
         "blocking",
+        "weekly",
     )
 
     def __init__(
@@ -203,6 +217,7 @@ class _DatasetConfig:
         in_season_threshold: Optional[float],
         preseason_threshold: Optional[float],
         blocking: bool,
+        weekly: bool = False,
     ) -> None:
         self.name = name
         self.rel_path = rel_path
@@ -210,25 +225,32 @@ class _DatasetConfig:
         self.in_season_threshold = in_season_threshold
         self.preseason_threshold = preseason_threshold
         self.blocking = blocking
+        self.weekly = weekly
 
 
 #: Ordered list of datasets to scan. Order matches FreshnessResponse fields.
+#: Cadences come from the workflow crons: projections + predictions are
+#: weekly (weekly-pipeline.yml "0 9 * * 2"; sunday-refresh.yml "35 15 * * 0"
+#: for projections), odds are daily (odds-capture.yml 13:00 + 21:00 UTC) and
+#: sentiment is daily (daily-sentiment.yml "0 12 * * *").
 _DATASET_CONFIGS: List[_DatasetConfig] = [
     _DatasetConfig(
         "projections",
         ("gold", "projections"),
         "parquet",
-        _IN_SEASON_H,
+        _WEEKLY_H,
         _PRESEASON_H,
         True,
+        weekly=True,
     ),
     _DatasetConfig(
         "predictions",
         ("gold", "predictions"),
         "parquet",
-        _IN_SEASON_H,
+        _WEEKLY_H,
         None,  # non-blocking off-season
         True,
+        weekly=True,
     ),
     _DatasetConfig(
         "rankings",
@@ -275,7 +297,77 @@ def _is_stale(age: Optional[float], threshold: Optional[float]) -> bool:
     return age is None or age > threshold
 
 
-def _check_dataset(config: _DatasetConfig, data_root: Path, in_season: bool) -> FreshDataset:
+def expected_week(data_root: Path) -> Optional[Tuple[int, int]]:
+    """(season, week) the weekly jobs should have published for, or None.
+
+    Reuses the weekly cron's own resolver (``scripts/resolve_pipeline_week``:
+    the upcoming regular-season week per the committed schedule parquet), so
+    the monitor and the job can never disagree about which week is due.
+    Returns None once every regular-season game is played (the cron stops
+    publishing; source ``schedule-final``).
+
+    Args:
+        data_root: Root of the local data directory tree.
+    """
+    from scripts.resolve_pipeline_week import resolve_target_week
+
+    as_of = datetime.now(tz=timezone.utc).date() - _WEEKLY_PUBLISH_GRACE
+    season, week, source = resolve_target_week(
+        as_of, data_root / "bronze" / "schedules"
+    )
+    if source == "schedule-final":
+        return None
+    return season, week
+
+
+def _week_dir(dataset_dir: Path, season: int, week: int) -> Path:
+    """Week partition, accepting both ``week=7`` and ``week=07`` layouts."""
+    season_dir = dataset_dir / f"season={season}"
+    padded = season_dir / f"week={week:02d}"
+    unpadded = season_dir / f"week={week}"
+    return unpadded if unpadded.exists() or not padded.exists() else padded
+
+
+def _check_weekly(
+    config: _DatasetConfig, dataset_dir: Path, season: int, week: int
+) -> FreshDataset:
+    """Freshness of the expected week's publication (in season).
+
+    Projections must have a board for every scoring format
+    (``board_selection.scoring_board``, so a stale derived board counts as
+    missing); the oldest board sets the age. Other weekly datasets use the
+    newest file in the week partition.
+    """
+    from board_selection import SCORING_FORMATS, SOURCE_FORMAT, scoring_board
+
+    week_dir = _week_dir(dataset_dir, season, week)
+    detail = f"expected season {season} week {week}"
+    if config.name == "projections":
+        # half_ppr first: it is the canonical board, so it names a tie.
+        fmts = [SOURCE_FORMAT] + [f for f in SCORING_FORMATS if f != SOURCE_FORMAT]
+        boards = {fmt: scoring_board(week_dir, fmt) for fmt in fmts}
+        missing = [fmt for fmt, path in boards.items() if path is None]
+        present = [path for path in boards.values() if path is not None]
+        board = min(present, key=artifact_time) if present else None
+        if missing:
+            detail += f"; missing formats: {', '.join(missing)}"
+    else:
+        board = find_newest_file(week_dir)
+        missing = [] if board else ["all"]
+        if not board:
+            detail += "; no file for that week"
+    age = age_in_hours(artifact_time(board)) if board else None
+    return FreshDataset(
+        age_hours=age,
+        stale=bool(missing) or _is_stale(age, config.in_season_threshold),
+        newest_file=board.name if board else None,
+        detail=detail,
+    )
+
+
+def _check_dataset(
+    config: _DatasetConfig, data_root: Path, in_season: bool
+) -> FreshDataset:
     """Compute freshness for a single dataset from its config.
 
     Args:
@@ -288,13 +380,20 @@ def _check_dataset(config: _DatasetConfig, data_root: Path, in_season: bool) -> 
     """
     threshold = config.in_season_threshold if in_season else config.preseason_threshold
 
+    if in_season and config.weekly:
+        expected = expected_week(data_root)
+        if expected is not None:
+            return _check_weekly(
+                config, data_root.joinpath(*config.rel_path), *expected
+            )
+
     if config.kind == "rankings_json":
         rankings_dir = data_root.joinpath(*config.rel_path)
         newest: Optional[Path] = None
         if rankings_dir.exists():
             files = [f for f in rankings_dir.glob("*_rankings.json") if f.is_file()]
             if files:
-                newest = max(files, key=lambda f: f.stat().st_mtime)
+                newest = max(files, key=lambda f: _rankings_time(f).timestamp())
         age: Optional[float] = age_in_hours(_rankings_time(newest)) if newest else None
     else:
         path = data_root.joinpath(*config.rel_path)
@@ -315,8 +414,7 @@ def get_freshness() -> FreshnessResponse:
     in_season = is_in_season()
 
     results = {
-        cfg.name: _check_dataset(cfg, data_root, in_season)
-        for cfg in _DATASET_CONFIGS
+        cfg.name: _check_dataset(cfg, data_root, in_season) for cfg in _DATASET_CONFIGS
     }
 
     overall_stale = any(
@@ -339,8 +437,10 @@ def freshness_check() -> FreshnessResponse:
     """Data freshness monitoring endpoint.
 
     Returns age (in hours) and staleness status for:
-    - Fantasy projections (threshold: 7d preseason, 26h in-season)
-    - Game predictions (threshold: 7d preseason, 26h in-season)
+    - Fantasy projections (7d preseason; in-season: the expected week's
+      board in every scoring format, 8d)
+    - Game predictions (non-blocking preseason; in-season: the expected
+      week's file, 8d)
     - External rankings (threshold: 7d always)
     - Live odds (threshold: 26h in-season; non-blocking off-season)
     - Sentiment signals (threshold: 26h in-season; non-blocking off-season)
