@@ -823,6 +823,14 @@ jobs:
           # response, so it failed silently. The .gitignore allowlist
           # (!data/silver/graph_features/**) already existed.
           git add data/silver/graph_features/ 2>/dev/null || true
+          # Defense inputs of /api/teams/{team}/defense-metrics. Both Silver
+          # steps above rebuild them every run and nothing staged them, so the
+          # HF clone had no 2026 positional file and served the 2025 season
+          # as a fallback through week 15 (audit 2026-12-20). The .gitignore
+          # allowlists (!data/silver/defense/**, !data/silver/teams/**)
+          # already existed.
+          git add data/silver/defense/positional/ 2>/dev/null || true
+          git add data/silver/teams/sos/ 2>/dev/null || true
           # ELITE grading reports. These were gitignored, so the grading step
           # above produced them into a CI artifact that nobody reads and the
           # cumulative season-to-date table was rebuilt from nothing every
