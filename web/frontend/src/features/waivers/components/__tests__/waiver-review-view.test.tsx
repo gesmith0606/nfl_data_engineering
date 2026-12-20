@@ -52,6 +52,9 @@ function claim(priority: number, name: string, extra: Partial<ClaimRow> = {}): C
       is_bye_week: false
     },
     drop_reason: 'weakest_bench',
+    drop_basis: 'weekly_projection',
+    drop_dynasty_value: null,
+    drop_dynasty_rank: null,
     drop_consequence: 'Lowest projected value on your bench.',
     lineup_gain: 3.5,
     bid: { state: 'unavailable', amount: null, reason: 'no model' },
@@ -75,6 +78,7 @@ const REVIEW: WaiverReviewResponse = {
   retryable: false,
   review_only_note: 'Review only. GIQ never files claims.',
   win_probability: { available: false, reason: 'No calibrated curve.' },
+  dynasty_values: null,
   budget: {
     waiver_type: 'faab',
     faab_budget: 100,
@@ -154,6 +158,60 @@ describe('WaiverReviewTable', () => {
     expect(screen.getByText(/No duration model/)).toBeInTheDocument();
     expect(screen.getByText(/Rival needs not modelled/)).toBeInTheDocument();
     expect(fetchWaiverPlayerDetail).toHaveBeenCalledWith('123', 'U1', 'P1', 15);
+  });
+});
+
+describe('WaiverReviewTable in a dynasty league', () => {
+  it('labels the drop with its FantasyCalc value and rank', () => {
+    const data: WaiverReviewResponse = {
+      ...REVIEW,
+      dynasty_values: {
+        available: true,
+        source: 'FantasyCalc dynasty market value',
+        fetched_at: '2026-12-20',
+        reason: null
+      },
+      claims: [
+        claim(1, 'Rachaad White', {
+          drop_reason: 'lowest_dynasty_value',
+          drop_basis: 'dynasty_value',
+          drop_dynasty_value: 500,
+          drop_dynasty_rank: 400
+        })
+      ],
+      shared_drops: []
+    };
+    render(<WaiverReviewTable data={data} league={LEAGUE} />);
+    expect(screen.getByText('FantasyCalc value 500 · rank #400')).toBeInTheDocument();
+    expect(
+      screen.getByText(/drops are chosen on FantasyCalc dynasty market value \(fetched 2026-12-20\)/)
+    ).toBeInTheDocument();
+  });
+
+  it('proposes no drop and no gain when dynasty values are unavailable', () => {
+    const data: WaiverReviewResponse = {
+      ...REVIEW,
+      dynasty_values: {
+        available: false,
+        source: 'FantasyCalc dynasty market value',
+        fetched_at: null,
+        reason: 'FantasyCalc values could not be loaded, so no drop is proposed.'
+      },
+      claims: [
+        claim(1, 'Rachaad White', {
+          drop: null,
+          drop_reason: 'dynasty_values_unavailable',
+          drop_basis: null,
+          lineup_gain: null
+        })
+      ],
+      shared_drops: []
+    };
+    render(<WaiverReviewTable data={data} league={LEAGUE} />);
+    expect(screen.getByText('Drop not proposed: dynasty values unavailable')).toBeInTheDocument();
+    expect(screen.getByText(/could not be loaded, so no drop is proposed/)).toBeInTheDocument();
+    // Lineup gain + confidence both read Unavailable; no number is shown.
+    expect(screen.queryByText('+3.5')).not.toBeInTheDocument();
   });
 });
 

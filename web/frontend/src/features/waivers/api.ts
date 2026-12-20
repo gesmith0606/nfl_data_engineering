@@ -41,7 +41,12 @@ export interface ClaimRow {
   role: string | null;
   role_source: string | null;
   drop: ReviewPlayer | null;
-  drop_reason: 'open_roster_spot' | 'weakest_bench' | 'none_droppable';
+  drop_reason:
+    'open_roster_spot' | 'weakest_bench' | 'lowest_dynasty_value' | 'none_droppable' | 'dynasty_values_unavailable';
+  /** What the drop was chosen on: this week's points (redraft) or dynasty market value. */
+  drop_basis: 'weekly_projection' | 'dynasty_value' | null;
+  drop_dynasty_value: number | null;
+  drop_dynasty_rank: number | null;
   drop_consequence: string;
   lineup_gain: number | null;
   bid: BidInfo;
@@ -83,6 +88,8 @@ export interface WaiverReviewResponse {
   review_only_note: string;
   win_probability: Unavailable;
   budget: Budget | null;
+  /** Dynasty leagues only: the basis of every proposed drop. */
+  dynasty_values: { available: boolean; source: string; fetched_at: string | null; reason: string | null } | null;
   room_bids: RoomBids | null;
   teams: { team: string; is_me: boolean; faab_left: number | null }[];
   claims: ClaimRow[];

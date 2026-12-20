@@ -407,3 +407,130 @@ def test_classify_outcome_buckets():
     assert wr.classify_outcome("lost on tie", "5") == "lost_bid"
     assert wr.classify_outcome("not observed", "") == "unknown"
     assert wr.classify_outcome("no site record", "") == "unknown"
+
+
+# ---------------------------------------------------------------------------
+# Dynasty drops: chosen on FantasyCalc value, never on one week's points
+# ---------------------------------------------------------------------------
+
+
+def _dynasty_league(drop_bn: int = 0) -> Dict[str, Any]:
+    league = dict(_LEAGUE)
+    league["settings"] = {"type": 2}
+    positions = list(_LEAGUE["roster_positions"])
+    for _ in range(drop_bn):
+        positions.remove("BN")
+    league["roster_positions"] = positions
+    return league
+
+
+def _val(v: int, rank: int) -> Dict[str, Any]:
+    return {"value": v, "rank": rank, "trend30": 0}
+
+
+# Garrett Wilson (S8) projects 0 this week (bye) but is worth the most.
+_VALUES = {
+    "S2": _val(6000, 40),
+    "S8": _val(9000, 12),
+    "S9": _val(7000, 30),
+    "S10": _val(3000, 150),
+    "S11": _val(500, 400),
+}
+
+
+def _dynasty_get(values, tmp_path, league=None, rosters=None):
+    with ExitStack() as st:
+        fetch = st.enter_context(
+            patch("src.league_context.fetch_dynasty_values", return_value=values)
+        )
+        st.enter_context(patch("src.league_context._CACHE_DIR", tmp_path))
+        resp = _get(league=league or _dynasty_league(), rosters=rosters)
+    return resp, fetch
+
+
+def _claim(data: Dict[str, Any], name: str) -> Dict[str, Any]:
+    return next(c for c in data["claims"] if c["add"]["player_name"] == name)
+
+
+class TestDynastyDrops:
+    def test_high_value_bench_player_is_not_dropped(self, tmp_path):
+        resp, fetch = _dynasty_get(dict(_VALUES), tmp_path)
+        data = resp.json()
+        white = _claim(data, "Rachaad White")
+        assert white["drop"]["player_name"] == "Tyjae Spears"  # value 500
+        assert white["drop_reason"] == "lowest_dynasty_value"
+        assert white["drop_basis"] == "dynasty_value"
+        assert white["drop_dynasty_value"] == 500
+        assert white["drop_dynasty_rank"] == 400
+        assert "FantasyCalc" in white["drop_consequence"]
+        assert "not included" not in white["drop_consequence"]
+        assert white["lineup_gain"] == pytest.approx(8.0)
+        assert all(c["drop"]["player_name"] != "Garrett Wilson" for c in data["claims"])
+        assert data["dynasty_values"]["available"] is True
+        assert fetch.call_count == 1  # one value read per page load
+
+    def test_projected_player_without_value_is_not_picked_first(self, tmp_path):
+        values = {k: v for k, v in _VALUES.items() if k != "S11"}
+        data = _dynasty_get(values, tmp_path)[0].json()
+        drop = _claim(data, "Rachaad White")["drop"]
+        # Spears has a projection but no value -> unknown, ranks after S10's 3000.
+        assert drop["sleeper_player_id"] == "S10"
+
+    def test_no_value_and_no_projection_ranks_lowest(self, tmp_path):
+        values = {k: v for k, v in _VALUES.items() if k != "S10"}
+        data = _dynasty_get(values, tmp_path)[0].json()
+        white = _claim(data, "Rachaad White")
+        assert white["drop"]["sleeper_player_id"] == "S10"
+        assert white["drop_dynasty_value"] is None
+        assert "no weekly" in white["drop_consequence"]
+
+    def test_values_unavailable_proposes_no_drop(self, tmp_path):
+        data = _dynasty_get({}, tmp_path)[0].json()
+        assert data["dynasty_values"]["available"] is False
+        for c in data["claims"]:
+            assert c["drop"] is None
+            assert c["drop_reason"] == "dynasty_values_unavailable"
+            assert c["lineup_gain"] is None
+            assert "Drop not proposed: dynasty values unavailable" in (
+                c["drop_consequence"]
+            )
+        assert data["shared_drops"] == []
+
+    def test_values_unavailable_with_open_spot_still_needs_no_drop(self, tmp_path):
+        league = _dynasty_league()
+        league["roster_positions"] = list(league["roster_positions"]) + ["BN"] * 3
+        data = _dynasty_get({}, tmp_path, league=league)[0].json()
+        c = _claim(data, "Rachaad White")
+        assert c["drop_reason"] == "open_roster_spot"
+        assert c["lineup_gain"] == pytest.approx(8.0)
+
+    def test_fetch_error_never_raises(self, tmp_path):
+        with ExitStack() as st:
+            st.enter_context(
+                patch(
+                    "src.league_context.fetch_dynasty_values",
+                    side_effect=RuntimeError("boom"),
+                )
+            )
+            resp = _get(league=_dynasty_league())
+        assert resp.status_code == 200
+        assert resp.json()["claims"][0]["drop_reason"] == "dynasty_values_unavailable"
+
+    def test_taxi_and_reserve_are_never_dropped(self, tmp_path):
+        rosters = [dict(r) for r in _ROSTERS]
+        rosters[0]["taxi"] = ["S11"]  # lowest value, but taxi
+        rosters[0]["reserve"] = ["S9"]
+        values = dict(_VALUES, S9=_val(1, 999))
+        data = _dynasty_get(
+            values, tmp_path, league=_dynasty_league(drop_bn=2), rosters=rosters
+        )[0].json()
+        drops = {c["drop"]["sleeper_player_id"] for c in data["claims"] if c["drop"]}
+        assert drops == {"S10"}
+
+    def test_redraft_league_keeps_weekly_basis(self):
+        data = _get().json()
+        white = _claim(data, "Rachaad White")
+        assert white["drop"]["player_name"] == "Garrett Wilson"
+        assert white["drop_basis"] == "weekly_projection"
+        assert white["drop_dynasty_value"] is None
+        assert data["dynasty_values"] is None

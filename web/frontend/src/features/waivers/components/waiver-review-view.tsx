@@ -236,10 +236,19 @@ function claimColumns(): BroadcastColumn<ClaimRow>[] {
         r.drop ? (
           <span>
             {r.drop.player_name}
+            {r.drop_basis === 'dynasty_value' && (
+              <span className={`block text-xs ${MUTED}`}>
+                {r.drop_dynasty_value != null
+                  ? `FantasyCalc value ${r.drop_dynasty_value} · rank #${r.drop_dynasty_rank ?? '?'}`
+                  : 'No FantasyCalc value'}
+              </span>
+            )}
             {r.conditional_note && <span className={`block text-xs ${WARN_TEXT}`}>{r.conditional_note}</span>}
           </span>
         ) : r.drop_reason === 'open_roster_spot' ? (
           <span className={MUTED}>None (open spot)</span>
+        ) : r.drop_reason === 'dynasty_values_unavailable' ? (
+          <span className={WARN_TEXT}>Drop not proposed: dynasty values unavailable</span>
         ) : (
           <span className={WARN_TEXT}>Choose a drop</span>
         )
@@ -253,7 +262,12 @@ function claimColumns(): BroadcastColumn<ClaimRow>[] {
       key: 'gain',
       header: 'Lineup gain',
       align: 'right',
-      accessor: (r) => (r.lineup_gain == null ? '—' : `${r.lineup_gain > 0 ? '+' : ''}${r.lineup_gain.toFixed(1)}`)
+      accessor: (r) =>
+        r.lineup_gain == null ? (
+          <span className={MUTED}>Unavailable</span>
+        ) : (
+          `${r.lineup_gain > 0 ? '+' : ''}${r.lineup_gain.toFixed(1)}`
+        )
     },
     {
       key: 'bid',
@@ -323,6 +337,14 @@ function BudgetPanel({ data }: { data: WaiverReviewResponse }) {
       {data.teams.length > 0 && (
         <p className={`text-xs ${MUTED}`}>
           FAAB left by team: {data.teams.map((t) => `${t.is_me ? 'You' : t.team} $${t.faab_left ?? '?'}`).join(' · ')}
+        </p>
+      )}
+      {data.dynasty_values && (
+        <p className={`text-xs ${MUTED}`}>
+          Dynasty league: drops are chosen on {data.dynasty_values.source}
+          {data.dynasty_values.fetched_at ? ` (fetched ${data.dynasty_values.fetched_at})` : ''}, not this week&apos;s
+          points.
+          {!data.dynasty_values.available && ` ${data.dynasty_values.reason}`}
         </p>
       )}
       <p className={`text-xs ${MUTED}`}>Win probability: not shown. {data.win_probability.reason}</p>

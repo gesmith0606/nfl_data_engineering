@@ -26,6 +26,7 @@ and from a pass; this module only ever emits ``unavailable`` (FAAB leagues) or
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import logging
 import os
 from pathlib import Path
@@ -35,6 +36,7 @@ from fastapi import APIRouter, HTTPException, Query, Request
 from pydantic import BaseModel
 
 from src.config import LEAGUE_PRESETS
+from src import league_context
 from src.league_context import bid_summary, sleeper_context
 from src.roster_optimizer import drop_candidates, optimal_lineup
 from src.sleeper_http import fetch_sleeper_json
@@ -112,7 +114,18 @@ class ClaimRow(BaseModel):
     role: Optional[str] = None
     role_source: Optional[str] = None
     drop: Optional[ReviewPlayer] = None
-    drop_reason: str
+    drop_reason: Literal[
+        "open_roster_spot",
+        "weakest_bench",
+        "lowest_dynasty_value",
+        "none_droppable",
+        "dynasty_values_unavailable",
+    ]
+    #: What the drop was chosen on: this week's points (redraft) or the
+    #: FantasyCalc dynasty market value (dynasty). None when no drop.
+    drop_basis: Optional[Literal["weekly_projection", "dynasty_value"]] = None
+    drop_dynasty_value: Optional[int] = None
+    drop_dynasty_rank: Optional[int] = None
     drop_consequence: str
     lineup_gain: Optional[float] = None
     bid: BidInfo
@@ -151,6 +164,13 @@ class RoomBids(BaseModel):
     )
 
 
+class DynastyValues(BaseModel):
+    available: bool
+    source: str = "FantasyCalc dynasty market value"
+    fetched_at: Optional[str] = None
+    reason: Optional[str] = None
+
+
 class TeamBudget(BaseModel):
     team: str
     is_me: bool
@@ -171,6 +191,8 @@ class WaiverReviewResponse(BaseModel):
         reason="No calibrated win-probability curve exists, so none is shown."
     )
     budget: Optional[Budget] = None
+    #: Present for dynasty leagues only: the basis of every proposed drop.
+    dynasty_values: Optional[DynastyValues] = None
     room_bids: Optional[RoomBids] = None
     teams: List[TeamBudget] = []
     claims: List[ClaimRow] = []
@@ -412,6 +434,75 @@ def _display_name(league_id: str, user_id: str) -> Optional[str]:
     )
 
 
+def _dynasty_values(ctx: Any) -> Tuple[Dict[str, Dict[str, Any]], Optional[str]]:
+    """FantasyCalc values for this league's shape, plus the cache file's date.
+
+    Reuses ``league_context.fetch_dynasty_values`` (its on-disk day cache and
+    stale fallback) and keeps a non-empty result in-process for the router's
+    TTL. Never raises: any failure is ``({}, None)``.
+    """
+    positions = [str(p).upper() for p in ctx.roster_positions]
+    qbs = 2 if ("SUPER_FLEX" in positions or positions.count("QB") > 1) else 1
+    teams = int(ctx.league.get("total_rosters") or 12)
+    try:
+        ppr = float((ctx.scoring_settings or {}).get("rec") or 0.0)
+    except (TypeError, ValueError):
+        ppr = 0.0
+    key = f"waiver_review_dynasty:{qbs}:{teams}:{ppr:g}"
+    cached = su._cache_get(key)
+    if cached is not None:
+        return cached
+    try:
+        values = league_context.fetch_dynasty_values(
+            num_qbs=qbs, num_teams=teams, ppr=ppr
+        )
+    except Exception:  # never let a value feed break the review
+        logger.warning("dynasty values unavailable", exc_info=True)
+        values = {}
+    if not values:
+        return {}, None
+    fetched_at: Optional[str] = None
+    cache = league_context._CACHE_DIR / f"values_{qbs}qb_{teams}t_{ppr:g}ppr.json"
+    try:
+        fetched_at = dt.datetime.fromtimestamp(
+            cache.stat().st_mtime, tz=dt.timezone.utc
+        ).strftime("%Y-%m-%d")
+    except OSError:
+        pass
+    su._cache_set(key, (values, fetched_at))
+    return values, fetched_at
+
+
+def _dynasty_drop(
+    with_add: List[Dict[str, Any]],
+    unprojected: List[Dict[str, Any]],
+    ctx: Any,
+    values: Dict[str, Dict[str, Any]],
+) -> Optional[Dict[str, Any]]:
+    """Droppable bench player with the lowest FantasyCalc value.
+
+    Droppable = not in the best lineup after the add (taxi/reserve were
+    removed upstream), plus active players with no weekly projection. A
+    player with no value entry ranks lowest only when he also has no weekly
+    projection; a projected player with no value is unknown and ranks after
+    every known value.
+    """
+    lineup = optimal_lineup(
+        with_add, ctx.roster_format, roster_positions=ctx.roster_positions or None
+    )
+    bench = [p for p in lineup["bench"] if not p.get("_is_add")] + unprojected
+
+    def key(p: Dict[str, Any]) -> Tuple[int, float]:
+        v = values.get(str(p["sleeper_player_id"]))
+        if v is not None:
+            return 1, float(v.get("value") or 0)
+        if p.get("projected_points") is None:
+            return 0, 0.0
+        return 2, 0.0
+
+    return min(bench, key=key) if bench else None
+
+
 def _transactions_by_week(league_id: str, week: int) -> Dict[int, List[Any]]:
     """Sleeper transactions for weeks 1..week; a week that fails to load is absent."""
     key = f"waiver_review_tx:{league_id}:{week}"
@@ -452,6 +543,35 @@ def build_review(
 
     targets = su._rank_weekly_free_agents(view, limit=su._WAIVERS_LIMIT)
     dynasty = (ctx.league.get("settings") or {}).get("type") == 2
+    values: Dict[str, Dict[str, Any]] = {}
+    dyn_info: Optional[DynastyValues] = None
+    unprojected: List[Dict[str, Any]] = []
+    if dynasty:
+        values, fetched_at = _dynasty_values(ctx)
+        dyn_info = DynastyValues(
+            available=bool(values),
+            fetched_at=fetched_at,
+            reason=(
+                None
+                if values
+                else "FantasyCalc values could not be loaded, so no drop is "
+                "proposed."
+            ),
+        )
+        # Active roster players with no weekly row are droppable too.
+        for pid in view.unmatched_ids:
+            if pid in unusable:
+                continue
+            meta = view.player_index.get(pid) or {}
+            unprojected.append(
+                {
+                    "sleeper_player_id": pid,
+                    "player_name": meta.get("full_name"),
+                    "position": meta.get("position"),
+                    "team": meta.get("team"),
+                    "projected_points": None,
+                }
+            )
     rows: List[ClaimRow] = []
     gains: Dict[str, Optional[float]] = {}
     for i, t in enumerate(targets, start=1):
@@ -465,10 +585,51 @@ def build_review(
         }
         with_add = active + [add_row]
         drop_dict: Optional[Dict[str, Any]] = None
+        drop_basis: Optional[str] = None
+        drop_value: Optional[Dict[str, Any]] = None
+        gain: Optional[float]
         if open_spot:
             after = with_add
             drop_reason = "open_roster_spot"
             consequence = "No drop needed: you have an open roster spot."
+        elif dynasty and not values:
+            after = None
+            drop_reason = "dynasty_values_unavailable"
+            consequence = (
+                "Drop not proposed: dynasty values unavailable. One week's "
+                "projection is not used to pick a drop in a dynasty league."
+            )
+        elif dynasty:
+            drop_dict = _dynasty_drop(with_add, unprojected, ctx, values)
+            if drop_dict is None:
+                after = with_add
+                drop_reason = "none_droppable"
+                consequence = (
+                    "No bench player to drop; pick a drop yourself before filing."
+                )
+            else:
+                after = [p for p in with_add if p is not drop_dict]
+                drop_reason = "lowest_dynasty_value"
+                drop_basis = "dynasty_value"
+                drop_value = values.get(str(drop_dict["sleeper_player_id"]))
+                if drop_value is not None:
+                    consequence = (
+                        "Lowest FantasyCalc dynasty market value among your "
+                        f"droppable bench players ({drop_value.get('value')}, "
+                        f"overall rank {drop_value.get('rank')}). Not in your "
+                        "best lineup this week."
+                    )
+                elif drop_dict.get("projected_points") is None:
+                    consequence = (
+                        "No FantasyCalc dynasty value and no weekly "
+                        "projection, so he ranks as the lowest-value drop. "
+                        "Check his status before filing."
+                    )
+                else:
+                    consequence = (
+                        "Every droppable bench player lacks a FantasyCalc "
+                        "dynasty value; this one is a guess. Check before filing."
+                    )
         else:
             cands = [
                 c
@@ -485,10 +646,10 @@ def build_review(
                 drop_dict = cands[0]["player"]
                 after = [p for p in with_add if p is not drop_dict]
                 drop_reason = "weakest_bench"
+                drop_basis = "weekly_projection"
                 consequence = (
                     f"{cands[0]['reason']}. Your best lineup this week does not "
-                    "use him; value beyond this week is not modelled"
-                    + (" (dynasty value not included)." if dynasty else ".")
+                    "use him; value beyond this week is not modelled."
                 )
             else:
                 after = with_add
@@ -497,7 +658,7 @@ def build_review(
                     "No projected bench player to drop; pick a drop yourself "
                     "before filing."
                 )
-        gain = round(_lineup_total(after, ctx) - base, 1)
+        gain = None if after is None else round(_lineup_total(after, ctx) - base, 1)
         gains[t.sleeper_player_id] = gain
         raw = view.raw_registry.get(t.sleeper_player_id) or {}
         role, role_src = _role(raw)
@@ -516,6 +677,11 @@ def build_review(
                     else None
                 ),
                 drop_reason=drop_reason,
+                drop_basis=drop_basis,
+                drop_dynasty_value=(
+                    _int(drop_value.get("value")) if drop_value else None
+                ),
+                drop_dynasty_rank=_int(drop_value.get("rank")) if drop_value else None,
                 drop_consequence=consequence,
                 lineup_gain=gain,
                 bid=(
@@ -614,6 +780,7 @@ def build_review(
         week=week,
         mode="weekly",
         budget=budget,
+        dynasty_values=dyn_info,
         room_bids=room,
         teams=teams,
         claims=rows,
