@@ -149,7 +149,12 @@ def load_ours(
     tools keep the default (they were built around the fallback).
     """
     weekly = _latest(
-        str(GOLD / f"season={season}" / f"week={week}" / "projections_half_ppr_*.parquet")
+        str(
+            GOLD
+            / f"season={season}"
+            / f"week={week}"
+            / "projections_half_ppr_*.parquet"
+        )
     )
     why = f"no weekly board for {season} week {week}"
     if weekly is not None:
@@ -216,12 +221,17 @@ def load_injury_snapshots(season: int) -> pd.DataFrame:
 
 def sentiment_flags(season: int, week: int) -> Dict[str, str]:
     """``gsis player_id -> "ruled_out,questionable"`` from the week's latest Gold
-    sentiment file (falls back to the latest file of any week)."""
+    sentiment file.
+
+    Returns ``{}`` when *week* has no file. It used to fall back to the latest
+    file of ANY week, so a replay or an early-week run showed another week's
+    (even a future week's) status flags as this week's news.
+    """
     files = sorted(
         glob.glob(
             str(SENTIMENT / f"season={season}" / f"week={week:02d}" / "*.parquet")
         )
-    ) or sorted(glob.glob(str(SENTIMENT / "season=*" / "week=*" / "*.parquet")))
+    )
     if not files:
         return {}
     df = pd.read_parquet(files[-1])

@@ -81,6 +81,7 @@ import logging
 import re
 from typing import Any, Dict, List, Optional, Tuple
 
+from src.sentiment.aggregation.team_weekly import TEAM_NAME_TO_ABBR
 from src.sentiment.processing.extractor import PlayerSignal
 
 logger = logging.getLogger(__name__)
@@ -334,8 +335,7 @@ def _compile_patterns() -> List[_PatternEntry]:
         # is_rumored_destination — speculation that names a specific team
         # (different from generic is_trade_buzz which does not name one).
         (
-            r"\b(?:rumored\s+to\s+land|rumored\s+destination"
-            r"|could\s+land\s+in)\b",
+            r"\b(?:rumored\s+to\s+land|rumored\s+destination" r"|could\s+land\s+in)\b",
             0.0,
             "trade",
             {"is_rumored_destination": True},
@@ -367,8 +367,7 @@ def _compile_patterns() -> List[_PatternEntry]:
         ),
         # is_cap_cut — release driven by salary-cap considerations.
         (
-            r"\b(?:cap\s+(?:cut|casualty)"
-            r"|salary[\s-]?cap\s+(?:cut|release))\b",
+            r"\b(?:cap\s+(?:cut|casualty)" r"|salary[\s-]?cap\s+(?:cut|release))\b",
             -0.4,
             "trade",
             {"is_cap_cut": True},
@@ -431,13 +430,54 @@ _RULE_CONFIDENCE = 0.7
 _DRAFT_SEASON_CONFIDENCE = 0.5
 
 # Max chars to scan outward from a player-name mention when growing its
-# sentence window (see ``RuleExtractor._sentence_window``). A real sentence
+# sentence window (see ``RuleExtractor._sentence_bounds``). A real sentence
 # boundary (. ! ? or newline) almost always turns up well inside this span;
 # it only exists to bound the scan on a pathological punctuation-free blob.
 # ponytail: fixed delimiter set + char cap, not a real sentence tokenizer --
 # good enough to stop one player's event bleeding onto another's.
 _WINDOW_CEILING = 500
 _SENTENCE_DELIMS = ".!?\n"
+
+# Clause boundaries inside a sentence: punctuation, dashes, and the
+# conjunctions news copy uses to join two players' situations ("Ewers starts
+# after Lawrence was ruled out", "Evans questionable, Lenoir ruled out").
+# Only applied when a sentence names more than one player (see
+# ``RuleExtractor._player_windows``); a one-player sentence keeps its whole
+# sentence so an appositive ("Evans, who hurt his hamstring, is out") still
+# reaches its event. ``as`` is deliberately absent ("listed as questionable").
+_CLAUSE_SPLIT = re.compile(
+    r"[,;:]|\s[-\u2013\u2014]\s"
+    r"|\s(?:because|after|while|but|and|with|so|since|when|though|although"
+    r"|whereas|before)\s",
+    re.IGNORECASE,
+)
+
+# Team and city words, used only to keep ``_NAME_PATTERN`` hits like
+# "Jacksonville Jaguars", "Los Angeles" or "The Seahawks" from counting as a
+# second player in a sentence (which would make the real player abstain).
+_TEAM_WORDS = frozenset(
+    w
+    for alias in TEAM_NAME_TO_ABBR
+    if len(alias) > 3
+    for w in [alias]
+    + [" ".join(alias.split()[:i]) for i in range(1, len(alias.split()))]
+)
+_TEAM_NICKNAMES = frozenset(a for a in TEAM_NAME_TO_ABBR if len(a) > 3 and " " not in a)
+
+
+def _is_team_like(candidate: str) -> bool:
+    """True for a ``_NAME_PATTERN`` hit that names a team or city, not a player.
+
+    Single city words are only matched as the whole hit, so "Dallas Goedert"
+    stays a player while "Dallas Cowboys" and "Los Angeles" do not.
+    """
+    words = [re.sub(r"['’]s?$", "", w) for w in candidate.split()]
+    if words and words[0] == "The":
+        return True
+    if " ".join(words) in _TEAM_WORDS:
+        return True
+    return words[0] in _TEAM_NICKNAMES or words[-1] in _TEAM_NICKNAMES
+
 
 # Set of draft-season event flag keys (Plan 72-01). Used by
 # ``RuleExtractor.extract`` to decide whether a given best-match's
@@ -517,11 +557,13 @@ class RuleExtractor:
             return []
 
         # For each player, pick the best (highest-priority) matching pattern
-        # found within THAT player's own sentence(s) -- not the whole
-        # document. Multi-player articles are the norm ("Mahomes is
-        # questionable. Kelce has been ruled out.") and matching against
-        # the whole document stamped one player's event onto every player
-        # in the text.
+        # found within THAT player's own sentence(s) -- or clause, when the
+        # sentence names another player -- not the whole document.
+        # Multi-player articles are the norm ("Mahomes is questionable.
+        # Kelce has been ruled out.") and matching against the whole
+        # document stamped one player's event onto every player in the
+        # text; matching the whole sentence did the same within a sentence
+        # ("Ewers starts after Lawrence was ruled out").
         signals: List[PlayerSignal] = []
         seen_players: set = set()
 
@@ -546,8 +588,8 @@ class RuleExtractor:
             # flag is also set, the higher 0.7 ceiling stands so we do
             # not regress existing pattern confidence.
             event_keys = {k for k, v in events.items() if v}
-            only_draft_season = (
-                bool(event_keys) and event_keys.issubset(_DRAFT_SEASON_FLAGS)
+            only_draft_season = bool(event_keys) and event_keys.issubset(
+                _DRAFT_SEASON_FLAGS
             )
             confidence = (
                 _DRAFT_SEASON_CONFIDENCE if only_draft_season else _RULE_CONFIDENCE
@@ -576,9 +618,7 @@ class RuleExtractor:
                 is_weather_risk=events.get("is_weather_risk", False),
                 # Draft-season events (Plan 72-01)
                 is_drafted=events.get("is_drafted", False),
-                is_rumored_destination=events.get(
-                    "is_rumored_destination", False
-                ),
+                is_rumored_destination=events.get("is_rumored_destination", False),
                 is_coaching_change=events.get("is_coaching_change", False),
                 is_trade_buzz=events.get("is_trade_buzz", False),
                 is_holdout=events.get("is_holdout", False),
@@ -654,25 +694,52 @@ class RuleExtractor:
         return matches
 
     def _player_windows(self, text: str, name: str) -> List[str]:
-        """Return the sentence(s) mentioning ``name`` within ``text``.
+        """Return the text slices whose status events belong to ``name``.
 
-        A player can be named more than once (title + body); every
-        mention contributes its own sentence window so a pattern near
-        any occurrence of the name is found.
+        A player can be named more than once (title + body); every mention
+        contributes its own window so a pattern near any occurrence of the
+        name is found. Each window is the mention's sentence when that
+        sentence names no other player. When it does, the window narrows to
+        the mention's clause (``_CLAUSE_SPLIT``), and a clause that still
+        names another player contributes nothing: the event there cannot be
+        attributed, and abstaining beats stamping one player's ruling onto
+        another ("Ewers starts after Lawrence was ruled out").
 
         Args:
             text: Combined title + body text.
             name: A candidate player name as returned by ``_extract_names``.
 
         Returns:
-            List of sentence-scoped text windows, one per mention.
+            List of text windows, at most one per mention.
         """
-        return [
-            self._sentence_window(text, m.start(), m.end())
-            for m in re.finditer(re.escape(name), text)
-        ]
+        windows: List[str] = []
+        for m in re.finditer(re.escape(name), text):
+            left, right = self._sentence_bounds(text, m.start(), m.end())
+            sentence = text[left:right]
+            if not self._other_names(sentence, name):
+                windows.append(sentence)
+                continue
+            clause_start = 0
+            clause_end = len(sentence)
+            for sep in _CLAUSE_SPLIT.finditer(sentence):
+                if sep.end() <= m.start() - left:
+                    clause_start = sep.end()
+                elif sep.start() >= m.end() - left:
+                    clause_end = sep.start()
+                    break
+            clause = sentence[clause_start:clause_end]
+            if not self._other_names(clause, name):
+                windows.append(clause)
+        return windows
 
-    def _sentence_window(self, text: str, start: int, end: int) -> str:
+    @staticmethod
+    def _other_names(window: str, name: str) -> bool:
+        """True when ``window`` names a candidate player other than ``name``."""
+        return any(
+            n != name and not _is_team_like(n) for n in _NAME_PATTERN.findall(window)
+        )
+
+    def _sentence_bounds(self, text: str, start: int, end: int) -> Tuple[int, int]:
         """Expand a [start, end) span out to its enclosing sentence.
 
         Grows left and right from the span until hitting a sentence
@@ -685,7 +752,7 @@ class RuleExtractor:
             end: End offset of the span.
 
         Returns:
-            The substring of ``text`` covering the enclosing sentence(s).
+            ``(left, right)`` offsets of the enclosing sentence in ``text``.
         """
         left_limit = max(0, start - _WINDOW_CEILING)
         right_limit = min(len(text), end + _WINDOW_CEILING)
@@ -700,7 +767,7 @@ class RuleExtractor:
         if right < len(text):
             right += 1  # include the delimiter itself for pattern context
 
-        return text[left:right]
+        return left, right
 
     def extract_batch(
         self, docs: List[Dict[str, Any]]
