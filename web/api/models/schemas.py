@@ -1745,7 +1745,12 @@ class RosterReportResponse(BaseModel):
 
 
 class WaiverTarget(BaseModel):
-    """A single free-agent waiver target ranked by league-scored projection."""
+    """A single free-agent waiver target ranked by league-scored projection.
+
+    Season-horizon targets fill ``projected_season_points`` / ``vorp``;
+    week-horizon targets fill ``projected_points`` / ``floor`` / ``ceiling``
+    and the injury/bye flags. The fields of the other horizon stay ``None``.
+    """
 
     sleeper_player_id: str
     player_name: Optional[str] = None
@@ -1753,6 +1758,14 @@ class WaiverTarget(BaseModel):
     team: Optional[str] = None
     projected_season_points: Optional[float] = None
     vorp: Optional[float] = None
+    projected_points: Optional[float] = Field(
+        None, description="League-scored projected points for the week (week horizon)"
+    )
+    floor: Optional[float] = Field(None, description="Weekly floor (week horizon)")
+    ceiling: Optional[float] = Field(None, description="Weekly ceiling (week horizon)")
+    injury_status: Optional[str] = None
+    is_bye_week: bool = False
+    is_out: bool = False
     upgrades_over: Optional[str] = Field(
         None,
         description=(
@@ -1766,10 +1779,42 @@ class WaiverTarget(BaseModel):
 
 
 class WaiversResponse(BaseModel):
-    """Response for GET /api/league/{league_id}/waivers."""
+    """Response for GET /api/league/{league_id}/waivers.
+
+    ``horizon`` is the question answered: ``"week"`` (pick-ups for one NFL
+    week, ranked by league-scored weekly projection — the same list My Week
+    shows) or ``"season"`` (season-long research, ranked by preseason season
+    points). ``mode`` follows My Week's convention: ``"weekly"`` /
+    ``"season"`` when ``targets`` answers that horizon, ``"unavailable"`` when
+    a weekly answer was asked for but the weekly board for the week is
+    missing — then ``targets`` is empty (season numbers are never
+    substituted), ``message`` explains why and ``retryable`` says whether
+    trying again later may help.
+    """
 
     league_id: str
     user_id: str
+    horizon: str = Field("season", description="'week' or 'season'")
+    mode: str = Field("season", description="'weekly', 'season' or 'unavailable'")
+    season: Optional[int] = None
+    week: Optional[int] = Field(
+        None, description="NFL week the weekly list answers for (week horizon)"
+    )
+    position: Optional[str] = Field(
+        None, description="Position filter applied before truncation, if any"
+    )
+    message: Optional[str] = Field(
+        None, description="Human-readable explanation when mode == 'unavailable'"
+    )
+    unavailable_reason: Optional[str] = Field(
+        None,
+        description=(
+            "'no_current_week', 'weekly_board_missing' or 'week_resolution_failed'"
+        ),
+    )
+    retryable: bool = Field(
+        False, description="True when retrying later may produce a weekly list"
+    )
     roster_positions: List[str] = Field(default_factory=list)
     targets: List[WaiverTarget] = Field(default_factory=list)
 

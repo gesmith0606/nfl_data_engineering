@@ -759,6 +759,76 @@ class TestRangesFollowRefresh(unittest.TestCase):
             self.assertEqual(a.projected_floor, b.projected_floor)
             self.assertEqual(a.projected_ceiling, b.projected_ceiling)
 
+    def test_restored_player_gets_refit_band_not_ratio_scaled(self):
+        """2026 w15 Gibbs: 0.4x -> Active took a 30.74 ceiling to 76.87."""
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        gold.loc[1, ["projected_points", "injury_status", "injury_multiplier"]] = [
+            7.99,
+            "Out (unconfirmed)",
+            0.4,
+        ]
+        gold.loc[1, ["projected_floor", "projected_ceiling"]] = [0.0, 30.74]
+        offsets = {"RB": (-6.0, -0.3, 9.0, 0.25)}
+        out, _ = _undo_and_reapply(gold, pd.DataFrame(), offsets)
+        row = out[out.player_id == "p2"].iloc[0]
+        pts = row.projected_points
+        self.assertGreater(pts, 7.99)
+        self.assertAlmostEqual(row.projected_ceiling, round(pts * 1.25 + 9.0, 2), 2)
+        self.assertAlmostEqual(row.projected_floor, round(pts * 0.7 - 6.0, 2), 2)
+        self.assertEqual(row.band_source, "calibrated")
+        # Repeating the refresh changes nothing.
+        again, _ = _undo_and_reapply(out, pd.DataFrame(), offsets)
+        pd.testing.assert_frame_equal(out, again[out.columns])
+
+    def test_band_lines_are_read_back_off_the_board(self):
+        """The refresh reuses Tuesday's fit instead of refitting from history."""
+        from scripts.sunday_projection_refresh import _offsets_from_board
+
+        pts = pd.Series([8.0, 10.0, 12.0, 15.0, 20.0])
+        board = pd.DataFrame(
+            {
+                "position": "RB",
+                "projected_points": pts,
+                "projected_floor": (pts + (-2.0 - 0.3 * pts)).round(2),
+                "projected_ceiling": (pts + (9.0 + 0.25 * pts)).round(2),
+                "band_source": "calibrated",
+                "injury_multiplier": 1.0,
+            }
+        )
+        # A discounted row sits off the line (band fitted before the discount)
+        # and must not disturb the recovery.
+        board.loc[len(board)] = ["RB", 4.0, 3.0, 21.5, "calibrated", 0.4]
+        a_lo, b_lo, a_hi, b_hi = _offsets_from_board(board)["RB"]
+        self.assertAlmostEqual(a_lo, -2.0, 1)
+        self.assertAlmostEqual(b_lo, -0.3, 2)
+        self.assertAlmostEqual(a_hi, 9.0, 1)
+        self.assertAlmostEqual(b_hi, 0.25, 2)
+        # Not a line -> no offsets for the position.
+        board.loc[0, "projected_ceiling"] = 40.0
+        self.assertEqual(_offsets_from_board(board), {})
+
+    def test_band_flag_follows_band_source(self):
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        gold["band_calibration_flag"] = True
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Doubtful"), {})
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertFalse(row.band_calibration_flag)
+        out, _ = _undo_and_reapply(
+            gold, _inj_df("Active Player", "Doubtful"), {"QB": (-6.0, -0.3, 9.0, 0.25)}
+        )
+        self.assertTrue(out[out.player_id == "p1"].iloc[0].band_calibration_flag)
+
+    def test_no_fitted_line_scales_and_marks_fallback(self):
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Doubtful"), {})
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertEqual(row.band_source, "uncalibrated_fallback")
+        self.assertAlmostEqual(row.projected_ceiling, 19.0, 2)
+        self.assertEqual(out[out.player_id == "p4"].iloc[0].band_source, "calibrated")
+
     def test_write_refuses_broken_range(self):
         from scripts.sunday_projection_refresh import RangeInvariantError
 

@@ -30,6 +30,7 @@ so rank 1 → 99 and rank 32 → 50.
 from __future__ import annotations
 
 import glob
+import os
 import logging
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -75,12 +76,18 @@ def _nan_to_none(val: Any) -> Any:
 
 
 def _latest_parquet(pattern: str) -> Optional[Path]:
-    """Return the newest parquet matching *pattern* (timestamped filenames sort
-    chronologically) or ``None`` if no match exists."""
-    matches = sorted(glob.glob(pattern))
+    """Return the newest parquet matching *pattern*, or ``None``.
+
+    The weekly pipeline nests its output under ``week=W/`` while season-scoped
+    runs write directly under ``season=Y/``, so both layouts are searched.
+    "Newest" is the filename's ``YYYYMMDD_HHMMSS`` stamp (basename sort), never
+    the path: ``week=9/`` must not outrank ``week=15/``.
+    """
+    head, name = os.path.split(pattern)
+    matches = glob.glob(pattern) + glob.glob(os.path.join(head, "week=*", name))
     if not matches:
         return None
-    return Path(matches[-1])
+    return Path(max(matches, key=os.path.basename))
 
 
 def _available_seasons(root: Path) -> List[int]:

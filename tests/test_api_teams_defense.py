@@ -193,3 +193,22 @@ class TestDefenseMetricsEndpoint:
         body = resp.json()
         assert body["fallback"] is True
         assert body["fallback_season"] is not None
+
+
+def test_latest_parquet_reads_week_nested_files(tmp_path):
+    """The weekly pipeline writes season=Y/week=W/; the newest stamp wins."""
+    from web.api.services.team_defense_service import _latest_parquet
+
+    season = tmp_path / "season=2026"
+    (season / "week=9").mkdir(parents=True)
+    (season / "week=15").mkdir()
+    old = season / "opp_rankings_20261022_000000.parquet"
+    mid = season / "week=15" / "opp_rankings_20261215_000000.parquet"
+    new = season / "week=9" / "opp_rankings_20261222_000000.parquet"
+    for f in (old, mid, new):
+        f.touch()
+    assert _latest_parquet(str(season / "opp_rankings_*.parquet")) == new
+    new.unlink()
+    mid.unlink()
+    assert _latest_parquet(str(season / "opp_rankings_*.parquet")) == old
+    assert _latest_parquet(str(season / "sos_*.parquet")) is None

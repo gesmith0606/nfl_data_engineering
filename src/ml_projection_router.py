@@ -617,7 +617,8 @@ def generate_ml_projections(
             # the model rows one week staler than training (v4.2 audit:
             # off-by-one contributed to the v4.1 hybrid over-correction).
             # Live projections of an unplayed week have no week-W row yet —
-            # fall back to the latest available row in that case.
+            # fall back to the latest EARLIER week's rows in that case (never
+            # a week after W: a historical replay frame can contain them).
             feat_source = (
                 feature_df
                 if feature_df is not None and not feature_df.empty
@@ -644,6 +645,7 @@ def generate_ml_projections(
             if target_df.empty:
                 latest = feat_source[
                     (feat_source["season"] == season)
+                    & (feat_source["week"] < week)
                     & (feat_source["position"] == position)
                 ]["week"].max()
                 if pd.notna(latest):
@@ -654,7 +656,7 @@ def generate_ml_projections(
                     ]
                     logger.info(
                         "%s: no week-%d feature rows (live projection); "
-                        "using latest week %s",
+                        "using latest earlier week %s",
                         position,
                         week,
                         latest,

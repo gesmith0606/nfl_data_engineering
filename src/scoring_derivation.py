@@ -76,6 +76,38 @@ def _partition_value(out: pd.DataFrame, col: str, expected: Optional[int]) -> in
     return int(expected)
 
 
+#: Columns that identify a weekly board row's partition.
+PARTITION_KEY_COLS: Tuple[str, ...] = ("season", "week", "proj_season", "proj_week")
+
+
+def stamp_partition_keys(df: pd.DataFrame, season: int, week: int) -> pd.DataFrame:
+    """Return a copy of a WEEKLY board with its partition keys on every row.
+
+    Sets ``season``, ``week``, ``proj_season`` and ``proj_week`` (adding any
+    that are missing) to the target partition as int64. Call it right before
+    every weekly Gold projections write; never on preseason boards. Values,
+    row order and row count are unchanged.
+
+    Why: engine rows had no ``season`` column, so the consensus-fallback
+    concat left it null on most rows (2026 Week 15: 391 of 396), and the old
+    Out/bye zeroing set ``proj_season``/``proj_week`` to 0, which the Sunday
+    refresh then carried forward onto rows it revived.
+
+    Raises:
+        ValueError: when ``season``/``week`` is not an integer, or out of range
+            (season >= 1999, week 1-22).
+    """
+    for name, val, lo, hi in (("season", season, 1999, 2100), ("week", week, 1, 22)):
+        if isinstance(val, bool) or not pd.api.types.is_integer(val):
+            raise ValueError(f"cannot stamp board: {name}={val!r} is not an integer")
+        if not lo <= int(val) <= hi:
+            raise ValueError(f"cannot stamp board: {name}={val} outside {lo}-{hi}")
+    out = df.copy()
+    for col, val in zip(PARTITION_KEY_COLS, (season, week, season, week)):
+        out[col] = pd.Series(int(val), index=out.index, dtype="int64")
+    return out
+
+
 def partition_from_path(path: Path) -> Tuple[Optional[int], Optional[int]]:
     """Parse ``(season, week)`` from a ``.../season=YYYY/week=W/`` path."""
     season = week = None
@@ -208,6 +240,12 @@ def derive_week_dir(
         derived = derive_board(
             base, fmt, derived_from=src.name, season=season, week=week
         )
+        if len(derived):
+            # derive_board resolved season/week onto every row (from the path,
+            # else the board's single value); stamp proj_* to match.
+            derived = stamp_partition_keys(
+                derived, int(derived["season"].iloc[0]), int(derived["week"].iloc[0])
+            )
         _atomic_write(derived, dest)
         written.append(dest)
         logger.info("Derived %s -> %s", src.name, dest.name)

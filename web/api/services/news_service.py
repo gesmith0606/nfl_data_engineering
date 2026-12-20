@@ -444,9 +444,7 @@ def _load_enriched_summary_index_all() -> Dict[str, Dict[str, Any]]:
     if not week_dirs:
         return {}
     token = max(p.stat().st_mtime for p in week_dirs)
-    return _load_enriched_summary_index_all_cached(
-        str(_SILVER_ENRICHED_DIR), token
-    )
+    return _load_enriched_summary_index_all_cached(str(_SILVER_ENRICHED_DIR), token)
 
 
 @lru_cache(maxsize=2)
@@ -604,6 +602,382 @@ def _build_bronze_index(
 
 
 # ---------------------------------------------------------------------------
+# Event attribution (GIQ review P0-2)
+# ---------------------------------------------------------------------------
+# An article can carry several signals (one per player it names). The feed
+# shows ONE player per article, so the item must carry that player's own
+# flags, and a status claim ("Ruled Out") must never sit on a name we could
+# not resolve to a real player. Signals already stored by an older rule
+# extractor could stamp one player's status on every player in the sentence
+# ("Ewers will start after Lawrence was ruled out" -> both "Ruled Out"), so
+# rule-extracted status flags are re-checked against the current extractor
+# at read time. Stored data is never rewritten.
+
+# Player-status flags: claims about one specific player's availability.
+_STATUS_FLAGS: Tuple[str, ...] = (
+    "is_ruled_out",
+    "is_inactive",
+    "is_questionable",
+    "is_suspended",
+    "is_returning",
+    "is_activated",
+)
+
+
+def _build_silver_doc_index(
+    records: List[Dict[str, Any]],
+) -> Dict[str, List[Dict[str, Any]]]:
+    """Group Silver signal records by originating document.
+
+    Args:
+        records: List of Silver signal record dicts.
+
+    Returns:
+        Dict mapping doc_id to every signal extracted from that document,
+        in load order.
+    """
+    index: Dict[str, List[Dict[str, Any]]] = {}
+    for rec in records:
+        doc_id = rec.get("doc_id") or rec.get("external_id")
+        if doc_id is None:
+            continue
+        index.setdefault(str(doc_id), []).append(rec)
+    return index
+
+
+def _is_rule_extracted(rec: Dict[str, Any]) -> bool:
+    """Return True when a Silver record came from the regex RuleExtractor.
+
+    Args:
+        rec: Silver signal record.
+
+    Returns:
+        Whether the record was written by the rule extractor.
+    """
+    return rec.get("extractor") == "rule" or rec.get("model_version") == (
+        "RuleExtractor"
+    )
+
+
+@lru_cache(maxsize=4096)
+def _misattributed_status(text: str) -> Dict[str, frozenset]:
+    """Status flags the current rule extractor denies a player in ``text``.
+
+    See ``RuleExtractor.misattributed_status``: a flag whose trigger sits in
+    the player's sentence but in another player's clause.
+
+    Args:
+        text: Document text (title + blank line + body, or a raw excerpt).
+
+    Returns:
+        Dict of player_name -> frozenset of denied status flags. Empty when
+        the re-check fails (stored flags are then kept as they are).
+    """
+    try:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        return RuleExtractor().misattributed_status({"title": text, "body_text": ""})
+    except Exception as exc:  # pragma: no cover — defensive, regex only
+        logger.warning("Rule re-check failed: %s", exc)
+        return {}
+
+
+def _doc_text(
+    bronze_rec: Optional[Dict[str, Any]], silver_rec: Optional[Dict[str, Any]]
+) -> str:
+    """Text the rule extractor saw for a document, for the status re-check.
+
+    Args:
+        bronze_rec: Bronze document (full title + body), if available.
+        silver_rec: Silver record (``raw_excerpt`` fallback), if available.
+
+    Returns:
+        The combined text, or an empty string when neither is available.
+    """
+    if bronze_rec:
+        title = bronze_rec.get("title") or ""
+        body = (
+            bronze_rec.get("body_text")
+            or bronze_rec.get("body")
+            or bronze_rec.get("news_body")
+            or ""
+        )
+        return f"{title}\n\n{body}".strip()
+    return ((silver_rec or {}).get("raw_excerpt") or "").strip()
+
+
+def _attributed_events(silver_rec: Dict[str, Any], doc_text: str) -> Dict[str, Any]:
+    """The events a Silver record may display for its own player.
+
+    * No resolved ``player_id`` on a named subject ("Lions' Jahmyr",
+      "Jacksonville Jaguars"): every status flag is cleared.
+    * A rule-extracted status flag is cleared when the current extractor
+      finds its trigger in this player's sentence but in ANOTHER player's
+      clause (the pre-fix cross-attribution). Anything else, or a record
+      with no text to re-check, is kept as stored.
+
+    Non-status events (usage, transactions, ...) pass through unchanged.
+
+    Args:
+        silver_rec: One Silver signal record.
+        doc_text: Text of the source document (see ``_doc_text``).
+
+    Returns:
+        A copy of the record's ``events`` dict with unsupported status
+        flags set to False.
+    """
+    events = dict(silver_rec.get("events") or {})
+    held = [f for f in _STATUS_FLAGS if events.get(f)]
+    if not held:
+        return events
+    if silver_rec.get("player_name") and not silver_rec.get("player_id"):
+        for flag in held:
+            events[flag] = False
+        return events
+    if _is_rule_extracted(silver_rec) and doc_text:
+        denied = _misattributed_status(doc_text).get(
+            silver_rec.get("player_name") or "", frozenset()
+        )
+        for flag in held:
+            if flag in denied:
+                events[flag] = False
+    return events
+
+
+def _status_rejected(silver_rec: Dict[str, Any], doc_text: str) -> bool:
+    """Return True when a record's status flag was rejected by attribution.
+
+    A rule-extracted record carries the sentiment of the ONE pattern that
+    set its flags, so when that status is rejected its sentiment score is
+    an artifact too and must not be shown or aggregated.
+
+    Args:
+        silver_rec: One Silver signal record.
+        doc_text: Text of the source document (see ``_doc_text``).
+
+    Returns:
+        Whether any stored status flag was cleared by ``_attributed_events``.
+    """
+    stored = silver_rec.get("events") or {}
+    if not any(stored.get(f) for f in _STATUS_FLAGS):
+        return False
+    kept = _attributed_events(silver_rec, doc_text)
+    return any(stored.get(f) and not kept.get(f) for f in _STATUS_FLAGS)
+
+
+def _pick_signal(
+    signals: List[Dict[str, Any]],
+    doc_text: str,
+    player_id: Optional[str] = None,
+) -> Optional[Dict[str, Any]]:
+    """Choose the one signal a single-player news item is built from.
+
+    Order: only the requested ``player_id``'s signals when one is asked for
+    (None if that player has none here, so the caller can build an
+    unflagged item for them); otherwise resolved players (or, failing those, subject-less team
+    signals), then a player with a supported status flag, then the highest
+    confidence (first wins ties). A name that did not resolve to a player
+    ("Lions' Jahmyr", "Jacksonville Jaguars") is never chosen: the item
+    then falls back to the Bronze record's own resolved player, unflagged.
+
+    Args:
+        signals: Every Silver signal for one document.
+        doc_text: Document text for the status re-check.
+        player_id: Optional player the caller is asking about.
+
+    Returns:
+        The chosen record, or None when ``signals`` is empty.
+    """
+    if not signals:
+        return None
+    if player_id:
+        pool = [r for r in signals if str(r.get("player_id") or "") == player_id]
+    else:
+        resolved = [r for r in signals if r.get("player_id")]
+        pool = resolved or [r for r in signals if not r.get("player_name")]
+    if not pool:
+        return None
+
+    def _rank(rec: Dict[str, Any]) -> Tuple[bool, float]:
+        events = _attributed_events(rec, doc_text)
+        has_status = any(events.get(f) for f in _STATUS_FLAGS)
+        return has_status, float(rec.get("sentiment_confidence") or 0)
+
+    return max(pool, key=_rank)
+
+
+# Positions the daily Sleeper live-roster file covers (scripts/refresh_rosters.py).
+_LIVE_ROSTER_POSITIONS = frozenset({"QB", "RB", "WR", "TE", "K"})
+
+
+def _latest_file(pattern: str) -> Optional[Path]:
+    """Newest file matching a timestamped-filename glob, or None."""
+    import glob as _glob
+
+    matches = sorted(_glob.glob(pattern))
+    return Path(matches[-1]) if matches else None
+
+
+@lru_cache(maxsize=4)
+def _roster_rows_cached(
+    path_str: str, _mtime: float
+) -> Dict[str, Tuple[str, str, str]]:
+    """player_id -> (player_name, team, position) from one roster parquet."""
+    try:
+        df = pd.read_parquet(
+            path_str, columns=["player_id", "player_name", "team", "position"]
+        )
+    except Exception as exc:  # pragma: no cover — corrupted parquet
+        logger.warning("Could not read roster parquet %s: %s", path_str, exc)
+        return {}
+    df = df.dropna(subset=["player_id"]).drop_duplicates("player_id", keep="last")
+    return {
+        str(r.player_id): (
+            str(r.player_name or ""),
+            str(r.team or ""),
+            str(r.position or ""),
+        )
+        for r in df.itertuples(index=False)
+    }
+
+
+@lru_cache(maxsize=4)
+def _live_teams_cached(path_str: str, _mtime: float) -> Dict[str, Optional[str]]:
+    """name_key -> current team from the Sleeper live-roster parquet.
+
+    Active entries win a name collision (same rule as
+    ``team_roster_service._apply_live_corrections``); a name that still
+    maps to two different teams, or a free agent, maps to None.
+    """
+    try:
+        df = pd.read_parquet(path_str, columns=["name_key", "team", "status"])
+    except Exception as exc:  # pragma: no cover — corrupted parquet
+        logger.warning("Could not read live roster parquet %s: %s", path_str, exc)
+        return {}
+    df["_key"] = df["name_key"].astype(str).str.lower().str.strip()
+    df["_active"] = df["status"].astype(str).eq("Active")
+    out: Dict[str, Optional[str]] = {}
+    for key, grp in df.groupby("_key"):
+        active = grp[grp["_active"]]
+        teams = set((active if len(active) else grp)["team"].dropna().astype(str))
+        team = teams.pop() if len(teams) == 1 else None
+        out[str(key)] = None if team in (None, "", "FA") else team
+    return out
+
+
+class _RosterLookup:
+    """Player name + displayed team, resolved once per request.
+
+    Sources (all committed to git, so the clone-based HF Spaces backend has
+    them): the season's nflverse roster partition
+    ``data/bronze/players/rosters/season=YYYY/`` (player_id -> name, team,
+    position; refreshed rarely, the 2026 file is from April) and the daily
+    Sleeper live roster ``data/bronze/players/rosters_live/season=YYYY/``
+    (name -> current team, QB/RB/WR/TE/K only, committed by
+    daily-sentiment.yml).
+
+    Team rule (a wrong team is worse than none): the live team when the
+    live file knows the player; no team when it should (fantasy position)
+    but does not; otherwise the season roster's team only if the article's
+    team hint does not contradict it.
+    """
+
+    def __init__(self, season: Optional[int]) -> None:
+        root = _BRONZE_SENTIMENT_DIR.parent / "players"
+        roster = None
+        if season is not None:
+            roster = _latest_file(
+                str(root / "rosters" / f"season={season}" / "rosters_*.parquet")
+            )
+        if roster is None:
+            roster = _latest_file(
+                str(root / "rosters" / "season=*" / "rosters_*.parquet")
+            )
+            season = None
+            if roster is not None:
+                try:
+                    season = int(roster.parent.name.split("=", 1)[1])
+                except (IndexError, ValueError):
+                    season = None
+        live = None
+        if season is not None:
+            live = _latest_file(
+                str(
+                    root
+                    / "rosters_live"
+                    / f"season={season}"
+                    / "sleeper_rosters_*.parquet"
+                )
+            )
+        self._rows = (
+            _roster_rows_cached(str(roster), roster.stat().st_mtime) if roster else {}
+        )
+        self._live = (
+            _live_teams_cached(str(live), live.stat().st_mtime) if live else None
+        )
+
+    def name(self, player_id: Optional[str]) -> Optional[str]:
+        """Roster name for a player id, or None."""
+        row = self._rows.get(str(player_id)) if player_id else None
+        return row[0] or None if row else None
+
+    def team(
+        self, player_id: Optional[str], article_team: Optional[str]
+    ) -> Optional[str]:
+        """The player's own team per the rule in the class docstring."""
+        from .team_roster_service import canonical_team
+
+        row = self._rows.get(str(player_id)) if player_id else None
+        if row is None:
+            return None
+        name, roster_team, position = row
+        if self._live is not None:
+            key = name.lower().strip()
+            if key in self._live:
+                live_team = self._live[key]
+                return canonical_team(live_team) if live_team else None
+            if position in _LIVE_ROSTER_POSITIONS:
+                return None
+        if not roster_team:
+            return None
+        if article_team and canonical_team(str(article_team)) != canonical_team(
+            roster_team
+        ):
+            return None
+        return canonical_team(roster_team)
+
+
+def _display_team(
+    player_id: Optional[str],
+    player_name: Optional[str],
+    article_team: Optional[str],
+    roster: Optional["_RosterLookup"] = None,
+) -> Optional[str]:
+    """Team shown next to a news item.
+
+    A player item shows the player's OWN team (``_RosterLookup.team``); the
+    article's team hint is often the opponent ("Lawrence ruled out vs.
+    Texans" -> HOU), so it is never shown for a player. A named player we
+    cannot place gets no team. Only an item about no player at all keeps the
+    article's team hint.
+
+    Args:
+        player_id: Resolved player id of the item, if any.
+        player_name: Displayed player name, if any.
+        article_team: Bronze ``team`` / ``team_hint`` for the article.
+        roster: Lookup built once per request; built here when omitted.
+
+    Returns:
+        Team abbreviation, or None.
+    """
+    if player_id:
+        return (roster or _RosterLookup(None)).team(player_id, article_team)
+    if player_name:
+        return None
+    return str(article_team).upper() if article_team else None
+
+
+# ---------------------------------------------------------------------------
 # Unified news item builder
 # ---------------------------------------------------------------------------
 
@@ -611,6 +985,8 @@ def _build_bronze_index(
 def _build_news_item_from_bronze(
     bronze_rec: Dict[str, Any],
     silver_rec: Optional[Dict[str, Any]] = None,
+    roster: Optional[_RosterLookup] = None,
+    requested_player_id: Optional[str] = None,
 ) -> Dict[str, Any]:
     """Build a unified NewsItem dict from a bronze record, optionally
     enriched with silver signal data (sentiment, events).
@@ -618,6 +994,10 @@ def _build_news_item_from_bronze(
     Args:
         bronze_rec: Raw bronze document record.
         silver_rec: Optional matching silver signal record.
+        roster: Per-request roster lookup (built here when omitted).
+        requested_player_id: Player the caller asked for. When it has no Silver
+            signal in this doc but Bronze resolved it, the item is built
+            for that player, unflagged.
 
     Returns:
         Dict matching the NewsItem schema.
@@ -648,23 +1028,39 @@ def _build_news_item_from_bronze(
 
     if not player_name:
         player_name = bronze_rec.get("player_name")
-    if not player_id:
-        # Bronze RSS has resolved_player_ids list
-        resolved_ids = bronze_rec.get("resolved_player_ids") or []
+    roster = roster or _RosterLookup(None)
+    requested = requested_player_id
+    resolved_ids = [str(p) for p in bronze_rec.get("resolved_player_ids") or []]
+    if not player_id and requested and requested in resolved_ids:
+        # Asked for this player; Bronze resolved them but no Silver signal
+        # names them (e.g. Ewers in the Lawrence-ruled-out article).
+        player_id = requested
+        player_name = player_name or roster.name(requested)
+    if not player_id and not (silver_rec or {}).get("player_name"):
+        # Bronze RSS has resolved_player_ids list. Never borrow one for a
+        # Silver name that did not resolve: that would put one player's id
+        # (and team) under another name.
         if resolved_ids:
             player_id = resolved_ids[0]
         player_id = player_id or bronze_rec.get("resolved_player_id")
 
-    team = bronze_rec.get("team") or bronze_rec.get("team_hint")
+    team = _display_team(
+        player_id,
+        player_name,
+        bronze_rec.get("team") or bronze_rec.get("team_hint"),
+        roster,
+    )
 
     # Sentiment from silver
     sentiment = None
     category = None
     events: Dict[str, Any] = {}
     if silver_rec:
-        sentiment = silver_rec.get("sentiment_score")
-        category = silver_rec.get("category")
-        events = silver_rec.get("events") or {}
+        text = _doc_text(bronze_rec, silver_rec)
+        events = _attributed_events(silver_rec, text)
+        if not _status_rejected(silver_rec, text):
+            sentiment = silver_rec.get("sentiment_score")
+            category = silver_rec.get("category")
 
     # Published date
     published_at = bronze_rec.get("published_at") or bronze_rec.get("news_date")
@@ -700,6 +1096,7 @@ def _build_news_item_from_bronze(
 
 def _build_news_item_from_silver(
     silver_rec: Dict[str, Any],
+    roster: Optional[_RosterLookup] = None,
 ) -> Dict[str, Any]:
     """Build a NewsItem from a silver record when no matching bronze exists.
 
@@ -707,11 +1104,14 @@ def _build_news_item_from_silver(
 
     Args:
         silver_rec: Silver signal record dict.
+        roster: Per-request roster lookup (built here when omitted).
 
     Returns:
         Dict matching the NewsItem schema.
     """
-    events: Dict[str, Any] = silver_rec.get("events") or {}
+    text = _doc_text(None, silver_rec)
+    events: Dict[str, Any] = _attributed_events(silver_rec, text)
+    rejected = _status_rejected(silver_rec, text)
     doc_id = silver_rec.get("doc_id") or silver_rec.get("signal_id")
     raw_excerpt = silver_rec.get("raw_excerpt") or ""
 
@@ -721,11 +1121,13 @@ def _build_news_item_from_silver(
         "source": silver_rec.get("source", "unknown"),
         "url": None,
         "published_at": silver_rec.get("published_at"),
-        "sentiment": silver_rec.get("sentiment_score"),
-        "category": silver_rec.get("category"),
+        "sentiment": None if rejected else silver_rec.get("sentiment_score"),
+        "category": None if rejected else silver_rec.get("category"),
         "player_id": silver_rec.get("player_id"),
         "player_name": silver_rec.get("player_name"),
-        "team": None,
+        "team": _display_team(
+            silver_rec.get("player_id"), silver_rec.get("player_name"), None, roster
+        ),
         "is_ruled_out": bool(events.get("is_ruled_out", False)),
         "is_inactive": bool(events.get("is_inactive", False)),
         "is_questionable": bool(events.get("is_questionable", False)),
@@ -771,19 +1173,22 @@ def get_player_news(
     # Load silver signals for enrichment
     silver_files = _find_silver_files(season, week)
     silver_records = _load_silver_records(silver_files) if silver_files else []
-    silver_index = _build_silver_index(silver_records)
+    silver_index = _build_silver_doc_index(silver_records)
 
     # Load bronze documents
     bronze_files = _find_bronze_files_for_season(season)
     bronze_records = _load_bronze_records(bronze_files)
 
     items: List[Dict[str, Any]] = []
+    roster = _RosterLookup(season)
 
-    # Build items from bronze, enriched with silver
+    # Build items from bronze, enriched with THIS player's own silver signal
     for bronze_rec in bronze_records:
         ext_id = str(bronze_rec.get("external_id") or bronze_rec.get("id") or "")
-        silver_rec = silver_index.get(ext_id)
-        item = _build_news_item_from_bronze(bronze_rec, silver_rec)
+        silver_rec = _pick_signal(
+            silver_index.get(ext_id, []), _doc_text(bronze_rec, None), player_id
+        )
+        item = _build_news_item_from_bronze(bronze_rec, silver_rec, roster, player_id)
 
         if item.get("player_id") == player_id:
             items.append(item)
@@ -795,7 +1200,7 @@ def get_player_news(
     for rec in silver_records:
         doc_id = str(rec.get("doc_id") or "")
         if doc_id not in bronze_ids and rec.get("player_id") == player_id:
-            items.append(_build_news_item_from_silver(rec))
+            items.append(_build_news_item_from_silver(rec, roster))
 
     # Optional LLM-enrichment merge (Plan 61-06) — silently no-ops when
     # no sidecar files exist for this season/week.
@@ -810,6 +1215,35 @@ def get_player_news(
     # Sort newest first and paginate
     items.sort(key=lambda r: r.get("published_at") or "", reverse=True)
     return items[:limit]
+
+
+def _silver_status_support(season: int, week: int) -> Dict[str, set]:
+    """Status flags each player's Silver signals still support this week.
+
+    Applies ``_attributed_events`` (unresolved names and cross-attributed
+    rule flags removed) to every Silver signal of the week, re-checking
+    against the stored ``raw_excerpt``.
+
+    Args:
+        season: NFL season year.
+        week: NFL week number.
+
+    Returns:
+        Dict of player_id -> set of supported status flags. A player with
+        Silver signals but no supported status maps to an empty set; a
+        player with no Silver signal is absent.
+    """
+    support: Dict[str, set] = {}
+    files = _find_silver_files(season, week)
+    for rec in _load_silver_records(files) if files else []:
+        pid = rec.get("player_id")
+        if not pid:
+            continue
+        events = _attributed_events(rec, _doc_text(None, rec))
+        support.setdefault(str(pid), set()).update(
+            f for f in _STATUS_FLAGS if events.get(f)
+        )
+    return support
 
 
 def get_active_alerts(season: int, week: int) -> List[Dict[str, Any]]:
@@ -832,6 +1266,11 @@ def get_active_alerts(season: int, week: int) -> List[Dict[str, Any]]:
     if df.empty:
         return []
 
+    # Gold OR-aggregates every signal's flags per player, so one wrongly
+    # attributed article becomes a player-wide "Ruled Out". Re-check each
+    # status against the week's Silver signals with the attribution rule.
+    support = _silver_status_support(season, week)
+
     alerts: List[Dict[str, Any]] = []
 
     for _, row in df.iterrows():
@@ -840,17 +1279,32 @@ def get_active_alerts(season: int, week: int) -> List[Dict[str, Any]]:
         sentiment_mult = float(row.get("sentiment_multiplier", 1.0))
         latest_signal = row.get("latest_signal_at")
         doc_count = int(row.get("doc_count", 0))
+        supported = support.get(player_id)
+
+        def _has(flag: str) -> bool:
+            # Players with no Silver signal this week keep the Gold value.
+            return bool(row.get(flag)) and (supported is None or flag in supported)
+
+        # Gold sets the multiplier to the ruled-out value whenever that flag
+        # is on; once the flag is rejected the multiplier is an artifact of
+        # another player's status, whatever alert survives.
+        override_rejected = bool(
+            row.get("is_ruled_out") or row.get("is_inactive")
+        ) and not (_has("is_ruled_out") or _has("is_inactive"))
+        shown_mult: Optional[float] = None if override_rejected else sentiment_mult
 
         # Determine alert type (highest severity first)
         alert_type: Optional[str] = None
-        if row.get("is_ruled_out"):
+        if _has("is_ruled_out"):
             alert_type = "ruled_out"
-        elif row.get("is_inactive"):
+        elif _has("is_inactive"):
             alert_type = "inactive"
-        elif row.get("is_suspended"):
+        elif _has("is_suspended"):
             alert_type = "suspended"
-        elif row.get("is_questionable"):
+        elif _has("is_questionable"):
             alert_type = "questionable"
+        elif override_rejected:
+            alert_type = None  # no real sentiment shift to report
         elif sentiment_mult <= 0.85:
             alert_type = "major_negative"
         elif sentiment_mult >= 1.10:
@@ -868,7 +1322,7 @@ def get_active_alerts(season: int, week: int) -> List[Dict[str, Any]]:
                     str(row.get("position", "")) if "position" in row.index else None
                 ),
                 "alert_type": alert_type,
-                "sentiment_multiplier": sentiment_mult,
+                "sentiment_multiplier": shown_mult,
                 "latest_signal_at": str(latest_signal) if latest_signal else None,
                 "doc_count": doc_count,
             }
@@ -925,13 +1379,14 @@ def get_news_feed(
         silver_files = _find_silver_files_all_weeks(season)
 
     silver_records = _load_silver_records(silver_files) if silver_files else []
-    silver_index = _build_silver_index(silver_records)
+    silver_index = _build_silver_doc_index(silver_records)
 
     # Load bronze documents (always load full season for richest feed)
     bronze_files = _find_bronze_files_for_season(season)
     bronze_records = _load_bronze_records(bronze_files)
 
     items: List[Dict[str, Any]] = []
+    roster = _RosterLookup(season)  # resolved once per request
 
     # Deduplicate bronze by external_id (multiple ingestion runs)
     seen_ids: set = set()
@@ -942,16 +1397,21 @@ def get_news_feed(
             continue
         seen_ids.add(ext_id)
 
-        silver_rec = silver_index.get(ext_id)
-        item = _build_news_item_from_bronze(bronze_rec, silver_rec)
+        # One item per article: built from the signal of the player it
+        # names, so it never shows player A with player B's flag.
+        silver_rec = _pick_signal(
+            silver_index.get(ext_id, []), _doc_text(bronze_rec, None), player_id
+        )
+        item = _build_news_item_from_bronze(bronze_rec, silver_rec, roster, player_id)
         items.append(item)
 
     # Also add silver-only records that have no bronze match
-    for rec in silver_records:
-        doc_id = str(rec.get("doc_id") or "")
+    for doc_id, doc_signals in silver_index.items():
         if doc_id and doc_id not in seen_ids:
             seen_ids.add(doc_id)
-            items.append(_build_news_item_from_silver(rec))
+            rec = _pick_signal(doc_signals, _doc_text(None, doc_signals[0]), player_id)
+            if rec is not None:  # None = only unresolved names: nothing to show
+                items.append(_build_news_item_from_silver(rec, roster))
 
     # Optional LLM-enrichment merge (Plan 61-06). We look in every
     # week subdirectory if week was not specified so sidecars can
@@ -1560,16 +2020,19 @@ def get_player_event_badges(player_id: str, season: int, week: int) -> Dict[str,
     silver_records = _load_silver_records(silver_files)
 
     player_records = [
-        r for r in silver_records if str(r.get("player_id") or "") == player_id
+        r
+        for r in silver_records
+        if str(r.get("player_id") or "") == player_id
+        and not _status_rejected(r, _doc_text(None, r))
     ]
 
     flag_counter: Counter = Counter()
     negative = positive = neutral = 0
 
     for rec in player_records:
-        events = rec.get("events") or {}
-        if not isinstance(events, dict):
+        if not isinstance(rec.get("events") or {}, dict):
             continue
+        events = _attributed_events(rec, _doc_text(None, rec))
         for flag, val in events.items():
             if not bool(val):
                 continue
@@ -1717,7 +2180,7 @@ def _story_score(rec: Dict[str, Any], now: "datetime") -> float:
     decayed by age so today's stories outrank last week's."""
     sentiment = abs(float(rec.get("sentiment_score") or 0.0))
     confidence = float(rec.get("sentiment_confidence") or 0.5)
-    events = rec.get("events") or {}
+    events = _attributed_events(rec, _doc_text(None, rec))
     event_weight = max(
         (_EVENT_STORY_WEIGHTS[k] for k in _EVENT_STORY_WEIGHTS if events.get(k)),
         default=0.0,
@@ -1744,17 +2207,21 @@ def get_top_stories(window: str = "week", limit: int = 12) -> Dict[str, Any]:
         doc_id = str(rec.get("doc_id") or rec.get("signal_id") or "")
         if not doc_id:
             continue
+        if rec.get("player_name") and not rec.get("player_id"):
+            continue  # unresolved name ("Lions' Jahmyr"): not a player story
+        if _status_rejected(rec, _doc_text(None, rec)):
+            continue  # its score came from another player's status
         score = _story_score(rec, now)
         existing = best_per_doc.get(doc_id)
         if existing is None or score > existing[0]:
             best_per_doc[doc_id] = (score, rec)
 
     ranked = sorted(best_per_doc.values(), key=lambda t: t[0], reverse=True)[:limit]
-    team_map = _player_id_team_map()
+    roster = _RosterLookup(None)
 
     stories: List[Dict[str, Any]] = []
     for score, rec in ranked:
-        item = _build_news_item_from_silver(rec)
+        item = _build_news_item_from_silver(rec, roster)
         # Silver records carry no title/url — derive both.
         excerpt = (rec.get("raw_excerpt") or "").strip()
         if not item.get("title") and excerpt:
@@ -1762,8 +2229,6 @@ def get_top_stories(window: str = "week", limit: int = 12) -> Dict[str, Any]:
         doc_id = str(rec.get("doc_id") or "")
         if doc_id.startswith("http"):
             item["url"] = doc_id
-        if item.get("player_id") and not item.get("team"):
-            item["team"] = team_map.get(str(item["player_id"]))
         item["story_score"] = round(score, 3)
         stories.append(item)
 
@@ -1793,7 +2258,7 @@ def get_sentiment_rankings(window: str = "week", limit: int = 10) -> Dict[str, A
     days = WINDOW_DAYS.get(window, 7)
     records = _load_recent_signal_records(days)
     now = datetime.now(timezone.utc)
-    team_map = _player_id_team_map()
+    roster = _RosterLookup(None)
 
     by_player: Dict[str, Dict[str, Any]] = {}
     for rec in records:
@@ -1802,13 +2267,18 @@ def get_sentiment_rankings(window: str = "week", limit: int = 10) -> Dict[str, A
         # ("The Lions", "Defensive Player", coaches) out of PLAYER rankings.
         if not name or not rec.get("player_id"):
             continue
+        text = _doc_text(None, rec)
+        if _status_rejected(rec, text):
+            # Its score came from another player's status ("Ewers will
+            # start after Lawrence was ruled out"): not Ewers' sentiment.
+            continue
         key = str(rec.get("player_id"))
         agg = by_player.setdefault(
             key,
             {
                 "player_id": rec.get("player_id"),
                 "player_name": name,
-                "team": team_map.get(str(rec.get("player_id") or "")),
+                "team": roster.team(str(rec.get("player_id")), None),
                 "doc_count": 0,
                 "_weighted_sum": 0.0,
                 "_weight": 0.0,
@@ -1821,7 +2291,7 @@ def get_sentiment_rankings(window: str = "week", limit: int = 10) -> Dict[str, A
         agg["doc_count"] += 1
         agg["_weighted_sum"] += float(rec.get("sentiment_score") or 0.0) * confidence
         agg["_weight"] += confidence
-        for flag in _extract_event_flags(rec.get("events") or {}):
+        for flag in _extract_event_flags(_attributed_events(rec, text)):
             if flag not in agg["event_flags"]:
                 agg["event_flags"].append(flag)
         published = rec["_published_dt"]

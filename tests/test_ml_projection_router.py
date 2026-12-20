@@ -490,3 +490,67 @@ class TestDraftCapitalBoost:
         from projection_engine import draft_capital_boost
 
         assert draft_capital_boost(64, "RB") == 1.0
+
+
+class TestHybridFallbackWeekBound:
+    """Residual feature fallback must never pick weeks after the target week."""
+
+    @staticmethod
+    def _weeks_used(feature_weeks, target_week):
+        import sys
+
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+        import ml_projection_router as router
+
+        heur = pd.DataFrame(
+            {
+                "player_id": ["w1"],
+                "player_name": ["A"],
+                "position": ["WR"],
+                "recent_team": ["X"],
+                "projected_points": [10.0],
+                "projected_floor": [5.0],
+                "projected_ceiling": [15.0],
+                "position_rank": [1],
+            }
+        )
+        feats = pd.DataFrame(
+            [
+                {"player_id": "w1", "season": 2026, "week": w, "position": "WR"}
+                for w in feature_weeks
+            ]
+        )
+        seen = []
+
+        def fake_apply(df, target_df, position, **kw):
+            seen.append(sorted(target_df["week"].unique().tolist()))
+            return df.copy()
+
+        with (
+            patch(
+                "ml_projection_router.generate_weekly_projections", return_value=heur
+            ),
+            patch(
+                "ml_projection_router._load_ship_gate", return_value={"WR": "HYBRID"}
+            ),
+            patch(
+                "hybrid_projection.apply_residual_correction", side_effect=fake_apply
+            ),
+        ):
+            router.generate_ml_projections(
+                feats,
+                pd.DataFrame(),
+                season=2026,
+                week=target_week,
+                model_dir="models/player",
+            )
+        return seen
+
+    def test_replay_uses_latest_earlier_week_not_future(self):
+        assert self._weeks_used([13, 14, 16], 15) == [[14]]
+
+    def test_only_future_weeks_means_no_rows(self):
+        assert self._weeks_used([16], 15) == []
+
+    def test_live_case_still_uses_latest_played_week(self):
+        assert self._weeks_used([12, 13, 14], 15) == [[14]]

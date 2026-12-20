@@ -236,3 +236,86 @@ def test_completeness_fails_on_conflicting_season(tmp_path):
     result = _check(tmp_path)
     assert result.passed is False
     assert "season" in result.message
+
+
+# ---------------------------------------------------------------------------
+# One shared stamp before every weekly write (2026 Week 15 Sunday refresh)
+# ---------------------------------------------------------------------------
+#
+# The Sunday refresh re-wrote the Tuesday board as-is, so the null ``season``
+# and the ``proj_week == 0`` rows the old Out-zeroing left behind survived
+# into 20261220_165059 even after the player's status changed (M.Willis Out
+# -> Questionable, 11.34 pts, proj_week 0).
+
+KEYS = ("season", "week", "proj_season", "proj_week")
+
+
+def _dirty_board() -> pd.DataFrame:
+    df = _board()
+    df.loc[1, ["proj_season", "proj_week"]] = 0
+    return df
+
+
+def _assert_keys(df: pd.DataFrame, season: int = SEASON, week: int = WEEK):
+    for col, val in zip(KEYS, (season, week, season, week)):
+        assert col in df.columns, col
+        assert df[col].notna().all(), col
+        assert pd.api.types.is_integer_dtype(df[col]), (col, df[col].dtype)
+        assert set(df[col]) == {val}, col
+
+
+def test_shared_helper_stamps_all_four_keys_and_keeps_values():
+    from scoring_derivation import stamp_partition_keys
+
+    df = _dirty_board()
+    before = df.drop(columns=list(KEYS)).copy()
+    out = stamp_partition_keys(df, SEASON, WEEK)
+    _assert_keys(out)
+    pd.testing.assert_frame_equal(out.drop(columns=list(KEYS)), before)
+    # input untouched
+    assert df["season"].isna().sum() == 2
+
+
+def test_shared_helper_adds_missing_proj_keys():
+    from scoring_derivation import stamp_partition_keys
+
+    out = stamp_partition_keys(
+        _board().drop(columns=["proj_season", "proj_week"]), SEASON, WEEK
+    )
+    _assert_keys(out)
+
+
+@pytest.mark.parametrize(
+    "season,week",
+    [(None, WEEK), (SEASON, None), (0, WEEK), (SEASON, 0), (SEASON, 23), (2026.5, 1)],
+)
+def test_shared_helper_raises_on_unusable_partition(season, week):
+    from scoring_derivation import stamp_partition_keys
+
+    with pytest.raises(ValueError):
+        stamp_partition_keys(_board(), season, week)
+
+
+def test_generate_projections_uses_the_shared_helper():
+    import scoring_derivation
+
+    assert gp.stamp_partition_keys is scoring_derivation.stamp_partition_keys
+
+
+def test_derive_week_dir_stamps_proj_keys(tmp_path):
+    d = _week_dir(tmp_path)
+    _dirty_board().to_parquet(d / f"projections_half_ppr_{TS}.parquet", index=False)
+    for p in derive_week_dir(d):
+        _assert_keys(pd.read_parquet(p))
+
+
+def test_sunday_refresh_writer_stamps_partition_keys(tmp_path, monkeypatch):
+    import sunday_projection_refresh as spr
+
+    monkeypatch.setattr(spr, "GOLD_DIR", str(tmp_path))
+    board = _dirty_board()
+    path = spr._write_gold_output(board, SEASON, WEEK, "half_ppr", TS)
+    out = pd.read_parquet(path)
+    _assert_keys(out)
+    assert out["player_id"].tolist() == board["player_id"].tolist()
+    assert out["projected_points"].tolist() == board["projected_points"].tolist()

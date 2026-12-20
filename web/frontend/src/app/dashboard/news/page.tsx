@@ -3,7 +3,10 @@
 import { parseAsInteger, useQueryStates } from 'nuqs';
 import PageContainer from '@/components/layout/page-container';
 import { NewsFeed } from '@/features/nfl/components/news-feed';
-import { SentimentPulse } from '@/features/nfl/components/sentiment-pulse';
+import {
+  SentimentPulse,
+  newsPhaseCopy
+} from '@/features/nfl/components/sentiment-pulse';
 import { TeamEventDensityGrid } from '@/features/nfl/components/TeamEventDensityGrid';
 import {
   Card,
@@ -52,7 +55,7 @@ export default function NewsPage() {
     <PageContainer
       scrollable
       pageTitle='News & Sentiment'
-      pageDescription='Live sentiment analysis heading into the season — top stories, player sentiment rankings, and event signals from all news sources'
+      pageDescription={`Live sentiment analysis ${newsPhaseCopy()} — top stories, player sentiment rankings, and event signals from all news sources`}
     >
       <FadeIn className='space-y-[var(--gap-stack)]'>
         {/* Season Sentiment Pulse — live trailing-window top stories +

@@ -115,6 +115,8 @@ describe('buildLeagueContextPrompt', () => {
     expect(prompt).toContain('Half PPR + TE premium (league)');
     expect(prompt).toContain('getMyLineup');
     expect(prompt).toContain('getMyWaiverTargets');
+    expect(prompt).toContain("horizon='week'");
+    expect(prompt).toContain("horizon='season'");
     expect(prompt).toContain('never ask them for a league ID');
   });
 

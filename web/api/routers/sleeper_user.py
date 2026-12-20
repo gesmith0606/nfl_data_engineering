@@ -13,16 +13,22 @@ from __future__ import annotations
 import logging
 import math
 import os
+import re
 import time
-from typing import Any, Dict, Iterator, List, NamedTuple, Optional, Tuple
+from pathlib import Path
+from typing import Any, Dict, Iterator, List, Literal, NamedTuple, Optional, Tuple
 
 import pandas as pd
 from fastapi import APIRouter, HTTPException, Query, Response
 
-from src.config import SENTIMENT_CONFIG
+from src.config import SCORING_CONFIGS, SENTIMENT_CONFIG
 from src.draft_models import PickEvent
 from src.projection_store import load_latest_preseason
-from src.league_scoring import score_with_settings, unmodeled_offense_keys
+from src.league_scoring import (
+    score_with_settings,
+    scoring_from_format,
+    unmodeled_offense_keys,
+)
 from src.roster_optimizer import drop_candidates, optimal_lineup
 from src.sleeper_http import (
     fetch_sleeper_json,
@@ -64,6 +70,7 @@ from ..models.schemas import (
     WaiversResponse,
 )
 from ..services.projection_service import _latest_parquet
+from ..services.team_roster_service import canonical_team
 from ..services.team_roster_service import get_current_week as _get_current_week
 
 logger = logging.getLogger(__name__)
@@ -431,7 +438,9 @@ def _user_team_name(league_id: str, user_id: str) -> Optional[str]:
     for u in users:
         if isinstance(u, dict) and str(u.get("user_id") or "") == user_id:
             metadata = u.get("metadata") or {}
-            team_name = metadata.get("team_name") if isinstance(metadata, dict) else None
+            team_name = (
+                metadata.get("team_name") if isinstance(metadata, dict) else None
+            )
             return str(team_name) if team_name else None
     return None
 
@@ -942,8 +951,30 @@ def league_waivers(
     season: Optional[int] = Query(
         None, description="Season year (defaults to current)"
     ),
+    horizon: Optional[Literal["week", "season"]] = Query(
+        None,
+        description=(
+            "'week' = this week's pick-ups (weekly projection, same list as "
+            "My Week); 'season' = season-long research (preseason season "
+            "points). Default: 'week' when a week is given or the season is "
+            "in progress, else 'season'."
+        ),
+    ),
+    week: Optional[int] = Query(
+        None, ge=1, le=18, description="NFL week (week horizon; defaults to current)"
+    ),
+    position: Optional[str] = Query(
+        None, description="QB/RB/WR/TE — applied before truncation"
+    ),
 ) -> WaiversResponse:
-    """Return top-20 unrostered free agents ranked by league-scored season projection.
+    """Return the top-20 unrostered free agents for a horizon, under league scoring.
+
+    ``horizon=week`` ranks by the league-scored WEEKLY projection through the
+    same helper My Week uses (My Week's 10 targets are the first 10 here).
+    ``horizon=season`` ranks by ``projected_season_points`` from the
+    preseason board. When a weekly answer is wanted but no week resolves or
+    the week's board is missing, the response is ``mode="unavailable"`` with
+    a reason and empty targets — season points are never substituted.
 
     Each target is annotated with the weakest starter they would displace at
     their position on the user's roster, or ``upgrades_over=None`` when they
@@ -956,16 +987,39 @@ def league_waivers(
         league_id: Numeric Sleeper league ID.
         user_id: Sleeper user_id (required for upgrade analysis).
         season: NFL season year (default: current UTC year).
+        horizon: ``"week"`` or ``"season"`` (see above for the default).
+        week: NFL week for the week horizon (default: current week).
+        position: Optional position filter, applied before truncation.
 
     Returns:
-        Up to 20 waiver targets with upgrade annotations.
+        Up to 20 waiver targets with upgrade annotations, labelled with the
+        horizon (and season/week) they answer.
 
     Raises:
         HTTPException 400: non-numeric league_id.
         HTTPException 404: league not found or user not in league.
-        HTTPException 503: projections unavailable.
+        HTTPException 422: unknown position.
+        HTTPException 503: season projections unavailable (season horizon).
     """
     ctx = _build_league_context(league_id, season)
+    pos_filter: Optional[str] = None
+    if position:
+        pos_filter = position.strip().upper()
+        if pos_filter not in _SKILL_POSITIONS:
+            raise HTTPException(
+                status_code=422,
+                detail=f"position must be one of {sorted(_SKILL_POSITIONS)}",
+            )
+
+    if horizon != "season":
+        resolved_week, week_failed = _resolve_week(ctx, week)
+        # A failed week lookup is not an offseason: answer the week horizon
+        # with a retryable "unavailable" rather than season numbers.
+        if horizon == "week" or resolved_week is not None or week_failed:
+            return _weekly_waivers(
+                league_id, user_id, ctx, resolved_week, pos_filter, week_failed
+            )
+
     projections = _require_league_projections(
         league_id, ctx.use_season, ctx.scoring_settings
     )
@@ -1009,9 +1063,12 @@ def league_waivers(
         # Team-aware tiebreak: if both player and stored row have known teams
         # and they differ, the lookup hit belongs to a same-name player on a
         # different team — skip to avoid mis-attribution.
-        player_team = str(meta.get("team") or "").upper()
-        stored_team = base_row.get("_team", "")
+        # Canonical codes on both sides: Sleeper says LAR, our boards say LA.
+        player_team = canonical_team(str(meta.get("team") or ""))
+        stored_team = canonical_team(str(base_row.get("_team") or ""))
         if player_team and stored_team and player_team != stored_team:
+            continue
+        if pos_filter and str(meta.get("position") or "").upper() != pos_filter:
             continue
         row = dict(base_row)
         row["sleeper_player_id"] = pid
@@ -1022,7 +1079,7 @@ def league_waivers(
         key=lambda r: _safe_float(r.get("projected_season_points")) or 0,
         reverse=True,
     )
-    top_20 = free_agent_rows[:20]
+    top_20 = free_agent_rows[:_WAIVERS_LIMIT]
 
     # --- user's optimal lineup for upgrade analysis --------------------------
     user_matched, _ = _map_roster_to_projections(
@@ -1078,8 +1135,82 @@ def league_waivers(
     return WaiversResponse(
         league_id=league_id,
         user_id=user_id,
+        horizon="season",
+        mode="season",
+        season=ctx.use_season,
+        position=pos_filter,
         roster_positions=ctx.roster_positions,
         targets=targets,
+    )
+
+
+def _weekly_waivers(
+    league_id: str,
+    user_id: str,
+    ctx: "_LeagueContext",
+    week: Optional[int],
+    position: Optional[str],
+    week_failed: bool = False,
+) -> WaiversResponse:
+    """``/waivers`` week horizon: My Week's ranking, or a typed unavailable result."""
+    rosters = _cached_rosters(league_id)
+    _require_user_roster(rosters, user_id, league_id)
+
+    def _unavailable(reason: str, message: str, retryable: bool) -> WaiversResponse:
+        return WaiversResponse(
+            league_id=league_id,
+            user_id=user_id,
+            horizon="week",
+            mode="unavailable",
+            season=ctx.use_season,
+            week=week,
+            position=position,
+            message=message,
+            unavailable_reason=reason,
+            retryable=retryable,
+            roster_positions=ctx.roster_positions,
+        )
+
+    if week is None and week_failed:
+        return _unavailable(
+            "week_resolution_failed",
+            "Couldn't determine the current NFL week right now, so there is no "
+            "weekly waiver list. Try again shortly; season-long numbers are "
+            "not substituted.",
+            True,
+        )
+    if week is None:
+        return _unavailable(
+            "no_current_week",
+            f"No NFL week of the {ctx.use_season} season is in progress, so "
+            "there is no weekly waiver list. Season-long rankings are "
+            "available as horizon=season.",
+            False,
+        )
+    weekly = _league_weekly_projections(
+        league_id, ctx.use_season, week, ctx.scoring_settings
+    )
+    if weekly is None or weekly.empty:
+        return _unavailable(
+            "weekly_board_missing",
+            f"Weekly projections for {ctx.use_season} week {week} aren't "
+            "available yet, so there is no weekly waiver list. Try again "
+            "later; season-long numbers are not substituted.",
+            True,
+        )
+
+    view = _weekly_roster_view(league_id, user_id, ctx, weekly)
+    ranked = _rank_weekly_free_agents(view, position=position, limit=_WAIVERS_LIMIT)
+    return WaiversResponse(
+        league_id=league_id,
+        user_id=user_id,
+        horizon="week",
+        mode="weekly",
+        season=ctx.use_season,
+        week=week,
+        position=position,
+        roster_positions=ctx.roster_positions,
+        targets=[WaiverTarget(**t.model_dump()) for t in ranked],
     )
 
 
@@ -1105,6 +1236,10 @@ _WEEKLY_STAT_RENAMES: Dict[str, str] = {
 
 #: Injury designations that mean the player cannot play this week.
 _OUT_STATUSES = frozenset({"OUT", "IR", "PUP", "NFI", "SUSPENDED"})
+
+
+#: ``projections_<format>_<timestamp>.parquet`` -> the format the board was published in.
+_BOARD_FORMAT_RE = re.compile(r"projections_(half_ppr|ppr|standard)_")
 
 
 def _load_weekly_projections(season: int, week: int) -> Optional[pd.DataFrame]:
@@ -1136,6 +1271,10 @@ def _load_weekly_projections(season: int, week: int) -> Optional[pd.DataFrame]:
     )
     if "recent_team" in df.columns and "team" not in df.columns:
         df = df.rename(columns={"recent_team": "team"})
+    # The scoring format the board's projected_points were published in —
+    # the league re-score adds only the difference from it.
+    fmt = _BOARD_FORMAT_RE.match(Path(parquet_path).name)
+    df["published_format"] = fmt.group(1) if fmt else None
     return df
 
 
@@ -1144,11 +1283,16 @@ def _league_weekly_projections(
 ) -> Optional[pd.DataFrame]:
     """Return weekly projections re-scored for a league, TTL-cached.
 
-    Re-scores ``projected_points`` under the league's ``scoring_settings`` and
-    scales ``projected_floor`` / ``projected_ceiling`` by the same per-player
-    ratio so the bands stay consistent with the re-scored point estimate.
-    K/DST rows (no modeled stat columns) keep their preset points rather than
-    being zeroed by the re-score.
+    Keeps the PUBLISHED ``projected_points`` and adds only the scoring
+    difference computed on the stat lines — ``published + (league rules - the
+    format the board was published in)`` — the same rule as
+    ``src.lineup_setter.score_ours(adjust_published=True)``. Rebuilding the
+    points from the stat lines would throw away what the board did after
+    them (anchors, consensus fallback, dispersion shrink) and zero rows with
+    no stat lines. Rows with no known published format fall back to that
+    rebuild, as in the lineup tool. K/DST rows keep their published points.
+    ``projected_floor`` / ``projected_ceiling`` scale by the same per-player
+    ratio so the bands stay consistent with the point estimate.
     """
     key = f"league_weekly:{league_id}:{season}:{week}"
     cached = _cache_get(key)
@@ -1158,15 +1302,33 @@ def _league_weekly_projections(
     if df is None or df.empty:
         return None
     if scoring_settings and "projected_points" in df.columns:
-        base = df["projected_points"].astype(float).copy()
-        df = score_with_settings(df, scoring_settings)
+        df = df.copy()
+        published = df["projected_points"].astype(float)
+        stats = df.assign(projected_points=0.0)
+        league_pts = score_with_settings(stats, scoring_settings)[
+            "projected_points"
+        ].astype(float)
+        rescored = league_pts
+        if "published_format" in df.columns:
+            fmt = df["published_format"]
+            was = pd.Series(float("nan"), index=df.index)
+            for name in fmt.dropna().unique():
+                if name in SCORING_CONFIGS:
+                    mask = fmt == name
+                    was[mask] = score_with_settings(
+                        stats.loc[mask], scoring_from_format(name)
+                    )["projected_points"].astype(float)
+            # No stat lines -> no scoring difference -> published points.
+            known = fmt.isin(list(SCORING_CONFIGS)) & published.notna()
+            adj = published + (league_pts - was).fillna(0.0)
+            rescored = adj.where(known, league_pts).clip(lower=0).round(1)
         if "position" in df.columns:
             unmodeled = df["position"].astype(str).str.upper().isin(("K", "DST", "DEF"))
-            df.loc[unmodeled, "projected_points"] = base[unmodeled]
-        rescored = df["projected_points"].astype(float)
+            rescored = rescored.where(~unmodeled, published)
+        df["projected_points"] = rescored
         ratio = pd.Series(1.0, index=df.index)
-        nonzero = base > 0
-        ratio[nonzero] = rescored[nonzero] / base[nonzero]
+        nonzero = published > 0
+        ratio[nonzero] = rescored[nonzero] / published[nonzero]
         for col in ("projected_floor", "projected_ceiling"):
             if col in df.columns:
                 df[col] = (df[col].astype(float) * ratio).round(1)
@@ -1261,11 +1423,197 @@ def _weekly_points(row: Dict[str, Any]) -> float:
     return _safe_float(row.get("projected_points")) or 0.0
 
 
+#: My Week shows the first N of the shared weekly free-agent ranking.
+_MY_WEEK_WAIVER_LIMIT = 10
+#: /waivers returns the first N of the same ranking (either horizon).
+_WAIVERS_LIMIT = 20
+
+
+def _resolve_week(
+    ctx: "_LeagueContext", week: Optional[int]
+) -> Tuple[Optional[int], bool]:
+    """Return ``(week, resolution_failed)`` for a weekly request.
+
+    An explicit ``week`` wins. Otherwise only a LIVE schedule resolution
+    (``source == "schedule"``) for ``ctx.use_season`` inside regular-season
+    weeks 1-18 counts as the current week: ``get_current_week``'s offseason
+    answers (``projections-fallback`` / ``fallback``) name the last week that
+    has data, not a week in progress, so they resolve to ``None`` — the
+    offseason. ``resolution_failed`` is ``True`` only when the lookup itself
+    raised, so callers can say "try again" instead of "no week in progress".
+    """
+    if week is not None:
+        return week, False
+    try:
+        cw = _get_current_week()
+    except Exception:
+        logger.warning("Current-week resolution failed", exc_info=True)
+        return None, True
+    if (
+        cw.source == "schedule"
+        and int(cw.season) == ctx.use_season
+        and cw.week is not None
+        and 1 <= int(cw.week) <= _REG_SEASON_WEEKS
+    ):
+        return int(cw.week), False
+    return None, False
+
+
+#: Regular-season weeks a weekly board can exist for.
+_REG_SEASON_WEEKS = 18
+
+
+class _WeeklyRosterView(NamedTuple):
+    """A user's roster joined to one week's league-scored projections."""
+
+    rosters: List[Dict[str, Any]]
+    roster: Dict[str, Any]
+    matched: List[Dict[str, Any]]
+    unmatched_ids: List[str]
+    lineup: Dict[str, Any]
+    player_index: Dict[str, Dict[str, str]]
+    raw_registry: Dict[str, Any]
+    by_gsis: Dict[str, Dict[str, Any]]
+    by_abbrev: Dict[Tuple[str, str], Dict[str, Any]]
+
+
+def _weekly_roster_view(
+    league_id: str, user_id: str, ctx: "_LeagueContext", weekly: pd.DataFrame
+) -> _WeeklyRosterView:
+    """Join the user's roster to a weekly board and build the optimal lineup.
+
+    Raises:
+        HTTPException 404: the user has no roster in the league.
+    """
+    rosters = _cached_rosters(league_id)
+    roster, player_ids = _require_user_roster(rosters, user_id, league_id)
+
+    player_index = _cached_player_index()
+    raw_registry = _cached_raw_registry()
+    by_gsis, by_abbrev = _weekly_row_lookups(weekly)
+
+    matched: List[Dict[str, Any]] = []
+    unmatched_ids: List[str] = []
+    for pid in player_ids:
+        meta = player_index.get(pid) or {}
+        row = _find_weekly_row(pid, meta, raw_registry, by_gsis, by_abbrev)
+        if row is None:
+            unmatched_ids.append(pid)
+            continue
+        enriched = dict(row)
+        enriched["sleeper_player_id"] = pid
+        # Weekly Gold names are abbreviated ("J.Allen") — display the
+        # registry full name instead.
+        if meta.get("full_name"):
+            enriched["player_name"] = meta["full_name"]
+        matched.append(enriched)
+
+    lineup = optimal_lineup(
+        matched, ctx.roster_format, roster_positions=ctx.roster_positions or None
+    )
+    return _WeeklyRosterView(
+        rosters=rosters,
+        roster=roster,
+        matched=matched,
+        unmatched_ids=unmatched_ids,
+        lineup=lineup,
+        player_index=player_index,
+        raw_registry=raw_registry,
+        by_gsis=by_gsis,
+        by_abbrev=by_abbrev,
+    )
+
+
+def _rank_weekly_free_agents(
+    view: _WeeklyRosterView,
+    position: Optional[str] = None,
+    limit: Optional[int] = None,
+) -> List[MyWeekWaiverTarget]:
+    """Rank league free agents by league-scored WEEKLY projection.
+
+    The single weekly waiver ranking behind My Week's ``waiver_targets`` and
+    ``/waivers?horizon=week``: every player rostered anywhere in the league is
+    excluded, the market-relevance filter applies, the optional ``position``
+    filter runs BEFORE truncation to ``limit``, and each target is annotated
+    with the weakest optimal weekly starter at its position it out-projects.
+    """
+    all_rostered_ids: set = set()
+    for r in view.rosters:
+        if isinstance(r, dict):
+            all_rostered_ids.update(str(p) for p in (r.get("players") or []) if p)
+
+    adp_lookup = _cached_adp()
+    fa_rows: List[Dict[str, Any]] = []
+    for pid, meta in view.player_index.items():
+        if str(pid) in all_rostered_ids:
+            continue
+        pos = str(meta.get("position") or "").upper()
+        if pos not in _SKILL_POSITIONS:
+            continue
+        if position and pos != position:
+            continue
+        norm = meta.get("normalized_name") or normalize_name(
+            str(meta.get("full_name") or "")
+        )
+        if not norm or not _is_relevant_free_agent(meta, norm, adp_lookup):
+            continue
+        row = _find_weekly_row(
+            str(pid), meta, view.raw_registry, view.by_gsis, view.by_abbrev
+        )
+        if row is None:
+            continue
+        # Team-aware tiebreak — same-name/same-position collisions on other teams.
+        # Canonical codes on both sides: Sleeper says LAR, our boards say LA.
+        player_team = canonical_team(str(meta.get("team") or ""))
+        row_team = canonical_team(str(row.get("team") or ""))
+        if player_team and row_team and player_team != row_team:
+            continue
+        enriched = dict(row)
+        enriched["sleeper_player_id"] = str(pid)
+        if meta.get("full_name"):
+            enriched["player_name"] = meta["full_name"]
+        fa_rows.append(enriched)
+
+    fa_rows.sort(key=_weekly_points, reverse=True)
+    if limit is not None:
+        fa_rows = fa_rows[:limit]
+
+    # Weakest optimal starter per position for upgrade annotations.
+    weakest_starter: Dict[str, Tuple[float, str, str]] = {}
+    for slot, players in view.lineup["starters"].items():
+        for p in players:
+            pos = str(p.get("position") or "").upper()
+            pts = _weekly_points(p)
+            if pos not in weakest_starter or pts < weakest_starter[pos][0]:
+                weakest_starter[pos] = (pts, str(p.get("player_name") or ""), slot)
+
+    targets: List[MyWeekWaiverTarget] = []
+    for row in fa_rows:
+        pos = str(row.get("position") or "").upper()
+        pts = _weekly_points(row)
+        upgrades_over: Optional[str] = None
+        upgrade_slot: Optional[str] = None
+        if pos in weakest_starter:
+            starter_pts, starter_name, slot = weakest_starter[pos]
+            if pts > starter_pts:
+                upgrades_over = starter_name
+                upgrade_slot = slot
+        targets.append(
+            MyWeekWaiverTarget(
+                upgrades_over=upgrades_over,
+                upgrade_slot=upgrade_slot,
+                **_to_my_week_player(row).model_dump(),
+            )
+        )
+    return targets
+
+
 def _preseason_my_week(
     league_id: str,
     user_id: str,
     ctx: "_LeagueContext",
     week: Optional[int],
+    message: Optional[str] = None,
 ) -> MyWeekResponse:
     """Empty-payload preseason response with an explicit explanation."""
     return MyWeekResponse(
@@ -1274,7 +1622,8 @@ def _preseason_my_week(
         season=ctx.use_season,
         week=week,
         mode="preseason",
-        message=(
+        message=message
+        or (
             f"Weekly projections for the {ctx.use_season} season aren't "
             "published yet — My Week goes live once the regular season starts. "
             "Until then, use the Roster Report for season-long lineup advice."
@@ -1321,18 +1670,20 @@ def league_my_week(
     """
     ctx = _build_league_context(league_id, season)
 
-    # --- resolve week --------------------------------------------------------
-    resolved_week = week
+    resolved_week, week_failed = _resolve_week(ctx, week)
     if resolved_week is None:
-        try:
-            cw = _get_current_week()
-            if int(cw.season) == ctx.use_season and cw.week is not None:
-                resolved_week = int(cw.week)
-        except Exception:  # pragma: no cover — schedule data unavailable
-            logger.warning("Current-week resolution failed", exc_info=True)
-
-    if resolved_week is None:
-        return _preseason_my_week(league_id, user_id, ctx, None)
+        return _preseason_my_week(
+            league_id,
+            user_id,
+            ctx,
+            None,
+            message=(
+                "Couldn't determine the current NFL week right now — try "
+                "again shortly."
+                if week_failed
+                else None
+            ),
+        )
 
     # --- weekly projections re-scored for the league -------------------------
     weekly = _league_weekly_projections(
@@ -1342,36 +1693,18 @@ def league_my_week(
         return _preseason_my_week(league_id, user_id, ctx, resolved_week)
 
     # --- user roster + current starters --------------------------------------
-    rosters = _cached_rosters(league_id)
-    roster, player_ids = _require_user_roster(rosters, user_id, league_id)
+    view = _weekly_roster_view(league_id, user_id, ctx, weekly)
+    roster, matched, unmatched_ids, lineup = (
+        view.roster,
+        view.matched,
+        view.unmatched_ids,
+        view.lineup,
+    )
     current_starter_ids = [
         str(p) for p in (roster.get("starters") or []) if p and str(p) != "0"
     ]
 
-    player_index = _cached_player_index()
-    raw_registry = _cached_raw_registry()
-    by_gsis, by_abbrev = _weekly_row_lookups(weekly)
-
-    matched: List[Dict[str, Any]] = []
-    unmatched_ids: List[str] = []
-    for pid in player_ids:
-        meta = player_index.get(pid) or {}
-        row = _find_weekly_row(pid, meta, raw_registry, by_gsis, by_abbrev)
-        if row is None:
-            unmatched_ids.append(pid)
-            continue
-        enriched = dict(row)
-        enriched["sleeper_player_id"] = pid
-        # Weekly Gold names are abbreviated ("J.Allen") — display the
-        # registry full name instead.
-        if meta.get("full_name"):
-            enriched["player_name"] = meta["full_name"]
-        matched.append(enriched)
-
     # --- optimal lineup + deltas ---------------------------------------------
-    lineup = optimal_lineup(
-        matched, ctx.roster_format, roster_positions=ctx.roster_positions or None
-    )
 
     optimal_starters: List[MyWeekSlot] = []
     optimal_ids: set = set()
@@ -1423,68 +1756,8 @@ def league_my_week(
 
     bench_players = [_to_my_week_player(p) for p in lineup["bench"]]
 
-    # --- weekly waiver targets ------------------------------------------------
-    all_rostered_ids: set = set()
-    for r in rosters:
-        if isinstance(r, dict):
-            all_rostered_ids.update(str(p) for p in (r.get("players") or []) if p)
-
-    adp_lookup = _cached_adp()
-    fa_rows: List[Dict[str, Any]] = []
-    for pid, meta in player_index.items():
-        if str(pid) in all_rostered_ids:
-            continue
-        pos = str(meta.get("position") or "").upper()
-        if pos not in _SKILL_POSITIONS:
-            continue
-        norm = meta.get("normalized_name") or normalize_name(
-            str(meta.get("full_name") or "")
-        )
-        if not norm or not _is_relevant_free_agent(meta, norm, adp_lookup):
-            continue
-        row = _find_weekly_row(str(pid), meta, raw_registry, by_gsis, by_abbrev)
-        if row is None:
-            continue
-        # Team-aware tiebreak — same-name/same-position collisions on other teams.
-        player_team = str(meta.get("team") or "").upper()
-        row_team = str(row.get("team") or "").upper()
-        if player_team and row_team and player_team != row_team:
-            continue
-        enriched = dict(row)
-        enriched["sleeper_player_id"] = str(pid)
-        if meta.get("full_name"):
-            enriched["player_name"] = meta["full_name"]
-        fa_rows.append(enriched)
-
-    fa_rows.sort(key=_weekly_points, reverse=True)
-
-    # Weakest optimal starter per position for upgrade annotations.
-    weakest_starter: Dict[str, Tuple[float, str, str]] = {}
-    for slot, players in lineup["starters"].items():
-        for p in players:
-            pos = str(p.get("position") or "").upper()
-            pts = _weekly_points(p)
-            if pos not in weakest_starter or pts < weakest_starter[pos][0]:
-                weakest_starter[pos] = (pts, str(p.get("player_name") or ""), slot)
-
-    waiver_targets: List[MyWeekWaiverTarget] = []
-    for row in fa_rows[:10]:
-        pos = str(row.get("position") or "").upper()
-        pts = _weekly_points(row)
-        upgrades_over: Optional[str] = None
-        upgrade_slot: Optional[str] = None
-        if pos in weakest_starter:
-            starter_pts, starter_name, slot = weakest_starter[pos]
-            if pts > starter_pts:
-                upgrades_over = starter_name
-                upgrade_slot = slot
-        waiver_targets.append(
-            MyWeekWaiverTarget(
-                upgrades_over=upgrades_over,
-                upgrade_slot=upgrade_slot,
-                **_to_my_week_player(row).model_dump(),
-            )
-        )
+    # --- weekly waiver targets (shared with /waivers horizon=week) ------------
+    waiver_targets = _rank_weekly_free_agents(view, limit=_MY_WEEK_WAIVER_LIMIT)
 
     return MyWeekResponse(
         league_id=league_id,

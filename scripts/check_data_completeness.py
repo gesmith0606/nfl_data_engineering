@@ -230,6 +230,17 @@ REQUIREMENTS: tuple = (
         path_template="silver/players/advanced/season={season}",
         seasons=PLAYER_SEASONS,
     ),
+    # WARN, not FAIL: a new season has no positional file until week 1 settles.
+    Requirement(
+        id="silver_defense_positional",
+        description="Silver positional defense, current season — /api/teams/{team}/defense-metrics serves the prior season without it (audit 2026-12-20)",
+        tier="WARN",
+        committed=True,
+        path_template="silver/defense/positional/season={season}",
+        seasons=(CURRENT_SEASON,),
+        glob="**/opp_rankings_*.parquet",
+        min_rows=32,
+    ),
     # -- Gold: prod-serving output.
     Requirement(
         id="gold_projections_preseason",

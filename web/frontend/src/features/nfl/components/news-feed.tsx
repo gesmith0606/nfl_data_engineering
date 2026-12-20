@@ -648,17 +648,36 @@ function NewsCard({ item }: { item: NewsItem }) {
           {/* Event flags (Plan 61-05): render the rule-extractor labels as
               color-coded pills. Falls back to the legacy 5-flag booleans when
               ``event_flags`` is empty (old cached silver records). */}
-          <EventBadges
-            badges={
-              item.event_flags && item.event_flags.length > 0
-                ? item.event_flags
-                : legacyFlagsToLabels(item)
-            }
-          />
+          <EventBadges badges={itemBadges(item)} />
         </CardContent>
       </Card>
     </HoverLift>
   );
+}
+
+/** Player-status labels: claims about one specific, identified player. */
+export const STATUS_BADGE_LABELS = new Set([
+  'Ruled Out',
+  'Inactive',
+  'Questionable',
+  'Suspended',
+  'Returning',
+  'Activated'
+]);
+
+/**
+ * Badges for a news item. A status badge ("Ruled Out") is only shown when
+ * the item names a resolved player — an unresolved name ("Lions' Jahmyr")
+ * gets none. The API already enforces this; this guards cached responses.
+ */
+export function itemBadges(item: NewsItem): string[] {
+  const labels =
+    item.event_flags && item.event_flags.length > 0
+      ? item.event_flags
+      : legacyFlagsToLabels(item);
+  return item.player_id
+    ? labels
+    : labels.filter((l) => !STATUS_BADGE_LABELS.has(l));
 }
 
 function legacyFlagsToLabels(item: NewsItem): string[] {
