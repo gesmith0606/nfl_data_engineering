@@ -521,19 +521,23 @@ def get_player_game_log(
             if not home_game.empty:
                 g = home_game.iloc[0]
                 pw.at[idx, "home_away"] = "home"
-                hs = int(g.get("home_score", 0) or 0)
-                as_ = int(g.get("away_score", 0) or 0)
-                pw.at[idx, "game_result"] = (
-                    "W" if hs > as_ else ("L" if as_ > hs else "T")
-                )
+                hs, as_ = g.get("home_score"), g.get("away_score")
+                # Scores are NaN until the schedule refresh catches up
+                # with player stats; keep the row, result stays "unknown".
+                if pd.notna(hs) and pd.notna(as_):
+                    hs, as_ = int(hs), int(as_)
+                    pw.at[idx, "game_result"] = (
+                        "W" if hs > as_ else ("L" if as_ > hs else "T")
+                    )
             elif not away_game.empty:
                 g = away_game.iloc[0]
                 pw.at[idx, "home_away"] = "away"
-                hs = int(g.get("home_score", 0) or 0)
-                as_ = int(g.get("away_score", 0) or 0)
-                pw.at[idx, "game_result"] = (
-                    "W" if as_ > hs else ("L" if hs > as_ else "T")
-                )
+                hs, as_ = g.get("home_score"), g.get("away_score")
+                if pd.notna(hs) and pd.notna(as_):
+                    hs, as_ = int(hs), int(as_)
+                    pw.at[idx, "game_result"] = (
+                        "W" if as_ > hs else ("L" if hs > as_ else "T")
+                    )
     except FileNotFoundError:
         logger.warning("Schedule data not available for season=%d", season)
 

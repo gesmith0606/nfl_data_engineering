@@ -69,6 +69,7 @@ _HISTORICAL_PLUS_CURRENT = tuple(sorted(set(PLAYER_SEASONS) | {CURRENT_SEASON}))
 # Manifest
 # ---------------------------------------------------------------------------
 
+
 @dataclass(frozen=True)
 class Requirement:
     """One data-existence invariant.
@@ -293,10 +294,11 @@ REQUIREMENTS: tuple = (
 # Check execution
 # ---------------------------------------------------------------------------
 
+
 @dataclass
 class CheckResult:
     id: str
-    tier: str       # "FAIL" or "WARN" — configured criticality
+    tier: str  # "FAIL" or "WARN" — configured criticality
     passed: bool
     message: str
 
@@ -326,52 +328,77 @@ def check_requirement(req: Requirement) -> list:
     seasons = req.seasons if req.seasons is not None else [None]
 
     for season in seasons:
-        rel = req.path_template.format(season=season) if season is not None else req.path_template
+        rel = (
+            req.path_template.format(season=season)
+            if season is not None
+            else req.path_template
+        )
         check_id = f"{req.id}[{season}]" if season is not None else req.id
         base = DATA_ROOT / rel
         files = _count_files(base, req.glob)
 
         if len(files) < req.min_files:
-            results.append(CheckResult(
-                id=check_id, tier=req.tier, passed=False,
-                message=f"{len(files)} file(s) at data/{rel} (need >= {req.min_files})",
-            ))
+            results.append(
+                CheckResult(
+                    id=check_id,
+                    tier=req.tier,
+                    passed=False,
+                    message=f"{len(files)} file(s) at data/{rel} (need >= {req.min_files})",
+                )
+            )
             continue
 
         if req.min_rows is not None:
             rows = _sum_parquet_rows(files)
             if rows < req.min_rows:
-                results.append(CheckResult(
-                    id=check_id, tier=req.tier, passed=False,
-                    message=f"{len(files)} file(s) but only {rows} row(s) at data/{rel} (need >= {req.min_rows})",
-                ))
+                results.append(
+                    CheckResult(
+                        id=check_id,
+                        tier=req.tier,
+                        passed=False,
+                        message=f"{len(files)} file(s) but only {rows} row(s) at data/{rel} (need >= {req.min_rows})",
+                    )
+                )
                 continue
 
-        results.append(CheckResult(
-            id=check_id, tier=req.tier, passed=True,
-            message=f"{len(files)} file(s) at data/{rel}",
-        ))
+        results.append(
+            CheckResult(
+                id=check_id,
+                tier=req.tier,
+                passed=True,
+                message=f"{len(files)} file(s) at data/{rel}",
+            )
+        )
 
     return results
 
 
 def check_latest_weekly_gold() -> CheckResult:
     """Dynamic check: the most recent committed season/week Gold projection
-    partition must have at least one file.
+    partition must hold a complete board set — half_ppr, ppr and standard
+    from one run (see ``_weekly_board_set_problem``). Until 2026-12 any single
+    parquet passed, so a week whose ppr/standard derivation failed (2026 Week
+    15) still read as published.
 
     Deliberately dynamic rather than a fixed season/week REQUIREMENTS entry:
     "current vintage" for the weekly cron output has no fixed value to
     template ahead of time — the most recent partition IS the definition.
     """
     proj_root = DATA_ROOT / "gold" / "projections"
-    season_dirs = sorted(
-        (d for d in proj_root.glob("season=*") if d.is_dir()),
-        key=lambda d: int(d.name.split("=", 1)[1]),
-    ) if proj_root.is_dir() else []
+    season_dirs = (
+        sorted(
+            (d for d in proj_root.glob("season=*") if d.is_dir()),
+            key=lambda d: int(d.name.split("=", 1)[1]),
+        )
+        if proj_root.is_dir()
+        else []
+    )
 
     if not season_dirs:
         return CheckResult(
-            id="gold_projections_weekly_latest", tier="FAIL", passed=False,
+            id="gold_projections_weekly_latest",
+            tier="FAIL",
+            passed=False,
             message="No data/gold/projections/season=*/ directories found",
         )
 
@@ -383,23 +410,140 @@ def check_latest_weekly_gold() -> CheckResult:
 
     if not week_dirs:
         return CheckResult(
-            id="gold_projections_weekly_latest", tier="FAIL", passed=False,
+            id="gold_projections_weekly_latest",
+            tier="FAIL",
+            passed=False,
             message=f"No week=*/ partitions under data/{latest_season_dir.relative_to(DATA_ROOT)}",
         )
 
     latest_week_dir = week_dirs[-1]
-    files = _count_files(latest_week_dir, "*.parquet")
     rel = latest_week_dir.relative_to(DATA_ROOT)
+    problem = _weekly_board_set_problem(latest_week_dir)
+    return CheckResult(
+        id="gold_projections_weekly_latest",
+        tier="FAIL",
+        passed=problem is None,
+        message=(
+            f"data/{rel}: {problem}"
+            if problem
+            else f"half_ppr/ppr/standard boards share a run at data/{rel} "
+            "(latest committed partition)"
+        ),
+    )
 
-    if not files:
-        return CheckResult(
-            id="gold_projections_weekly_latest", tier="FAIL", passed=False,
-            message=f"0 file(s) at data/{rel} (need >= 1)",
+
+#: Scoring formats every published week must carry. ppr/standard are derived
+#: from the half_ppr board and reuse its timestamp in their file name.
+WEEKLY_BOARD_FORMATS = ("half_ppr", "ppr", "standard")
+
+
+def _weekly_board_set_problem(week_dir: Path) -> Optional[str]:
+    """Why ``week_dir`` is not a complete weekly board set, or None when it is.
+
+    Complete = the newest half_ppr board's timestamp also names a ppr and a
+    standard board, the three files cover the same player_ids, and no row
+    carries a season/week that contradicts the ``season=/week=`` partition
+    (null cells are tolerated: readers fill them from the partition).
+    """
+    import re
+
+    import pandas as pd
+
+    pattern = re.compile(r"^projections_half_ppr_(\d{8}_\d{6})\.parquet$")
+    stamps = sorted(
+        m.group(1) for p in week_dir.glob("*.parquet") if (m := pattern.match(p.name))
+    )
+    if not stamps:
+        return "no projections_half_ppr_<YYYYMMDD_HHMMSS>.parquet board"
+    ts = stamps[-1]
+    paths = {
+        f: week_dir / f"projections_{f}_{ts}.parquet" for f in WEEKLY_BOARD_FORMATS
+    }
+    missing = [f for f, p in paths.items() if not p.exists()]
+    if missing:
+        return (
+            f"newest half_ppr board ({ts}) has no {'/'.join(missing)} board with "
+            "the same timestamp"
         )
 
+    partition = {}
+    for part in week_dir.parts[-2:]:
+        key, _, val = part.partition("=")
+        if val.isdigit():
+            partition[key] = int(val)
+
+    ids = {}
+    for fmt, path in paths.items():
+        df = pd.read_parquet(path)
+        if "player_id" not in df.columns:
+            return f"{path.name} has no player_id column"
+        ids[fmt] = set(df["player_id"].astype(str))
+        for col in ("season", "week"):
+            if col not in df.columns or col not in partition:
+                continue
+            vals = pd.to_numeric(df[col], errors="coerce").dropna().astype(int)
+            bad = sorted(set(vals) - {partition[col]})
+            if bad:
+                return (
+                    f"{path.name} has {col} {bad}, partition is "
+                    f"{col}={partition[col]}"
+                )
+    for fmt in ("ppr", "standard"):
+        if ids[fmt] != ids["half_ppr"]:
+            diff = len(ids[fmt] ^ ids["half_ppr"])
+            return (
+                f"{paths[fmt].name} and {paths['half_ppr'].name} differ on "
+                f"{diff} player_id(s)"
+            )
+    return None
+
+
+def check_schedule_results_cover_player_weeks() -> CheckResult:
+    """Dynamic check: the latest schedule must carry scores for every regular-season
+    week that the latest player weekly stats already cover (a lagging schedule
+    makes game logs show an unknown result)."""
+    import pandas as pd
+
+    check_id = "schedule_results_cover_player_weeks"
+
+    def latest(rel: str) -> Optional[Path]:
+        files = sorted(_count_files(DATA_ROOT / rel, "*.parquet"), key=lambda f: f.name)
+        return files[-1] if files else None
+
+    sched_f = latest(f"bronze/schedules/season={CURRENT_SEASON}")
+    pw_f = latest(f"bronze/players/weekly/season={CURRENT_SEASON}")
+    if sched_f is None or pw_f is None:
+        return CheckResult(
+            id=check_id,
+            tier="WARN",
+            passed=True,
+            message="schedule or player weekly missing; skipped",
+        )
+    sched = pd.read_parquet(sched_f)
+    if "game_type" in sched.columns:
+        sched = sched[sched["game_type"] == "REG"]
+    pw = pd.read_parquet(pw_f, columns=["week"])
+    max_week = int(pw["week"].max())
+    pending = sched[
+        (sched["week"] <= max_week)
+        & (sched["home_score"].isna() | sched["away_score"].isna())
+    ]
+    if pending.empty:
+        return CheckResult(
+            id=check_id,
+            tier="WARN",
+            passed=True,
+            message=f"{sched_f.name} has results through week {max_week}",
+        )
+    weeks = sorted(int(w) for w in pending["week"].unique())
     return CheckResult(
-        id="gold_projections_weekly_latest", tier="FAIL", passed=True,
-        message=f"{len(files)} file(s) at data/{rel} (latest committed partition)",
+        id=check_id,
+        tier="WARN",
+        passed=False,
+        message=(
+            f"{sched_f.name}: {len(pending)} game(s) without scores in weeks "
+            f"{weeks} though player stats reach week {max_week}; refresh schedules"
+        ),
     )
 
 
@@ -417,12 +561,14 @@ def run_checks(ci_mode: bool) -> list:
         results.extend(check_requirement(req))
 
     results.append(check_latest_weekly_gold())
+    results.append(check_schedule_results_cover_player_weeks())
     return results
 
 
 # ---------------------------------------------------------------------------
 # Reporting
 # ---------------------------------------------------------------------------
+
 
 def print_report(results: list, ci_mode: bool) -> int:
     """Print a table of results and return the process exit code."""
@@ -451,7 +597,14 @@ def print_report(results: list, ci_mode: bool) -> int:
         for r in fail_misses:
             print(f"  - {r.id}: {r.message}")
     else:
-        print("Overall: PASS" + (f" (with {len(warn_misses)} WARN-tier miss(es), non-blocking)" if warn_misses else ""))
+        print(
+            "Overall: PASS"
+            + (
+                f" (with {len(warn_misses)} WARN-tier miss(es), non-blocking)"
+                if warn_misses
+                else ""
+            )
+        )
 
     print("=" * 88)
     return 1 if fail_misses else 0
@@ -461,6 +614,7 @@ def print_report(results: list, ci_mode: bool) -> int:
 # CLI
 # ---------------------------------------------------------------------------
 
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Data-existence invariant check — see .planning/DATA_COMPLETENESS_AUDIT.md",
@@ -469,11 +623,13 @@ def main() -> int:
     )
     mode_group = parser.add_mutually_exclusive_group(required=True)
     mode_group.add_argument(
-        "--local", action="store_true",
+        "--local",
+        action="store_true",
         help="Full check — every manifest entry (dev machines).",
     )
     mode_group.add_argument(
-        "--ci", action="store_true",
+        "--ci",
+        action="store_true",
         help="Only committed=True entries — what a fresh clone / prod deploy gets.",
     )
     args = parser.parse_args()

@@ -288,7 +288,8 @@ def test_coin_flip_when_agree_but_thin_and_split_when_disagree():
         _row("b2", "RB", 14.0, 8.0),  # +4 / -2  -> SPLIT
     ]
     verdicts = {
-        (x.slot, x.in_player.sleeper_id): x.verdict for x in lineup_deltas(rows, 3.0, legacy=True)
+        (x.slot, x.in_player.sleeper_id): x.verdict
+        for x in lineup_deltas(rows, 3.0, legacy=True)
     }
     assert verdicts[("WR", "b1")] == "COIN FLIP"
     assert verdicts[("RB", "b2")] == "SPLIT"
@@ -426,6 +427,34 @@ def test_official_report_without_game_status_yet():
     st = resolve_injury_status("4983", MOORE, _ctx(*official_reports(wed, 3)), NOW)
     assert "no game status yet" in st.text and "practice DNP" in st.text
     assert st.unconfirmed_bench_tag
+    assert st.pre_status_practice == "DNP" and st.level is None
+
+
+def test_rest_day_is_not_a_pre_status_discount():
+    rest = _snap(
+        [[3, "BUF", "00-0034827", None, None,
+          "Not injury related - resting player", LP]],
+        dt.datetime(2026, 9, 24, 12, 0),
+    )  # fmt: skip
+    st = resolve_injury_status("4983", MOORE, _ctx(*official_reports(rest, 3)), NOW)
+    assert st.pre_status_practice is None
+
+
+def test_pre_status_practice_discounts_the_estimate():
+    """A practice DNP/LP with no game status is not a healthy player (2026: DNP
+    played 27-51%, LP 78-89%); a Full practice or a posted status leaves it alone."""
+    from src.lineup_setter import PRE_STATUS_P_PLAYS, PlayerRow
+
+    def row(**kw):
+        return PlayerRow("1", "X", "WR", "SF", sleeper=10.0, **kw)
+
+    assert row().expected == 10.0
+    assert row(pre_status_practice="DNP").expected == 10.0 * PRE_STATUS_P_PLAYS["DNP"]
+    assert row(pre_status_practice="LP").expected == 10.0 * PRE_STATUS_P_PLAYS["LP"]
+    assert row(pre_status_practice="FP").expected == 10.0
+    # a posted game status wins over the practice line
+    q = row(pre_status_practice="DNP", status_level="QUESTIONABLE")
+    assert q.p_plays == 0.71
 
 
 def test_official_out_confirms_the_tag():
@@ -500,3 +529,89 @@ def test_build_rows_uses_injury_context_and_news_flags():
     assert r.status_unconfirmed
     assert any("not a wk3 ruling" in n for n in r.notes)
     assert "news: questionable" in r.notes
+
+
+# --- MUST FIX repair may shift a starter to fill a dead slot (audit 2026-12-20 #5) ---
+
+FLEX_SHAPE = ["RB", "FLEX", "BN", "BN"]
+
+
+def _flex_case(**flex_kw):
+    return [
+        _row("bye", "RB", 12.0, 12.0, slot="RB", bye=True),
+        _row("flex", "RB", 15.0, 15.0, slot="FLEX", **flex_kw),
+        _row("wr", "WR", 10.0, 10.0),
+    ]
+
+
+def test_repair_moves_an_unlocked_flex_rb_into_the_dead_rb_slot():
+    """Bye RB in RB, 15-pt RB in FLEX, 10-pt WR benched: both slots filled, 25 pts."""
+    from src.lineup_setter import recommend
+
+    rows = _flex_case()
+    rec = recommend(rows, FLEX_SHAPE, ["bye", "flex"])
+    assert rec.starters == ["flex", "wr"]
+    by = {r.sleeper_id: r for r in rows}
+    assert sum(by[p].expected for p in rec.starters) == pytest.approx(25.0)
+    lines = [f.line() for f in rec.must_fix]
+    assert not any("pick someone up" in ln for ln in lines)
+    assert all(f.in_player is not None for f in rec.must_fix)
+
+
+def test_repair_never_moves_a_locked_flex_and_reports_the_slot_unfillable():
+    from src.lineup_setter import recommend
+
+    rows = _flex_case(locked=True)
+    rec = recommend(rows, FLEX_SHAPE, ["bye", "flex"])
+    assert rec.starters == ["0", "flex"]  # FLEX untouched, RB has no eligible player
+    (fix,) = rec.must_fix
+    assert fix.slot == "RB" and fix.in_player is None
+    assert "pick someone up" in fix.line()
+
+
+def test_repair_with_locked_flex_takes_the_best_remaining_eligible_player():
+    from src.lineup_setter import recommend
+
+    rows = _flex_case(locked=True) + [_row("rb2", "RB", 6.0, 6.0)]
+    rec = recommend(rows, FLEX_SHAPE, ["bye", "flex"])
+    assert rec.starters == ["rb2", "flex"]
+
+
+def test_repair_does_not_reoptimise_healthy_starters():
+    """Only the dead slot is fixed; the healthy FLEX WR is not swapped by the repair."""
+    from src.lineup_setter import repair_lineup
+
+    rows = [
+        _row("bye", "RB", 12.0, 12.0, slot="RB", bye=True),
+        _row("wr8", "WR", 8.0, 8.0, slot="FLEX"),
+        _row("wr14", "WR", 14.0, 14.0),
+        _row("rb9", "RB", 9.0, 9.0),
+    ]
+    fixed, fixes = repair_lineup(rows, FLEX_SHAPE, ["bye", "wr8"])
+    assert fixed == ["rb9", "wr8"]
+    assert [f.slot for f in fixes] == ["RB"]
+
+
+def test_repair_skips_unconfirmed_bench_player_even_via_a_shift():
+    from src.lineup_setter import recommend
+
+    rows = _flex_case()
+    rows[2] = _row("wr", "WR", 10.0, 0.0, status_unconfirmed=True)
+    rec = recommend(rows, FLEX_SHAPE, ["bye", "flex"])
+    assert "wr" not in rec.starters
+
+
+def test_slot_moves_describe_the_shift_and_the_fill():
+    from src.lineup_setter import recommend, slot_moves
+
+    rows = _flex_case()
+    rec = recommend(rows, FLEX_SHAPE, ["bye", "flex"])
+    moves = {
+        m.player.sleeper_id: (m.from_slot, m.to_slot)
+        for m in slot_moves(rows, FLEX_SHAPE, ["bye", "flex"], rec.repaired)
+    }
+    assert moves == {
+        "bye": ("RB", None),
+        "flex": ("FLEX", "RB"),
+        "wr": (None, "FLEX"),
+    }

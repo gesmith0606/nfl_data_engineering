@@ -359,6 +359,65 @@ jobs:
             --seasons "$PREV_SEASON" "$SEASON" \
             || echo "::warning::compute_graph_features failed for seasons $PREV_SEASON $SEASON — WR/TE graph features will be NaN in --ml path"
 
+      # ------------------------------------------------------------------
+      # Same-week consensus feed. This job starts at 09:00 UTC and the
+      # weekly-external-projections workflow at 14:00 UTC, so the board was
+      # built — and its star-ranking check run — against LAST week's Sleeper
+      # numbers: six of the eight scheduled runs for weeks 8-15 stopped
+      # there and five weeks have no committed board (audit 2026-12-20,
+      # finding 1). Fetch the feed here, before anything reads it, and
+      # verify season, week and capture time. Sleeper is retried because
+      # the anchor, the consensus fallback and the sanity check all read
+      # it; ESPN and the Yahoo proxy stay fail-open. A miss does not stop
+      # the run (the sanity check still decides whether the board ships)
+      # but opens one deduped issue. The 14:00 workflow still runs and
+      # refreshes the same partition later in the day.
+      # ------------------------------------------------------------------
+      - name: Bronze/Silver — same-week external projections (consensus feed)
+        id: external_feed
+        continue-on-error: true
+        run: |
+          set +e
+          FEED_OK=1
+          for attempt in 1 2 3; do
+            python scripts/ingest_external_projections_sleeper.py \
+              --season "$SEASON" --week "$WEEK" --scoring half_ppr
+            if python scripts/check_same_week_consensus.py \
+                 --season "$SEASON" --week "$WEEK" --layer bronze; then
+              FEED_OK=0
+              break
+            fi
+            echo "::warning::Sleeper week $WEEK feed not on disk after attempt $attempt"
+            [ "$attempt" != "3" ] && sleep $(( attempt * 120 ))
+          done
+
+          for source in espn yahoo; do
+            python "scripts/ingest_external_projections_${source}.py" \
+              --season "$SEASON" --week "$WEEK" --scoring half_ppr \
+              || echo "::warning::${source} ingest failed (see step log above)"
+          done
+
+          if [ "$FEED_OK" -eq 0 ]; then
+            python scripts/silver_external_projections_transformation.py \
+              --season "$SEASON" --week "$WEEK" --scoring half_ppr \
+            && python scripts/check_same_week_consensus.py \
+              --season "$SEASON" --week "$WEEK" --layer both
+            FEED_OK=$?
+          fi
+
+          if [ "$FEED_OK" -ne 0 ]; then
+            echo "::warning::No fresh season $SEASON week $WEEK consensus feed — the board will be built and checked against an older snapshot"
+            FEED_TITLE="Weekly pipeline ran without the same-week consensus feed"
+            if ! gh issue list --state open --label pipeline-failure --json title \
+                 --jq '.[].title' 2>/dev/null | grep -qF "$FEED_TITLE"; then
+              gh issue create --title "$FEED_TITLE" \
+                --label "pipeline-failure,automated" \
+                --body "The Tuesday cron could not fetch and verify the Sleeper consensus feed for season=$SEASON week=$WEEK after 3 attempts (scripts/check_same_week_consensus.py). The Sleeper anchor, the consensus fallback and the star-ranking sanity check therefore ran on an older snapshot. Re-run the workflow once the feed is reachable, then close this issue to re-arm the alert." \
+                2>/dev/null || echo "::warning::could not open consensus-feed escalation issue"
+            fi
+            exit 1
+          fi
+
       - name: Gold — game predictions (team Silver + odds + ensemble)
         id: gold_predictions
         # Until 2026-10-18 no workflow built game predictions, so the site
@@ -485,16 +544,20 @@ jobs:
       # just published (half + 0.5*rec / half - 0.5*rec, bands shifted the
       # same, ranks rebuilt) and written beside it with the SAME timestamp.
       # Without this the API had no ppr/standard weekly board and served
-      # half_ppr numbers under those labels (found 2026-11-23). Non-blocking:
-      # on failure the API answers "not published" for those two formats.
+      # half_ppr numbers under those labels (found 2026-11-23). Non-blocking
+      # for the half_ppr publish: on failure the API answers "not published"
+      # for those two formats. But the step must FAIL when the derivation
+      # does — it used to end in `|| echo ::warning::`, so the week-15 run
+      # logged a ValueError, published one format of three and finished
+      # green (audit 2026-12-20, finding 2). The "all three formats" gate
+      # after the commit step turns that into a red run and a failure issue.
       # ------------------------------------------------------------------
       - name: Gold — derive ppr + standard weekly boards
         id: derive_scoring_boards
         if: steps.gold_projections.outcome == 'success'
         continue-on-error: true
         run: |
-          python scripts/derive_scoring_boards.py --season "$SEASON" --week "$WEEK" \
-          || echo "::warning::ppr/standard board derivation failed for season $SEASON week $WEEK — those formats show 'not published' until fixed"
+          python scripts/derive_scoring_boards.py --season "$SEASON" --week "$WEEK"
 
       # ------------------------------------------------------------------
       # 7a. SHADOW board — early-season prior (2026 weeks 3-6 shadow run)
@@ -734,6 +797,11 @@ jobs:
           # Early-season-prior SHADOW boards (weeks 3-6): committed for live
           # grading only — a sibling of projections/, so never served.
           git add data/gold/projections_shadow/ 2>/dev/null || true
+          # Same-week consensus feed fetched by the external_feed step: the
+          # board just built was anchored and checked against these files,
+          # and the scorecard grades against them.
+          git add data/bronze/external_projections/ 2>/dev/null || true
+          git add data/silver/external_projections/ 2>/dev/null || true
           # TD-10: prod (HF Spaces git clone) serves player game logs from this path;
           # the Tuesday ingest writes it on the runner, so it must ship with Gold.
           git add data/bronze/players/weekly/ 2>/dev/null || true
@@ -786,6 +854,18 @@ jobs:
               }
             done
           fi
+
+      # ------------------------------------------------------------------
+      # 9b-gate. All three scoring formats, or the run is not a success.
+      # Runs AFTER the commit so a derivation failure never withholds the
+      # half_ppr board, but the run goes red and notify-failure opens an
+      # issue instead of the miss hiding in a per-run warning.
+      # ------------------------------------------------------------------
+      - name: Gate — ppr + standard boards were derived
+        if: steps.gold_projections.outcome == 'success' && steps.derive_scoring_boards.outcome != 'success'
+        run: |
+          echo "::error::ppr/standard board derivation did not succeed for season $SEASON week $WEEK (outcome: ${{ steps.derive_scoring_boards.outcome }}) — only half_ppr was published. Fix the cause and re-run scripts/derive_scoring_boards.py."
+          exit 1
 
       # ------------------------------------------------------------------
       # 9c. Upload grading report artifact (output/grading/ is gitignored;

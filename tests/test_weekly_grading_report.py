@@ -984,3 +984,79 @@ class TestCumulativeSection:
                 # (doesn't necessarily have to be True — Spearman gate could still fail)
                 # Just check it's a bool
                 assert isinstance(overall["aplus_gate_fantasy"], bool)
+
+
+# ---------------------------------------------------------------------------
+# Board selection: exact format + source timestamp (audit 2026-12-20, finding 6)
+# ---------------------------------------------------------------------------
+
+
+def _write_boards(week_dir: Path, names: List[str]) -> None:
+    week_dir.mkdir(parents=True, exist_ok=True)
+    for i, name in enumerate(names):
+        pd.DataFrame(
+            {"player_id": ["p1"], "position": ["WR"], "projected_points": [float(i)]}
+        ).assign(file=name).to_parquet(week_dir / name, index=False)
+
+
+class TestGraderBoardSelection:
+    """The grader reads exactly the requested format, as the API does."""
+
+    def _wk(self, tmp_path: Path) -> Path:
+        return tmp_path / "gold" / "projections" / "season=2026" / "week=15"
+
+    def test_missing_ppr_is_excluded_not_half_ppr(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path), ["projections_half_ppr_20261216_023816.parquet"]
+        )
+        df = _grading._load_gold_projections(str(tmp_path), 2026, 15, "ppr")
+        assert df.empty  # *ppr* used to match half_ppr
+        report = build_report(
+            2026, 15, "ppr", str(tmp_path), snapshot_dir=str(tmp_path)
+        )
+        assert "no ppr board" in report["gold_exclusion"]
+        assert "no ppr board" in report["fantasy"]["reason"]
+        assert "No Gold projections found" in report["fantasy"]["reason"]  # exit-2 path
+
+    def test_missing_standard_is_excluded_not_any_parquet(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path),
+            [
+                "projections_half_ppr_20261216_023816.parquet",
+                "projections_ppr_20261216_023816.parquet",
+            ],
+        )
+        df = _grading._load_gold_projections(str(tmp_path), 2026, 15, "standard")
+        assert df.empty  # an empty search used to fall back to any parquet
+
+    def test_older_derived_board_beside_newer_source_is_stale(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path),
+            [
+                "projections_half_ppr_20261213_092000.parquet",
+                "projections_ppr_20261213_092000.parquet",
+                "projections_half_ppr_20261213_165000.parquet",
+                "week15_board_ppr_derived.parquet",
+            ],
+        )
+        assert _grading._load_gold_projections(str(tmp_path), 2026, 15, "ppr").empty
+        half = _grading._load_gold_projections(str(tmp_path), 2026, 15, "half_ppr")
+        assert half["file"].iloc[0] == "projections_half_ppr_20261213_165000.parquet"
+
+    def test_same_rule_as_the_api(self, tmp_path):
+        from board_selection import scoring_board
+
+        import web.api.services.projection_service as ps
+
+        wk = self._wk(tmp_path)
+        _write_boards(
+            wk,
+            [
+                "projections_half_ppr_20261213_092000.parquet",
+                "projections_ppr_20261213_092000.parquet",
+                "projections_standard_20261213_092000.parquet",
+                "projections_half_ppr_20261213_165000.parquet",
+            ],
+        )
+        for fmt in ("ppr", "half_ppr", "standard"):
+            assert ps._scoring_board(wk, fmt) == scoring_board(wk, fmt)

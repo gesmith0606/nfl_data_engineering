@@ -105,6 +105,18 @@ QUESTIONABLE_PENALTY: Dict[str, float] = {
     "TE": 0.18,
     "WR": 0.22,
 }
+# Before the game status is posted (Friday; Wednesday for a Thursday game) the report
+# carries only a practice line, and the tool used to treat that player as healthy.
+# 2026 weeks 1-14, skill players Sleeper projected >= 6, one row per player-week:
+#   DNP: played 51% judged on the week's FIRST practice line (n=236), 27% on the
+#        LATEST line before a status (n=150); scored 55% / 20% of projection.
+#   LP:  played 89% / 78% (n=217 / 138); 82% / 76% of projection.
+#   FP:  played 97-98%; 89-96% of projection (the healthy baseline).
+# The tool reads whichever line is current, so the constants sit between the two.
+# Recent box scores are NOT an input: beside Sleeper's projection a trailing 3-4 game
+# average earns a regression weight of ~0.1 and moves a start/sit choice by 0.01-0.05
+# points (57k same-position pairs, 2024-26) -- do not overrule the estimate with them.
+PRE_STATUS_P_PLAYS: Dict[str, float] = {"DNP": 0.40, "LP": 0.85}
 # Verdict thresholds on P(bench player outscores the starter); chosen on weeks 1-5
 # (``replay_lineups.py --sweep``: the highest SWAP threshold within 5% of the best train
 # gain). There is NO LEAN band by default (LEAN_P == SWAP_P): the band just under the
@@ -140,6 +152,8 @@ class PlayerRow:
     status_unconfirmed: bool = False
     # OUT / DOUBTFUL / QUESTIONABLE (see LEVEL_*), None when healthy/unknown.
     status_level: Optional[str] = None
+    # Latest practice line (DNP / LP) while the report has NO game status yet.
+    pre_status_practice: Optional[str] = None
     # The schedule says no game but Sleeper projects him: not treated as bye.
     schedule_mismatch: bool = False
 
@@ -208,6 +222,8 @@ class PlayerRow:
             return P_PLAYS_DOUBTFUL
         if self.status_level == LEVEL_QUESTIONABLE:
             return P_PLAYS_QUESTIONABLE
+        if self.status_level is None and self.pre_status_practice:
+            return PRE_STATUS_P_PLAYS.get(self.pre_status_practice, 1.0)
         return 1.0
 
     @property
@@ -551,6 +567,8 @@ class InjuryStatus:
     # Normalised availability: OUT / DOUBTFUL / QUESTIONABLE, None when healthy
     # or when the only evidence is an unconfirmed (stale) Sleeper tag.
     level: Optional[str] = None
+    # DNP / LP when that is the latest practice line and no game status is posted.
+    pre_status_practice: Optional[str] = None
 
 
 def _abbr_practice(val: Any) -> Optional[str]:
@@ -665,8 +683,18 @@ def resolve_injury_status(
         unconfirmed = tag in BENCHING_TAGS and not confirmed
         if unconfirmed:
             parts.append(f"Sleeper still says {tag}")
+        pre = None
+        # A veteran rest day ("Not injury related - resting player") is not an
+        # injury: Justin Jefferson was docked 15% for one on 2026-12-17.
+        rest = "not injury related" in (report.injury or "").lower()
+        if not report.game_status and report.practice and not rest:
+            last = report.practice[-1]
+            pre = last if last in PRE_STATUS_P_PLAYS else None
         return InjuryStatus(
-            ", ".join(parts), unconfirmed, _TAG_LEVEL.get(report.game_status or "")
+            ", ".join(parts),
+            unconfirmed,
+            _TAG_LEVEL.get(report.game_status or ""),
+            pre,
         )
 
     if tag is None:
@@ -865,6 +893,7 @@ def build_rows(
                 row.notes.append(status.text)
                 row.status_unconfirmed = status.unconfirmed_bench_tag
                 row.status_level = status.level
+                row.pre_status_practice = status.pre_status_practice
         elif row.injury_status:
             # No official report to check against. A roster designation (IR,
             # PUP, Sus ...) is authoritative, but a bare Out/Doubtful/Questionable
@@ -1044,13 +1073,16 @@ def assign_slots(
     slots: Sequence[str],
     candidates: Sequence[PlayerRow],
     value: Callable[[PlayerRow], float] = lambda r: r.expected,
+    bonus: Optional[Callable[[int, PlayerRow], float]] = None,
 ) -> List[Optional[PlayerRow]]:
     """Exact best assignment of candidates to slot labels, aligned with ``slots``.
 
     A maximum-weight matching rather than a greedy fill: with crossing flex
     slots (W/R + W/T) the greedy answer depends on which slot is filled first.
     An entry is None when no candidate is eligible for that slot. Unknown slot
-    labels (IDP, ...) are never filled.
+    labels (IDP, ...) are never filled. ``bonus(slot_index, row)`` is added to
+    the weight of an eligible pairing (the MUST FIX repair uses it to keep
+    current starters in the lineup and in their own slot when nothing is gained).
     """
     out: List[Optional[PlayerRow]] = [None] * len(slots)
     if not slots or not candidates:
@@ -1064,6 +1096,8 @@ def assign_slots(
                 ok[i, j] = True
                 # the epsilon makes any eligible pairing beat an empty one
                 cost[i, j] = -(max(float(value(r)), 0.0) + 1e-4)
+                if bonus is not None:
+                    cost[i, j] -= bonus(i, r)
     for i, j in zip(*linear_sum_assignment(cost)):
         if ok[i, j]:
             out[i] = candidates[j]
@@ -1078,32 +1112,55 @@ class MustFix:
     out_player: Optional[PlayerRow]  # None = nobody in the slot
     reason: str
     in_player: Optional[PlayerRow]  # None = no eligible player on the bench
+    # The in_player is a starter shifted over from this slot to fill a dead one.
+    from_slot: Optional[str] = None
+    # Set on the slot a shifted starter leaves: out_player moves to this slot
+    # (he is NOT benched) and in_player takes his place.
+    moved_to: Optional[str] = None
 
     def line(self) -> str:
         slot = _SLOT_DISPLAY.get(self.slot, self.slot)
-        who = (
-            f"{self.out_player.name} ({self.out_player.position}, "
-            f"{self.out_player.team}) is {self.reason}"
-            if self.out_player
-            else f"{slot} slot is empty"
-        )
+        if self.out_player and self.moved_to:
+            to = _SLOT_DISPLAY.get(self.moved_to, self.moved_to)
+            who = (
+                f"{self.out_player.name} ({self.out_player.position}, "
+                f"{self.out_player.team}) moves to {to}"
+            )
+        elif self.out_player:
+            who = (
+                f"{self.out_player.name} ({self.out_player.position}, "
+                f"{self.out_player.team}) is {self.reason}"
+            )
+        else:
+            who = f"{slot} slot is empty"
         if self.in_player is None:
             return (
                 f"{slot:6s} {who} -> no eligible player on your bench "
                 "(it scores 0 either way: pick someone up)"
             )
         r = self.in_player
+        src = (
+            f", moved over from {_SLOT_DISPLAY.get(self.from_slot, self.from_slot)}"
+            if self.from_slot
+            else ""
+        )
         return (
             f"{slot:6s} {who} -> start {r.name} ({r.position}, {r.team}, "
-            f"expect {r.expected:.1f})"
+            f"expect {r.expected:.1f}{src})"
         )
 
     def as_delta(self) -> Optional[Delta]:
-        """The same move as a ``Delta`` (verdict MUST FIX), for the ESPN writer.
+        """The same move as a ``Delta`` (verdict MUST FIX).
 
-        None when it is not a swap of two players (an empty slot, or nobody to
-        bring in)."""
-        if self.out_player is None or self.in_player is None:
+        None when it is not a swap of a starter for a bench player (an empty
+        slot, nobody to bring in, or a starter shifting slots). The ESPN writer
+        uses :func:`slot_moves` instead, which covers all of those."""
+        if (
+            self.out_player is None
+            or self.in_player is None
+            or self.from_slot
+            or self.moved_to
+        ):
             return None
         return Delta("MUST FIX", self.slot, self.out_player, self.in_player, None, None)
 
@@ -1123,19 +1180,34 @@ def repair_lineup(
     unlocked bench players, assigned together so one man cannot fill two slots;
     a bench player whose Sleeper Out/Doubtful tag is unconfirmed is not used
     (we cannot say he plays). A slot with no eligible replacement is vacated.
+
+    Live, unlocked starters may SHIFT slots to make room (a bye RB in RB, a RB
+    in FLEX and only a WR on the bench: the FLEX RB moves to RB and the WR
+    starts in FLEX). They are never benched by the repair -- a heavy bonus keeps
+    every one of them in the lineup, so the only change of personnel is the
+    bench players who fill the dead slots; swapping a healthy starter for a
+    better bench player stays the SWAP rule's call. A small bonus keeps each
+    starter in his own slot unless moving him lets a dead slot be filled better.
+    The vacated slot is reported as its own fix (``moved_to`` set).
     """
     by_id = {r.sleeper_id: r for r in rows}
     slots = current_slots(roster_positions, [str(p) for p in starters])
     started = {pid for _, pid in slots if pid != "0"}
-    problems: List[Tuple[int, str, Optional[PlayerRow], str]] = []
+    problems: Dict[int, Tuple[Optional[PlayerRow], str]] = {}
+    movable: Dict[int, PlayerRow] = {}  # slot index -> live unlocked starter
     for i, (slot, pid) in enumerate(slots):
         if str(slot).upper() not in _SLOT_ELIGIBILITY:
             continue  # IDP and other slots we do not model
         row = by_id.get(pid) if pid != "0" else None
         if row is None:
-            problems.append((i, slot, None, "empty"))
+            problems[i] = (None, "empty")
         elif not row.locked and row.dead:
-            problems.append((i, slot, row, str(row.dead_reason)))
+            problems[i] = (row, str(row.dead_reason))
+        elif not row.locked:
+            movable[i] = row
+    fixed = [pid for _, pid in slots]
+    if not problems:
+        return fixed, []
     bench = [
         r
         for r in rows
@@ -1144,13 +1216,39 @@ def repair_lineup(
         and not r.dead
         and not r.status_unconfirmed
     ]
-    chosen = assign_slots([slot for _, slot, _, _ in problems], bench, value)
-    fixed = [pid for _, pid in slots]
+    idx = sorted(problems) + sorted(movable)
+    home = {r.sleeper_id: i for i, r in movable.items()}
+    keep, stay = 1e6, 1e-3
+
+    def bonus(k: int, r: PlayerRow) -> float:
+        if r.sleeper_id not in home:
+            return 0.0
+        return keep + (stay if home[r.sleeper_id] == idx[k] else 0.0)
+
+    chosen = assign_slots(
+        [slots[i][0] for i in idx], list(movable.values()) + bench, value, bonus
+    )
+    pick_at = dict(zip(idx, chosen))
     fixes: List[MustFix] = []
-    for (i, slot, out, reason), pick in zip(problems, chosen):
+    for i in idx:
+        pick = pick_at[i]
+        if i in movable:
+            if pick is movable[i]:
+                continue
+            out, reason = movable[i], "moved"
+            moved_to = next(
+                (slots[j][0] for j, p in pick_at.items() if p is movable[i]), None
+            )
+        else:
+            (out, reason), moved_to = problems[i], None
         fixed[i] = pick.sleeper_id if pick else "0"
-        fixes.append(MustFix(slot, out, reason, pick))
-    return fixed, fixes
+        from_slot = (
+            slots[home[pick.sleeper_id]][0]
+            if pick is not None and pick.sleeper_id in home
+            else None
+        )
+        fixes.append(MustFix(slots[i][0], out, reason, pick, from_slot, moved_to))
+    return fixed, fixes  # dead slots first, then the slots shifted starters left
 
 
 def reslot(
@@ -1191,6 +1289,52 @@ class Recommendation:
     must_fix: List[MustFix]
     deltas: List[Delta]  # judged on the lineup AFTER the must-fix repairs
     rows: List[PlayerRow]  # rows slotted into the repaired lineup
+    repaired: List[str] = dataclasses.field(default_factory=list)  # MUST FIX only
+
+
+@dataclass
+class SlotMove:
+    """One player's slot change between two lineups; ``None`` means the bench.
+
+    ``player`` is None when a slot holds an id we have no row for (we cannot
+    name him, so a writer must refuse rather than guess)."""
+
+    player: Optional[PlayerRow]
+    from_slot: Optional[str]
+    to_slot: Optional[str]
+    player_id: str = ""
+
+
+def slot_moves(
+    rows: Sequence[PlayerRow],
+    roster_positions: Sequence[str],
+    before: Sequence[str],
+    after: Sequence[str],
+) -> List[SlotMove]:
+    """Every player whose slot LABEL differs between two starters lists.
+
+    Built from the two slot maps rather than from fix/swap pairs, so an empty
+    slot being filled (nobody goes out) and a starter shifting slots both show
+    up. Two slots with the same label (RB, RB) are interchangeable and produce
+    no move. Order: players leaving or shifting (in ``before`` order), then
+    players coming off the bench (in ``after`` order).
+    """
+    by_id = {r.sleeper_id: r for r in rows}
+
+    def labels(starters: Sequence[str]) -> Dict[str, str]:
+        return {
+            pid: slot
+            for slot, pid in current_slots(roster_positions, [str(p) for p in starters])
+            if pid != "0"
+        }
+
+    a, b = labels(before), labels(after)
+    order = list(a) + [pid for pid in b if pid not in a]
+    return [
+        SlotMove(by_id.get(pid), a.get(pid), b.get(pid), pid)
+        for pid in order
+        if a.get(pid) != b.get(pid)
+    ]
 
 
 def recommend(
@@ -1205,7 +1349,9 @@ def recommend(
     repaired, fixes = repair_lineup(rows, roster_positions, starters)
     slotted = reslot(rows, roster_positions, repaired)
     deltas = lineup_deltas(slotted, swap_p=swap_p, lean_p=lean_p)
-    return Recommendation(apply_swaps(repaired, deltas), fixes, deltas, slotted)
+    return Recommendation(
+        apply_swaps(repaired, deltas), fixes, deltas, slotted, list(repaired)
+    )
 
 
 def optimal_starters(
@@ -1267,7 +1413,7 @@ def questionable_fallbacks(rows: Sequence[PlayerRow]) -> List[str]:
             s.slot
             and not s.locked
             and not s.dead
-            and s.status_level == LEVEL_QUESTIONABLE
+            and (s.status_level == LEVEL_QUESTIONABLE or s.p_plays < 1.0)
             and s.kickoff is not None
         ):
             continue
@@ -1286,7 +1432,13 @@ def questionable_fallbacks(rows: Sequence[PlayerRow]) -> List[str]:
         ]
         late.sort(key=lambda b: b.expected, reverse=True)
         head = (
-            f"{s.name} is Questionable ({s.p_plays:.0%} to play), kicks off "
+            f"{s.name} is "
+            + (
+                "Questionable"
+                if s.status_level == LEVEL_QUESTIONABLE
+                else f"{s.pre_status_practice} in practice with no game status yet"
+            )
+            + f" ({s.p_plays:.0%} to play), kicks off "
             f"{_when(s.kickoff)}; his status is known by {_when(know_at)}"
         )
         if late:

@@ -63,6 +63,7 @@ from src.lineup_setter import (  # noqa: E402
     KDEF_DEFAULT_SCORING,
     LEAN_P,
     SWAP_P,
+    SlotMove,
     build_rows,
     full_name_map,
     kickoffs_for_week,
@@ -75,6 +76,7 @@ from src.lineup_setter import (  # noqa: E402
     roster_gsis_map,
     score_ours,
     sleeper_to_gsis,
+    slot_moves,
     weekly_gold_to_stats,
 )
 from src.sleeper_player_map import (  # noqa: E402
@@ -728,6 +730,15 @@ def recommended_starters(rows: Sequence[Any], roster_positions: Sequence[str]) -
     return optimal_starters(rows, roster_positions)
 
 
+# Our Sleeper-style slot labels that ESPN names differently.
+_ESPN_ALIAS = {
+    "SUPER_FLEX": "OP",
+    "SUPERFLEX": "OP",
+    "WRRB_FLEX": "RB/WR",
+    "REC_FLEX": "WR/TE",
+}
+
+
 def espn_write(
     preset: Mapping[str, Any],
     deltas: Sequence[Any],
@@ -736,6 +747,7 @@ def espn_write(
     week: int,
     apply_changes: bool,
     write_p: float = WRITE_P,
+    must_fix_moves: Sequence[SlotMove] = (),
 ) -> int:
     """File exactly the SWAPs and MUST FIX moves the report just printed. Nothing else.
 
@@ -751,8 +763,14 @@ def espn_write(
 
     A MUST FIX move (a starter on bye or ruled out, swapped for the best live
     bench player) is filed the same way: it is printed first, and it is the one
-    move no projection source argues with. An EMPTY slot is not filed (there is
-    no outgoing player to read the slot from); the report says to fill it by hand.
+    move no projection source argues with. The repair arrives as
+    ``must_fix_moves`` (:func:`src.lineup_setter.slot_moves`: the diff of the
+    lineup set and the repaired one), so an EMPTY slot being filled and a
+    starter shifting slots to make room are filed too. The fileable SWAPs are
+    applied on top, per player, so the batch takes each player from his ESPN
+    slot now to his final slot. A move that cannot be expressed to ESPN (an
+    unknown slot label, a player we cannot name) is printed as BLOCKED and
+    nothing is filed -- never silently dropped.
 
     Run with ``--swap-p 0.5 --write-p 0.5`` to file every edge the optimizer sees.
     """
@@ -762,6 +780,7 @@ def espn_write(
     from src.espn_league import cookies_from_env, submit_lineup
     from src.espn_lineup import (
         BENCH_SLOT,
+        SLOT_LABEL_TO_ID,
         describe_moves,
         espn_names_by_id,
         espn_roster_index,
@@ -790,27 +809,72 @@ def espn_write(
         print(
             f"  not filing ({d.verdict}): {d.in_player.name} over {d.out_player.name}"
         )
-    if not swaps:
+    # Compose per player: the repair's moves first, then the fileable swaps on
+    # the repaired lineup, keeping each player's first origin and last target.
+    plan: Dict[str, list] = {}  # key -> [player row, from label, to label]
+
+    def step(m: SlotMove) -> None:
+        key = m.player.sleeper_id if m.player is not None else f"?{m.player_id}"
+        if key in plan:
+            plan[key][2] = m.to_slot
+        else:
+            plan[key] = [m, m.from_slot, m.to_slot]
+
+    for m in must_fix_moves:
+        step(m)
+    for d in swaps:
+        step(SlotMove(d.out_player, d.slot, None))
+        step(SlotMove(d.in_player, None, d.slot))
+    plan = {k: v for k, v in plan.items() if v[1] != v[2]}
+    if not plan:
         print("  no SWAPs or MUST FIX moves — the lineup already matches the report")
         return 0
 
     moves, problems = [], []
-    for d in swaps:
-        pair, unresolved = resolve_players([d.out_player.name, d.in_player.name], index)
+    resolved: Dict[str, tuple] = {}  # key -> (espn pid, espn slot now)
+    for key, (m, a, _b) in plan.items():
+        if m.player is None:
+            problems.append(
+                f"slot {a or 'BN'} holds player id {m.player_id}, whom we cannot "
+                "name; set that slot by hand"
+            )
+            continue
+        got, unresolved = resolve_players([m.player.name], index)
         if unresolved:
             problems.append(f"no ESPN player for {', '.join(unresolved)}")
             continue
-        out_pid = pair[d.out_player.name]
-        in_pid = pair[d.in_player.name]
-        out_slot = slots.get(out_pid)
-        if out_slot is None or out_slot == BENCH_SLOT:
-            problems.append(f"{d.out_player.name} is not starting on ESPN")
+        pid = got[m.player.name]
+        now = slots.get(pid)
+        if a is not None and (now is None or now == BENCH_SLOT):
+            problems.append(f"{m.player.name} is not starting on ESPN")
             continue
-        if slots.get(in_pid) != BENCH_SLOT:
-            problems.append(f"{d.in_player.name} is not on the ESPN bench")
+        if a is None and now != BENCH_SLOT:
+            problems.append(f"{m.player.name} is not on the ESPN bench")
             continue
-        moves.append((out_pid, out_slot, BENCH_SLOT))
-        moves.append((in_pid, BENCH_SLOT, out_slot))
+        resolved[key] = (pid, now)
+    # Our slot label -> ESPN lineupSlotId, read off the players leaving each
+    # label (exact for this league); the static map covers a slot nobody leaves.
+    espn_slot: Dict[str, int] = {}
+    for key, (pid, now) in resolved.items():
+        a = plan[key][1]
+        if a is not None:
+            espn_slot.setdefault(str(a).upper(), now)
+    for key, (pid, now) in resolved.items():
+        b = plan[key][2]
+        if b is None:
+            moves.append((pid, now, BENCH_SLOT))
+            continue
+        label = str(b).upper()
+        target = espn_slot.get(
+            label, SLOT_LABEL_TO_ID.get(_ESPN_ALIAS.get(label, label))
+        )
+        if target is None:
+            problems.append(
+                f"cannot express moving {plan[key][0].player.name} to {b} on ESPN "
+                "(no ESPN slot for that label); set it by hand"
+            )
+            continue
+        moves.append((pid, now, target))
 
     for line in describe_moves(moves, names_by_pid):
         print("  " + line)
@@ -1154,13 +1218,15 @@ def main(argv: Optional[list] = None) -> int:
             return 1
         return espn_write(
             preset=preset,
-            deltas=list(deltas)
-            + [d for d in (f.as_delta() for f in rec.must_fix) if d is not None],
+            deltas=list(deltas),
             espn_live=espn_live,
             season=season,
             week=week,
             apply_changes=args.apply,
             write_p=args.write_p,
+            must_fix_moves=slot_moves(
+                rows, roster_positions, mine.get("starters") or [], rec.repaired
+            ),
         )
     return 0
 

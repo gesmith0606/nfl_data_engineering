@@ -192,3 +192,251 @@ def test_build_player_weeks_flags_fallback_rows():
     cons = pd.DataFrame({"player_id": ["a", "b"], "week": [1, 1], "consensus": [9.5, 7.0]})
     pw = sc.build_player_weeks(board, cons, actuals).set_index("player_id")
     assert pw.loc["a", "is_fallback"] == False and pw.loc["b", "is_fallback"] == True  # noqa: E712
+
+
+# ---------------------------------------------------------------------------
+# Exact scoring format (finding 6) and pre-kickoff selection (finding 7)
+# ---------------------------------------------------------------------------
+from pathlib import Path  # noqa: E402
+
+
+def _board(root, week, name, rows, subdir="projections"):
+    d = Path(root, "gold", *subdir.split("/"), "season=2026", f"week={week}")
+    d.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows, columns=["player_id", "projected_points"]).to_parquet(
+        d / name, index=False
+    )
+
+
+def _silver(root, week, name, projected_at, rows):
+    d = Path(root, "silver", "external_projections", "season=2026", f"week={week:02d}")
+    d.mkdir(parents=True, exist_ok=True)
+    df = pd.DataFrame(rows, columns=["player_id", "projected_points"])
+    df["source"], df["scoring_format"], df["projected_at"] = (
+        "sleeper",
+        "half_ppr",
+        projected_at,
+    )
+    df.to_parquet(d / name, index=False)
+
+
+def _schedule():
+    # Week 13 2026: Thursday night, then Sunday 1pm and 4:25pm ET (EST: UTC-5).
+    return pd.DataFrame(
+        {
+            "week": [13, 13, 13],
+            "gameday": ["2026-12-03", "2026-12-06", "2026-12-06"],
+            "gametime": ["20:15", "13:00", "16:25"],
+            "home_team": ["LA", "ATL", "LV"],
+            "away_team": ["KC", "DET", "DEN"],
+        }
+    )
+
+
+def _wk13_actuals():
+    return _actuals(
+        [
+            ("thu", 2026, 13, "RB", "KC", 17.5),
+            ("sun1", 2026, 13, "WR", "DET", 9.0),
+            ("sun4", 2026, 13, "TE", "LV", 6.0),
+        ]
+    ).assign(t3=np.nan)
+
+
+@pytest.mark.parametrize("fmt", ["ppr", "standard"])
+def test_scorecard_never_substitutes_another_format(tmp_path, fmt):
+    _board(tmp_path, 15, "projections_half_ppr_20261216_023816.parquet", [("a", 10.0)])
+    if fmt == "standard":
+        _board(tmp_path, 15, "projections_ppr_20261216_023816.parquet", [("a", 11.0)])
+    assert sc.load_board(str(tmp_path), 2026, 15, fmt).empty
+    assert not sc.load_board(str(tmp_path), 2026, 15, "half_ppr").empty
+
+
+def test_scorecard_rejects_older_derived_board_beside_newer_source(tmp_path):
+    _board(tmp_path, 13, "projections_half_ppr_20261201_092334.parquet", [("a", 10.0)])
+    _board(tmp_path, 13, "projections_ppr_20261201_092334.parquet", [("a", 11.0)])
+    _board(tmp_path, 13, "projections_half_ppr_20261206_165012.parquet", [("a", 12.0)])
+    assert sc.load_board(str(tmp_path), 2026, 13, "ppr").empty
+    assert (
+        sc.load_board(str(tmp_path), 2026, 13, "half_ppr")["projected_points"].iloc[0]
+        == 12.0
+    )
+
+
+def test_main_reports_missing_format_as_excluded_week(tmp_path):
+    _board(
+        tmp_path, 13, "projections_half_ppr_20261201_092334.parquet", [("sun1", 10.0)]
+    )
+    md = sc.render_markdown(
+        sc.scorecard_rows(_fixture()),
+        [(13, "no ppr board (other formats exist; not substituted)")],
+        2026,
+        "ppr",
+    )
+    assert "Week 13: no ppr board" in md and "no published board" in md
+
+
+def test_kickoffs_are_eastern_with_dst():
+    sched = pd.DataFrame(
+        {"week": [1, 13], "gameday": ["2026-09-13", "2026-12-06"], "gametime": ["13:00", "13:00"],
+         "home_team": ["CAR", "ATL"], "away_team": ["CHI", "DET"]}
+    )  # fmt: skip
+    assert sc.team_kickoffs_utc(sched, 1)["CAR"] == pd.Timestamp(
+        "2026-09-13 17:00", tz="UTC"
+    )  # EDT
+    assert sc.team_kickoffs_utc(sched, 13)["DET"] == pd.Timestamp(
+        "2026-12-06 18:00", tz="UTC"
+    )  # EST
+
+
+def test_thursday_player_frozen_before_sunday_updates(tmp_path):
+    root = str(tmp_path)
+    # Tuesday board; Sunday 11:50 ET board (before 1pm); Sunday 2pm ET board (after 1pm).
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261201_092334.parquet",
+        [("thu", 0.0), ("sun1", 10.0), ("sun4", 7.0)],
+    )
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261206_165012.parquet",
+        [("thu", 15.68), ("sun1", 11.0), ("sun4", 7.5)],
+    )
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261206_190000.parquet",
+        [("thu", 15.68), ("sun1", 13.0), ("sun4", 8.0)],
+    )
+    _silver(root, 13, "external_projections_20261201_141642.parquet", "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)])  # fmt: skip
+    _silver(root, 13, "external_projections_20261206_120609.parquet", "2026-12-06T12:04:50+00:00",
+            [("thu", 16.0), ("sun1", 9.5), ("sun4", 6.8)])  # fmt: skip
+    kick = sc.team_kickoffs_utc(_schedule(), 13)
+    pw, excluded = sc.grade_week(root, 2026, 13, "half_ppr", _wk13_actuals(), kick)
+    assert excluded.empty
+    got = pw.set_index("player_id")
+    # Thursday player: the Tuesday board and Monday's Sleeper snapshot, not Sunday's.
+    assert got.loc["thu", "ours"] == 0.0 and got.loc["thu", "consensus"] == 14.0
+    assert got.loc["thu", "board_file_utc"] == pd.Timestamp(
+        "2026-12-01 09:23:34", tz="UTC"
+    )
+    # 1pm player: the 11:50 ET board; the 2pm board came after his kickoff.
+    assert got.loc["sun1", "ours"] == 11.0 and got.loc["sun1", "consensus"] == 9.5
+    # 4:25pm player: the 2pm board is the last before his kickoff.
+    assert got.loc["sun4", "ours"] == 8.0
+    assert got.loc["sun4", "board_file_utc"] == pd.Timestamp(
+        "2026-12-06 19:00:00", tz="UTC"
+    )
+    assert got.loc["sun4", "consensus_capture_utc"] == pd.Timestamp(
+        "2026-12-06 12:04:50", tz="UTC"
+    )
+
+
+def test_player_without_pregame_board_is_excluded_and_counted(tmp_path):
+    root = str(tmp_path)
+    # First board lands Saturday: nothing existed before Thursday's kickoff.
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261205_120000.parquet",
+        [("thu", 15.68), ("sun1", 11.0), ("sun4", 7.5)],
+    )
+    _silver(root, 13, "external_projections_20261201_141642.parquet", "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)])  # fmt: skip
+    pw, excluded = sc.grade_week(
+        root,
+        2026,
+        13,
+        "half_ppr",
+        _wk13_actuals(),
+        sc.team_kickoffs_utc(_schedule(), 13),
+    )
+    assert "thu" not in set(pw["player_id"])  # never graded on the later file
+    assert list(excluded["player_id"]) == ["thu"]
+    assert excluded["reason"].iloc[0] == "no board before kickoff"
+    assert sc._reason_counts(excluded) == {"no board before kickoff": 1}
+    md = sc.render_markdown(
+        sc.scorecard_rows(pw), [], 2026, "half_ppr", excluded=excluded
+    )
+    assert "Excluded player-weeks (not graded on a later file): 1" in md
+
+
+def test_player_without_pregame_sleeper_snapshot_is_excluded(tmp_path):
+    root = str(tmp_path)
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261201_092334.parquet",
+        [("thu", 0.0), ("sun1", 10.0), ("sun4", 7.0)],
+    )
+    # Only Sleeper capture is Sunday morning: after Thursday's kickoff.
+    _silver(root, 13, "external_projections_20261206_120609.parquet", "2026-12-06T12:04:50+00:00",
+            [("thu", 16.0), ("sun1", 9.5), ("sun4", 6.8)])  # fmt: skip
+    pw, excluded = sc.grade_week(
+        root,
+        2026,
+        13,
+        "half_ppr",
+        _wk13_actuals(),
+        sc.team_kickoffs_utc(_schedule(), 13),
+    )
+    assert set(pw["player_id"]) == {"sun1", "sun4"}
+    assert (
+        excluded.set_index("player_id").loc["thu", "reason"]
+        == "no Sleeper snapshot before kickoff"
+    )
+
+
+def test_sleeper_capture_time_is_projected_at_not_silver_filename(tmp_path):
+    root = str(tmp_path)
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261201_092334.parquet",
+        [("thu", 0.0), ("sun1", 10.0), ("sun4", 7.0)],
+    )
+    # Re-processed into Silver after the games, from a Monday capture.
+    _silver(root, 13, "external_projections_20261210_000000.parquet", "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)])  # fmt: skip
+    pw, excluded = sc.grade_week(
+        root,
+        2026,
+        13,
+        "half_ppr",
+        _wk13_actuals(),
+        sc.team_kickoffs_utc(_schedule(), 13),
+    )
+    assert excluded.empty and len(pw) == 3
+
+
+def test_replay_board_has_no_kickoff_cutoff(tmp_path):
+    root = str(tmp_path)
+    sub = "projections_shadow/regen"
+    # A replay generated after the season: every file time is after every kickoff.
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261218_100000.parquet",
+        [("thu", 3.0), ("sun1", 9.0), ("sun4", 6.0)],
+        sub,
+    )
+    _silver(root, 13, "external_projections_20261201_141642.parquet", "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)])  # fmt: skip
+    kick = sc.team_kickoffs_utc(_schedule(), 13)
+    pw, excluded = sc.grade_week(
+        root, 2026, 13, "half_ppr", _wk13_actuals(), kick, subdir=sub
+    )
+    assert excluded.empty and set(pw["player_id"]) == {"thu", "sun1", "sun4"}
+    assert pw.set_index("player_id").loc["thu", "ours"] == 3.0
+    # The same files under the published path would all be post-kickoff: excluded.
+    _board(
+        root,
+        13,
+        "projections_half_ppr_20261218_100000.parquet",
+        [("thu", 3.0), ("sun1", 9.0), ("sun4", 6.0)],
+    )
+    pw2, excluded2 = sc.grade_week(root, 2026, 13, "half_ppr", _wk13_actuals(), kick)
+    assert pw2.empty and len(excluded2) == 3

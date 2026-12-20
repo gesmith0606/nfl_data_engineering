@@ -133,17 +133,45 @@ class TestByeInvariant:
 
     def test_bye_zeroing_runs_after_every_blend_that_can_revive_it(self):
         """Ordering is the whole point: the anchors and the shrink re-derive
-        projected_points, so the invariant must come after them."""
+        projected_points, so the invariant must come after them. The reset
+        itself now lives in ``enforce_sidelined_invariants`` (audit
+        2026-12-20, finding 2), so pin where ``main`` CALLS it."""
         src = open(GENERATOR, encoding="utf-8").read()
         anchor = src.index("projections, sleeper_stats = apply_sleeper_anchors(")
         shrink = src.index("projections, shrink_stats = apply_dispersion_shrink(")
-        bye = src.index('on_bye = projections["is_bye_week"]')
+        bye = src.index("= enforce_sidelined_invariants(projections)")
         assert anchor < bye and shrink < bye
 
     def test_bye_zeroing_covers_the_band_not_just_the_points(self):
-        src = open(GENERATOR, encoding="utf-8").read()
-        block = src[src.index('on_bye = projections["is_bye_week"]') :][:1200]
-        assert "projected_floor" in block and "projected_ceiling" in block
+        import generate_projections as gp
+
+        board = pd.DataFrame(
+            {
+                "player_id": ["bye", "out", "live"],
+                "is_bye_week": [True, False, False],
+                "injury_multiplier": [1.0, 0.0, 1.0],
+                "projected_points": [9.0, 7.0, 5.0],
+                "projected_floor": [4.0, 3.0, 2.0],
+                "projected_ceiling": [14.0, 12.0, 9.0],
+                "proj_rushing_yards": [40.0, 30.0, 20.0],
+                "proj_season": [2026, 2026, 2026],
+                "proj_week": [15, 15, 15],
+            }
+        )
+        out, revived_bye, resurrected = gp.enforce_sidelined_invariants(board)
+        assert (revived_bye, resurrected) == (1, 1)
+        sidelined = out[out["player_id"].isin(["bye", "out"])]
+        for col in (
+            "projected_points",
+            "projected_floor",
+            "projected_ceiling",
+            "proj_rushing_yards",
+        ):
+            assert (sidelined[col] == 0.0).all(), col
+        # identifiers survive the reset (they were zeroed on 13 week-15 rows)
+        assert (out["proj_season"] == 2026).all() and (out["proj_week"] == 15).all()
+        live = out[out["player_id"] == "live"].iloc[0]
+        assert (live["projected_floor"], live["projected_ceiling"]) == (2.0, 9.0)
 
 
 # ---------------------------------------------------------------------------

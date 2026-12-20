@@ -59,9 +59,11 @@ concurrency:
 # The workflow commits new Gold parquet files back to main (TD-08/09 pattern).
 # contents:write + issues:write required.
 # ---------------------------------------------------------------------------
+# actions:write lets the refresh dispatch deploy-web after it publishes.
 permissions:
   contents: write
   issues: write
+  actions: write
 
 # ---------------------------------------------------------------------------
 # Jobs
@@ -120,6 +122,7 @@ jobs:
       #   - rebase-and-retry up to 3× to handle concurrent pushes
       # -----------------------------------------------------------------------
       - name: Commit refreshed projections to repo
+        id: commit_refresh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -140,6 +143,7 @@ jobs:
             for attempt in 1 2 3; do
               if git push origin main 2>&1; then
                 echo "Pushed ${COUNT} refreshed projection file(s) (attempt ${attempt})"
+                echo "pushed=true" >> "$GITHUB_OUTPUT"
                 break
               fi
               if [ "$attempt" = "3" ]; then
@@ -154,6 +158,24 @@ jobs:
               }
             done
           fi
+
+      # -----------------------------------------------------------------------
+      # 5b. Rebuild the backend so the site serves what was just committed.
+      # The backend image is a build-time clone, bot pushes never fire
+      # deploy-web's push trigger, and its daily cron (14:30 UTC) runs BEFORE
+      # both refresh passes — so on 2026-12-06 the refreshed boards reached
+      # the site on Monday (audit 2026-12-20, finding 4). workflow_dispatch
+      # is the one event GITHUB_TOKEN may raise. deploy-web then verifies the
+      # served board file against the repository (check_served_snapshot.py).
+      # A failed dispatch fails this job: the refresh did not reach users.
+      # -----------------------------------------------------------------------
+      - name: Trigger backend refresh (deploy-web)
+        if: steps.commit_refresh.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run deploy-web.yml --ref main
+          echo "::notice::Dispatched deploy-web so the refreshed boards are served before kickoff."
 
       # -----------------------------------------------------------------------
       # 6. Always-run summary notice

@@ -330,6 +330,43 @@ class TestGetPlayerGameLog:
 
     @patch("game_archive._load_schedules")
     @patch("game_archive._load_player_weekly")
+    def test_schedule_lagging_player_stats_keeps_week_result_unknown(
+        self, mock_pw, mock_sched
+    ):
+        """Week 2 has stats but its schedule row has no scores yet."""
+        from game_archive import get_player_game_log
+
+        mock_pw.return_value = _mock_player_weekly_multi_week()
+        sched = _mock_schedule_df()
+        wk2 = sched.copy()
+        wk2["week"] = 2
+        wk2["home_score"] = np.nan
+        wk2["away_score"] = np.nan
+        mock_sched.return_value = pd.concat([sched, wk2], ignore_index=True)
+
+        result = get_player_game_log("00-0033873", 2024)
+
+        assert list(result["week"]) == [1, 2]
+        assert result.loc[0, "game_result"] == "W"  # KC 27-20 BAL
+        assert result.loc[1, "game_result"] == "unknown"
+        assert result.loc[1, "home_away"] == "home"
+        assert result.loc[1, "fantasy_points"] > 0
+
+    @patch("game_archive._load_schedules")
+    @patch("game_archive._load_player_weekly")
+    def test_fully_scored_schedule_unchanged(self, mock_pw, mock_sched):
+        from game_archive import get_player_game_log
+
+        mock_pw.return_value = _mock_player_weekly_df()
+        mock_sched.return_value = _mock_schedule_df()
+
+        result = get_player_game_log("00-0034796", 2024)  # BAL at KC, 20-27
+
+        assert result.loc[0, "game_result"] == "L"
+        assert result.loc[0, "home_away"] == "away"
+
+    @patch("game_archive._load_schedules")
+    @patch("game_archive._load_player_weekly")
     def test_player_not_found(self, mock_pw, mock_sched):
         from game_archive import get_player_game_log
 
@@ -548,10 +585,22 @@ class TestGameAPIEndpoints:
 def _mock_week1_2025_results() -> pd.DataFrame:
     """16-game mock schedule result set, matching the real week-1 2025 slate size."""
     teams = [
-        ("ARI", "NO"), ("BAL", "BUF"), ("CAR", "JAX"), ("CIN", "CLE"),
-        ("DAL", "PHI"), ("DET", "GB"), ("HOU", "LA"), ("KC", "LAC"),
-        ("LV", "NE"), ("MIA", "IND"), ("MIN", "CHI"), ("NYG", "WAS"),
-        ("PIT", "NYJ"), ("SF", "SEA"), ("TB", "ATL"), ("TEN", "DEN"),
+        ("ARI", "NO"),
+        ("BAL", "BUF"),
+        ("CAR", "JAX"),
+        ("CIN", "CLE"),
+        ("DAL", "PHI"),
+        ("DET", "GB"),
+        ("HOU", "LA"),
+        ("KC", "LAC"),
+        ("LV", "NE"),
+        ("MIA", "IND"),
+        ("MIN", "CHI"),
+        ("NYG", "WAS"),
+        ("PIT", "NYJ"),
+        ("SF", "SEA"),
+        ("TB", "ATL"),
+        ("TEN", "DEN"),
     ]
     rows = []
     for away, home in teams:
@@ -596,9 +645,7 @@ class TestGameServiceDbFallback:
     @patch("web.api.services.game_service.get_game_results")
     @patch("web.api.services.game_service._get_game_results_db")
     @patch("web.api.services.game_service.is_db_enabled")
-    def test_db_empty_falls_back_to_parquet(
-        self, mock_enabled, mock_db, mock_parquet
-    ):
+    def test_db_empty_falls_back_to_parquet(self, mock_enabled, mock_db, mock_parquet):
         """DB-empty (reachable, zero rows for this season/week): parquet
         fallback serves the full 16-game slate rather than a false miss."""
         mock_enabled.return_value = True
@@ -615,9 +662,7 @@ class TestGameServiceDbFallback:
     @patch("web.api.services.game_service.get_game_results")
     @patch("web.api.services.game_service._get_game_results_db")
     @patch("web.api.services.game_service.is_db_enabled")
-    def test_db_error_falls_back_to_parquet(
-        self, mock_enabled, mock_db, mock_parquet
-    ):
+    def test_db_error_falls_back_to_parquet(self, mock_enabled, mock_db, mock_parquet):
         """DB reachable-but-erroring (bad creds, dropped connection) also
         falls back to Parquet rather than surfacing a 500/404."""
         mock_enabled.return_value = True
@@ -663,3 +708,37 @@ class TestGameApiDbFallbackIntegration:
         assert data["count"] == 16
         assert data["source"] == "parquet_fallback"
         assert any(g["game_id"] == "2025_01_ARI_NO" for g in data["games"])
+
+
+class TestScheduleCoversPlayerWeeksCheck:
+    def test_flags_lagging_schedule(self, tmp_path, monkeypatch):
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location(
+            "cdc",
+            Path(__file__).resolve().parent.parent
+            / "scripts"
+            / "check_data_completeness.py",
+        )
+        cdc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cdc)
+        monkeypatch.setattr(cdc, "DATA_ROOT", tmp_path)
+        s = cdc.CURRENT_SEASON
+        sd = tmp_path / "bronze" / "schedules" / f"season={s}"
+        pd_ = tmp_path / "bronze" / "players" / "weekly" / f"season={s}"
+        sd.mkdir(parents=True)
+        pd_.mkdir(parents=True)
+        pd.DataFrame(
+            {
+                "game_type": ["REG", "REG"],
+                "week": [1, 2],
+                "home_score": [10.0, np.nan],
+                "away_score": [3.0, np.nan],
+            }
+        ).to_parquet(sd / "schedules_20261124_080629.parquet")
+        pd.DataFrame({"week": [1, 2]}).to_parquet(
+            pd_ / "player_weekly_20261124_1.parquet"
+        )
+
+        res = cdc.check_schedule_results_cover_player_weeks()
+        assert not res.passed and "[2]" in res.message

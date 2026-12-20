@@ -166,3 +166,126 @@ def test_espn_write_dry_run_includes_a_must_fix_move(sl, capsys):
     out = capsys.readouterr().out
     assert rc == 0 and "DRY RUN" in out and "not filing" not in out
     assert "Bye Week QB" in out and "Bench QB" in out
+
+
+# --- ESPN writer: moves come from the slot maps (audit 2026-12-20 #5) -------------------------
+
+
+def _espn_flex_payload(entries):
+    def entry(pid, name, slot, pos):
+        return {
+            "playerId": pid,
+            "lineupSlotId": slot,
+            "playerPoolEntry": {
+                "id": pid,
+                "player": {"fullName": name, "defaultPositionId": pos},
+            },
+        }
+
+    return {"teams": [{"id": 1, "roster": {"entries": [entry(*e) for e in entries]}}]}
+
+
+def _espn_fakes(monkeypatch):
+    import dotenv
+    import src.espn_league as el
+
+    submitted = []
+    monkeypatch.setattr(dotenv, "load_dotenv", lambda *a, **k: False)
+    monkeypatch.setattr(el, "cookies_from_env", lambda: {"SWID": "{X}", "espn_s2": "x"})
+
+    def fake_submit(league_id, season, team_id, week, moves, cookies):
+        submitted.append(list(moves))
+        return {"status": 200}
+
+    def fake_slots(league_id, season, team_id, week, cookies):
+        return {pid: to for moves in submitted for pid, _a, to in moves}
+
+    monkeypatch.setattr(el, "submit_lineup", fake_submit)
+    monkeypatch.setattr(el, "current_lineup_slots", fake_slots)
+    return submitted
+
+
+def _plan(rows, shape, before):
+    from src.lineup_setter import recommend, slot_moves
+
+    rec = recommend(rows, shape, before)
+    return rec, slot_moves(rows, shape, before, rec.repaired)
+
+
+def test_espn_write_files_an_empty_slot_fill(sl, monkeypatch, capsys):
+    from src.lineup_setter import PlayerRow
+
+    submitted = _espn_fakes(monkeypatch)
+    rows = [
+        PlayerRow("q", "Starting Quarterback", "QB", "BUF", ours=18, sleeper=18, slot="QB"),
+        PlayerRow("r", "Bench Runner", "RB", "BUF", ours=11, sleeper=11),
+    ]  # fmt: skip
+    rec, moves = _plan(rows, ["QB", "RB", "BN"], ["q", "0"])
+    assert rec.starters == ["q", "r"]
+    payload = _espn_flex_payload(
+        [(10, "Starting Quarterback", 0, 1), (11, "Bench Runner", 20, 2)]
+    )
+    rc = sl.espn_write(
+        preset={"league_id": "123"},
+        deltas=list(rec.deltas),
+        espn_live={"team_id": 1, "payload": payload},
+        season=2026,
+        week=11,
+        apply_changes=True,
+        must_fix_moves=moves,
+    )
+    out = capsys.readouterr().out
+    assert rc == 0, out
+    assert submitted == [[(11, 20, 2)]]
+    assert "Bench Runner" in out
+
+
+def test_espn_write_files_a_flex_shift_and_the_fill_behind_it(sl, monkeypatch, capsys):
+    from src.lineup_setter import PlayerRow
+
+    submitted = _espn_fakes(monkeypatch)
+    rows = [
+        PlayerRow("b", "Bye Runner", "RB", "SF", ours=12, sleeper=12, slot="RB", bye=True),
+        PlayerRow("f", "Flex Runner", "RB", "BUF", ours=15, sleeper=15, slot="FLEX"),
+        PlayerRow("w", "Bench Receiver", "WR", "BUF", ours=10, sleeper=10),
+    ]  # fmt: skip
+    rec, moves = _plan(rows, ["RB", "FLEX", "BN", "BN"], ["b", "f"])
+    payload = _espn_flex_payload(
+        [
+            (1, "Bye Runner", 2, 2),
+            (2, "Flex Runner", 23, 2),
+            (3, "Bench Receiver", 20, 3),
+        ]
+    )
+    rc = sl.espn_write(
+        preset={"league_id": "123"},
+        deltas=list(rec.deltas),
+        espn_live={"team_id": 1, "payload": payload},
+        season=2026,
+        week=11,
+        apply_changes=True,
+        must_fix_moves=moves,
+    )
+    out = capsys.readouterr().out
+    assert rc == 0, out
+    assert sorted(submitted[0]) == [(1, 2, 20), (2, 23, 2), (3, 20, 23)]
+
+
+def test_espn_write_flags_a_move_it_cannot_express(sl, monkeypatch, capsys):
+    from src.lineup_setter import PlayerRow, SlotMove
+
+    submitted = _espn_fakes(monkeypatch)
+    r = PlayerRow("x", "Odd Slot Guy", "WR", "BUF", ours=9, sleeper=9)
+    payload = _espn_flex_payload([(5, "Odd Slot Guy", 20, 3)])
+    rc = sl.espn_write(
+        preset={"league_id": "123"},
+        deltas=[],
+        espn_live={"team_id": 1, "payload": payload},
+        season=2026,
+        week=11,
+        apply_changes=True,
+        must_fix_moves=[SlotMove(r, None, "MYSTERY_SLOT")],
+    )
+    out = capsys.readouterr().out
+    assert rc == 1 and submitted == []
+    assert "BLOCKED" in out and "MYSTERY_SLOT" in out

@@ -1,0 +1,23 @@
+week,player_id,player_name,position,recent_team,kickoff_utc,reason,consensus,actual_points
+1,00-0026498,M.Stafford,QB,LA,2026-09-11 00:35:00+00:00,no board before kickoff,19.3100,4.1000
+1,00-0031381,D.Adams,WR,LA,2026-09-11 00:35:00+00:00,no board before kickoff,10.3500,4.1000
+1,00-0031408,M.Evans,WR,SF,2026-09-11 00:35:00+00:00,no board before kickoff,10.8200,13.9000
+1,00-0033090,H.Henry,TE,NE,2026-09-10 00:20:00+00:00,no board before kickoff,7.6100,4.1000
+1,00-0033280,C.McCaffrey,RB,SF,2026-09-11 00:35:00+00:00,no board before kickoff,18.6000,11.3000
+1,00-0033288,G.Kittle,TE,SF,2026-09-11 00:35:00+00:00,no board before kickoff,8.2200,2.2000
+1,00-0033908,C.Kupp,WR,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,6.5100,4.5000
+1,00-0034869,S.Darnold,QB,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,19.8100,0.5200
+1,00-0035676,A.Brown,WR,NE,2026-09-10 00:20:00+00:00,no board before kickoff,14.1300,4.1000
+1,00-0035719,D.Samuel,WR,SF,2026-09-11 00:35:00+00:00,no board before kickoff,8.4700,15.0000
+1,00-0036875,R.Stevenson,RB,NE,2026-09-10 00:20:00+00:00,no board before kickoff,10.8300,12.0000
+1,00-0037545,R.Shaheed,WR,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,7.6400,0.9000
+1,00-0037816,R.Doubs,WR,NE,2026-09-10 00:20:00+00:00,no board before kickoff,8.7100,0.0000
+1,00-0037834,B.Purdy,QB,SF,2026-09-11 00:35:00+00:00,no board before kickoff,21.2300,21.1000
+1,00-0037840,K.Williams,RB,LA,2026-09-11 00:35:00+00:00,no board before kickoff,13.3500,14.0000
+1,00-0038543,J.Smith-Njigba,WR,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,16.2800,22.2000
+1,00-0038621,D.Douglas,WR,NE,2026-09-10 00:20:00+00:00,no board before kickoff,5.2200,4.5000
+1,00-0039075,P.Nacua,WR,LA,2026-09-11 00:35:00+00:00,no board before kickoff,16.8400,9.9000
+1,00-0039738,B.Corum,RB,LA,2026-09-11 00:35:00+00:00,no board before kickoff,8.1300,5.4000
+1,00-0039793,A.Barner,TE,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,7.4300,2.3000
+1,00-0039851,D.Maye,QB,NE,2026-09-10 00:20:00+00:00,no board before kickoff,21.3500,9.8200
+1,00-0041512,J.Price,RB,SEA,2026-09-10 00:20:00+00:00,no board before kickoff,9.2500,6.8000

@@ -67,6 +67,7 @@ if os.path.join(_PROJECT_ROOT, "src") not in sys.path:
 if _SCRIPT_DIR not in sys.path:
     sys.path.insert(0, _SCRIPT_DIR)
 
+from board_selection import missing_board_reason, scoring_board  # noqa: E402
 from consensus_metrics import (  # noqa: E402
     CONSENSUS_MIN_PTS,
     CONSENSUS_POSITIONS,
@@ -162,24 +163,22 @@ def _load_gold_projections(
         logger.warning("Gold projections not found: %s", week_dir)
         return pd.DataFrame()
 
-    # Prefer scoring-specific file; fall back to any parquet. ``*_derived``
-    # boards (e.g. week1_board_half_ppr_derived.parquet) are display artifacts
-    # without projected_points and sort after projections_*, so they must be
-    # excluded or the grader reads the wrong file (2026 week 1 did).
-    def _published(paths: list) -> list:
-        return sorted(p for p in paths if "derived" not in os.path.basename(p))
-
-    scoring_files = _published(
-        globmod.glob(os.path.join(week_dir, f"*{scoring}*.parquet"))
-    )
-    all_files = _published(globmod.glob(os.path.join(week_dir, "*.parquet")))
-    files = scoring_files if scoring_files else all_files
-
-    if not files:
-        logger.warning("No parquet files in %s", week_dir)
+    # Same exact-filename + source-timestamp rule as the API
+    # (src/board_selection.py). A missing format is an exclusion, never another
+    # format's board: ``*ppr*`` used to match half_ppr, and an empty search
+    # used to fall back to any parquet at all.
+    board = scoring_board(week_dir, scoring)
+    if board is None:
+        logger.warning(
+            "EXCLUDED %s week %s %s: %s",
+            season,
+            week,
+            scoring,
+            missing_board_reason(week_dir, scoring),
+        )
         return pd.DataFrame()
 
-    df = pd.read_parquet(files[-1])
+    df = pd.read_parquet(board)
     df["season"] = int(season)
     df["week"] = int(week)
     return df
@@ -1424,11 +1423,14 @@ def build_report(
     print(f"Loading data for {season} week {week}…")
 
     gold_df = _load_gold_projections(data_root, season, week, scoring)
-    print(
-        f"  Gold projections: {len(gold_df)} rows"
-        if not gold_df.empty
-        else "  Gold projections: NOT FOUND"
-    )
+    if gold_df.empty:
+        gold_week_dir = os.path.join(
+            data_root, "gold", "projections", f"season={season}", f"week={week}"
+        )
+        report["gold_exclusion"] = missing_board_reason(gold_week_dir, scoring)
+        print(f"  Gold projections: EXCLUDED - {report['gold_exclusion']}")
+    else:
+        print(f"  Gold projections: {len(gold_df)} rows")
 
     consensus_df = _load_consensus(data_root, season, week, scoring)
     print(
@@ -1472,6 +1474,8 @@ def build_report(
     except Exception as exc:
         logger.error("Fantasy section failed: %s", exc, exc_info=True)
         fantasy_section = {"status": "error", "reason": str(exc), "week_table": []}
+    if "gold_exclusion" in report and fantasy_section.get("status") == "skipped":
+        fantasy_section["reason"] += f": {report['gold_exclusion']}"
     report["fantasy"] = fantasy_section
 
     # ---- Section 2: Cumulative season-to-date ----

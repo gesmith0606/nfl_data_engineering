@@ -29,6 +29,7 @@ import pandas as pd
 # src/ is importable via the web.api package bootstrap (web/api/__init__.py) --
 # same convention game_service.py uses for game_archive.
 from game_archive import get_player_game_log
+from board_selection import scoring_board as _shared_scoring_board
 
 from ..config import (
     DATA_DIR,
@@ -110,9 +111,6 @@ def _latest_parquet(directory: Path, pattern: str = "*.parquet") -> Optional[Pat
     return parquets[-1]
 
 
-_SCORING_FORMATS = ("ppr", "half_ppr", "standard")
-
-
 def _scoring_board(directory: Path, scoring_format: str) -> Optional[Path]:
     """Newest weekly board for exactly *scoring_format*, never another format's.
 
@@ -120,30 +118,12 @@ def _scoring_board(directory: Path, scoring_format: str) -> Optional[Path]:
     those are still served for any format. But once a partition has
     scoring-named boards and none is for the requested format, return ``None``
     rather than a different format's points under this format's label (until
-    2026-11, ppr/standard silently received half_ppr numbers).
+    2026-11, ppr/standard silently received half_ppr numbers). A derived
+    ppr/standard board older than the newest half_ppr board is stale: None.
+
+    The rule lives in ``src/board_selection.py`` so the graders use it too.
     """
-    exact = _latest_parquet(directory, f"projections_{scoring_format}_*.parquet")
-    if exact is not None:
-        if scoring_format != "half_ppr":
-            # ppr/standard are derived from the half_ppr board and share its
-            # timestamp. If half_ppr has moved on (a Sunday injury refresh
-            # whose derivation failed), the derived board carries stale
-            # injuries: answer "not published" rather than serve it.
-            source = _latest_parquet(directory, "projections_half_ppr_*.parquet")
-            if (
-                source is not None
-                and _filename_sort_key(source)[0] > _filename_sort_key(exact)[0]
-            ):
-                return None
-        return exact
-    legacy = [
-        p
-        for p in directory.glob("*.parquet")
-        if not any(p.name.startswith(f"projections_{f}_") for f in _SCORING_FORMATS)
-    ]
-    if len(legacy) != len(list(directory.glob("*.parquet"))):
-        return None  # scoring-named boards exist, but not for this format
-    return max(legacy, key=_filename_sort_key) if legacy else None
+    return _shared_scoring_board(directory, scoring_format)
 
 
 # Project root anchored off this file: web/api/services/projection_service.py
@@ -620,6 +600,33 @@ def _latest_week_preseason_fallback(season: int) -> ProjectionMetaInfo:
     )
 
 
+def _normalize_partition_keys(
+    df: pd.DataFrame, season: int, week: int, source: Path
+) -> pd.DataFrame:
+    """Serve the partition's season/week on every archived row.
+
+    The 2026 Week 15 half_ppr board has a null ``season`` on 391 of 396 rows,
+    which the router serialized as season 0. The file sits under
+    ``season=/week=`` so those keys are authoritative: nulls are filled from
+    them, and a disagreeing value is logged and overwritten.
+    """
+    for col, val in (("season", season), ("week", week)):
+        if col in df.columns:
+            present = pd.to_numeric(df[col], errors="coerce").dropna()
+            if (present != val).any():
+                logger.warning(
+                    "%s: %s values %s disagree with partition %s=%s; serving the "
+                    "partition value",
+                    source,
+                    col,
+                    sorted(present[present != val].astype(int).unique().tolist()),
+                    col,
+                    val,
+                )
+        df[col] = int(val)
+    return df
+
+
 def _get_projections_parquet(
     season: int,
     week: int,
@@ -712,6 +719,7 @@ def _get_projections_parquet(
             df = df.drop(columns=[src])
     df = df.rename(columns={k: v for k, v in rename_map.items() if k in df.columns})
     df = df.loc[:, ~df.columns.duplicated()]
+    df = _normalize_partition_keys(df, season, week, parquet_path)
     df["scoring_format"] = scoring_format
 
     if position:

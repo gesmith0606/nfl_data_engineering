@@ -18,7 +18,7 @@ import logging
 import re
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, Optional
+from typing import Dict, List, Optional, Tuple
 
 logging.basicConfig(level=logging.INFO)
 
@@ -115,6 +115,69 @@ def weekly_projection_key(
         )
     prefix = f"{SHADOW_GOLD_ROOT}/{shadow_tag}" if shadow_tag else "projections"
     return f"{prefix}/season={season}/week={week}/projections_{scoring}_{ts}.parquet"
+
+
+#: ``proj_``-prefixed columns that identify the row (its target season and
+#: week) rather than a projected stat. Stat resets must never touch them: the
+#: bye/injury invariants used to zero them on every sidelined row.
+NON_STAT_PROJ_COLS: Tuple[str, ...] = ("proj_season", "proj_week")
+_POINT_COLS: Tuple[str, ...] = (
+    "projected_points",
+    "projected_floor",
+    "projected_ceiling",
+)
+
+
+def _zeroable_cols(columns) -> List[str]:
+    """Stat and point columns an Out/bye row is zeroed on (identifiers excluded)."""
+    return [
+        c
+        for c in columns
+        if (c.startswith("proj_") and c not in NON_STAT_PROJ_COLS) or c in _POINT_COLS
+    ]
+
+
+def enforce_sidelined_invariants(
+    projections: pd.DataFrame,
+) -> Tuple[pd.DataFrame, int, int]:
+    """Re-zero bye-week and Out rows after every blend that could revive them.
+
+    See the call site in ``main`` for why. Identifier columns
+    (``NON_STAT_PROJ_COLS``) are left intact.
+
+    Returns:
+        ``(projections, revived_bye, resurrected)``: the counts of bye and
+        Out rows that still carried points into the reset.
+    """
+    revived_bye = resurrected = 0
+    if projections.empty:
+        return projections, 0, 0
+    cols = _zeroable_cols(projections.columns)
+    if "is_bye_week" in projections.columns:
+        on_bye = projections["is_bye_week"].fillna(False).astype(bool)
+        if on_bye.any():
+            revived_bye = int((on_bye & (projections["projected_points"] > 0)).sum())
+            projections.loc[on_bye, cols] = 0.0
+    if "injury_multiplier" in projections.columns:
+        sidelined = projections["injury_multiplier"] == 0.0
+        if sidelined.any():
+            resurrected = int((sidelined & (projections["projected_points"] > 0)).sum())
+            projections.loc[sidelined, cols] = 0.0
+    return projections, revived_bye, resurrected
+
+
+def stamp_partition_keys(df: pd.DataFrame, season: int, week: int) -> pd.DataFrame:
+    """Write the board's partition season/week onto every row.
+
+    Sets ``season``/``week`` and, when present, ``proj_season``/``proj_week``.
+    """
+    out = df.copy()
+    out["season"] = int(season)
+    out["week"] = int(week)
+    for col, val in (("proj_season", season), ("proj_week", week)):
+        if col in out.columns:
+            out[col] = int(val)
+    return out
 
 
 def _load_implied_totals(
@@ -2358,11 +2421,16 @@ def main():
     # unmodified, and BEFORE band calibration / the injury invariant so the
     # row is banded and re-zeroed like any other. See src/consensus_fallback.py.
     if not args.preseason and not args.no_consensus_fallback:
-        from consensus_fallback import apply_consensus_fallback, load_consensus_week  # noqa: E402
+        from consensus_fallback import (
+            apply_consensus_fallback,
+            load_consensus_week,
+        )  # noqa: E402
 
         projections, _n_fallback = apply_consensus_fallback(
             projections,
-            load_consensus_week(args.season, args.week, args.scoring, silver_dir=SILVER_DIR),
+            load_consensus_week(
+                args.season, args.week, args.scoring, silver_dir=SILVER_DIR
+            ),
             season=args.season,
             week=args.week,
             injuries_df=injuries_df,
@@ -2442,39 +2510,17 @@ def main():
     # leak is the same class: any blend that re-derives projected_points
     # after the bye zeroing can revive them, and the anchors' rank
     # reassignment hands them a live player's value outright.
-    if not projections.empty and "is_bye_week" in projections.columns:
-        on_bye = projections["is_bye_week"].fillna(False).astype(bool)
-        if on_bye.any():
-            bye_cols = [
-                c
-                for c in projections.columns
-                if c.startswith("proj_")
-                or c in ("projected_points", "projected_floor", "projected_ceiling")
-            ]
-            revived_bye = int((on_bye & (projections["projected_points"] > 0)).sum())
-            projections.loc[on_bye, bye_cols] = 0.0
-            if revived_bye:
-                print(
-                    f"Bye invariant: re-zeroed {revived_bye} bye-week "
-                    "player(s) carrying points from a later blend"
-                )
-
-    if not projections.empty and "injury_multiplier" in projections.columns:
-        sidelined = projections["injury_multiplier"] == 0.0
-        if sidelined.any():
-            point_cols = [
-                c
-                for c in projections.columns
-                if c.startswith("proj_")
-                or c in ("projected_points", "projected_floor", "projected_ceiling")
-            ]
-            resurrected = int((sidelined & (projections["projected_points"] > 0)).sum())
-            projections.loc[sidelined, point_cols] = 0.0
-            if resurrected:
-                print(
-                    f"Injury invariant: re-zeroed {resurrected} sidelined "
-                    "player(s) revived by a later blend"
-                )
+    projections, revived_bye, resurrected = enforce_sidelined_invariants(projections)
+    if revived_bye:
+        print(
+            f"Bye invariant: re-zeroed {revived_bye} bye-week "
+            "player(s) carrying points from a later blend"
+        )
+    if resurrected:
+        print(
+            f"Injury invariant: re-zeroed {resurrected} sidelined "
+            "player(s) revived by a later blend"
+        )
 
     # --- unconfirmed-Out discount ------------------------------------------
     # The players soften_unconfirmed_outs released from the injury step (a
@@ -2567,9 +2613,7 @@ def main():
         from ranking_score import assign_ranks  # noqa: E402
 
         projections = (
-            assign_ranks(projections)
-            .sort_values("overall_rank")
-            .reset_index(drop=True)
+            assign_ranks(projections).sort_values("overall_rank").reset_index(drop=True)
         )
 
     print(f"\nProjections generated: {len(projections):,} players")
@@ -2603,6 +2647,14 @@ def main():
     # -----------------------------------------------------------------------
     # Output
     # -----------------------------------------------------------------------
+    # Every row carries its partition keys. Engine rows had no ``season``
+    # column, so the consensus-fallback concat created one that was null on
+    # every engine row (2026 Week 15: 391 of 396), which broke the ppr/standard
+    # derivation and served season 0. Stamp after every merge, right before
+    # the writes.
+    if not args.preseason:
+        projections = stamp_partition_keys(projections, args.season, args.week)
+
     if args.output in ("csv", "both"):
         os.makedirs(args.output_dir, exist_ok=True)
         csv_path = os.path.join(args.output_dir, local_name)

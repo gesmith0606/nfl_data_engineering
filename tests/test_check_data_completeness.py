@@ -35,6 +35,15 @@ def _write_text(path, content="x"):
         fh.write(content)
 
 
+def _write_weekly_board_set(week_dir):
+    """A complete weekly partition: half_ppr/ppr/standard from one run."""
+    os.makedirs(str(week_dir), exist_ok=True)
+    for fmt in ("half_ppr", "ppr", "standard"):
+        pd.DataFrame({"player_id": ["a", "b"]}).to_parquet(
+            week_dir / f"projections_{fmt}_20250101_000000.parquet", index=False
+        )
+
+
 def _patch_data_root(tmp_path):
     return mock.patch.object(cdc, "DATA_ROOT", tmp_path / "data")
 
@@ -151,7 +160,8 @@ class TestCheckLatestWeeklyGold:
         # Older season/week present too — must pick the max of each.
         _write_parquet(str(tmp_path / "data" / "gold" / "projections" / "season=2024" / "week=17" / "old.parquet"))
         _write_parquet(str(tmp_path / "data" / "gold" / "projections" / "season=2025" / "week=5" / "mid.parquet"))
-        _write_parquet(str(tmp_path / "data" / "gold" / "projections" / "season=2025" / "week=18" / "new.parquet"))
+        # The latest week must hold all three formats from one run.
+        _write_weekly_board_set(tmp_path / "data" / "gold" / "projections" / "season=2025" / "week=18")
         with _patch_data_root(tmp_path):
             result = cdc.check_latest_weekly_gold()
         assert result.passed is True
@@ -263,7 +273,7 @@ class TestMainEndToEnd:
         _write_parquet(str(tmp_path / "data" / "bronze" / "fail_thing" / "season=2021" / "f.parquet"))
         # run_checks() always appends the dynamic gold-weekly check too —
         # satisfy it so this test isolates the warn_thing miss.
-        _write_parquet(str(tmp_path / "data" / "gold" / "projections" / "season=2020" / "week=1" / "g.parquet"))
+        _write_weekly_board_set(tmp_path / "data" / "gold" / "projections" / "season=2020" / "week=1")
         # warn_thing deliberately absent — WARN-tier miss only.
         with _patch_data_root(tmp_path), mock.patch.object(cdc, "REQUIREMENTS", reqs):
             with mock.patch("sys.argv", ["check_data_completeness.py", "--local"]):
@@ -275,7 +285,7 @@ class TestMainEndToEnd:
         _write_parquet(str(tmp_path / "data" / "bronze" / "fail_thing" / "season=2020" / "f.parquet"))
         _write_parquet(str(tmp_path / "data" / "bronze" / "fail_thing" / "season=2021" / "f.parquet"))
         _write_text(str(tmp_path / "data" / "gold" / "warn_thing" / "w.csv"))
-        _write_parquet(str(tmp_path / "data" / "gold" / "projections" / "season=2020" / "week=1" / "g.parquet"))
+        _write_weekly_board_set(tmp_path / "data" / "gold" / "projections" / "season=2020" / "week=1")
         with _patch_data_root(tmp_path), mock.patch.object(cdc, "REQUIREMENTS", reqs):
             with mock.patch("sys.argv", ["check_data_completeness.py", "--ci"]):
                 result = cdc.main()
