@@ -1,16 +1,14 @@
 # ELITE Grading Report — Season 2026 Week 14
 
-*Generated*: 2026-12-20T15:25:07Z  
+*Generated*: 2026-12-16T02:38:31Z  
 *Scoring*: HALF_PPR  
 *Filter*: cons >= 5.0 pts, weeks 3-18, positions: QB, RB, WR, TE
-
-*Cutoff*: each player is graded on the last board and Sleeper snapshot captured before his own kickoff. Excluded player-weeks: 0; season-to-date: 0  
 
 ========================================================================
 
 ## Fantasy Consensus Gap (Week 14)
 
-**SKIPPED**: No Gold projections found: no board file
+**SKIPPED**: No Gold projections found
 
 ## Cumulative Season-to-Date (weeks 3–14)
 
@@ -20,11 +18,11 @@ A+ gate (MAE ≤ Sleeper + rank-corr within 0.01): trailing
 
 | Pos | Our MAE | Cons MAE | Gap | SpearmanR | Δ Spear | n |
 |-----|---------|----------|-----|-----------|---------|---|
-| QB | 5.998 | 5.537 | +0.462 | 0.218 | -0.157 | 193 |
-| RB | 5.532 | 5.205 | +0.327 | 0.478 | -0.039 | 294 |
-| WR | 5.218 | 5.159 | +0.059 | 0.382 | -0.020 | 406 |
-| TE | 4.700 | 4.538 | +0.162 | 0.291 | -0.017 | 178 |
-| OVERALL | 5.359 | 5.137 | +0.222 | N/A | N/A | 1,071 |
+| QB | 5.992 | 5.525 | +0.467 | 0.204 | -0.160 | 192 |
+| RB | 5.492 | 5.206 | +0.286 | 0.488 | -0.033 | 294 |
+| WR | 5.195 | 5.159 | +0.036 | 0.384 | -0.015 | 408 |
+| TE | 4.699 | 4.536 | +0.163 | 0.297 | -0.012 | 178 |
+| OVERALL | 5.337 | 5.134 | +0.203 | N/A | N/A | 1,072 |
 
 ## FantasyPros-Style Ordinal Accuracy Gap (Week 14)
 
@@ -36,16 +34,16 @@ A+ gate (MAE ≤ Sleeper + rank-corr within 0.01): trailing
 
 | Pos | Source | Accuracy Gap | n |
 |-----|--------|--------------|---|
-| QB | Ours | 7.57 | 175 |
+| QB | Ours | 7.58 | 175 |
 | QB | sleeper | 6.81 | 172 |
 | QB | yahoo_proxy_fp | 9.71 | 210 |
-| RB | Ours | 6.32 | 333 |
+| RB | Ours | 6.31 | 332 |
 | RB | sleeper | 5.93 | 333 |
 | RB | yahoo_proxy_fp | 14.74 | 546 |
-| WR | Ours | 6.67 | 470 |
+| WR | Ours | 6.67 | 468 |
 | WR | sleeper | 6.50 | 467 |
-| WR | yahoo_proxy_fp | 15.61 | 897 |
-| TE | Ours | 7.27 | 158 |
+| WR | yahoo_proxy_fp | 15.62 | 898 |
+| TE | Ours | 7.29 | 158 |
 | TE | sleeper | 6.91 | 157 |
 | TE | yahoo_proxy_fp | 10.02 | 505 |
 
