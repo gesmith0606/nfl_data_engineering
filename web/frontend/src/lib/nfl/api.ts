@@ -780,6 +780,7 @@ import type {
   LeagueDraftPrepResponse,
   MyWeekResponse,
   RosterReportResponse,
+  WaiverHorizon,
   WaiversResponse,
 } from './types';
 
@@ -824,16 +825,25 @@ export async function fetchLeagueRosterReport(
 }
 
 /**
- * Fetch top-20 free-agent waiver targets for a league, ranked by league-
- * scored projection, annotated with which starter they'd upgrade over.
+ * Fetch top-20 free-agent waiver targets for a league under league scoring,
+ * annotated with which starter they'd upgrade over.
+ *
+ * `horizon` omitted = the backend default: this week's list (the same
+ * ranking My Week shows) while the season is in progress, season-long
+ * otherwise. Check `horizon`/`mode` on the response: mode='unavailable'
+ * means the week's board is missing and `targets` is empty on purpose.
  */
 export async function fetchLeagueWaivers(
   leagueId: string,
   userId: string,
   season?: number,
+  horizon?: WaiverHorizon,
+  week?: number,
 ): Promise<WaiversResponse> {
   const params = new URLSearchParams({ user_id: userId })
   if (season) params.set('season', String(season))
+  if (horizon) params.set('horizon', horizon)
+  if (week) params.set('week', String(week))
   return request<WaiversResponse>(
     `/api/league/${leagueId}/waivers?${params}`,
   )
