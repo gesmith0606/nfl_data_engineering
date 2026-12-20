@@ -18,6 +18,7 @@
  * markup. All data flow / handlers are unchanged from the pre-pass version.
  */
 
+import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { nflSeasonYear } from '@/lib/nfl/season';
 import type { ReactNode } from 'react';
@@ -1391,6 +1392,12 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
                 ? `Top ${data.targets.length} available free agents for Week ${data.week ?? '?'}, ranked by league-scored weekly projection`
                 : `Season-long research: top ${data.targets.length} available free agents ranked by league-scored season projection — not a this-week answer`}
             </div>
+            <Link
+              href={`/dashboard/waivers?league=${encodeURIComponent(league.league_id)}`}
+              className='inline-flex min-h-[44px] items-center text-xs underline underline-offset-4'
+            >
+              Review claims, drops and budget
+            </Link>
             {data.horizon === 'season' && horizon === 'season' && (
               <Button
                 type='button'

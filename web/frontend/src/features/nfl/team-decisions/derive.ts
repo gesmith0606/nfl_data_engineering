@@ -286,7 +286,7 @@ export function summarizeLeague(w: MyWeekResponse): LeagueSummary {
         title: `${t.player_name} would start over ${starter.player_name}`,
         detail: `Free agent, +${fmt(gain)} projected at ${starter.slot} this week.`,
         players: [ref(t), ref(starter)],
-        href: '/dashboard/leagues'
+        href: `/dashboard/waivers?league=${encodeURIComponent(w.league_id)}`
       }))
   ].sort((a, b) => b.urgency - a.urgency);
 

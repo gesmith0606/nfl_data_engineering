@@ -3,11 +3,8 @@
  * phone tab bar), so a route cannot be added to one and forgotten in another.
  */
 
-/**
- * Where waivers live today: the "Waiver Targets" tab inside the league view.
- * Change this one constant to '/dashboard/waivers' once that route ships.
- */
-export const WAIVERS_HREF = '/dashboard/leagues';
+/** The dedicated waiver review page (the phone Waivers tab points here). */
+export const WAIVERS_HREF = '/dashboard/waivers';
 
 export const PRIMARY = [
   { label: 'News', href: '/dashboard/news' },
