@@ -74,6 +74,7 @@ from projection_engine import (  # noqa: E402
 )
 from ranking_score import apply_ranking_scores, assign_ranks  # noqa: E402
 from scoring_derivation import DERIVED_FORMATS, derive_board  # noqa: E402
+from scoring_derivation import stamp_partition_keys  # noqa: E402
 
 logging.basicConfig(
     format="%(asctime)s %(levelname)-8s %(message)s",
@@ -768,6 +769,10 @@ def _write_gold_output(
         f"{scoring} season={season} week={week}",
         inherited=inherited_violations,
     )
+    # Re-stamp the partition keys: the refresh rewrites the source board as-is,
+    # so a null season or a proj_week zeroed by an old Out row would otherwise
+    # be carried forward (2026 Week 15: M.Willis revived at 11.34, proj_week 0).
+    refreshed = stamp_partition_keys(refreshed, season, week)
     partition = os.path.join(GOLD_DIR, f"projections/season={season}/week={week}")
     os.makedirs(partition, exist_ok=True)
     filename = f"projections_{scoring}_{ts}.parquet"
