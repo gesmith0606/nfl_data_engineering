@@ -34,7 +34,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         <div className='flex min-h-svh w-full flex-col'>
           <BroadcastNav />
           {/* page main content — bottom padding clears the mobile tab bar */}
-          <main className='flex-1 pb-16 md:pb-0'>{children}</main>
+          <main className='flex-1 pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0'>{children}</main>
         </div>
         <InfoSidebar side='right' />
         <ChatWidget />

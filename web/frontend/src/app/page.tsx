@@ -100,7 +100,7 @@ export default function MarketingHome() {
       <nav className='sticky top-0 z-50 flex h-[52px] items-center gap-6 overflow-x-auto border-b-2 border-[var(--wc-mint,#91edd0)] bg-[var(--wc-bar,#05070d)] px-7'>
         <Link
           href='/'
-          className='wc-display mr-3 whitespace-nowrap text-2xl font-extrabold tracking-[0.14em] text-white'
+          className='wc-display mr-3 flex min-h-[44px] items-center whitespace-nowrap text-2xl font-extrabold tracking-[0.14em] text-white'
         >
           G<span className='text-[var(--wc-mint,#91edd0)]'>IQ</span>
         </Link>
@@ -108,7 +108,7 @@ export default function MarketingHome() {
           <Link
             key={item.href}
             href={item.href}
-            className='wc-display whitespace-nowrap text-[15px] tracking-[0.1em] text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)]'
+            className='wc-display flex min-h-[44px] items-center whitespace-nowrap text-[15px] tracking-[0.1em] text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)]'
           >
             {item.label}
           </Link>
@@ -124,7 +124,7 @@ export default function MarketingHome() {
 
       <main>
       {/* Hero — field gradient, yard lines, scorebug as the hero object. */}
-      <section className='wc-hero-field relative flex min-h-[74vh] flex-col items-center justify-center overflow-hidden px-5 py-16'>
+      <section className='wc-hero-field relative flex min-h-[74vh] flex-col items-center justify-center overflow-hidden px-5 py-12 md:py-16'>
         {['18%', '33%', '48%', '63%', '78%', '93%'].map((top) => (
           <div key={top} className='wc-yard-line' style={{ top }} />
         ))}
@@ -139,7 +139,22 @@ export default function MarketingHome() {
           head-to-head every week, wins and losses.
         </p>
 
-        <div className='relative z-[2] mt-16 hidden md:block'>
+        <div className='relative z-[2] mt-7 flex flex-wrap justify-center gap-3'>
+          <Link
+            href='/dashboard/leagues'
+            className='inline-flex min-h-[44px] items-center rounded-full bg-[var(--wc-peri,#5b67c7)] px-7 font-semibold text-white transition-colors hover:bg-[var(--wc-peri-bright,#6e7ce0)]'
+          >
+            Connect league
+          </Link>
+          <Link
+            href='/dashboard/projections'
+            className='inline-flex min-h-[44px] items-center rounded-full border border-[var(--wc-mint,#91edd0)] px-7 font-semibold text-[var(--wc-mint,#91edd0)] transition-colors hover:bg-[rgba(145,237,208,0.12)]'
+          >
+            Explore projections
+          </Link>
+        </div>
+
+        <div className='relative z-[2] mt-10 hidden md:block'>
           <Scorebug
             awayTeam='KC'
             homeTeam='BUF'
@@ -162,7 +177,7 @@ export default function MarketingHome() {
           />
         </div>
 
-        <div className='relative z-[2] mt-14 flex flex-wrap justify-center gap-3'>
+        <div className='relative z-[2] mt-10 flex flex-wrap justify-center gap-3 md:mt-14'>
           {RECEIPTS.map((r) => (
             <div
               key={r.label}
@@ -356,7 +371,7 @@ export default function MarketingHome() {
         </SectionSub>
         <div className='mt-10 flex flex-wrap items-center justify-center gap-11'>
           <Gx01Body className='scale-110' />
-          <div className='w-[340px] rounded-[14px] border border-white/10 bg-[#131722] p-5 text-left text-[14.5px]'>
+          <div className='w-full max-w-[340px] rounded-[14px] border border-white/10 bg-[#131722] p-5 text-left text-[14.5px]'>
             <div className='mb-2.5 text-[#9aa3b8]'>
               “Start St. Brown or Chase this week?”
             </div>
@@ -412,7 +427,8 @@ export default function MarketingHome() {
         <SectionSub>
           Connect Sleeper and every ranking, projection and alert re-scores to YOUR
           scoring settings — optimal lineups, drop candidates, and waiver targets for
-          your exact roster.
+          your exact roster. ESPN and Yahoo leagues import rosters only. Everything is
+          read-only: we advise, you make the moves on your platform.
         </SectionSub>
         <div className='mt-9'>
           <Link
