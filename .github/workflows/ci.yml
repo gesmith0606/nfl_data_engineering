@@ -189,10 +189,11 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
-      # Only pyarrow is needed (Parquet footer metadata for the row-floor
-      # checks) — no need to install the full requirements.txt for this gate.
+      # pyarrow reads Parquet footer metadata for the row-floor checks; pandas
+      # reads the weekly boards for the three-format set check. Pins match
+      # requirements.txt — no need to install all of it for this gate.
       - name: Install dependencies
-        run: pip install pyarrow==21.0.0
+        run: pip install pyarrow==21.0.0 pandas==1.5.3 numpy==1.26.4
 
       - name: Check data completeness (committed paths only)
         run: python scripts/check_data_completeness.py --ci
