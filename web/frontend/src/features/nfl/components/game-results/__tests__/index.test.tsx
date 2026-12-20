@@ -3,13 +3,14 @@ import { render, screen } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { NuqsTestingAdapter } from 'nuqs/adapters/testing';
 import { GameResultsGrid } from '../index';
-import { fetchGames, fetchGameSeasons } from '@/lib/nfl/api';
+import { fetchCurrentWeek, fetchGames, fetchGameSeasons } from '@/lib/nfl/api';
 import type { GamesResponse, GameSeasonsResponse } from '@/lib/nfl/types';
 
 // vi.mock is hoisted — factory must be self-contained.
 vi.mock('@/lib/nfl/api', () => ({
   fetchGames: vi.fn(),
   fetchGameSeasons: vi.fn(),
+  fetchCurrentWeek: vi.fn(),
   ApiError: class ApiError extends Error {
     status: number;
     constructor(message: string, status: number) {
@@ -58,14 +59,17 @@ const GAMES: GamesResponse = {
 };
 
 const SEASONS: GameSeasonsResponse = {
-  seasons: [{ season: 2025, game_count: 272, has_player_stats: true }]
+  seasons: [
+    { season: 2025, game_count: 272, has_player_stats: true },
+    { season: 2026, game_count: 200, has_player_stats: true }
+  ]
 };
 
-function renderGrid() {
+function renderGrid(searchParams?: string) {
   const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
   return render(
     <QueryClientProvider client={client}>
-      <NuqsTestingAdapter>
+      <NuqsTestingAdapter searchParams={searchParams}>
         <GameResultsGrid />
       </NuqsTestingAdapter>
     </QueryClientProvider>
@@ -77,6 +81,11 @@ describe('GameResultsGrid (P1 dashboard/games regression, 2026-08-01)', () => {
     vi.clearAllMocks();
     vi.mocked(fetchGames).mockResolvedValue(GAMES);
     vi.mocked(fetchGameSeasons).mockResolvedValue(SEASONS);
+    vi.mocked(fetchCurrentWeek).mockResolvedValue({
+      season: 2025,
+      week: 1,
+      source: 'schedule'
+    });
   });
 
   it('renders real game results once the query settles instead of hanging behind the loading skeleton', async () => {
@@ -99,5 +108,20 @@ describe('GameResultsGrid (P1 dashboard/games regression, 2026-08-01)', () => {
     expect(
       Array.from(cards).map((c) => c.getAttribute('data-game-id')).sort()
     ).toEqual(GAMES.games.map((g) => g.game_id).sort());
+  });
+
+  it('opens on the current week from the API, not a hard-coded one', async () => {
+    vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
+    renderGrid();
+    await screen.findByText('BAL');
+    expect(fetchGames).toHaveBeenCalledWith(2026, 15);
+  });
+
+  it('keeps an explicit URL selection over the default', async () => {
+    vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
+    renderGrid('?season=2025&week=3');
+    await screen.findByText('BAL');
+    expect(fetchGames).toHaveBeenCalledWith(2025, 3);
+    expect(fetchGames).not.toHaveBeenCalledWith(2026, 15);
   });
 });
