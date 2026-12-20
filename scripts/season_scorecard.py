@@ -28,7 +28,11 @@ its board has no kickoff cutoff (see :func:`grade_week`).
 Writes ``output/grading/season=YYYY/scorecard.{csv,md}``,
 ``scorecard_missing.csv`` (the eligible player-weeks with no board row),
 ``scorecard_player_weeks.csv`` (every graded row with its board/Sleeper capture
-times) and ``scorecard_excluded.csv`` (who was excluded and why). Unlike
+times), ``scorecard_excluded.csv`` (who was excluded and why) and
+``scorecard_weeks.csv`` (every week up to the newest with results or a board:
+``graded``, or ``no_board`` / ``awaiting_results`` / ``partial_results`` /
+``no_eligible`` with a reason; a week is graded only once every scheduled team
+has stats, so a mid-week run never grades the early games alone). Unlike
 the old grading reports, ``output/grading/`` is tracked, so a scorecard
 survives past the CI run that produced it.
 """
@@ -459,10 +463,13 @@ def render_markdown(
     source_counts: Optional[pd.DataFrame] = None,
     excluded: Optional[pd.DataFrame] = None,
     published: bool = True,
+    weeks_not_ready: Iterable[Tuple[int, str]] = (),
 ) -> str:
     """Human-readable summary: headline, per-position table, per-week table, caveats.
 
     ``weeks_without_board`` holds week numbers or ``(week, reason)`` pairs.
+    ``weeks_not_ready`` holds ``(week, reason)`` for weeks with a board whose results
+    are missing or incomplete (not graded yet).
     """
 
     def f(v, nd=2, signed=False):
@@ -487,6 +494,10 @@ def render_markdown(
         lines += [f"- Week {w}: {why}" for w, why in nb if why] + (
             [""] if any(why for _, why in nb) else []
         )
+    nr = sorted(weeks_not_ready)
+    if nr:
+        lines += [f"Week {', '.join(str(w) for w, _ in nr)}: not graded yet - excluded from every number below.", ""]  # fmt: skip
+        lines += [f"- Week {w}: {why}" for w, why in nr] + [""]
     lines += [_cutoff_note(published), ""]
     if excluded is not None:
         counts = _reason_counts(excluded)
@@ -544,6 +555,45 @@ def render_markdown(
 # ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
+WEEK_STATUS_COLS = ["week", "status", "reason"]
+
+
+def incomplete_results_reason(actuals_w: pd.DataFrame, kickoffs: dict) -> Optional[str]:
+    """Why a week's results are not complete yet, or None when every scheduled team has stats.
+
+    A week is graded only once every team with a scheduled game has player stats: a
+    mid-week run (Thursday and Saturday games in, Sunday still to play) would otherwise
+    publish a handful of early games as that week's grade. No schedule = cannot tell,
+    so the week is not held back on this rule.
+    """
+    scheduled = set(kickoffs)
+    if not scheduled:
+        return None
+    teams = (
+        set(actuals_w["recent_team"].dropna().astype(str))
+        if "recent_team" in actuals_w.columns
+        else set()
+    )
+    have = len(scheduled & teams)
+    if have == len(scheduled):
+        return None
+    return f"results incomplete: {have} of {len(scheduled)} scheduled teams have stats"
+
+
+def board_weeks(
+    data_root: str, season: int, subdir: str = PUBLISHED_SUBDIR
+) -> List[int]:
+    """Weeks with a board directory (any file) for ``season``."""
+    root = os.path.join(data_root, "gold", *subdir.split("/"), f"season={season}")
+    out = []
+    for d in glob.glob(os.path.join(root, "week=*")):
+        try:
+            out.append(int(os.path.basename(d).split("=", 1)[1]))
+        except ValueError:
+            continue
+    return sorted(out)
+
+
 def _parse_weeks(spec: Optional[str]) -> Optional[List[int]]:
     if not spec:
         return None
@@ -582,22 +632,45 @@ def main(argv: Optional[List[str]] = None) -> int:
         print("No Bronze weekly actuals found.", file=sys.stderr)
         return 2
     cur = actuals[actuals["season"] == args.season]
-    weeks = _parse_weeks(args.weeks) or sorted(cur["week"].unique())
+    actual_weeks = {int(w) for w in cur["week"].unique()}
+    # Every week up to the newest with results OR a board, so a week with no board, or a
+    # board still waiting on its games, is reported as not graded instead of vanishing.
+    last = max(
+        actual_weeks | set(board_weeks(args.data_root, args.season, args.board_subdir)),
+        default=0,
+    )
+    weeks = _parse_weeks(args.weeks) or list(range(1, last + 1))
 
     schedule = _load_schedules(args.season)
     published = args.board_subdir == PUBLISHED_SUBDIR
-    pws, excl, no_board = [], [], []
+    pws, excl, no_board, not_ready, status = [], [], [], [], []
     for wk in weeks:
         wdir = board_dir(args.data_root, args.season, wk, args.board_subdir)
+        actuals_w = cur[cur["week"] == wk]
+        kickoffs = team_kickoffs_utc(schedule, wk)
         if scoring_board(wdir, args.scoring) is None:
-            no_board.append((wk, missing_board_reason(wdir, args.scoring)))
+            why = missing_board_reason(wdir, args.scoring)
+            no_board.append((wk, why))
+            status.append((wk, "no_board", why))
+            continue
+        if actuals_w.empty:
+            not_ready.append((wk, "no results yet"))
+            status.append((wk, "awaiting_results", "no results yet"))
+            continue
+        partial = incomplete_results_reason(actuals_w, kickoffs)
+        if partial:
+            not_ready.append((wk, partial))
+            status.append((wk, "partial_results", partial))
             continue
         pw_w, ex_w = grade_week(
-            args.data_root, args.season, wk, args.scoring, cur[cur["week"] == wk],
-            team_kickoffs_utc(schedule, wk), args.board_subdir, args.min_consensus,
+            args.data_root, args.season, wk, args.scoring, actuals_w, kickoffs,
+            args.board_subdir, args.min_consensus,
         )  # fmt: skip
         if not pw_w.empty:
             pws.append(pw_w)
+            status.append((wk, "graded", ""))
+        else:
+            status.append((wk, "no_eligible", "no gradable player-weeks"))
         excl.append(ex_w)
     if not pws:
         print("No boards found for the requested weeks.", file=sys.stderr)
@@ -653,6 +726,11 @@ def main(argv: Optional[List[str]] = None) -> int:
         index=False,
         float_format="%.4f",
     )
+    # One row per week considered: graded, or why not. The website reads this to say
+    # "graded through week N" and name every missing week with its reason.
+    pd.DataFrame(status, columns=WEEK_STATUS_COLS).to_csv(
+        os.path.join(out_dir, f"scorecard_weeks{args.label}.csv"), index=False
+    )
     md = render_markdown(
         rows,
         no_board,
@@ -661,6 +739,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         src,
         excluded=excluded,
         published=published,
+        weeks_not_ready=not_ready,
     )
     with open(
         os.path.join(out_dir, f"scorecard{args.label}.md"), "w", encoding="utf-8"

@@ -20,6 +20,7 @@ import { gradeGap, gradeMae } from '@/lib/nfl/accuracy-grade';
 import { cn } from '@/lib/utils';
 import { SectionOverline } from './section-heading';
 import { Live2026Table } from './live-2026-table';
+import { coverageHeadline, liveCoverage } from '@/lib/nfl/live-coverage';
 import modelMetrics from '../config/model-metrics.json';
 
 /** Overall backtest metrics generated from the v4.2 production backtest artifact. */
@@ -28,6 +29,7 @@ const OVERALL_METRICS = modelMetrics.overall;
 /** Matched-pairs benchmark vs the Sleeper expert consensus. */
 const CONSENSUS = modelMetrics.consensus;
 const LIVE = modelMetrics.live2026;
+const LIVE_COVERAGE = liveCoverage(LIVE);
 const CONSENSUS_WINS = CONSENSUS.positions.filter((p) => p.win).length;
 
 const MODEL_NOTES: Record<string, string> = {
@@ -290,15 +292,8 @@ function ConsensusLeaderboard() {
           ).
         </p>
         <p className='relative max-w-3xl text-[length:var(--fs-sm)] leading-[var(--lh-sm)] text-white/70'>
-          <span className='font-semibold text-white'>
-            2026 live, weeks {LIVE.weeks}:
-          </span>{' '}
-          MAE <span className='tabular-nums'>{LIVE.ourMae.toFixed(2)}</span> vs Sleeper{' '}
-          <span className='tabular-nums'>{LIVE.sleeperMae.toFixed(2)}</span> (gap{' '}
-          <span className={cn('font-bold tabular-nums', DANGER_TEXT)}>
-            +{LIVE.gap.toFixed(3)}
-          </span>
-          , behind); ahead of a trailing-3-week baseline ({LIVE.trailing3Mae.toFixed(2)}).
+          Historical backtest only. 2026 live results are reported separately above and are not
+          blended into these numbers.
         </p>
         <a
           href='#methodology'
@@ -406,7 +401,7 @@ function WeeklyGradingTeaser() {
         <SectionOverline>Live In-Season</SectionOverline>
         <CardTitle className='wc-display flex items-center gap-[var(--space-2)]'>
           <Icons.clock className='text-[var(--wc-yellow,#ffd84d)] size-[var(--space-4)]' />
-          Graded every Tuesday in-season
+          Graded weekly in-season
         </CardTitle>
         <CardDescription>Live accountability once the games start</CardDescription>
       </CardHeader>
@@ -416,7 +411,10 @@ function WeeklyGradingTeaser() {
           expert consensus, and our game lines against the closing Vegas market — then publish the
           scorecard here. No hindsight, no edits: the numbers land the day after the games.
         </p>
-        <p className='text-foreground font-medium'>The first 2026 report lands after Week 1.</p>
+        <p className='text-foreground font-medium'>
+          2026 so far: {coverageHeadline(LIVE_COVERAGE)}. A week with no projections published before
+          kickoff is listed as not graded rather than filled in afterwards.
+        </p>
       </CardContent>
     </Card>
   );
@@ -436,24 +434,24 @@ export function AccuracyDashboard() {
       {/* Overall metrics cards */}
       <div className='*:data-[slot=card]:from-primary/5 *:data-[slot=card]:to-card dark:*:data-[slot=card]:bg-card grid grid-cols-1 gap-[var(--gap-stack)] *:data-[slot=card]:bg-gradient-to-t *:data-[slot=card]:shadow-[var(--elevation-flat)] sm:grid-cols-2 lg:grid-cols-4'>
         <MetricCard
-          title='Mean Absolute Error'
+          title='Backtest MAE (2022–24)'
           value={OVERALL_METRICS.mae.toFixed(2)}
           description='Fantasy points average error per player-week'
           trend='-3.0% in v4.2'
           trendDirection='down'
         />
         <MetricCard
-          title='RMSE'
+          title='Backtest RMSE (2022–24)'
           value={OVERALL_METRICS.rmse.toFixed(2)}
           description='Root mean squared error (penalises outliers more)'
         />
         <MetricCard
-          title='Correlation'
+          title='Backtest correlation (2022–24)'
           value={OVERALL_METRICS.correlation.toFixed(3)}
           description='Projected vs actual fantasy points (Pearson r)'
         />
         <MetricCard
-          title='Bias'
+          title='Backtest bias (2022–24)'
           value={OVERALL_METRICS.bias.toFixed(2)}
           description='Mean signed error — negative means slight under-projection'
         />
@@ -499,7 +497,7 @@ export function AccuracyDashboard() {
           same reasoning as the leaderboard above. */}
       <Card>
         <CardHeader>
-          <CardTitle>Per-Position Breakdown</CardTitle>
+          <CardTitle>2022–24 backtest: Per-Position Breakdown</CardTitle>
           <CardDescription>
             MAE, RMSE, and bias split by position and model type. Grade is the absolute-error
             band (A = under 4.0 MAE) — separate from the head-to-head gap grade above.

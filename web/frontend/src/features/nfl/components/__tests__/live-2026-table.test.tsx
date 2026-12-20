@@ -49,4 +49,37 @@ describe('Live2026Table', () => {
     expect(text).toContain('target ~80%');
     expect(document.body.textContent?.toLowerCase()).not.toMatch(/\b(beat|better)\b/);
   });
+
+  it('states how far grading reaches and names every week not graded', () => {
+    render(
+      <Live2026Table
+        live={{
+          ...live,
+          weeks_covered: [1, 2, 4],
+          coverage: {
+            latestGradedWeek: 4,
+            gradedWeeks: [1, 2, 4],
+            throughWeek: 5,
+            notGraded: [
+              { week: 3, status: 'no_board', reason: 'no board file' },
+              { week: 5, status: 'partial_results', reason: 'results incomplete: 4 of 28 scheduled teams have stats' }
+            ],
+            playerWeeks: 100
+          }
+        }}
+      />
+    );
+    const head = screen.getByTestId('live-coverage').textContent ?? '';
+    expect(head).toContain('Graded through week 4 · 3 of 5 weeks graded');
+    expect(head).toContain('not a full season');
+    const list = screen.getByTestId('live-not-graded').textContent ?? '';
+    expect(list).toContain('Week 3 not graded: no projections were published');
+    expect(list).toContain('Week 5 not graded: games still to play');
+    expect(list).toContain('4 of 28 scheduled teams');
+  });
+
+  it('without a coverage block, still names the gap weeks as reason unknown', () => {
+    render(<Live2026Table live={{ ...live, weeks_covered: [1, 2, 4] }} />);
+    expect(screen.getByTestId('live-not-graded').textContent).toContain('Week 3 not graded: reason unknown');
+  });
 });

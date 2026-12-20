@@ -6,6 +6,12 @@ import { SUCCESS_TEXT, DANGER_TEXT } from '@/lib/nfl/semantic-colors';
 import { formatGap } from '@/lib/nfl/consensus';
 import { cn } from '@/lib/utils';
 import { SectionOverline } from './section-heading';
+import {
+  coverageHeadline,
+  liveCoverage,
+  notGradedLabel,
+  type LiveCoverage
+} from '@/lib/nfl/live-coverage';
 
 export interface LiveRow {
   n: number;
@@ -20,6 +26,8 @@ export interface LiveRow {
 
 export interface LiveMetrics {
   weeks: string;
+  weeks_covered?: number[];
+  coverage?: Partial<LiveCoverage> | null;
   updated: string;
   overall: LiveRow;
   positions: Array<LiveRow & { position: string }>;
@@ -91,16 +99,34 @@ export function Live2026Table({ live }: { live: LiveMetrics }) {
     { ...live.overall, position: 'Overall', isOverall: true }
   ];
   const o = live.overall;
+  const cov = liveCoverage(live);
   return (
     <div className='space-y-[var(--gap-stack)]'>
       <Card>
         <CardHeader>
-          <SectionOverline>2026 live</SectionOverline>
+          <SectionOverline>2026 live · not a backtest</SectionOverline>
           <CardTitle className='wc-display'>2026 live vs Sleeper</CardTitle>
           <CardDescription>
             Mean absolute error in fantasy points per player-week. Gap is ours minus Sleeper: positive means we were
             further from the actual score.
           </CardDescription>
+          <p data-testid='live-coverage' className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] font-semibold'>
+            {coverageHeadline(cov)} · {cov.playerWeeks.toLocaleString()} player-weeks. Season to date, not a full
+            season.
+          </p>
+          {cov.notGraded.length > 0 && (
+            <ul
+              data-testid='live-not-graded'
+              className='text-muted-foreground list-disc pl-[var(--space-5)] text-[length:var(--fs-sm)] leading-[var(--lh-sm)]'
+            >
+              {cov.notGraded.map((g) => (
+                <li key={g.week}>
+                  Week {g.week} not graded: {notGradedLabel(g.status)}
+                  {g.reason && g.reason !== 'unknown' ? ` (${g.reason})` : ''}.
+                </li>
+              ))}
+            </ul>
+          )}
         </CardHeader>
       </Card>
       <BroadcastTable
