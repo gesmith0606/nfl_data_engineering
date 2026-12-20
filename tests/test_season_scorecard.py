@@ -440,3 +440,70 @@ def test_replay_board_has_no_kickoff_cutoff(tmp_path):
     )
     pw2, excluded2 = sc.grade_week(root, 2026, 13, "half_ppr", _wk13_actuals(), kick)
     assert pw2.empty and len(excluded2) == 3
+
+
+# ---------------------------------------------------------------------------
+# Week coverage: graded, or why not (website "graded through week N")
+# ---------------------------------------------------------------------------
+def test_incomplete_results_when_a_scheduled_team_has_no_stats():
+    kickoffs = sc.team_kickoffs_utc(_schedule(), 13)  # LA, KC, ATL, DET, LV, DEN
+    thursday_only = _wk13_actuals()[lambda d: d["recent_team"] == "KC"]
+    assert sc.incomplete_results_reason(thursday_only, kickoffs) == (
+        "results incomplete: 1 of 6 scheduled teams have stats"
+    )
+    full = _actuals(
+        [(t, 2026, 13, "WR", t, 5.0) for t in ["LA", "KC", "ATL", "DET", "LV", "DEN"]]
+    )
+    assert sc.incomplete_results_reason(full, kickoffs) is None
+    # No schedule: cannot tell, so the week is not held back.
+    assert sc.incomplete_results_reason(thursday_only, {}) is None
+
+
+def _run_main(tmp_path, monkeypatch, actual_weeks, board_weeks_, partial=()):
+    """main() on synthetic data: weeks in ``partial`` have only KC's stats."""
+    teams = ["LA", "KC", "ATL", "DET", "LV", "DEN"]
+    rows = []
+    for w in actual_weeks:
+        for t in ["KC"] if w in partial else teams:
+            rows.append((f"{t}{w}", 2026, w, "WR", t, 5.0))
+    actuals = _actuals(rows).assign(t3=np.nan)
+    sched = pd.concat([_schedule().assign(week=w) for w in range(1, 19)])
+    for w in board_weeks_:
+        _board(tmp_path, w, "projections_half_ppr_20261201_092334.parquet", [("a", 1.0)])
+
+    def fake_grade(_root, _season, wk, *_a, **_k):
+        pw = _fixture().assign(week=wk, projection_source="heuristic")
+        return pw, pd.DataFrame(columns=sc.EXCLUDED_COLS)
+
+    monkeypatch.setattr(sc, "load_actuals", lambda *a, **k: actuals)
+    monkeypatch.setattr(sc, "_load_schedules", lambda season: sched)
+    monkeypatch.setattr(sc, "grade_week", fake_grade)
+    out = tmp_path / "out"
+    rc = sc.main(["--data-root", str(tmp_path), "--out-dir", str(out)])
+    return rc, pd.read_csv(out / "scorecard_weeks.csv", keep_default_na=False), out
+
+
+def test_main_writes_week_status_with_gaps(tmp_path, monkeypatch):
+    rc, st, out = _run_main(
+        tmp_path, monkeypatch, actual_weeks=[1, 2, 3, 4], board_weeks_=[1, 3, 4, 5], partial={4}
+    )
+    assert rc == 0
+    assert st.to_dict("records") == [
+        {"week": 1, "status": "graded", "reason": ""},
+        {"week": 2, "status": "no_board", "reason": "no board file"},
+        {"week": 3, "status": "graded", "reason": ""},
+        {"week": 4, "status": "partial_results",
+         "reason": "results incomplete: 1 of 6 scheduled teams have stats"},
+        {"week": 5, "status": "awaiting_results", "reason": "no results yet"},
+    ]  # fmt: skip
+    rows = pd.read_csv(out / "scorecard.csv", dtype={"week": str})
+    assert sorted(set(rows["week"]) - {"ALL"}) == ["1", "3"]  # partial week 4 not graded
+    md = (out / "scorecard.md").read_text()
+    assert "Week 2: no board file" in md
+    assert "Week 4, 5: not graded yet" in md
+
+
+def test_main_week_status_all_graded(tmp_path, monkeypatch):
+    rc, st, _ = _run_main(tmp_path, monkeypatch, actual_weeks=[1, 2], board_weeks_=[1, 2])
+    assert rc == 0
+    assert list(st["status"]) == ["graded", "graded"]

@@ -179,6 +179,43 @@ def _commit_date(path: Path) -> str:
         return ""
 
 
+def build_coverage(csv_path: Path, graded: list, player_weeks: int) -> dict:
+    """Which weeks are graded and why the others are not.
+
+    Reads ``scorecard_weeks.csv`` beside the scorecard (written by
+    ``season_scorecard.py``). Without it, the gaps between week 1 and the latest
+    graded week are listed with status/reason ``unknown`` and nothing is claimed
+    about later weeks.
+    """
+    weeks_path = csv_path.with_name(csv_path.name.replace("scorecard", "scorecard_weeks", 1))
+    known: dict = {}
+    source = None
+    if weeks_path.exists() and weeks_path.stat().st_size > 0:
+        st = pd.read_csv(weeks_path, keep_default_na=False)
+        missing = {"week", "status", "reason"} - set(st.columns)
+        if missing:
+            raise ValueError(f"{weeks_path} missing columns: {sorted(missing)}")
+        known = {int(r.week): (str(r.status), str(r.reason)) for r in st.itertuples()}
+        source = str(weeks_path)
+    through = max([*graded, *known], default=0)
+    not_graded = []
+    for w in range(1, through + 1):
+        if w in graded:
+            continue
+        status, reason = known.get(w, ("unknown", "unknown"))
+        if status == "graded":  # status file newer than the scorecard: say so
+            status, reason = "unknown", "status file says graded; not in the scorecard"
+        not_graded.append({"week": w, "status": status, "reason": reason or "unknown"})
+    return {
+        "latestGradedWeek": max(graded) if graded else None,
+        "gradedWeeks": graded,
+        "throughWeek": through,
+        "notGraded": not_graded,
+        "playerWeeks": player_weeks,
+        "statusSource": source,
+    }
+
+
 def build_live_section(csv_path: Path, ats: dict = None, updated: str = None) -> dict:
     """Build the ``live2026`` block from the season scorecard CSV only.
 
@@ -227,6 +264,7 @@ def build_live_section(csv_path: Path, ats: dict = None, updated: str = None) ->
             {"position": pos, **_row(pos)}
             for pos in ["QB", "RB", "WR", "TE"] if pos in pooled.index
         ],
+        "coverage": build_coverage(csv_path, weeks, overall["n"]),
         "generated_from": {"path": str(csv_path), "last_commit_date": commit_date},
         "updated": updated or commit_date,
     }

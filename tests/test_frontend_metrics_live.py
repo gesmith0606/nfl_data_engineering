@@ -55,3 +55,58 @@ def test_frontend_metrics_missing_pooled_row_raises(tmp_path):
     p.write_text(HEADER + ROWS[0] + "\n")
     with pytest.raises(ValueError):
         build_live_section(p)
+
+
+def _weeks_file(csv_path, body):
+    (csv_path.parent / "scorecard_weeks.csv").write_text("week,status,reason\n" + body)
+
+
+def test_frontend_metrics_coverage_names_missing_weeks_with_reasons(csv_path):
+    _weeks_file(
+        csv_path,
+        "1,graded,\n2,graded,\n3,no_board,no board file\n4,graded,\n"
+        "5,awaiting_results,no results yet\n",
+    )
+    cov = build_live_section(csv_path)["coverage"]
+    assert cov["latestGradedWeek"] == 4
+    assert cov["gradedWeeks"] == [1, 2, 4]
+    assert cov["throughWeek"] == 5
+    assert cov["playerWeeks"] == 140
+    assert cov["notGraded"] == [
+        {"week": 3, "status": "no_board", "reason": "no board file"},
+        {"week": 5, "status": "awaiting_results", "reason": "no results yet"},
+    ]
+    assert cov["statusSource"].endswith("scorecard_weeks.csv")
+
+
+def test_frontend_metrics_coverage_all_weeks_graded(tmp_path):
+    p = tmp_path / "scorecard.csv"
+    p.write_text(HEADER + "\n".join(ROWS[:2] + ROWS[3:]) + "\n")  # weeks 1, 2 only
+    _weeks_file(p, "1,graded,\n2,graded,\n")
+    cov = build_live_section(p)["coverage"]
+    assert cov["gradedWeeks"] == [1, 2] and cov["notGraded"] == []
+    assert cov["latestGradedWeek"] == 2 and cov["throughWeek"] == 2
+
+
+def test_frontend_metrics_coverage_without_status_file_is_unknown(csv_path):
+    cov = build_live_section(csv_path)["coverage"]
+    assert cov["notGraded"] == [{"week": 3, "status": "unknown", "reason": "unknown"}]
+    assert cov["throughWeek"] == 4 and cov["statusSource"] is None
+
+
+@pytest.mark.parametrize("body", ["", None])
+def test_frontend_metrics_coverage_empty_status_file_falls_back(csv_path, body):
+    if body is None:
+        (csv_path.parent / "scorecard_weeks.csv").write_text("")  # 0-byte file
+    else:
+        _weeks_file(csv_path, body)  # header only
+    cov = build_live_section(csv_path)["coverage"]
+    assert cov["notGraded"] == [{"week": 3, "status": "unknown", "reason": "unknown"}]
+    assert cov["throughWeek"] == 4
+
+
+def test_frontend_metrics_empty_scorecard_raises(tmp_path):
+    p = tmp_path / "scorecard.csv"
+    p.write_text("")
+    with pytest.raises(Exception):
+        build_live_section(p)
