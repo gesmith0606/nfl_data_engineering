@@ -18,8 +18,17 @@ Usage::
     python scripts/season_scorecard.py --season 2026 --weeks 1-9
     python scripts/season_scorecard.py --board-subdir projections_shadow/regen
 
-Writes ``output/grading/season=YYYY/scorecard.{csv,md}`` and
-``scorecard_missing.csv`` (the eligible player-weeks with no board row). Unlike
+Each player is graded on the last board and the last Sleeper snapshot captured
+before HIS kickoff (a Thursday player is never graded on Sunday's refresh); a
+player with no pre-kickoff forecast is excluded and counted, never graded on a
+later file. Boards follow the API's exact-format rule (``src/board_selection.py``).
+A ``--board-subdir projections_shadow/<tag>`` replay is not a published forecast:
+its board has no kickoff cutoff (see :func:`grade_week`).
+
+Writes ``output/grading/season=YYYY/scorecard.{csv,md}``,
+``scorecard_missing.csv`` (the eligible player-weeks with no board row),
+``scorecard_player_weeks.csv`` (every graded row with its board/Sleeper capture
+times) and ``scorecard_excluded.csv`` (who was excluded and why). Unlike
 the old grading reports, ``output/grading/`` is tracked, so a scorecard
 survives past the CI run that produced it.
 """
@@ -31,7 +40,7 @@ import glob
 import logging
 import os
 import sys
-from typing import Iterable, List, Optional
+from typing import Iterable, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
@@ -42,13 +51,25 @@ for _p in (os.path.join(_ROOT, "src"), _ROOT):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
+from board_selection import (  # noqa: E402
+    consensus_snapshots,
+    filename_timestamp,
+    missing_board_reason,
+    pick_snapshot,
+    scoring_board,
+    team_kickoffs_utc,
+)
 from consensus_metrics import CONSENSUS_MIN_PTS, CONSENSUS_POSITIONS  # noqa: E402
+from game_archive import _load_schedules  # noqa: E402
 from scoring_calculator import calculate_fantasy_points_df  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
-MIN_GROUP_FOR_SPEARMAN = 10  # same floor as consensus_metrics.compute_spearman_rank_corr
+MIN_GROUP_FOR_SPEARMAN = (
+    10  # same floor as consensus_metrics.compute_spearman_rank_corr
+)
 POS_ORDER = CONSENSUS_POSITIONS + ["ALL"]
+PUBLISHED_SUBDIR = "projections"
 
 
 # ---------------------------------------------------------------------------
@@ -59,38 +80,62 @@ def _latest(pattern: str) -> Optional[str]:
     return files[-1] if files else None
 
 
-def load_board(data_root: str, season: int, week: int, scoring: str, subdir: str = "projections") -> pd.DataFrame:
-    """Latest published (non-``derived``) board for a week; empty if none."""
-    pat = os.path.join(data_root, "gold", *subdir.split("/"), f"season={season}", f"week={week}", f"*{scoring}*.parquet")
-    files = sorted(f for f in glob.glob(pat) if "derived" not in os.path.basename(f))
-    if not files:
+def board_dir(
+    data_root: str, season: int, week: int, subdir: str = "projections"
+) -> str:
+    return os.path.join(
+        data_root, "gold", *subdir.split("/"), f"season={season}", f"week={week}"
+    )
+
+
+def load_board(
+    data_root: str,
+    season: int,
+    week: int,
+    scoring: str,
+    subdir: str = "projections",
+    as_of: Optional[pd.Timestamp] = None,
+) -> pd.DataFrame:
+    """The board for exactly ``scoring`` (API rule, ``src/board_selection.py``); empty if none.
+
+    ``as_of`` keeps only files named before that instant. ``board_file_utc`` is the
+    file's name timestamp.
+    """
+    path = scoring_board(
+        board_dir(data_root, season, week, subdir), scoring, as_of=as_of
+    )
+    if path is None:
         return pd.DataFrame()
-    df = pd.read_parquet(files[-1])
+    df = pd.read_parquet(path)
     df["week"] = week
+    df["board_file_utc"] = (
+        pd.Timestamp(filename_timestamp(path)) if filename_timestamp(path) else pd.NaT
+    )
     return df
 
 
-def load_consensus(data_root: str, season: int, week: int, scoring: str, source: str = "sleeper") -> pd.DataFrame:
-    """Latest Silver consensus snapshot for a week -> player_id, consensus."""
-    f = _latest(os.path.join(data_root, "silver", "external_projections", f"season={season}", f"week={week:02d}", "*.parquet"))
-    if f is None:
-        return pd.DataFrame(columns=["player_id", "week", "consensus"])
-    df = pd.read_parquet(f)
-    if "source" in df.columns:
-        df = df[df["source"] == source]
-    if "scoring_format" in df.columns:
-        df = df[df["scoring_format"] == scoring]
-    df = df.dropna(subset=["player_id"]).rename(columns={"projected_points": "consensus"})
-    df = df.sort_values("consensus", ascending=False).drop_duplicates("player_id")
-    df["week"] = week
-    return df[["player_id", "week", "consensus"]]
+def load_consensus(
+    data_root: str,
+    season: int,
+    week: int,
+    scoring: str,
+    source: str = "sleeper",
+    as_of: Optional[pd.Timestamp] = None,
+) -> pd.DataFrame:
+    """Latest consensus snapshot captured before ``as_of`` (latest overall when None)."""
+    snaps = consensus_snapshots(data_root, season, week, scoring, source)
+    return pick_snapshot(snaps, as_of)
 
 
 def load_actuals(data_root: str, season: int, scoring: str) -> pd.DataFrame:
     """Per player-week actual points for ``season`` and ``season-1`` (for trailing-3)."""
     parts = []
     for s in (season - 1, season):
-        f = _latest(os.path.join(data_root, "bronze", "players", "weekly", f"season={s}", "*.parquet"))
+        f = _latest(
+            os.path.join(
+                data_root, "bronze", "players", "weekly", f"season={s}", "*.parquet"
+            )
+        )
         if f is None:
             continue
         w = pd.read_parquet(f)
@@ -102,15 +147,21 @@ def load_actuals(data_root: str, season: int, scoring: str) -> pd.DataFrame:
     if not parts:
         return pd.DataFrame()
     wk = pd.concat(parts, ignore_index=True)
-    wk = calculate_fantasy_points_df(wk, scoring_format=scoring, output_col="actual_points")
-    wk = wk.sort_values("actual_points", ascending=False).drop_duplicates(["player_id", "season", "week"])
+    wk = calculate_fantasy_points_df(
+        wk, scoring_format=scoring, output_col="actual_points"
+    )
+    wk = wk.sort_values("actual_points", ascending=False).drop_duplicates(
+        ["player_id", "season", "week"]
+    )
     return add_trailing3(wk)
 
 
 def add_trailing3(actuals: pd.DataFrame) -> pd.DataFrame:
     """Mean of the player's previous (up to) 3 games, never including the current one."""
     out = actuals.sort_values(["player_id", "season", "week"]).copy()
-    out["t3"] = out.groupby("player_id")["actual_points"].transform(lambda s: s.shift(1).rolling(3, min_periods=1).mean())
+    out["t3"] = out.groupby("player_id")["actual_points"].transform(
+        lambda s: s.shift(1).rolling(3, min_periods=1).mean()
+    )
     return out
 
 
@@ -143,8 +194,16 @@ def build_player_weeks(
     for c in ("projected_floor", "projected_ceiling", "projection_source"):
         if c in board.columns:
             keep.append(c)
-    b = board[keep].drop_duplicates(["player_id", "week"]).rename(
-        columns={"projected_points": "ours", "projected_floor": "floor", "projected_ceiling": "ceiling"}
+    b = (
+        board[keep]
+        .drop_duplicates(["player_id", "week"])
+        .rename(
+            columns={
+                "projected_points": "ours",
+                "projected_floor": "floor",
+                "projected_ceiling": "ceiling",
+            }
+        )
     )
     pw = pw.merge(b, on=["player_id", "week"], how="left")
     pw["on_board"] = pw["ours"].notna()
@@ -158,6 +217,113 @@ def build_player_weeks(
     if "player_name" not in pw.columns:
         pw["player_name"] = pw.get("player_display_name", pw["player_id"])
     return pw
+
+
+EXCLUDED_COLS = [
+    "week",
+    "player_id",
+    "player_name",
+    "position",
+    "recent_team",
+    "kickoff_utc",
+    "reason",
+    "consensus",
+    "actual_points",
+]
+
+
+def grade_week(
+    data_root: str,
+    season: int,
+    week: int,
+    scoring: str,
+    actuals_w: pd.DataFrame,
+    kickoffs: dict,
+    subdir: str = PUBLISHED_SUBDIR,
+    min_consensus: float = CONSENSUS_MIN_PTS,
+) -> Tuple[pd.DataFrame, pd.DataFrame]:
+    """Eligible player-weeks for one week, each graded on its last PRE-KICKOFF forecasts.
+
+    For every player the board and the Sleeper snapshot are the newest ones captured
+    strictly before that player's kickoff (board: filename timestamp, UTC; Sleeper:
+    ``projected_at``). A Thursday player is frozen at Thursday kickoff even if the board
+    is refreshed on Sunday.
+
+    Replays (``subdir`` other than ``projections``, e.g. ``projections_shadow/<tag>``)
+    are regenerated after the fact, so their file times are not publication times: the
+    replay board is the newest replay file with no kickoff cutoff. The Sleeper side keeps
+    its pre-kickoff cutoff, so a replay is scored on the same eligible population as the
+    published board.
+
+    Returns:
+        ``(player_weeks, excluded)``. ``player_weeks`` is :func:`build_player_weeks` output
+        plus ``kickoff_utc``, ``board_file_utc``, ``consensus_capture_utc``. ``excluded``
+        lists the players that could not be graded fairly and why: no kickoff for their
+        team, no Sleeper snapshot before kickoff (eligibility unknown), or an eligible
+        player with no board before kickoff (never graded on a later file).
+    """
+    published = subdir == PUBLISHED_SUBDIR
+    snaps = consensus_snapshots(data_root, season, week, scoring)
+    a = actuals_w[actuals_w["position"].isin(CONSENSUS_POSITIONS)].copy()
+    a["kickoff_utc"] = a["recent_team"].map(kickoffs)
+    excluded: List[pd.DataFrame] = []
+
+    def _exclude(rows: pd.DataFrame, reason: str) -> None:
+        if rows.empty:
+            return
+        r = rows.copy()
+        r["reason"] = reason
+        if "player_name" not in r.columns:
+            r["player_name"] = r.get("player_display_name", r["player_id"])
+        excluded.append(r.reindex(columns=EXCLUDED_COLS))
+
+    # Players excluded before any pre-kickoff snapshot is known are counted only if the
+    # week's newest Sleeper snapshot would make them eligible (keeps deep backups out of
+    # the count; that number is never graded).
+    newest = pick_snapshot(snaps, None)
+
+    def _would_be_eligible(rows: pd.DataFrame) -> pd.DataFrame:
+        m = rows.merge(
+            newest[["player_id", "week", "consensus"]],
+            on=["player_id", "week"],
+            how="inner",
+        )
+        return m[m["consensus"] >= min_consensus]
+
+    _exclude(
+        _would_be_eligible(a[a["kickoff_utc"].isna()]), "no scheduled kickoff for team"
+    )
+    replay_board = (
+        None if published else load_board(data_root, season, week, scoring, subdir)
+    )
+    parts = []
+    for ko, grp in a.dropna(subset=["kickoff_utc"]).groupby("kickoff_utc"):
+        cons = pick_snapshot(snaps, ko)
+        if cons.empty:
+            _exclude(_would_be_eligible(grp), "no Sleeper snapshot before kickoff")
+            continue
+        board = (
+            load_board(data_root, season, week, scoring, subdir, as_of=ko)
+            if published
+            else replay_board
+        )
+        if board.empty:
+            elig = grp.merge(cons, on=["player_id", "week"], how="inner")
+            # kickoff_utc on the row says "before when"; a format missing for the whole
+            # week never gets here (main reports it as a week without a board).
+            reason = "no board before kickoff" if published else "no replay board"
+            _exclude(elig[elig["consensus"] >= min_consensus], reason)
+            continue
+        pw = build_player_weeks(board, cons, grp, min_consensus)
+        pw["board_file_utc"] = board["board_file_utc"].iloc[0]
+        parts.append(pw)
+    pw = pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
+    exc = (
+        pd.concat(excluded, ignore_index=True)
+        if excluded
+        else pd.DataFrame(columns=EXCLUDED_COLS)
+    )
+    return pw, exc
 
 
 # ---------------------------------------------------------------------------
@@ -193,10 +359,17 @@ def _group_stats(g: pd.DataFrame) -> dict:
     # Holes scored as zero (what a user who opens the board sees for that player).
     filled = g["ours"].fillna(0.0)
     out["mae_ours_filled"] = (filled - g["actual_points"]).abs().mean()
-    out["gap_filled"] = out["mae_ours_filled"] - (g["consensus"] - g["actual_points"]).abs().mean()
+    out["gap_filled"] = (
+        out["mae_ours_filled"] - (g["consensus"] - g["actual_points"]).abs().mean()
+    )
     inband = m.dropna(subset=["floor", "ceiling"])
     out["band_coverage"] = (
-        float(((inband["actual_points"] >= inband["floor"]) & (inband["actual_points"] <= inband["ceiling"])).mean())
+        float(
+            (
+                (inband["actual_points"] >= inband["floor"])
+                & (inband["actual_points"] <= inband["ceiling"])
+            ).mean()
+        )
         if len(inband)
         else np.nan
     )
@@ -238,9 +411,13 @@ def scorecard_rows(pw: pd.DataFrame) -> pd.DataFrame:
                 continue
             r = {"week": str(wk), "position": pos, **_group_stats(g)}
             if wk != "ALL" and pos != "ALL":
-                r["rho_ours"], r["rho_sleeper"], r["rho_t3"] = (_spearman(g, c) for c in ("ours", "consensus", "t3"))
+                r["rho_ours"], r["rho_sleeper"], r["rho_t3"] = (
+                    _spearman(g, c) for c in ("ours", "consensus", "t3")
+                )
             else:
-                r["rho_ours"], r["rho_sleeper"], r["rho_t3"] = (_mean_rho(g, c) for c in ("ours", "consensus", "t3"))
+                r["rho_ours"], r["rho_sleeper"], r["rho_t3"] = (
+                    _mean_rho(g, c) for c in ("ours", "consensus", "t3")
+                )
             rows.append(r)
     cols = [
         "week", "position", "n_eligible", "n_missing", "n_matched", "n_fallback", "mae_ours", "mae_sleeper", "mae_t3", "gap",
@@ -250,8 +427,43 @@ def scorecard_rows(pw: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows).reindex(columns=cols)
 
 
-def render_markdown(rows: pd.DataFrame, weeks_without_board: Iterable[int], season: int, scoring: str, source_counts: Optional[pd.DataFrame] = None) -> str:
-    """Human-readable summary: headline, per-position table, per-week table, caveats."""
+PLAYER_WEEK_COLS = [
+    "week", "player_id", "player_name", "position", "recent_team", "kickoff_utc", "board_file_utc", "consensus_capture_utc",
+    "on_board", "ours", "consensus", "actual_points", "projection_source",
+]  # fmt: skip
+
+
+def _cutoff_note(published: bool) -> str:
+    if published:
+        return (
+            "Kickoff cutoff: each player is graded on the last board and the last Sleeper snapshot captured before "
+            "his own kickoff (board = filename timestamp, UTC; Sleeper = `projected_at`; kickoffs = schedule ET -> UTC)."
+        )
+    return (
+        "Replay (not a published forecast): the board is the newest replay file, no kickoff cutoff; the Sleeper side "
+        "keeps its pre-kickoff cutoff so the eligible population matches the published scorecard."
+    )
+
+
+def _reason_counts(excluded: Optional[pd.DataFrame]) -> dict:
+    if excluded is None or excluded.empty:
+        return {}
+    return {str(k): int(v) for k, v in excluded["reason"].value_counts().items()}
+
+
+def render_markdown(
+    rows: pd.DataFrame,
+    weeks_without_board: Iterable,
+    season: int,
+    scoring: str,
+    source_counts: Optional[pd.DataFrame] = None,
+    excluded: Optional[pd.DataFrame] = None,
+    published: bool = True,
+) -> str:
+    """Human-readable summary: headline, per-position table, per-week table, caveats.
+
+    ``weeks_without_board`` holds week numbers or ``(week, reason)`` pairs.
+    """
 
     def f(v, nd=2, signed=False):
         if v is None or (isinstance(v, float) and np.isnan(v)):
@@ -261,13 +473,26 @@ def render_markdown(rows: pd.DataFrame, weeks_without_board: Iterable[int], seas
     lines = [
         f"# Season scorecard - {season} {scoring}",
         "",
-        "Published board vs Sleeper (consensus) vs trailing-3-game average, matched player-weeks "
+        ("Published" if published else "Replay")
+        + " board vs Sleeper (consensus) vs trailing-3-game average, matched player-weeks "
         "(played, consensus >= 5, on our board). Gap = ours - Sleeper MAE (positive = we are worse).",
         "",
     ]
-    nb = sorted(weeks_without_board)
+    nb = sorted((w if isinstance(w, tuple) else (w, "")) for w in weeks_without_board)
     if nb:
-        lines += [f"Week {', '.join(str(w) for w in nb)}: no published board - excluded from every number below.", ""]
+        lines += [
+            f"Week {', '.join(str(w) for w, _ in nb)}: no published board - excluded from every number below.",
+            "",
+        ]
+        lines += [f"- Week {w}: {why}" for w, why in nb if why] + (
+            [""] if any(why for _, why in nb) else []
+        )
+    lines += [_cutoff_note(published), ""]
+    if excluded is not None:
+        counts = _reason_counts(excluded)
+        lines += [f"Excluded player-weeks (not graded on a later file): {len(excluded)}"
+                  + (" - " + "; ".join(f"{k}: {v}" for k, v in counts.items()) if counts else "")
+                  + ". Listed in `scorecard_excluded*.csv`; capture times of every graded row in `scorecard_player_weeks*.csv`.", ""]  # fmt: skip
     lines += ["## By position (all weeks pooled)", "",
               "| Pos | n elig | missing | fallback | n | MAE ours | MAE Sleeper | MAE t3 | gap | gap (no fallback) | gap (miss=0) | rho ours | rho Sleeper | rho t3 | band cov | SD ratio |",
               "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]  # fmt: skip
@@ -293,8 +518,17 @@ def render_markdown(rows: pd.DataFrame, weeks_without_board: Iterable[int], seas
         )
     if source_counts is not None and not source_counts.empty:
         cols = list(source_counts.columns)
-        lines += ["", "## Board rows by projection_source", "", "| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
-        lines += ["| " + " | ".join(str(v) for v in row) + " |" for row in source_counts.itertuples(index=False)]
+        lines += [
+            "",
+            "## Graded rows by projection_source",
+            "",
+            "| " + " | ".join(cols) + " |",
+            "|" + "---|" * len(cols),
+        ]
+        lines += [
+            "| " + " | ".join(str(v) for v in row) + " |"
+            for row in source_counts.itertuples(index=False)
+        ]
     lines += [
         "",
         "Definitions: MAE/bias pool matched rows. rho = mean of within (week, position) Spearman, groups of >= 10 "
@@ -320,15 +554,27 @@ def _parse_weeks(spec: Optional[str]) -> Optional[List[int]]:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--season", type=int, default=2026)
     ap.add_argument("--scoring", default="half_ppr")
-    ap.add_argument("--weeks", help="e.g. 1-9 or 1,2,5 (default: every week with actuals)")
+    ap.add_argument(
+        "--weeks", help="e.g. 1-9 or 1,2,5 (default: every week with actuals)"
+    )
     ap.add_argument("--min-consensus", type=float, default=CONSENSUS_MIN_PTS)
     ap.add_argument("--data-root", default=os.path.join(_ROOT, "data"))
-    ap.add_argument("--board-subdir", default="projections", help="gold sub-path, e.g. projections_shadow/<tag>")
-    ap.add_argument("--out-dir", default=None, help="default output/grading/season=YYYY")
-    ap.add_argument("--label", default="", help="suffix for the output files, e.g. _regen")
+    ap.add_argument(
+        "--board-subdir",
+        default="projections",
+        help="gold sub-path, e.g. projections_shadow/<tag>",
+    )
+    ap.add_argument(
+        "--out-dir", default=None, help="default output/grading/season=YYYY"
+    )
+    ap.add_argument(
+        "--label", default="", help="suffix for the output files, e.g. _regen"
+    )
     args = ap.parse_args(argv)
 
     actuals = load_actuals(args.data_root, args.season, args.scoring)
@@ -338,42 +584,100 @@ def main(argv: Optional[List[str]] = None) -> int:
     cur = actuals[actuals["season"] == args.season]
     weeks = _parse_weeks(args.weeks) or sorted(cur["week"].unique())
 
-    pws, no_board, sources = [], [], []
+    schedule = _load_schedules(args.season)
+    published = args.board_subdir == PUBLISHED_SUBDIR
+    pws, excl, no_board = [], [], []
     for wk in weeks:
-        board = load_board(args.data_root, args.season, wk, args.scoring, args.board_subdir)
-        cons = load_consensus(args.data_root, args.season, wk, args.scoring)
-        if board.empty:
-            no_board.append(wk)
+        wdir = board_dir(args.data_root, args.season, wk, args.board_subdir)
+        if scoring_board(wdir, args.scoring) is None:
+            no_board.append((wk, missing_board_reason(wdir, args.scoring)))
             continue
-        if "projection_source" in board.columns:
-            sources.append(board["projection_source"].value_counts().rename(wk))
-        pws.append(build_player_weeks(board, cons, cur[cur["week"] == wk], args.min_consensus))
+        pw_w, ex_w = grade_week(
+            args.data_root, args.season, wk, args.scoring, cur[cur["week"] == wk],
+            team_kickoffs_utc(schedule, wk), args.board_subdir, args.min_consensus,
+        )  # fmt: skip
+        if not pw_w.empty:
+            pws.append(pw_w)
+        excl.append(ex_w)
     if not pws:
         print("No boards found for the requested weeks.", file=sys.stderr)
         return 2
     pw = pd.concat(pws, ignore_index=True)
+    excluded = (
+        pd.concat(excl, ignore_index=True)
+        if excl
+        else pd.DataFrame(columns=EXCLUDED_COLS)
+    )
     rows = scorecard_rows(pw)
-    src = pd.DataFrame(sources).fillna(0).astype(int).rename_axis("week").reset_index() if sources else None
+    src = (
+        pw[pw["on_board"]]
+        .groupby(["week", "projection_source"])
+        .size()
+        .unstack(fill_value=0)
+        .reset_index()
+        if pw["projection_source"].notna().any()
+        else None
+    )
 
-    out_dir = args.out_dir or os.path.join(_ROOT, "output", "grading", f"season={args.season}")
+    out_dir = args.out_dir or os.path.join(
+        _ROOT, "output", "grading", f"season={args.season}"
+    )
     os.makedirs(out_dir, exist_ok=True)
-    rows.round(6).to_csv(os.path.join(out_dir, f"scorecard{args.label}.csv"), index=False)
-    miss = pw[~pw["on_board"]][["week", "player_id", "player_name", "position", "recent_team", "consensus", "actual_points"]]
+    rows.round(6).to_csv(
+        os.path.join(out_dir, f"scorecard{args.label}.csv"), index=False
+    )
+    miss = pw[~pw["on_board"]][
+        [
+            "week",
+            "player_id",
+            "player_name",
+            "position",
+            "recent_team",
+            "consensus",
+            "actual_points",
+        ]
+    ]
     miss.sort_values(["week", "consensus"], ascending=[True, False]).to_csv(
         os.path.join(out_dir, f"scorecard_missing{args.label}.csv"), index=False
     )
-    md = render_markdown(rows, no_board, args.season, args.scoring, src)
-    with open(os.path.join(out_dir, f"scorecard{args.label}.md"), "w", encoding="utf-8") as fh:
+    # Per player-week: which forecast was graded and when it was captured.
+    pw.reindex(columns=PLAYER_WEEK_COLS).sort_values(
+        ["week", "kickoff_utc", "player_id"]
+    ).to_csv(
+        os.path.join(out_dir, f"scorecard_player_weeks{args.label}.csv"),
+        index=False,
+        float_format="%.4f",
+    )
+    excluded.sort_values(["week", "reason", "player_id"]).to_csv(
+        os.path.join(out_dir, f"scorecard_excluded{args.label}.csv"),
+        index=False,
+        float_format="%.4f",
+    )
+    md = render_markdown(
+        rows,
+        no_board,
+        args.season,
+        args.scoring,
+        src,
+        excluded=excluded,
+        published=published,
+    )
+    with open(
+        os.path.join(out_dir, f"scorecard{args.label}.md"), "w", encoding="utf-8"
+    ) as fh:
         fh.write(md)
     allr = rows[(rows["week"] == "ALL") & (rows["position"] == "ALL")].iloc[0]
     print(
         f"n eligible {int(allr.n_eligible)}, missing {int(allr.n_missing)}, MAE ours {allr.mae_ours:.3f} "
         f"Sleeper {allr.mae_sleeper:.3f} t3 {allr.mae_t3:.3f}; gap {allr.gap:+.3f} (miss=0 {allr.gap_filled:+.3f}); "
-        f"weeks without board: {no_board or 'none'}"
+        f"weeks without board: {[w for w, _ in no_board] or 'none'}"
     )
     print(
         f"gap excluding consensus_fallback rows: {allr.gap_no_fallback:+.3f}; fallback rows: {int(allr.n_fallback)} "
         f"(by week {({int(r.week): int(r.n_fallback) for r in rows[(rows['position'] == 'ALL') & (rows['week'] != 'ALL')].itertuples()})})"
+    )
+    print(
+        f"{_cutoff_note(published)} Excluded player-weeks: {len(excluded)} {_reason_counts(excluded) or ''}"
     )
     print(f"Wrote {out_dir}")
     return 0

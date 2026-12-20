@@ -83,6 +83,31 @@ outgoing player to read the slot from; fill it by hand). A script that moves you
 should want a clearer edge than the report does, and filing a move the tool declined to
 recommend out loud is indistinguishable from a bug. Dry run first; `--apply` writes.
 
+## Do not overrule the estimate with recent box scores
+
+Measured 2026-12-16 on 57,000 same-position pairs (2024-26, Sleeper projection gap <= 3):
+a trailing 3-4 game average earns a regression weight of ~0.1 beside Sleeper's projection
+and changes a start/sit choice by **0.01-0.05 points**. Players projected at twice their
+recent form under-shoot by about 1 point, not 5. The swap probability itself is calibrated
+(a 1.5-2 point gap: model 57%, actual 58%, worth +1.8 points per decision; n=10,342).
+
+So a "last four games" table is not evidence against a SWAP, however convincing it looks.
+On 2026-12-16 two Feetball SWAPs (57% and 55%) were filed, then reverted on exactly that
+argument, which gave back about 3.4 expected points in a playoff week. Present a 52-60% SWAP
+as what it is -- a small positive edge that loses 4 times in 10 -- and let George choose.
+What DOES move the estimate: availability (below), not form.
+
+**Never change a lineup on a site without George's explicit yes to that move.** "Use the
+browser if needed" is permission to read, not to file.
+
+## A practice line with no game status is not a healthy player
+
+Before the status is posted (Friday; Wednesday for a Thursday game) the report has only a
+practice line. 2026 weeks 1-14: a DNP played 27-51% of the time, a Limited 78-89%, a Full
+97%. `PRE_STATUS_P_PLAYS` (DNP 0.40, LP 0.85) now discounts the estimate, and the starter
+gets the same "who can still replace him" line as a Questionable one. For a Thursday game,
+web-search the final report: the daily snapshot (12:00 UTC) predates it.
+
 ## Injuries: two rules that pull in opposite directions
 
 1. **A designation of OUT is terminal.** A player listed Out will not play. Do not say

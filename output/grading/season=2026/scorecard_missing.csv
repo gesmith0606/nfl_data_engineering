@@ -3,7 +3,6 @@ week,player_id,player_name,position,recent_team,consensus,actual_points
 1,00-0041027,J.Love,RB,ARI,11.74,12.0
 1,00-0039811,M.Lloyd,RB,GB,9.92,3.7
 1,00-0041438,C.Tate,WR,TEN,9.8,5.8
-1,00-0041512,J.Price,RB,SEA,9.25,6.8
 1,00-0039344,J.Brooks,RB,CAR,8.57,6.7
 1,00-0041547,K.Concepcion,WR,CLE,7.91,7.8
 1,00-0041037,D.Boston,WR,CLE,6.45,12.9
@@ -32,7 +31,7 @@ week,player_id,player_name,position,recent_team,consensus,actual_points
 5,00-0037252,G.Dulcich,TE,MIA,5.16,5.7
 6,00-0036139,R.Dowdle,RB,PIT,6.73,6.4
 7,00-0035700,J.Jacobs,RB,GB,11.72,17.6
-11,00-0035685,D.Montgomery,RB,HOU,13.19,13.9
+11,00-0035685,D.Montgomery,RB,HOU,13.17,13.9
 11,00-0026300,J.Johnson,QB,ARI,8.95,10.7
 11,00-0040236,K.Monangai,RB,CHI,8.08,1.8
 11,00-0040242,J.Croskey-Merritt,RB,WAS,7.18,14.7

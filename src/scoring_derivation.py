@@ -48,8 +48,53 @@ def reception_delta(target: str) -> float:
     )
 
 
+def _partition_value(out: pd.DataFrame, col: str, expected: Optional[int]) -> int:
+    """Resolve ``col`` (season/week) for the board and stamp it on every row.
+
+    The partition (``expected``) is the source of truth: null cells are filled
+    from it and a non-null cell that disagrees raises. Without a partition the
+    board's single non-null value is used (the 2026 Week 15 board had a null
+    season on 391 of 396 rows, so the first row is not a safe source).
+    """
+    values = (
+        pd.to_numeric(out[col], errors="coerce").dropna().astype(int).unique()
+        if col in out.columns
+        else []
+    )
+    if expected is None:
+        if len(values) > 1:
+            raise ValueError(f"board mixes {col} values {sorted(values)}")
+        if len(values) == 0:
+            return 0
+        expected = int(values[0])
+    conflicts = sorted(int(v) for v in values if int(v) != int(expected))
+    if conflicts:
+        raise ValueError(
+            f"board {col} {conflicts} conflicts with partition {col}={expected}"
+        )
+    out[col] = int(expected)
+    return int(expected)
+
+
+def partition_from_path(path: Path) -> Tuple[Optional[int], Optional[int]]:
+    """Parse ``(season, week)`` from a ``.../season=YYYY/week=W/`` path."""
+    season = week = None
+    for part in Path(path).parts:
+        key, _, val = part.partition("=")
+        if key in ("season", "week") and val.isdigit():
+            if key == "season":
+                season = int(val)
+            else:
+                week = int(val)
+    return season, week
+
+
 def derive_board(
-    half_ppr: pd.DataFrame, target: str, derived_from: Optional[str] = None
+    half_ppr: pd.DataFrame,
+    target: str,
+    derived_from: Optional[str] = None,
+    season: Optional[int] = None,
+    week: Optional[int] = None,
 ) -> pd.DataFrame:
     """Return ``half_ppr`` re-expressed in ``target`` scoring.
 
@@ -63,15 +108,25 @@ def derive_board(
         half_ppr: The published half_ppr board.
         target: ``"ppr"`` or ``"standard"``.
         derived_from: File name recorded in the ``derived_from`` column.
+        season: Partition season. When given, null ``season`` cells are
+            filled from it and a conflicting non-null value raises.
+        week: Partition week, same rules as ``season``.
 
     Returns:
         New board with ``scoring_format``, ``derived_from``,
         ``scoring_derivation_flag`` columns, ranks rebuilt and sorted by
         ``overall_rank`` when present.
+
+    Raises:
+        ValueError: On an unknown target or a season/week that conflicts with
+            the partition.
     """
     if target not in DERIVED_FORMATS:
         raise ValueError(f"target must be one of {DERIVED_FORMATS}, got {target!r}")
     out = half_ppr.copy()
+    if len(out):
+        season = _partition_value(out, "season", season)
+        week = _partition_value(out, "week", week)
     rec = (
         pd.to_numeric(out[RECEPTIONS_COL], errors="coerce")
         if RECEPTIONS_COL in out.columns
@@ -111,11 +166,7 @@ def derive_board(
     out["scoring_derivation_flag"] = (unknown | clipped).astype(bool)
 
     if "ranking_score" in out.columns:
-        season = (
-            int(out["season"].iloc[0]) if "season" in out.columns and len(out) else 0
-        )
-        week = int(out["week"].iloc[0]) if "week" in out.columns and len(out) else 0
-        out = apply_ranking_scores(out, None, season, week)
+        out = apply_ranking_scores(out, None, season or 0, week or 0)
     if "position_rank" in out.columns and len(out):
         out = assign_ranks(out, overall="overall_rank" in out.columns)
         if "overall_rank" in out.columns:
@@ -137,7 +188,8 @@ def derive_week_dir(
     Output names reuse the source's timestamp
     (``projections_ppr_<ts>.parquet``) so provenance is obvious. Re-running is
     idempotent (files are overwritten). Returns the written paths; empty when
-    the directory has no half_ppr board.
+    the directory has no half_ppr board. Season and week come from the
+    ``season=/week=`` path, not from the board's rows.
     """
     sources = sorted(
         p
@@ -149,10 +201,14 @@ def derive_week_dir(
     src = sources[-1]
     ts = _BOARD_RE.match(src.name).group(1)  # type: ignore[union-attr]
     base = pd.read_parquet(src)
+    season, week = partition_from_path(week_dir)
     written: List[Path] = []
     for fmt in formats:
         dest = week_dir / f"projections_{fmt}_{ts}.parquet"
-        _atomic_write(derive_board(base, fmt, derived_from=src.name), dest)
+        derived = derive_board(
+            base, fmt, derived_from=src.name, season=season, week=week
+        )
+        _atomic_write(derived, dest)
         written.append(dest)
         logger.info("Derived %s -> %s", src.name, dest.name)
     return written

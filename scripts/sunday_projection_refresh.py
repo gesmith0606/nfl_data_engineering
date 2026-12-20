@@ -282,7 +282,115 @@ def _get_fresh_injuries(season: int, week: int) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 
 
-def _undo_and_reapply(
+class RangeInvariantError(ValueError):
+    """Raised when a board has ``projected_points`` outside its floor/ceiling."""
+
+
+_RANGE_TOL = 0.005
+
+
+def _range_violations(df: pd.DataFrame) -> dict:
+    """Rows whose points fall outside [projected_floor, projected_ceiling].
+
+    Returns ``{player key: description}``; the key is ``player_id`` when the
+    board has one, so a caller can tell inherited violations from new ones.
+    """
+    cols = {"projected_points", "projected_floor", "projected_ceiling"}
+    if not cols.issubset(df.columns):
+        return {}
+    pts = pd.to_numeric(df["projected_points"], errors="coerce")
+    lo = pd.to_numeric(df["projected_floor"], errors="coerce")
+    hi = pd.to_numeric(df["projected_ceiling"], errors="coerce")
+    bad = ((pts < lo - _RANGE_TOL) | (pts > hi + _RANGE_TOL)) & lo.notna() & hi.notna()
+    names = df["player_name"] if "player_name" in df.columns else df["player_id"]
+    keys = df["player_id"] if "player_id" in df.columns else names
+    return {
+        str(k): f"{n} ({p:.2f} not in {l:.2f}-{h:.2f})"
+        for k, n, p, l, h in zip(keys[bad], names[bad], pts[bad], lo[bad], hi[bad])
+    }
+
+
+def assert_ranges_valid(
+    df: pd.DataFrame, label: str = "", inherited: frozenset = frozenset()
+) -> None:
+    """Raise ``RangeInvariantError`` naming every row that breaks the invariant.
+
+    ``inherited`` holds the keys that already broke it on the board the refresh
+    started from. Those are reported as a warning, not an error: the Tuesday
+    boards of 2026 weeks 3-7 carried 37-55 such rows, and refusing to publish
+    Sunday's inactives because of an upstream defect would hide the more
+    useful half of the update. Anything the refresh itself broke still raises.
+    """
+    bad = _range_violations(df)
+    carried = [text for key, text in bad.items() if key in inherited]
+    new = [text for key, text in bad.items() if key not in inherited]
+    if carried:
+        print(
+            f"::warning::{label}: {len(carried)} row(s) were already outside "
+            "floor/ceiling on the source board and were left as they came: "
+            + "; ".join(carried)
+        )
+    if new:
+        raise RangeInvariantError(
+            f"{label}: {len(new)} row(s) with projected_points outside "
+            f"floor/ceiling, refusing to write: " + "; ".join(new)
+        )
+
+
+def _sync_ranges(refreshed: pd.DataFrame, original: pd.DataFrame) -> pd.DataFrame:
+    """Move floor/ceiling with the points for every row the refresh changed.
+
+    Zeroed rows get floor = ceiling = 0; rows scaled from a positive value get
+    their stored (calibrated) band scaled by the same ratio; rows that were at
+    0 and now have points get a fresh band from ``add_floor_ceiling``. Rows
+    whose points did not change are left byte-identical.
+    """
+    cols = ("projected_floor", "projected_ceiling")
+    if not set(cols).issubset(refreshed.columns) or len(refreshed) != len(original):
+        return refreshed
+    # Rows are compared by position, so the refresh must not have reordered
+    # them. If it ever does, leave the ranges alone: the pre-write check then
+    # refuses the board instead of this function scaling the wrong player.
+    if (
+        "player_id" in refreshed.columns
+        and not (
+            refreshed["player_id"].to_numpy() == original["player_id"].to_numpy()
+        ).all()
+    ):
+        return refreshed
+    out = refreshed.copy()
+    new = pd.to_numeric(out["projected_points"], errors="coerce").fillna(0.0)
+    old = pd.to_numeric(original["projected_points"], errors="coerce").fillna(0.0)
+    old = pd.Series(old.to_numpy(), index=out.index)
+    changed = (new - old).abs() > 1e-9
+    zero = changed & (new <= 0.0)
+    scale = changed & (new > 0.0) & (old > 0.0)
+    fresh = changed & (new > 0.0) & (old <= 0.0)
+
+    out.loc[zero, list(cols)] = 0.0
+    ratio = (new / old.where(old > 0.0)).where(scale)
+    for c in cols:
+        out.loc[scale, c] = (out.loc[scale, c] * ratio[scale]).round(2)
+    if fresh.any():
+        bands = add_floor_ceiling(out.loc[fresh])
+        for c in cols:
+            out.loc[fresh, c] = bands[c]
+    # Rounding guard: the band must always contain the points it belongs to.
+    ch = changed
+    out.loc[ch, "projected_floor"] = out.loc[ch, "projected_floor"].clip(upper=new[ch])
+    out.loc[ch, "projected_ceiling"] = out.loc[ch, "projected_ceiling"].clip(
+        lower=new[ch]
+    )
+    return out
+
+
+def _undo_and_reapply(df: pd.DataFrame, new_injuries_df: pd.DataFrame) -> tuple:
+    """Undo/re-apply the injury layer, then move ranges with changed points."""
+    refreshed, summary = _undo_and_reapply_points(df, new_injuries_df)
+    return _sync_ranges(refreshed, df), summary
+
+
+def _undo_and_reapply_points(
     df: pd.DataFrame,
     new_injuries_df: pd.DataFrame,
 ) -> tuple:
@@ -636,6 +744,7 @@ def _write_gold_output(
     week: int,
     scoring: str,
     ts: str,
+    inherited_violations: frozenset = frozenset(),
 ) -> str:
     """Write the refreshed projections to the Gold partition as a new timestamped file.
 
@@ -654,6 +763,11 @@ def _write_gold_output(
     Returns:
         Absolute path to the written file.
     """
+    assert_ranges_valid(
+        refreshed,
+        f"{scoring} season={season} week={week}",
+        inherited=inherited_violations,
+    )
     partition = os.path.join(GOLD_DIR, f"projections/season={season}/week={week}")
     os.makedirs(partition, exist_ok=True)
     filename = f"projections_{scoring}_{ts}.parquet"
@@ -917,7 +1031,8 @@ def main() -> int:
         )
         return 0
 
-    ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    # UTC: readers (board_selection.filename_timestamp) take the stamp as UTC
+    ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M%S")
     any_refreshed = False
     # ppr/standard differ from half_ppr only in reception points, so when
     # half_ppr is in this run they are DERIVED from its refreshed board (same
@@ -925,6 +1040,8 @@ def main() -> int:
     # refreshes could fill/zero different players and leave the formats
     # disagreeing about who is playing.
     half_board = None  # (refreshed df, summary, file name, source path)
+    # Range violations already present on the half_ppr source board.
+    half_inherited: frozenset = frozenset()
 
     for scoring in formats_to_run:
         logger.info("Processing scoring format: %s", scoring)
@@ -932,7 +1049,13 @@ def main() -> int:
         if scoring in DERIVED_FORMATS and half_board is not None:
             half_df, half_summary, half_name, half_source = half_board
             try:
-                derived = derive_board(half_df, scoring, derived_from=half_name)
+                derived = derive_board(
+                    half_df,
+                    scoring,
+                    derived_from=half_name,
+                    season=season,
+                    week=week,
+                )
             except Exception as exc:  # noqa: BLE001 — half_ppr is already out
                 # The API refuses a derived board older than the newest
                 # half_ppr board, so this format reads "not published" until
@@ -946,7 +1069,9 @@ def main() -> int:
                 continue
             output_path = None
             if not args.dry_run:
-                output_path = _write_gold_output(derived, season, week, scoring, ts)
+                output_path = _write_gold_output(
+                    derived, season, week, scoring, ts, half_inherited
+                )
                 any_refreshed = True
             print(
                 f"[sunday-refresh] {scoring}: derived from refreshed half_ppr "
@@ -978,6 +1103,10 @@ def main() -> int:
             )
             continue
 
+        inherited = frozenset(_range_violations(gold_df))
+        if scoring == "half_ppr":
+            half_inherited = inherited
+
         # Undo old multipliers and re-apply fresh ones
         refreshed, summary = _undo_and_reapply(gold_df, injuries_df)
 
@@ -1005,7 +1134,9 @@ def main() -> int:
         # Write output
         output_path = None
         if not args.dry_run:
-            output_path = _write_gold_output(refreshed, season, week, scoring, ts)
+            output_path = _write_gold_output(
+                refreshed, season, week, scoring, ts, inherited
+            )
             any_refreshed = True
 
         if scoring == "half_ppr":

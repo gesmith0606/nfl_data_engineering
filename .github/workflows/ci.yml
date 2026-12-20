@@ -190,7 +190,9 @@ jobs:
           cache-dependency-path: requirements.txt
 
       # Only pyarrow is needed (Parquet footer metadata for the row-floor
-      # checks) — no need to install the full requirements.txt for this gate.
+      # checks, and the weekly board-set check reads its columns with it) —
+      # no need to install the full requirements.txt for this gate. Keep
+      # pandas out: pandas 1.5 beside pyarrow 21 aborts at exit on 3.11.
       - name: Install dependencies
         run: pip install pyarrow==21.0.0
 

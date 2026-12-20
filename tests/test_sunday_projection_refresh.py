@@ -717,3 +717,94 @@ class TestRefreshKeepsFormatsInStep(unittest.TestCase):
             self.assertEqual(ppr.loc["qb1", "projected_points"], 20.0)
             self.assertEqual(std.loc["qb1", "projected_points"], 20.0)
             self.assertTrue((ppr.derived_from == fh.name).all())
+
+
+# ---------------------------------------------------------------------------
+# Finding 8 (audit 2026-12-20): ranges must follow the points the refresh moves
+# ---------------------------------------------------------------------------
+
+
+class TestRangesFollowRefresh(unittest.TestCase):
+    """floor <= points <= ceiling after the refresh, calibrated bands untouched."""
+
+    def _gold(self):
+        df = _make_gold_df(with_injury_cols=True)
+        # Distinctive calibrated band on the player the refresh will not touch.
+        df.loc[3, ["projected_floor", "projected_ceiling"]] = [3.3333, 16.6667]
+        return df
+
+    def test_flipped_to_out_gets_zero_range(self):
+        gold = self._gold()
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Out"))
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertEqual(row.projected_points, 0.0)
+        self.assertEqual(row.projected_floor, 0.0)
+        self.assertEqual(row.projected_ceiling, 0.0)
+
+    def test_discounted_player_range_brackets_points(self):
+        gold = self._gold()
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Doubtful"))
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertLess(row.projected_points, 22.0)
+        self.assertLessEqual(row.projected_floor, row.projected_points)
+        self.assertGreaterEqual(row.projected_ceiling, row.projected_points)
+        self.assertLess(row.projected_ceiling, 38.0)
+
+    def test_unchanged_rows_keep_range_exactly(self):
+        gold = self._gold()
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Out"))
+        for pid in ("p3", "p4"):
+            a = gold[gold.player_id == pid].iloc[0]
+            b = out[out.player_id == pid].iloc[0]
+            self.assertEqual(a.projected_floor, b.projected_floor)
+            self.assertEqual(a.projected_ceiling, b.projected_ceiling)
+
+    def test_write_refuses_broken_range(self):
+        from scripts.sunday_projection_refresh import RangeInvariantError
+
+        bad = _make_gold_df(with_injury_cols=False)
+        bad.loc[2, "projected_points"] = 5.0  # points above a 0-0 range
+        with tempfile.TemporaryDirectory() as tmpdir:
+            import scripts.sunday_projection_refresh as spr
+
+            original = spr.GOLD_DIR
+            spr.GOLD_DIR = tmpdir
+            try:
+                with self.assertRaises(RangeInvariantError) as ctx:
+                    _write_gold_output(bad, 2026, 1, "half_ppr", "20991231_120000")
+                self.assertIn("Out Player", str(ctx.exception))
+                self.assertEqual(os.listdir(tmpdir), [])
+            finally:
+                spr.GOLD_DIR = original
+
+
+def test_inherited_range_violation_warns_but_a_new_one_still_raises(capsys):
+    """A row already outside its range on the Tuesday board must not cost the
+    week its Sunday inactives; a row the refresh broke still stops the write."""
+    import pytest
+    from scripts.sunday_projection_refresh import (
+        RangeInvariantError,
+        _range_violations,
+        assert_ranges_valid,
+    )
+
+    board = pd.DataFrame(
+        {
+            "player_id": ["a", "b"],
+            "player_name": ["Carried Over", "Fine"],
+            "projected_points": [12.0, 8.0],
+            "projected_floor": [4.0, 5.0],
+            "projected_ceiling": [9.0, 11.0],
+        }
+    )
+    inherited = frozenset(_range_violations(board))
+    assert inherited == {"a"}
+
+    assert_ranges_valid(board, "half_ppr", inherited=inherited)
+    assert "Carried Over" in capsys.readouterr().out
+
+    broken = board.copy()
+    broken.loc[1, "projected_points"] = 0.0
+    with pytest.raises(RangeInvariantError, match="Fine") as err:
+        assert_ranges_valid(broken, "half_ppr", inherited=inherited)
+    assert "Carried Over" not in str(err.value)

@@ -128,7 +128,9 @@ def _make_consensus_df(
 ) -> pd.DataFrame:
     rng = _rng()
     df = gold_df[["player_id", "player_name", "season", "week"]].copy()
-    df["consensus_proj"] = gold_df["projected_points"] + rng.normal(0, noise_scale, len(df))
+    df["consensus_proj"] = gold_df["projected_points"] + rng.normal(
+        0, noise_scale, len(df)
+    )
     df["consensus_proj"] = df["consensus_proj"].clip(lower=0.0)
     return df
 
@@ -139,7 +141,9 @@ def _make_actuals_df(
 ) -> pd.DataFrame:
     rng = _rng()
     df = gold_df[["player_id", "player_name", "position"]].copy()
-    df["actual_points"] = gold_df["projected_points"] + rng.normal(0, noise_scale, len(df))
+    df["actual_points"] = gold_df["projected_points"] + rng.normal(
+        0, noise_scale, len(df)
+    )
     df["actual_points"] = df["actual_points"].clip(lower=0.0)
     return df
 
@@ -178,7 +182,10 @@ class TestMetricParity:
     """Verify consensus_metrics.py gives the same numbers as direct calculation."""
 
     _AUDIT_CSV = (
-        _PROJECT_ROOT / "output" / "backtest" / "consensus_matched_half_ppr_20260612_104945.csv"
+        _PROJECT_ROOT
+        / "output"
+        / "backtest"
+        / "consensus_matched_half_ppr_20260612_104945.csv"
     )
     _EXPECTED_GAPS = {
         "QB": -0.386,
@@ -199,9 +206,9 @@ class TestMetricParity:
     def test_filter_n(self, audit_df):
         """apply_consensus_filter on the audit CSV returns exactly 7,009 rows."""
         filtered = apply_consensus_filter(audit_df, weeks=(3, 18))
-        assert len(filtered) == self._EXPECTED_N_FILTERED, (
-            f"Expected {self._EXPECTED_N_FILTERED} rows after filter, got {len(filtered)}"
-        )
+        assert (
+            len(filtered) == self._EXPECTED_N_FILTERED
+        ), f"Expected {self._EXPECTED_N_FILTERED} rows after filter, got {len(filtered)}"
 
     @pytest.mark.parametrize("pos", ["QB", "RB", "WR", "TE", "OVERALL"])
     def test_mae_gap(self, pos, audit_df):
@@ -211,9 +218,9 @@ class TestMetricParity:
         expected = self._EXPECTED_GAPS[pos]
         actual = gap_dict[pos]
         assert not math.isnan(actual), f"MAE gap for {pos} is NaN"
-        assert abs(actual - expected) < 0.001, (
-            f"MAE gap for {pos}: expected {expected:+.3f}, got {actual:+.3f}"
-        )
+        assert (
+            abs(actual - expected) < 0.001
+        ), f"MAE gap for {pos}: expected {expected:+.3f}, got {actual:+.3f}"
 
     def test_build_position_table_parity(self, audit_df):
         """build_position_table() produces the same gaps as compute_mae_gap()."""
@@ -228,17 +235,17 @@ class TestMetricParity:
             expected = gap_from_compute.get(pos, float("nan"))
             actual = row.get("mae_gap", float("nan"))
             assert not math.isnan(actual), f"mae_gap NaN for {pos}"
-            assert abs(actual - expected) < 1e-9, (
-                f"Position {pos}: table gap {actual} != compute_mae_gap {expected}"
-            )
+            assert (
+                abs(actual - expected) < 1e-9
+            ), f"Position {pos}: table gap {actual} != compute_mae_gap {expected}"
 
     def test_overall_beats_consensus(self, audit_df):
         """Overall MAE gap is negative (we beat consensus) in the audit data."""
         filtered = apply_consensus_filter(audit_df, weeks=(3, 18))
         gap_dict = compute_mae_gap(filtered)
-        assert gap_dict["OVERALL"] < 0, (
-            f"Expected negative (win) overall gap, got {gap_dict['OVERALL']:+.3f}"
-        )
+        assert (
+            gap_dict["OVERALL"] < 0
+        ), f"Expected negative (win) overall gap, got {gap_dict['OVERALL']:+.3f}"
 
 
 class TestConsensusMetricsFunctions:
@@ -498,8 +505,14 @@ class TestEmptyDataGrace:
         # Provide a properly-shaped but empty DataFrame so the function can
         # execute its column access without a KeyError.
         empty = pd.DataFrame(
-            columns=["season", "week", "projected_points", "consensus_proj",
-                     "actual_points", "position"]
+            columns=[
+                "season",
+                "week",
+                "projected_points",
+                "consensus_proj",
+                "actual_points",
+                "position",
+            ]
         )
         result = build_cumulative_table(empty, 2024, 10)
         assert result == []
@@ -514,14 +527,39 @@ class TestJsonSchemaStability:
     """Required keys always present in the report JSON."""
 
     _REQUIRED_TOP_LEVEL = {
-        "season", "week", "scoring", "generated_at",
-        "fantasy", "cumulative", "spread", "ordinal", "cumulative_ordinal",
+        "season",
+        "week",
+        "scoring",
+        "generated_at",
+        "fantasy",
+        "cumulative",
+        "spread",
+        "ordinal",
+        "cumulative_ordinal",
     }
-    _REQUIRED_FANTASY = {"status", "reason", "week_table", "n_matched", "n_after_filter", "match_rate"}
+    _REQUIRED_FANTASY = {
+        "status",
+        "reason",
+        "week_table",
+        "n_matched",
+        "n_after_filter",
+        "match_rate",
+    }
     _REQUIRED_SPREAD = {"status", "reason", "n", "mean_capture", "gate_status"}
     _REQUIRED_CUMULATIVE = {"status", "reason", "cumulative_table", "weeks_loaded"}
-    _REQUIRED_ORDINAL = {"status", "reason", "week_table", "sources_present", "sources_missing"}
-    _REQUIRED_CUMULATIVE_ORDINAL = {"status", "reason", "cumulative_ordinal_table", "weeks_loaded"}
+    _REQUIRED_ORDINAL = {
+        "status",
+        "reason",
+        "week_table",
+        "sources_present",
+        "sources_missing",
+    }
+    _REQUIRED_CUMULATIVE_ORDINAL = {
+        "status",
+        "reason",
+        "cumulative_ordinal_table",
+        "weeks_loaded",
+    }
 
     @pytest.fixture
     def empty_report(self, tmp_path):
@@ -577,8 +615,12 @@ class TestJsonSchemaStability:
     def test_write_outputs_creates_files(self, empty_report, tmp_path):
         """write_outputs creates both .md and .json files."""
         paths = write_outputs(empty_report, output_root=str(tmp_path))
-        assert os.path.isfile(paths["md_path"]), f"MD file not created: {paths['md_path']}"
-        assert os.path.isfile(paths["json_path"]), f"JSON file not created: {paths['json_path']}"
+        assert os.path.isfile(
+            paths["md_path"]
+        ), f"MD file not created: {paths['md_path']}"
+        assert os.path.isfile(
+            paths["json_path"]
+        ), f"JSON file not created: {paths['json_path']}"
         # JSON must be valid.
         with open(paths["json_path"]) as fh:
             loaded = json.load(fh)
@@ -614,11 +656,20 @@ class TestJsonSchemaStability:
 class TestIntegrationSmoke2024W10:
     """Smoke test on real 2024 w10 data (all data exists locally)."""
 
-    _GOLD_DIR = _PROJECT_ROOT / "data" / "gold" / "projections" / "season=2024" / "week=10"
-    _CONSENSUS_DIR = (
-        _PROJECT_ROOT / "data" / "silver" / "external_projections" / "season=2024" / "week=10"
+    _GOLD_DIR = (
+        _PROJECT_ROOT / "data" / "gold" / "projections" / "season=2024" / "week=10"
     )
-    _WEEKLY_DIR = _PROJECT_ROOT / "data" / "bronze" / "players" / "weekly" / "season=2024"
+    _CONSENSUS_DIR = (
+        _PROJECT_ROOT
+        / "data"
+        / "silver"
+        / "external_projections"
+        / "season=2024"
+        / "week=10"
+    )
+    _WEEKLY_DIR = (
+        _PROJECT_ROOT / "data" / "bronze" / "players" / "weekly" / "season=2024"
+    )
 
     @pytest.fixture(scope="class")
     def report_2024_w10(self):
@@ -699,16 +750,32 @@ class TestOrdinalSection:
     def test_join_source_actuals_basic(self):
         gold = _make_ordinal_pool(n_per_pos=5)
         actuals = _make_actuals_df(gold, noise_scale=2.0)
-        joined = _grading._join_source_actuals(gold, actuals, "projected_points", 2024, 10)
+        joined = _grading._join_source_actuals(
+            gold, actuals, "projected_points", 2024, 10
+        )
         assert not joined.empty
-        assert set(["player_id", "player_name", "position", "season", "week", "proj_points", "actual_points"]).issubset(joined.columns)
+        assert set(
+            [
+                "player_id",
+                "player_name",
+                "position",
+                "season",
+                "week",
+                "proj_points",
+                "actual_points",
+            ]
+        ).issubset(joined.columns)
         assert (joined["season"] == 2024).all()
         assert (joined["week"] == 10).all()
 
     def test_join_source_actuals_empty_inputs(self):
-        assert _grading._join_source_actuals(pd.DataFrame(), pd.DataFrame(), "projected_points", 2024, 10).empty
+        assert _grading._join_source_actuals(
+            pd.DataFrame(), pd.DataFrame(), "projected_points", 2024, 10
+        ).empty
         gold = _make_ordinal_pool(n_per_pos=3)
-        assert _grading._join_source_actuals(gold, pd.DataFrame(), "projected_points", 2024, 10).empty
+        assert _grading._join_source_actuals(
+            gold, pd.DataFrame(), "projected_points", 2024, 10
+        ).empty
 
     def test_ordinal_section_full_sources_ok(self):
         """All sources present -> status ok, ours + sleeper + espn in the table."""
@@ -720,7 +787,11 @@ class TestOrdinalSection:
         section = _grading._build_ordinal_section(
             gold_df=gold,
             actuals_df=actuals,
-            external_consensus={"sleeper": sleeper, "espn": espn, "yahoo_proxy_fp": pd.DataFrame()},
+            external_consensus={
+                "sleeper": sleeper,
+                "espn": espn,
+                "yahoo_proxy_fp": pd.DataFrame(),
+            },
             season=2024,
             week=10,
         )
@@ -832,24 +903,29 @@ class TestParityWithBacktestProjections:
 
     @pytest.fixture(scope="class")
     def synth_df(self):
-        return _make_matched_df(n_per_pos=20, seasons=[2022, 2023], weeks=list(range(3, 12)))
+        return _make_matched_df(
+            n_per_pos=20, seasons=[2022, 2023], weeks=list(range(3, 12))
+        )
 
     def test_spearman_matches_backtest_module(self, synth_df):
         """compute_spearman_rank_corr in consensus_metrics matches the version
         imported from backtest_projections."""
         import importlib
+
         bp = importlib.import_module("scripts.backtest_projections")
 
         wr_df = synth_df[synth_df["position"] == "WR"]
-        our = compute_spearman_rank_corr(wr_df, "projected_points", "actual_points", "WR")
+        our = compute_spearman_rank_corr(
+            wr_df, "projected_points", "actual_points", "WR"
+        )
         backtest_fn = bp.compute_spearman_rank_corr
         theirs = backtest_fn(wr_df, "projected_points", "actual_points", "WR")
 
         assert not math.isnan(our), "our Spearman is NaN"
         assert not math.isnan(theirs), "backtest Spearman is NaN"
-        assert abs(our - theirs) < 1e-9, (
-            f"Spearman mismatch: consensus_metrics={our:.6f}, backtest={theirs:.6f}"
-        )
+        assert (
+            abs(our - theirs) < 1e-9
+        ), f"Spearman mismatch: consensus_metrics={our:.6f}, backtest={theirs:.6f}"
 
     def test_top_n_hit_rate_matches_backtest_module(self, synth_df):
         """compute_top_n_hit_rate in consensus_metrics matches backtest_projections.
@@ -858,31 +934,34 @@ class TestParityWithBacktestProjections:
         fixture includes them.  The result should be identical to 1e-9.
         """
         import importlib
+
         bp = importlib.import_module("scripts.backtest_projections")
 
         # Use only WR rows; ensure season+week cols are present (they are in synth_df).
         wr_df = synth_df[synth_df["position"] == "WR"].copy()
-        assert "season" in wr_df.columns and "week" in wr_df.columns, (
-            "synth_df fixture must include season and week columns"
-        )
+        assert (
+            "season" in wr_df.columns and "week" in wr_df.columns
+        ), "synth_df fixture must include season and week columns"
 
         our = compute_top_n_hit_rate(wr_df, "projected_points", "actual_points", "WR")
-        theirs = bp.compute_top_n_hit_rate(wr_df, "projected_points", "actual_points", "WR")
+        theirs = bp.compute_top_n_hit_rate(
+            wr_df, "projected_points", "actual_points", "WR"
+        )
 
         # Both should be computable (fixture has n_per_pos=20 and WR needs n=24 —
         # only weeks with ≥24 rows contribute; with 20/pos it will be NaN here too).
         # The key invariant is that BOTH functions return the SAME value (NaN or float).
         if math.isnan(our):
-            assert math.isnan(theirs), (
-                f"consensus_metrics returned NaN but backtest returned {theirs}"
-            )
+            assert math.isnan(
+                theirs
+            ), f"consensus_metrics returned NaN but backtest returned {theirs}"
         else:
-            assert not math.isnan(theirs), (
-                f"backtest returned NaN but consensus_metrics returned {our}"
-            )
-            assert abs(our - theirs) < 1e-9, (
-                f"Top-N hit rate mismatch: consensus_metrics={our:.6f}, backtest={theirs:.6f}"
-            )
+            assert not math.isnan(
+                theirs
+            ), f"backtest returned NaN but consensus_metrics returned {our}"
+            assert (
+                abs(our - theirs) < 1e-9
+            ), f"Top-N hit rate mismatch: consensus_metrics={our:.6f}, backtest={theirs:.6f}"
 
     def test_mae_gap_matches_direct_pandas(self, synth_df):
         """compute_mae_gap matches direct pandas calculation."""
@@ -893,7 +972,9 @@ class TestParityWithBacktestProjections:
             sub = filtered[filtered["position"] == pos]
             if sub.empty:
                 continue
-            our_mae_direct = (sub["projected_points"] - sub["actual_points"]).abs().mean()
+            our_mae_direct = (
+                (sub["projected_points"] - sub["actual_points"]).abs().mean()
+            )
             con_mae_direct = (sub["consensus_proj"] - sub["actual_points"]).abs().mean()
             expected = float(our_mae_direct - con_mae_direct)
             assert abs(gap_dict[pos] - expected) < 1e-9, (
@@ -938,7 +1019,9 @@ class TestCumulativeSection:
                 "season": 2026,
                 "week": 3 + (i % 8),
                 "projected_points": 10.0 + rng.normal(0, 8),  # high noise
-                "consensus_proj": max(6.0, 10.0 + rng.normal(0, 2)),  # consensus much closer
+                "consensus_proj": max(
+                    6.0, 10.0 + rng.normal(0, 2)
+                ),  # consensus much closer
                 "actual_points": max(0.0, 10.0 + rng.normal(0, 3)),
             }
             for i in range(n)
@@ -984,3 +1067,227 @@ class TestCumulativeSection:
                 # (doesn't necessarily have to be True — Spearman gate could still fail)
                 # Just check it's a bool
                 assert isinstance(overall["aplus_gate_fantasy"], bool)
+
+
+# ---------------------------------------------------------------------------
+# Board selection: exact format + source timestamp (audit 2026-12-20, finding 6)
+# ---------------------------------------------------------------------------
+
+
+def _write_boards(week_dir: Path, names: List[str]) -> None:
+    week_dir.mkdir(parents=True, exist_ok=True)
+    for i, name in enumerate(names):
+        pd.DataFrame(
+            {"player_id": ["p1"], "position": ["WR"], "projected_points": [float(i)]}
+        ).assign(file=name).to_parquet(week_dir / name, index=False)
+
+
+class TestGraderBoardSelection:
+    """The grader reads exactly the requested format, as the API does."""
+
+    def _wk(self, tmp_path: Path) -> Path:
+        return tmp_path / "gold" / "projections" / "season=2026" / "week=15"
+
+    def test_missing_ppr_is_excluded_not_half_ppr(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path), ["projections_half_ppr_20261216_023816.parquet"]
+        )
+        df = _grading._load_gold_projections(str(tmp_path), 2026, 15, "ppr")
+        assert df.empty  # *ppr* used to match half_ppr
+        report = build_report(
+            2026, 15, "ppr", str(tmp_path), snapshot_dir=str(tmp_path)
+        )
+        assert "no ppr board" in report["gold_exclusion"]
+        assert "no ppr board" in report["fantasy"]["reason"]
+        assert "No Gold projections found" in report["fantasy"]["reason"]  # exit-2 path
+
+    def test_missing_standard_is_excluded_not_any_parquet(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path),
+            [
+                "projections_half_ppr_20261216_023816.parquet",
+                "projections_ppr_20261216_023816.parquet",
+            ],
+        )
+        df = _grading._load_gold_projections(str(tmp_path), 2026, 15, "standard")
+        assert df.empty  # an empty search used to fall back to any parquet
+
+    def test_older_derived_board_beside_newer_source_is_stale(self, tmp_path):
+        _write_boards(
+            self._wk(tmp_path),
+            [
+                "projections_half_ppr_20261213_092000.parquet",
+                "projections_ppr_20261213_092000.parquet",
+                "projections_half_ppr_20261213_165000.parquet",
+                "week15_board_ppr_derived.parquet",
+            ],
+        )
+        assert _grading._load_gold_projections(str(tmp_path), 2026, 15, "ppr").empty
+        half = _grading._load_gold_projections(str(tmp_path), 2026, 15, "half_ppr")
+        assert half["file"].iloc[0] == "projections_half_ppr_20261213_165000.parquet"
+
+    def test_same_rule_as_the_api(self, tmp_path):
+        from board_selection import scoring_board
+
+        import web.api.services.projection_service as ps
+
+        wk = self._wk(tmp_path)
+        _write_boards(
+            wk,
+            [
+                "projections_half_ppr_20261213_092000.parquet",
+                "projections_ppr_20261213_092000.parquet",
+                "projections_standard_20261213_092000.parquet",
+                "projections_half_ppr_20261213_165000.parquet",
+            ],
+        )
+        for fmt in ("ppr", "half_ppr", "standard"):
+            assert ps._scoring_board(wk, fmt) == scoring_board(wk, fmt)
+
+
+# ---------------------------------------------------------------------------
+# Per-player pre-kickoff cutoff (audit finding 7), same rule as season_scorecard
+# ---------------------------------------------------------------------------
+
+
+def _ko_board(root: Path, name: str, rows) -> None:
+    d = root / "gold" / "projections" / "season=2026" / "week=13"
+    d.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows, columns=["player_id", "projected_points"]).assign(
+        position="WR"
+    ).to_parquet(d / name, index=False)
+
+
+def _ko_silver(root: Path, name: str, projected_at: str, rows) -> None:
+    d = root / "silver" / "external_projections" / "season=2026" / "week=13"
+    d.mkdir(parents=True, exist_ok=True)
+    df = pd.DataFrame(rows, columns=["player_id", "projected_points"])
+    df["source"], df["scoring_format"] = "sleeper", "half_ppr"
+    df["projected_at"] = projected_at
+    df.to_parquet(d / name, index=False)
+
+
+def _ko_actuals() -> pd.DataFrame:
+    return pd.DataFrame(
+        [
+            ("thu", "WR", "KC", 17.5),
+            ("sun1", "WR", "DET", 9.0),
+            ("sun4", "WR", "LV", 6.0),
+        ],
+        columns=["player_id", "position", "recent_team", "actual_points"],
+    )
+
+
+def _ko_schedule() -> pd.DataFrame:
+    # Thursday night, then Sunday 1pm and 4:25pm ET (EST = UTC-5).
+    return pd.DataFrame(
+        {
+            "week": [13, 13, 13],
+            "gameday": ["2026-12-03", "2026-12-06", "2026-12-06"],
+            "gametime": ["20:15", "13:00", "16:25"],
+            "home_team": ["LA", "ATL", "LV"],
+            "away_team": ["KC", "DET", "DEN"],
+        }
+    )
+
+
+def _frozen(root: Path):
+    from board_selection import team_kickoffs_utc
+
+    return _grading._frozen_week_inputs(
+        str(root),
+        2026,
+        13,
+        "half_ppr",
+        _ko_actuals(),
+        team_kickoffs_utc(_ko_schedule(), 13),
+    )
+
+
+class TestKickoffCutoff:
+    def test_thursday_player_graded_before_sunday_refresh(self, tmp_path):
+        _ko_board(
+            tmp_path,
+            "projections_half_ppr_20261201_092334.parquet",
+            [("thu", 1.0), ("sun1", 10.0), ("sun4", 7.0)],
+        )
+        _ko_board(  # Sunday 11:50 ET
+            tmp_path,
+            "projections_half_ppr_20261206_165012.parquet",
+            [("thu", 15.0), ("sun1", 11.0), ("sun4", 7.5)],
+        )
+        _ko_board(  # Sunday 2pm ET: after the 1pm kickoff
+            tmp_path,
+            "projections_half_ppr_20261206_190000.parquet",
+            [("thu", 15.0), ("sun1", 13.0), ("sun4", 8.0)],
+        )
+        _ko_silver(
+            tmp_path,
+            "e_20261201_141642.parquet",
+            "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)],
+        )
+        _ko_silver(
+            tmp_path,
+            "e_20261206_120609.parquet",
+            "2026-12-06T12:04:50+00:00",
+            [("thu", 16.0), ("sun1", 9.5), ("sun4", 6.8)],
+        )
+        out = _frozen(tmp_path)
+        gold = out["gold"].set_index("player_id")["projected_points"]
+        assert gold.to_dict() == {"thu": 1.0, "sun1": 11.0, "sun4": 8.0}
+        cons = out["consensus"].set_index("player_id")["consensus_proj"]
+        assert cons.to_dict() == {"thu": 14.0, "sun1": 9.5, "sun4": 6.8}
+        assert out["excluded"].empty
+
+    def test_player_with_only_post_kickoff_board_is_excluded_and_counted(
+        self, tmp_path
+    ):
+        _ko_board(  # first board lands Saturday, after Thursday's game
+            tmp_path,
+            "projections_half_ppr_20261205_120000.parquet",
+            [("thu", 15.0), ("sun1", 11.0), ("sun4", 7.5)],
+        )
+        _ko_silver(
+            tmp_path,
+            "e_20261201_141642.parquet",
+            "2026-12-01T14:14:55+00:00",
+            [("thu", 14.0), ("sun1", 9.0), ("sun4", 6.5)],
+        )
+        out = _frozen(tmp_path)
+        assert set(out["gold"]["player_id"]) == {"sun1", "sun4"}
+        exc = out["excluded"]
+        assert list(exc["player_id"]) == ["thu"]
+        assert exc["reason"].iloc[0] == "no board before kickoff"
+
+    def test_sleeper_side_has_the_same_cutoff(self, tmp_path):
+        _ko_board(
+            tmp_path,
+            "projections_half_ppr_20261201_092334.parquet",
+            [("thu", 1.0), ("sun1", 10.0), ("sun4", 7.0)],
+        )
+        # Only Sleeper capture is Sunday morning: after Thursday's kickoff.
+        _ko_silver(
+            tmp_path,
+            "e_20261206_120609.parquet",
+            "2026-12-06T12:04:50+00:00",
+            [("thu", 16.0), ("sun1", 9.5), ("sun4", 6.8)],
+        )
+        out = _frozen(tmp_path)
+        assert set(out["consensus"]["player_id"]) == {"sun1", "sun4"}
+        exc = out["excluded"]  # the board side still has him; the join drops him
+        assert list(exc["player_id"]) == ["thu"]
+        assert exc["reason"].iloc[0] == "no Sleeper snapshot before kickoff"
+
+    def test_report_renders_exclusion_count(self):
+        report = {
+            "season": 2026,
+            "week": 13,
+            "scoring": "half_ppr",
+            "kickoff_cutoff": {
+                "n_excluded": 1,
+                "by_reason": {"no board before kickoff": 1},
+            },
+        }
+        md = _grading._cutoff_lines(report)
+        assert "Excluded player-weeks: 1" in "\n".join(md)

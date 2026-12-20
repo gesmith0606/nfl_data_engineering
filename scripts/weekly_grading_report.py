@@ -50,7 +50,7 @@ import math
 import os
 import sys
 from datetime import datetime
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
@@ -67,6 +67,13 @@ if os.path.join(_PROJECT_ROOT, "src") not in sys.path:
 if _SCRIPT_DIR not in sys.path:
     sys.path.insert(0, _SCRIPT_DIR)
 
+from board_selection import (  # noqa: E402
+    consensus_snapshots,
+    missing_board_reason,
+    pick_snapshot,
+    scoring_board,
+    team_kickoffs_utc,
+)
 from consensus_metrics import (  # noqa: E402
     CONSENSUS_MIN_PTS,
     CONSENSUS_POSITIONS,
@@ -137,6 +144,7 @@ def _load_gold_projections(
     week: int,
     scoring: str = "half_ppr",
     subdir: str = "projections",
+    as_of: Optional[pd.Timestamp] = None,
 ) -> pd.DataFrame:
     """Load our published Gold projections for (season, week).
 
@@ -150,6 +158,8 @@ def _load_gold_projections(
         scoring: Scoring format string (filters by filename convention).
         subdir: Gold sub-path; ``projections`` (prod, default) or a shadow
             root such as ``projections_shadow/early_season_prior``.
+        as_of: tz-aware instant; only boards named before it are considered
+            (the kickoff cutoff). None = the newest board.
 
     Returns:
         DataFrame with at least ``player_id``, ``player_name``, ``position``,
@@ -162,24 +172,23 @@ def _load_gold_projections(
         logger.warning("Gold projections not found: %s", week_dir)
         return pd.DataFrame()
 
-    # Prefer scoring-specific file; fall back to any parquet. ``*_derived``
-    # boards (e.g. week1_board_half_ppr_derived.parquet) are display artifacts
-    # without projected_points and sort after projections_*, so they must be
-    # excluded or the grader reads the wrong file (2026 week 1 did).
-    def _published(paths: list) -> list:
-        return sorted(p for p in paths if "derived" not in os.path.basename(p))
-
-    scoring_files = _published(
-        globmod.glob(os.path.join(week_dir, f"*{scoring}*.parquet"))
-    )
-    all_files = _published(globmod.glob(os.path.join(week_dir, "*.parquet")))
-    files = scoring_files if scoring_files else all_files
-
-    if not files:
-        logger.warning("No parquet files in %s", week_dir)
+    # Same exact-filename + source-timestamp rule as the API
+    # (src/board_selection.py). A missing format is an exclusion, never another
+    # format's board: ``*ppr*`` used to match half_ppr, and an empty search
+    # used to fall back to any parquet at all.
+    board = scoring_board(week_dir, scoring, as_of=as_of)
+    if board is None:
+        logger.log(
+            logging.DEBUG if as_of is not None else logging.WARNING,
+            "EXCLUDED %s week %s %s: %s",
+            season,
+            week,
+            scoring,
+            missing_board_reason(week_dir, scoring, as_of=as_of),
+        )
         return pd.DataFrame()
 
-    df = pd.read_parquet(files[-1])
+    df = pd.read_parquet(board)
     df["season"] = int(season)
     df["week"] = int(week)
     return df
@@ -311,7 +320,13 @@ def _load_actuals(
 
     keep = [
         c
-        for c in ["player_id", "player_name", "position", "actual_points"]
+        for c in [
+            "player_id",
+            "player_name",
+            "position",
+            "recent_team",
+            "actual_points",
+        ]
         if c in week_df.columns
     ]
     return week_df[keep]
@@ -339,8 +354,12 @@ def _load_game_predictions(
     # predictions found" and the line-capture section had never once run.
     week_dir = None
     for candidate in (
-        os.path.join(data_root, "gold", "predictions", f"season={season}", f"week={week:02d}"),
-        os.path.join(data_root, "gold", "predictions", f"season={season}", f"week={week}"),
+        os.path.join(
+            data_root, "gold", "predictions", f"season={season}", f"week={week:02d}"
+        ),
+        os.path.join(
+            data_root, "gold", "predictions", f"season={season}", f"week={week}"
+        ),
     ):
         if os.path.isdir(candidate):
             week_dir = candidate
@@ -396,6 +415,204 @@ def _load_schedules(
             logger.warning("Could not read schedule: %s", exc)
 
     return pd.DataFrame()
+
+
+# ---------------------------------------------------------------------------
+# Per-player kickoff cutoff (audit finding 7) — same rule as season_scorecard
+# ---------------------------------------------------------------------------
+
+#: Exclusion reasons, worded as in scripts/season_scorecard.py.
+_NO_KICKOFF = "no scheduled kickoff for team"
+_NO_BOARD = "no board before kickoff"
+_NO_SNAPSHOT = "no Sleeper snapshot before kickoff"
+_NOT_ON_BOARD = "not on the pre-kickoff board"
+_NOT_IN_SNAPSHOT = "not in the pre-kickoff Sleeper snapshot"
+
+
+def _pid(s: pd.Series) -> pd.Series:
+    return s.astype(str).str.strip()
+
+
+def _freeze_at_kickoff(
+    actuals_df: pd.DataFrame,
+    kickoffs: Dict[str, pd.Timestamp],
+    load_asof: Any,
+    eligible: set,
+    no_file_reason: str,
+    absent_reason: str,
+) -> Tuple[pd.DataFrame, List[Dict[str, str]]]:
+    """Each player's row from the last source file captured before HIS kickoff.
+
+    Args:
+        actuals_df: Played player-weeks (``player_id``, ``position``,
+            ``recent_team``).
+        kickoffs: ``team -> kickoff (UTC)`` from ``team_kickoffs_utc``.
+        load_asof: ``f(kickoff) -> DataFrame`` of the newest source captured
+            strictly before that instant (empty if none).
+        eligible: player ids that would have been graded on the newest file;
+            only they are counted as exclusions.
+        no_file_reason: Exclusion wording when nothing predates the kickoff.
+        absent_reason: Exclusion wording when the player is not in what does.
+
+    Returns:
+        ``(frozen rows, exclusions)``; exclusions are dicts with
+        ``player_id`` and ``reason``. Nobody is ever read from a later file.
+    """
+    a = actuals_df.copy()
+    a["player_id"] = _pid(a["player_id"])
+    a = a[a["position"].isin(CONSENSUS_POSITIONS)]
+    if "recent_team" in a.columns:
+        a["kickoff_utc"] = a["recent_team"].map(kickoffs)
+    else:
+        a["kickoff_utc"] = pd.NaT
+    excl: List[Dict[str, str]] = []
+
+    def _drop(ids: set, reason: str) -> None:
+        excl.extend({"player_id": i, "reason": reason} for i in sorted(ids & eligible))
+
+    _drop(set(a.loc[a["kickoff_utc"].isna(), "player_id"]), _NO_KICKOFF)
+    parts = []
+    for ko, grp in a.dropna(subset=["kickoff_utc"]).groupby("kickoff_utc"):
+        ids = set(grp["player_id"])
+        df = load_asof(ko)
+        if df.empty:
+            _drop(ids, no_file_reason)
+            continue
+        df = df.assign(player_id=_pid(df["player_id"]))
+        sub = df[df["player_id"].isin(ids)]
+        parts.append(sub)
+        _drop(ids - set(sub["player_id"]), absent_reason)
+    frozen = pd.concat(parts, ignore_index=True) if parts else pd.DataFrame()
+    return frozen, excl
+
+
+def _frozen_week_inputs(
+    data_root: str,
+    season: int,
+    week: int,
+    scoring: str,
+    actuals_df: pd.DataFrame,
+    kickoffs: Optional[Dict[str, pd.Timestamp]] = None,
+) -> Dict[str, Any]:
+    """Gold board and consensus snapshots as they stood at each player's kickoff.
+
+    Per player: the last board and the last Sleeper snapshot (and the same for
+    each ordinal source) captured strictly before the kickoff of his team's
+    game. A player with nothing before kickoff is excluded and counted in
+    ``excluded``, never graded on a later file.
+
+    Args:
+        data_root: Root data directory.
+        season: NFL season year.
+        week: NFL week number.
+        scoring: Scoring format string.
+        actuals_df: ``_load_actuals`` output (needs ``recent_team``).
+        kickoffs: ``team -> kickoff (UTC)``; read from the schedule when None.
+
+    Returns:
+        Dict with ``gold``, ``consensus``, ``external`` (source -> frame, same
+        shapes as the unfrozen loaders) and ``excluded`` (DataFrame of
+        ``player_id, reason``, deduplicated).
+    """
+    out: Dict[str, Any] = {
+        "gold": pd.DataFrame(),
+        "consensus": pd.DataFrame(),
+        "external": {s: pd.DataFrame() for s in _ORDINAL_EXTERNAL_SOURCES},
+        "excluded": pd.DataFrame(columns=["player_id", "reason"]),
+    }
+    if actuals_df.empty or "player_id" not in actuals_df.columns:
+        return out
+    if kickoffs is None:
+        kickoffs = team_kickoffs_utc(_load_schedules(data_root, season, week), week)
+
+    week_dir = os.path.join(
+        data_root, "gold", "projections", f"season={season}", f"week={week}"
+    )
+    played = set(_pid(actuals_df["player_id"]))
+
+    def _asof_cons(snaps: List[pd.DataFrame]) -> Any:
+        def load(ko: pd.Timestamp) -> pd.DataFrame:
+            return pick_snapshot(snaps, ko).rename(
+                columns={"consensus": "consensus_proj"}
+            )
+
+        return load
+
+    sleeper = consensus_snapshots(data_root, season, week, scoring, "sleeper")
+    newest_cons = pick_snapshot(sleeper, None)
+    ranked = newest_cons[newest_cons["consensus"] >= CONSENSUS_MIN_PTS]
+    eligible = set(_pid(ranked["player_id"])) & played
+    newest_gold = _load_gold_projections(data_root, season, week, scoring)
+    on_board = (
+        set(_pid(newest_gold["player_id"])) if "player_id" in newest_gold else set()
+    )
+
+    excl: List[Dict[str, str]] = []
+    cache: Dict[str, pd.DataFrame] = {}
+
+    def _board_asof(ko: pd.Timestamp) -> pd.DataFrame:
+        path = scoring_board(week_dir, scoring, as_of=ko)
+        if path is None:
+            return pd.DataFrame()
+        key = str(path)
+        if key not in cache:
+            df = pd.read_parquet(path)
+            df["season"], df["week"] = int(season), int(week)
+            cache[key] = df
+        return cache[key]
+
+    if not newest_gold.empty:
+        out["gold"], e = _freeze_at_kickoff(
+            actuals_df, kickoffs, _board_asof, eligible & on_board, _NO_BOARD,
+            _NOT_ON_BOARD,
+        )  # fmt: skip
+        excl += e
+    out["consensus"], e = _freeze_at_kickoff(
+        actuals_df, kickoffs, _asof_cons(sleeper), eligible, _NO_SNAPSHOT,
+        _NOT_IN_SNAPSHOT,
+    )  # fmt: skip
+    excl += e
+    for src in _ORDINAL_EXTERNAL_SOURCES:
+        # Same cutoff; only the Sleeper side and our board are counted.
+        snaps = consensus_snapshots(data_root, season, week, scoring, src)
+        out["external"][src], _ = _freeze_at_kickoff(
+            actuals_df, kickoffs, _asof_cons(snaps), set(), _NO_SNAPSHOT,
+            _NOT_IN_SNAPSHOT,
+        )  # fmt: skip
+    if excl:
+        out["excluded"] = pd.DataFrame(excl).drop_duplicates()
+    return out
+
+
+def _cutoff_summary(excluded: pd.DataFrame) -> Dict[str, Any]:
+    """Counts for the report: excluded player-weeks and the reasons."""
+    by_reason = (
+        {str(k): int(v) for k, v in excluded["reason"].value_counts().items()}
+        if not excluded.empty
+        else {}
+    )
+    return {
+        "n_excluded": int(len(excluded)),
+        "by_reason": by_reason,
+        "players": excluded.to_dict("records") if not excluded.empty else [],
+    }
+
+
+def _cutoff_lines(report: Dict[str, Any]) -> List[str]:
+    """Markdown lines describing the kickoff cutoff and what it excluded."""
+    cut = report.get("kickoff_cutoff")
+    if not cut:
+        return []
+    reasons = "; ".join(f"{k}: {v}" for k, v in cut.get("by_reason", {}).items())
+    line = (
+        "*Cutoff*: each player is graded on the last board and Sleeper snapshot "
+        f"captured before his own kickoff. Excluded player-weeks: "
+        f"{cut.get('n_excluded', 0)}" + (f" ({reasons})" if reasons else "")
+    )
+    cum = report.get("cumulative", {}).get("n_excluded")
+    if cum is not None:
+        line += f"; season-to-date: {cum}"
+    return [line + "  "]
 
 
 # ---------------------------------------------------------------------------
@@ -606,6 +823,10 @@ def _build_cumulative_ordinal_section(
         actuals_df = _load_actuals(data_root, season, w, scoring)
         if gold_df.empty or actuals_df.empty:
             continue
+        frozen = _frozen_week_inputs(data_root, season, w, scoring, actuals_df)
+        gold_df = frozen["gold"]
+        if gold_df.empty:
+            continue
 
         ours_w = _join_source_actuals(
             gold_df, actuals_df, "projected_points", season, w
@@ -616,7 +837,7 @@ def _build_cumulative_ordinal_section(
         weeks_with_data.add(w)
 
         for source_name in _ORDINAL_EXTERNAL_SOURCES:
-            cons_df = _load_consensus(data_root, season, w, scoring, source=source_name)
+            cons_df = frozen["external"][source_name]
             src_w = _join_source_actuals(
                 cons_df, actuals_df, "consensus_proj", season, w
             )
@@ -837,12 +1058,18 @@ def _build_cumulative_section(
 
     # Collect matched data for all completed weeks in the season.
     all_frames: List[pd.DataFrame] = []
+    n_excluded = 0
     for w in range(3, week + 1):
         gold_df = _load_gold_projections(data_root, season, w, scoring)
         consensus_df = _load_consensus(data_root, season, w, scoring)
         actuals_df = _load_actuals(data_root, season, w, scoring)
 
         if gold_df.empty or actuals_df.empty or consensus_df.empty:
+            continue
+        frozen = _frozen_week_inputs(data_root, season, w, scoring, actuals_df)
+        n_excluded += len(frozen["excluded"])
+        gold_df, consensus_df = frozen["gold"], frozen["consensus"]
+        if gold_df.empty or consensus_df.empty:
             continue
 
         section = _build_fantasy_section(
@@ -936,6 +1163,7 @@ def _build_cumulative_section(
         "reason": "",
         "cumulative_table": cumulative_table,
         "weeks_loaded": weeks_loaded,
+        "n_excluded": int(n_excluded),
     }
 
 
@@ -1196,9 +1424,8 @@ def render_markdown(report: Dict[str, Any]) -> str:
         f"*Filter*: cons >= {CONSENSUS_MIN_PTS} pts, weeks 3-18, positions: "
         + ", ".join(CONSENSUS_POSITIONS),
         f"",
-        _REPORT_SEPARATOR,
-        f"",
     ]
+    lines += _cutoff_lines(report) + ["", _REPORT_SEPARATOR, ""]
 
     # --- Fantasy section ---
     fantasy = report.get("fantasy", {})
@@ -1424,11 +1651,14 @@ def build_report(
     print(f"Loading data for {season} week {week}…")
 
     gold_df = _load_gold_projections(data_root, season, week, scoring)
-    print(
-        f"  Gold projections: {len(gold_df)} rows"
-        if not gold_df.empty
-        else "  Gold projections: NOT FOUND"
-    )
+    if gold_df.empty:
+        gold_week_dir = os.path.join(
+            data_root, "gold", "projections", f"season={season}", f"week={week}"
+        )
+        report["gold_exclusion"] = missing_board_reason(gold_week_dir, scoring)
+        print(f"  Gold projections: EXCLUDED - {report['gold_exclusion']}")
+    else:
+        print(f"  Gold projections: {len(gold_df)} rows")
 
     consensus_df = _load_consensus(data_root, season, week, scoring)
     print(
@@ -1444,6 +1674,24 @@ def build_report(
         else "  Actuals: NOT FOUND"
     )
 
+    # Kickoff cutoff: every player is graded on the last board / Sleeper
+    # snapshot captured before HIS kickoff, never on a later file (audit
+    # finding 7). The spread section below has no per-player cutoff.
+    frozen: Optional[Dict[str, Any]] = None
+    if not actuals_df.empty:
+        frozen = _frozen_week_inputs(data_root, season, week, scoring, actuals_df)
+        if not gold_df.empty:
+            gold_df = frozen["gold"]
+            if gold_df.empty:
+                report["gold_exclusion"] = "no board before any player's kickoff"
+        if not consensus_df.empty:
+            consensus_df = frozen["consensus"]
+        report["kickoff_cutoff"] = _cutoff_summary(frozen["excluded"])
+        print(
+            f"  Kickoff cutoff: {report['kickoff_cutoff']['n_excluded']} "
+            "player-weeks excluded"
+        )
+
     predictions_df = _load_game_predictions(data_root, season, week)
     print(
         f"  Game predictions: {len(predictions_df)} rows"
@@ -1456,6 +1704,8 @@ def build_report(
     external_consensus: Dict[str, pd.DataFrame] = {}
     for source_name in _ORDINAL_EXTERNAL_SOURCES:
         src_df = _load_consensus(data_root, season, week, scoring, source=source_name)
+        if frozen is not None and not src_df.empty:
+            src_df = frozen["external"][source_name]
         external_consensus[source_name] = src_df
         print(
             f"  Consensus[{source_name}]: {len(src_df)} rows"
@@ -1472,6 +1722,8 @@ def build_report(
     except Exception as exc:
         logger.error("Fantasy section failed: %s", exc, exc_info=True)
         fantasy_section = {"status": "error", "reason": str(exc), "week_table": []}
+    if "gold_exclusion" in report and fantasy_section.get("status") == "skipped":
+        fantasy_section["reason"] += f": {report['gold_exclusion']}"
     report["fantasy"] = fantasy_section
 
     # ---- Section 2: Cumulative season-to-date ----

@@ -225,7 +225,11 @@ jobs:
             rm -rf "$TMP_HF_REPO"
           fi
 
-          git clone "$REPO_URL" "$TMP_HF_REPO" 2>&1 | grep -v "credential" || true
+          # sed (not `grep -v ... || true`) so the token never reaches the
+          # log AND a failed clone/push still fails the step: the old form
+          # reported "refresh committed and pushed" on a rejected push.
+          git clone "$REPO_URL" "$TMP_HF_REPO" 2>&1 | sed "s|${HF_TOKEN}|***|g" \
+            || { echo "::error::Could not clone the HF Space repo"; exit 1; }
           cd "$TMP_HF_REPO"
 
           # Bump CACHE_BUST ARG in Dockerfile (force Docker layer cache bust).
@@ -246,7 +250,8 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore(cache): bump CACHE_BUST for frontend refresh"
-            git push origin main 2>&1 | grep -v "credential" || true
+            git push origin main 2>&1 | sed "s|${HF_TOKEN}|***|g" \
+              || { echo "::error::Push to the HF Space was rejected — the bridge keeps its previous build"; exit 1; }
             echo "HF Space refresh committed and pushed"
             # Belt and suspenders: HF does not reliably rebuild on push
             # (observed 2026-07-07 — the 21:42 bump rebuilt, the 22:42 bump
@@ -308,6 +313,20 @@ jobs:
             exit 1
           fi
           echo "Bridge healthy."
+
+      # A 200 from /api/health can come from the PREVIOUS image (the rebuild
+      # takes minutes and HF does not always rebuild). Compare the board file
+      # the API serves with the newest one in the repository, polling while
+      # the image rebuilds (audit 2026-12-20, finding 4).
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/check_served_snapshot.py
+            data/gold/projections
+          sparse-checkout-cone-mode: false
+
+      - name: Verify the served weekly board is the committed one
+        run: python3 scripts/check_served_snapshot.py --timeout 900 --interval 30
 
   # ------------------------------------------------------------------
   # Live gate (BLOCKING per Plan 68-03 SANITY-08, SANITY-09):
