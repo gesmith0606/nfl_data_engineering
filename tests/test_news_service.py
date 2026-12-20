@@ -519,3 +519,263 @@ class TestGetPlayerSentiment:
 
         assert result is not None
         assert result["sentiment_score_avg"] is None
+
+
+# ---------------------------------------------------------------------------
+# Tests — event attribution in the feed / alerts (GIQ review P0-2)
+# ---------------------------------------------------------------------------
+
+_LAWRENCE = "00-0036971"
+_EWERS = "00-0040234"
+_EWERS_TITLE = (
+    "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion"
+)
+_EWERS_BODY = (
+    "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting quarterback "
+    "after Trevor Lawrence was ruled out due to a concussion. Get to know Ewers."
+)
+
+
+def _rule_signal(
+    doc_id: str,
+    player_name: str,
+    player_id: Any,
+    raw_excerpt: str,
+    **flags: bool,
+) -> Dict[str, Any]:
+    """A Silver record shaped like the rule extractor's (week-15 2026 files)."""
+    events = {
+        "is_ruled_out": False,
+        "is_inactive": False,
+        "is_questionable": False,
+        "is_suspended": False,
+        "is_returning": False,
+    }
+    events.update(flags)
+    return {
+        "signal_id": f"{doc_id}-{player_name}",
+        "doc_id": doc_id,
+        "source": "rss",
+        "season": 2026,
+        "week": 15,
+        "player_name": player_name,
+        "player_id": player_id,
+        "sentiment_score": -0.9 if flags.get("is_ruled_out") else 0.4,
+        "sentiment_confidence": 0.7,
+        "category": "injury",
+        "events": events,
+        "published_at": "2026-12-20T11:03:44+00:00",
+        "model_version": "RuleExtractor",
+        "extractor": "rule",
+        "raw_excerpt": raw_excerpt[:500],
+    }
+
+
+def _write_bronze_rss(root: Path, items: List[Dict[str, Any]]) -> None:
+    season_dir = root / "bronze" / "sentiment" / "rss" / "season=2026"
+    season_dir.mkdir(parents=True, exist_ok=True)
+    (season_dir / "rss_test_20261220_121251.json").write_text(
+        json.dumps({"items": items}), encoding="utf-8"
+    )
+
+
+@pytest.fixture()
+def attribution_data(tmp_data_root: Path):
+    """Stale (pre-fix) week-15 signals for the two-QB article + a correction.
+
+    Stored exactly as the old extractor wrote them: Ewers, Lawrence AND a
+    "Jacksonville Jaguars" pseudo-player all ``is_ruled_out``; the injury
+    report article carries only unresolved possessive fragments.
+    """
+    from web.api.services import news_service
+
+    excerpt = f"{_EWERS_TITLE}\n\n{_EWERS_BODY}"
+    report_title = (
+        "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, "
+        "Rams' Myles Garrett questionable"
+    )
+    correction = "Trevor Lawrence cleared, will start Week 16"
+    records = [
+        _rule_signal("doc-ewers", "Quinn Ewers", _EWERS, excerpt, is_ruled_out=True),
+        _rule_signal(
+            "doc-ewers", "Trevor Lawrence", _LAWRENCE, excerpt, is_ruled_out=True
+        ),
+        _rule_signal(
+            "doc-ewers", "Jacksonville Jaguars", None, excerpt, is_ruled_out=True
+        ),
+        _rule_signal(
+            "doc-report", "Lions' Jahmyr", None, report_title, is_questionable=True
+        ),
+        _rule_signal(
+            "doc-report", "Rams' Myles", None, report_title, is_questionable=True
+        ),
+        _rule_signal(
+            "doc-fix", "Trevor Lawrence", _LAWRENCE, correction, is_returning=True
+        ),
+    ]
+    _write_silver_file(tmp_data_root, 2026, 15, records)
+    _write_bronze_rss(
+        tmp_data_root,
+        [
+            {
+                "external_id": "doc-ewers",
+                "title": _EWERS_TITLE,
+                "body_text": _EWERS_BODY,
+                "url": "https://example.com/ewers",
+                "source": "rss_yahoo_nfl",
+                "published_at": "2026-12-20T11:03:44+00:00",
+                "resolved_player_ids": [_EWERS, _LAWRENCE],
+                # The article's team hint is the OPPONENT, as seen live.
+                "team_hint": "HOU",
+            },
+            {
+                "external_id": "doc-report",
+                "title": report_title,
+                "body_text": "",
+                "url": "https://example.com/report",
+                "source": "rss_cbs_nfl",
+                "published_at": "2026-12-19T05:29:27+00:00",
+                "resolved_player_ids": [],
+                "team_hint": "DET",
+            },
+            {
+                "external_id": "doc-fix",
+                "title": correction,
+                "body_text": "",
+                "url": "https://example.com/fix",
+                "source": "rss_espn",
+                "published_at": "2026-12-21T09:00:00+00:00",
+                "resolved_player_ids": [_LAWRENCE],
+                "team_hint": "HOU",
+            },
+        ],
+    )
+    patches = [
+        patch.object(
+            news_service,
+            "_SILVER_SIGNALS_DIR",
+            tmp_data_root / "silver" / "sentiment" / "signals",
+        ),
+        patch.object(
+            news_service,
+            "_SILVER_ENRICHED_DIR",
+            tmp_data_root / "silver" / "sentiment" / "signals_enriched",
+        ),
+        patch.object(
+            news_service,
+            "_BRONZE_SENTIMENT_DIR",
+            tmp_data_root / "bronze" / "sentiment",
+        ),
+        patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ),
+        patch.object(
+            news_service,
+            "_player_id_team_map",
+            return_value={_LAWRENCE: "JAX", _EWERS: "JAX"},
+        ),
+    ]
+    for p in patches:
+        p.start()
+    yield tmp_data_root
+    for p in patches:
+        p.stop()
+
+
+def _feed_by_doc(**kwargs: Any) -> Dict[str, Dict[str, Any]]:
+    from web.api.services import news_service
+
+    items = news_service.get_news_feed(
+        season=2026,
+        week=15,
+        source=None,
+        team=None,
+        player_id=kwargs.get("player_id"),
+    )
+    return {i["doc_id"]: i for i in items}
+
+
+class TestEventAttribution:
+    def test_two_signal_article_shows_the_named_players_own_flag(
+        self, attribution_data: Path
+    ) -> None:
+        item = _feed_by_doc()["doc-ewers"]
+        assert item["player_name"] == "Trevor Lawrence"
+        assert item["player_id"] == _LAWRENCE
+        assert item["is_ruled_out"] is True
+        assert "Ruled Out" in item["event_flags"]
+
+    def test_stale_cross_attributed_flag_is_not_shown(
+        self, attribution_data: Path
+    ) -> None:
+        item = _feed_by_doc(player_id=_EWERS)["doc-ewers"]
+        assert item["player_name"] == "Quinn Ewers"
+        assert item["is_ruled_out"] is False
+        assert "Ruled Out" not in item["event_flags"]
+
+    def test_unresolved_name_shows_no_status_badge(
+        self, attribution_data: Path
+    ) -> None:
+        item = _feed_by_doc()["doc-report"]
+        assert item["player_name"] not in ("Lions' Jahmyr", "Rams' Myles")
+        assert item["is_questionable"] is False
+        assert "Questionable" not in item["event_flags"]
+        assert item["source"] == "rss_cbs_nfl"
+        assert item["published_at"] == "2026-12-19T05:29:27+00:00"
+
+    def test_unresolved_signal_alone_never_carries_status(self) -> None:
+        from web.api.services import news_service
+
+        rec = _rule_signal("d", "Lions' Jahmyr", None, "x", is_questionable=True)
+        with patch.object(news_service, "_player_id_team_map", return_value={}):
+            item = news_service._build_news_item_from_silver(rec)
+        assert item["is_questionable"] is False
+        assert item["event_flags"] == []
+        assert item["team"] is None
+
+    def test_team_is_the_players_team_not_the_opponent(
+        self, attribution_data: Path
+    ) -> None:
+        feed = _feed_by_doc()
+        assert feed["doc-ewers"]["team"] == "JAX"
+        assert feed["doc-fix"]["team"] == "JAX"
+
+    def test_correction_article_carries_returning_not_old_flag(
+        self, attribution_data: Path
+    ) -> None:
+        item = _feed_by_doc()["doc-fix"]
+        assert item["player_id"] == _LAWRENCE
+        assert item["is_returning"] is True
+        assert item["is_ruled_out"] is False
+        assert "Ruled Out" not in item["event_flags"]
+
+    def test_alerts_drop_gold_status_no_silver_signal_supports(
+        self, attribution_data: Path
+    ) -> None:
+        from web.api.services import news_service
+
+        gold = pd.concat(
+            [
+                _make_gold_sentiment_df(
+                    player_id=_EWERS,
+                    player_name="Quinn Ewers",
+                    sentiment_multiplier=0.0,
+                    is_ruled_out=True,
+                    is_questionable=False,
+                ),
+                _make_gold_sentiment_df(
+                    player_id=_LAWRENCE,
+                    player_name="Trevor Lawrence",
+                    sentiment_multiplier=0.0,
+                    is_ruled_out=True,
+                    is_questionable=False,
+                ),
+            ],
+            ignore_index=True,
+        )
+        _write_gold_file(attribution_data, 2026, 15, gold)
+        alerts = {a["player_name"]: a for a in news_service.get_active_alerts(2026, 15)}
+        assert alerts["Trevor Lawrence"]["alert_type"] == "ruled_out"
+        # Ewers' only ruled-out came from Lawrence's clause; the zeroed
+        # multiplier is an artifact of that flag, so no alert at all.
+        assert "Quinn Ewers" not in alerts
