@@ -57,6 +57,7 @@ import sys
 import tempfile
 from typing import Optional
 
+import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
@@ -74,6 +75,7 @@ from projection_engine import (  # noqa: E402
 )
 from band_calibration import (  # noqa: E402
     BAND_SOURCE_COL,
+    FLAG_COL,
     apply_calibrated_bands,
     fit_band_offsets,
     load_completed_player_weeks,
@@ -343,18 +345,64 @@ def assert_ranges_valid(
         )
 
 
-def _fit_band_offsets_for(season: int, week: int, scoring: str) -> dict:
-    """Refit the week's band lines from the same settled history the Tuesday
-    run used (weeks strictly before ``week``). Empty dict when it cannot."""
+def _offsets_from_board(df: pd.DataFrame, tol: float = 0.02) -> dict:
+    """Recover each position's band lines from the board's own calibrated rows.
+
+    A calibrated band is ``points + a + b * points`` (floor clamped to
+    ``[0, points]``), so the rows the Tuesday run calibrated at full health lie
+    on two lines per position. Reading the lines back off the board reuses the
+    exact fit that produced it; refitting from history at refresh time can
+    differ when the history files have changed since Tuesday. A position is
+    returned only when both lines reproduce its rows within ``tol``.
+    """
+    need = {"position", "projected_points", "projected_floor", "projected_ceiling"}
+    if df.empty or not need.issubset(df.columns):
+        return {}
+    ok = pd.to_numeric(df["projected_points"], errors="coerce") > 0
+    if BAND_SOURCE_COL in df.columns:
+        ok &= df[BAND_SOURCE_COL].eq("calibrated")
+    if "injury_multiplier" in df.columns:
+        ok &= (
+            pd.to_numeric(df["injury_multiplier"], errors="coerce").fillna(1.0).eq(1.0)
+        )
+    out: dict = {}
+    for pos, g in df[ok].groupby("position"):
+        pts = g["projected_points"].astype(float)
+        lines = []
+        for col, keep in (
+            (
+                "projected_floor",
+                (g["projected_floor"] > 0) & (g["projected_floor"] < pts),
+            ),
+            ("projected_ceiling", g["projected_ceiling"] > pts),
+        ):
+            x, y = pts[keep], (g[col].astype(float) - pts)[keep]
+            if len(x) < 3 or x.nunique() < 2:
+                break
+            b, a = np.polyfit(x, y, 1)
+            if (a + b * x - y).abs().max() > tol:
+                break
+            lines += [float(a), float(b)]
+        if len(lines) == 4:
+            out[str(pos)] = tuple(lines)
+    return out
+
+
+def _band_offsets_for(
+    board: pd.DataFrame, season: int, week: int, scoring: str
+) -> dict:
+    """Band lines for the refresh: read off the board where possible, else
+    refit from settled history (weeks strictly before ``week``)."""
     try:
-        return fit_band_offsets(
+        refit = fit_band_offsets(
             load_completed_player_weeks(
                 season, week, os.path.join(PROJECT_ROOT, "data"), scoring
             )
         )
     except Exception as exc:  # fail open: the refresh still publishes inactives
         print(f"::warning::Sunday refresh: band refit failed ({exc})")
-        return {}
+        refit = {}
+    return {**refit, **_offsets_from_board(board)}
 
 
 def _sync_ranges(
@@ -411,6 +459,10 @@ def _sync_ranges(
     if BAND_SOURCE_COL in out.columns:
         out.loc[refit, BAND_SOURCE_COL] = "calibrated"
         out.loc[ratio_rows, BAND_SOURCE_COL] = "uncalibrated_fallback"
+    if FLAG_COL in out.columns:
+        # mark_band_source() derives band_source from this flag: keep in step.
+        out.loc[refit, FLAG_COL] = True
+        out.loc[ratio_rows, FLAG_COL] = False
     if fresh.any():
         bands = add_floor_ceiling(out.loc[fresh])
         for c in cols:
@@ -1153,7 +1205,7 @@ def main() -> int:
 
         # Undo old multipliers and re-apply fresh ones
         refreshed, summary = _undo_and_reapply(
-            gold_df, injuries_df, _fit_band_offsets_for(season, week, scoring)
+            gold_df, injuries_df, _band_offsets_for(gold_df, season, week, scoring)
         )
 
         # Live players the undo step left at 0.0 take the consensus number,

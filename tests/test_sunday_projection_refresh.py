@@ -781,6 +781,45 @@ class TestRangesFollowRefresh(unittest.TestCase):
         again, _ = _undo_and_reapply(out, pd.DataFrame(), offsets)
         pd.testing.assert_frame_equal(out, again[out.columns])
 
+    def test_band_lines_are_read_back_off_the_board(self):
+        """The refresh reuses Tuesday's fit instead of refitting from history."""
+        from scripts.sunday_projection_refresh import _offsets_from_board
+
+        pts = pd.Series([8.0, 10.0, 12.0, 15.0, 20.0])
+        board = pd.DataFrame(
+            {
+                "position": "RB",
+                "projected_points": pts,
+                "projected_floor": (pts + (-2.0 - 0.3 * pts)).round(2),
+                "projected_ceiling": (pts + (9.0 + 0.25 * pts)).round(2),
+                "band_source": "calibrated",
+                "injury_multiplier": 1.0,
+            }
+        )
+        # A discounted row sits off the line (band fitted before the discount)
+        # and must not disturb the recovery.
+        board.loc[len(board)] = ["RB", 4.0, 3.0, 21.5, "calibrated", 0.4]
+        a_lo, b_lo, a_hi, b_hi = _offsets_from_board(board)["RB"]
+        self.assertAlmostEqual(a_lo, -2.0, 1)
+        self.assertAlmostEqual(b_lo, -0.3, 2)
+        self.assertAlmostEqual(a_hi, 9.0, 1)
+        self.assertAlmostEqual(b_hi, 0.25, 2)
+        # Not a line -> no offsets for the position.
+        board.loc[0, "projected_ceiling"] = 40.0
+        self.assertEqual(_offsets_from_board(board), {})
+
+    def test_band_flag_follows_band_source(self):
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        gold["band_calibration_flag"] = True
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Doubtful"), {})
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertFalse(row.band_calibration_flag)
+        out, _ = _undo_and_reapply(
+            gold, _inj_df("Active Player", "Doubtful"), {"QB": (-6.0, -0.3, 9.0, 0.25)}
+        )
+        self.assertTrue(out[out.player_id == "p1"].iloc[0].band_calibration_flag)
+
     def test_no_fitted_line_scales_and_marks_fallback(self):
         gold = self._gold()
         gold["band_source"] = "calibrated"

@@ -238,6 +238,7 @@ REQUIREMENTS: tuple = (
         committed=True,
         path_template="silver/defense/positional/season={season}",
         seasons=(CURRENT_SEASON,),
+        glob="**/opp_rankings_*.parquet",
         min_rows=32,
     ),
     # -- Gold: prod-serving output.
