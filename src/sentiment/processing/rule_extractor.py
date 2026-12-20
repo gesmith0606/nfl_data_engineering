@@ -97,6 +97,26 @@ logger = logging.getLogger(__name__)
 _PatternEntry = Tuple[re.Pattern, float, str, Dict[str, bool]]
 
 
+# Fixed-width lookbehinds rejecting a negated recovery phrase: "not
+# cleared", "not been cleared", "not been fully cleared", "isn't back".
+_NOT_NEGATED = "".join(
+    f"(?<!{re.escape(w)})"
+    for w in (
+        "not ",
+        "n't ",
+        "never ",
+        "not yet ",
+        "not been ",
+        "not fully ",
+        "yet to be ",
+        "not been fully ",
+        "not yet been ",
+        "n't been ",
+        "n't been fully ",
+    )
+)
+
+
 def _compile_patterns() -> List[_PatternEntry]:
     """Build the ordered list of pattern rules.
 
@@ -211,11 +231,14 @@ def _compile_patterns() -> List[_PatternEntry]:
         # Cleared to play / back in action. Anchored on explicit
         # play/protocol phrasing so "cleared waivers" (a transaction)
         # never fires it.
+        # Negated forms ("has still not been fully cleared to return",
+        # "isn't back in action") are excluded by the fixed-width
+        # lookbehinds in _NOT_NEGATED.
         (
-            r"\bcleared\s+(?:to\s+(?:play|return|practice)"
+            _NOT_NEGATED + r"\b(?:fully\s+)?cleared\s+(?:to\s+(?:play|return|practice)"
             r"|from\s+(?:the\s+)?(?:concussion\s+)?protocol)"
-            r"|\bcleared,?\s+(?:and\s+)?will\s+(?:start|play)"
-            r"|back\s+in\s+action",
+            r"|" + _NOT_NEGATED + r"\bcleared,?\s+(?:and\s+)?will\s+(?:start|play)"
+            r"|" + _NOT_NEGATED + r"\bback\s+in\s+action",
             0.4,
             {"is_returning": True},
         ),
@@ -470,15 +493,23 @@ _STATUS_FLAGS = frozenset(
 # sentence names more than one player, and a clause naming nobody is
 # merged back into the clause before it (so "Garrett listed as
 # questionable" stays whole), which keeps single-player sentences exactly
-# as they were. "and" is deliberately NOT a boundary: it joins subjects
-# ("Mahomes and Kelce were ruled out") as often as clauses, and that
-# sentence should stay ambiguous rather than be split wrongly.
+# as they were. A clause that ends right after its name ("Riq Woolen,"
+# / "Malik Nabers and") is a list item and shares the predicate of the
+# clause that follows ("Riq Woolen, Dallas Goedert ruled out").
+_CONNECTOR_WORDS = (
+    "after|while|as|with|but|because|since|when|whereas|although"
+    "|though|following|replacing|before|and"
+)
 _CLAUSE_BREAK = re.compile(
-    r"[;:,()\u2013\u2014]|\s-\s"
-    r"|\b(?:after|while|as|with|but|because|since|when|whereas|although"
-    r"|though|following|replacing|before)\b",
+    r"[;:,\u2013\u2014&]|\s-\s|\b(?:" + _CONNECTOR_WORDS + r")\b",
     re.IGNORECASE,
 )
+_CONNECTOR = re.compile(r"\b(?:" + _CONNECTOR_WORDS + r")\b", re.IGNORECASE)
+
+# What may follow a list item's name before the next clause: punctuation,
+# a conjunction, or a position abbreviation ("DT Peter Woods, OT Josh
+# Ezeudu inactive").
+_LIST_FILLER = re.compile(r"^(?:[\s,&]|\band\b|\bor\b|\b[A-Z]{1,4}\b)*$")
 
 # Team names / cities are not players. A candidate equal to a team alias
 # ("Jacksonville Jaguars", "Green Bay") or to the start of one ("Los
@@ -491,6 +522,43 @@ _TEAM_ALIAS_PREFIXES = frozenset(
 )
 
 _NAME_SUFFIXES = frozenset({"Jr", "Sr", "II", "III", "IV", "V"})
+
+# Team nicknames ("Bills", "Jaguars"): a candidate ending in one ("The
+# Bills", "Angeles Chargers") is a team reference, never a player.
+_TEAM_NICKNAMES = frozenset(
+    {alias.split()[-1] for alias in TEAM_NAME_TO_ABBR if len(alias.split()) > 1}
+    | {"Bucs"}
+)
+
+# Capitalised words that open a title-case run but are never a first name
+# ("The Patriots", "With Jahmyr Gibbs", "Monday Night Football").
+_LEADING_NON_NAMES = frozenset(
+    {
+        "The",
+        "With",
+        "Who",
+        "Why",
+        "How",
+        "When",
+        "After",
+        "Before",
+        "Is",
+        "Will",
+        "Report",
+        "Source",
+        "Sources",
+        "Week",
+        "Night",
+        "New",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+    }
+)
 
 # A Title-case word right after a clause break, read as that clause's
 # subject when it is not a known non-person word (see ``_other_mentions``).
@@ -546,6 +614,128 @@ def _is_sentence_end(text: str, i: int) -> bool:
     if ch == "." and i >= 1 and text[i - 1].isupper():
         return not (i == 1 or not text[i - 2].isalpha())
     return True
+
+
+def _mask_asides(sentence: str, keep: int) -> str:
+    """Blank out parenthetical asides, offsets preserved.
+
+    When ``keep`` falls inside an aside, everything EXCEPT that aside is
+    blanked instead, so a player named in a parenthetical only sees it.
+
+    Args:
+        sentence: One sentence.
+        keep: Offset of the mention being scored.
+
+    Returns:
+        A same-length copy of ``sentence`` with spaces over masked text.
+    """
+    spans: List[Tuple[int, int]] = []
+    stack: List[int] = []
+    for i, ch in enumerate(sentence):
+        if ch == "(":
+            stack.append(i)
+        elif ch == ")" and stack:
+            a = stack.pop()
+            if not stack:
+                spans.append((a, i + 1))
+    for a, b in spans:
+        if a <= keep < b:
+            return (
+                " " * a
+                + " "
+                + sentence[a + 1 : b - 1]
+                + " "
+                + " " * (len(sentence) - b)
+            )
+    chars = list(sentence)
+    for a, b in spans:
+        chars[a:b] = " " * (b - a)
+    return "".join(chars)
+
+
+def _anonymous_lead(lead: str) -> bool:
+    """Return True when a clause lead-in names no one who could own a status.
+
+    Capitalised words are allowed only when they are team names, status
+    leads, non-name openers or position abbreviations ("The Seahawks
+    ruled out right tackle", "Ruled out:"). Anything else may be an
+    unrecognised subject, so the lead-in's trigger is left unattributed.
+
+    Args:
+        lead: Text from the clause start to its first name.
+
+    Returns:
+        Whether a trigger in ``lead`` may go to the following name.
+    """
+    for word in re.findall(r"[A-Z][A-Za-z'\-]*", lead):
+        bare = _strip_possessive(word)
+        if (
+            bare in _TEAM_ALIASES
+            or bare in _LEADING_NON_NAMES
+            or bare in _STATUS_LEADS
+            or bare in _NOT_A_SUBJECT
+            or (bare.isupper() and len(bare) <= 4)
+        ):
+            continue
+        return False
+    return True
+
+
+def _starts_status_phrase(text: str, pos: int) -> bool:
+    """Return True when a status pattern matches starting at ``pos``.
+
+    Args:
+        text: Sentence text.
+        pos: Offset of a capitalised word.
+
+    Returns:
+        Whether the word opens a status phrase ("Questionable for Week
+        14", "Full participant", "Cleared to play").
+    """
+    return (
+        any(
+            regex.match(text, pos)
+            for regex, _s, _c, events in _PATTERNS
+            if any(events.get(f) for f in _STATUS_FLAGS)
+        )
+        or text[pos:].split(" ", 1)[0].rstrip(".,:;") in _STATUS_LEADS
+    )
+
+
+# Capitalised headline words that lead a status predicate rather than name
+# a subject ("Brock Purdy: Now questionable", "Mike Evans: Listed as
+# questionable", "Drew Lock: Lands on IR").
+_STATUS_LEADS = frozenset(
+    {
+        "Now",
+        "Listed",
+        "Officially",
+        "Deemed",
+        "Ready",
+        "Practices",
+        "Practicing",
+        "Cleared",
+        "Upgraded",
+        "Upgrades",
+        "Downgraded",
+        "Lands",
+        "Placed",
+        "Still",
+        "Avoids",
+        "Could",
+        "Expected",
+        "Out",
+        "Ruled",
+        "Questionable",
+        "Doubtful",
+        "Inactive",
+        "Active",
+        "Full",
+        "Limited",
+        "Returns",
+        "Back",
+    }
+)
 
 
 def _is_possessive(token: str) -> bool:
@@ -814,14 +1004,32 @@ class RuleExtractor:
                 break
             name = m.group(1)
             first = name.split(" ", 1)[0]
-            if _is_possessive(first) or _strip_possessive(first) in _TEAM_ALIASES:
-                # Not a first name: retry from the next word so the real
-                # name behind "Rams' Myles Garrett" is still found.
-                pos = m.start(1) + len(first) + 1
-                continue
+            bare_first = _strip_possessive(first)
+            prefix_like = (
+                _is_possessive(first)
+                or bare_first in _TEAM_ALIASES
+                or bare_first in _LEADING_NON_NAMES
+            )
+            if prefix_like:
+                next_word = m.start(1) + len(first) + 1
+                if _NAME_PATTERN.match(text, next_word):
+                    # A prefix of another name ("Rams' Myles Garrett",
+                    # "Jaguars Trevor Lawrence", "With Jahmyr Gibbs"):
+                    # retry from the next word.
+                    pos = next_word
+                    continue
+                if bare_first not in _TEAM_ALIASES or _is_possessive(first):
+                    # "The Patriots", "Kelce's Chiefs": not a name.
+                    pos = m.end(1)
+                    continue
+                # A city that is also a first name ("Dallas Goedert"): keep.
             pos = m.end(1)
             name = _strip_possessive(name)
-            if name in _TEAM_ALIASES or name in _TEAM_ALIAS_PREFIXES:
+            if (
+                name in _TEAM_ALIASES
+                or name in _TEAM_ALIAS_PREFIXES
+                or name.split()[-1] in _TEAM_NICKNAMES
+            ):
                 continue
             if name not in seen:
                 seen.add(name)
@@ -860,20 +1068,17 @@ class RuleExtractor:
     def _status_scopes(
         self, text: str, name: str, candidate_names: List[str]
     ) -> List[str]:
-        """Return the clause(s) in which a status event belongs to ``name``.
+        """Return the text slices in which a status event belongs to ``name``.
 
         For every sentence mentioning ``name``: when no other player is
         mentioned in that sentence the whole sentence is returned (the
-        pre-existing behaviour). Otherwise the sentence is split into
-        clauses on ``_CLAUSE_BREAK``; clauses naming no player are merged
-        into the previous clause (a leading one into the next), and the
-        clause holding this mention is returned only if it names no other
-        player. A clause naming two players ("Mahomes and Kelce were ruled
-        out") is ambiguous and contributes nothing: unknown beats wrong.
+        pre-existing behaviour). Otherwise ``_own_scope`` applies the
+        clause rule (see there).
 
-        Other players are recognised by full name or, as a bare surname
-        ("... after Lawrence was ruled out"), by the last name of another
-        candidate.
+        Other players are recognised by full name, by the bare surname of
+        another candidate ("... after Lawrence was ruled out"), or as a
+        capitalised word right after a connector ("starts after Lawrence").
+        Team names are never other players.
 
         Args:
             text: Combined title + body text.
@@ -893,9 +1098,9 @@ class RuleExtractor:
             if not mentions:
                 scopes.append(sentence)
                 continue
-            clause = self._own_clause(sentence, own, mentions)
-            if clause is not None:
-                scopes.append(clause)
+            scope = self._own_scope(sentence, own, mentions)
+            if scope:
+                scopes.append(scope)
         return scopes
 
     @staticmethod
@@ -904,8 +1109,8 @@ class RuleExtractor:
         own: Tuple[int, int],
         name: str,
         others: List[str],
-    ) -> List[int]:
-        """Start offsets of other players' mentions inside ``sentence``.
+    ) -> List[Tuple[int, int]]:
+        """Spans of other players' mentions inside ``sentence``.
 
         Args:
             sentence: One sentence of text.
@@ -914,89 +1119,134 @@ class RuleExtractor:
             others: The other candidate names in the document.
 
         Returns:
-            Sorted start offsets of mentions of any other player.
+            Sorted (start, end) spans of mentions of any other player.
         """
         own_surname = _surname(name)
         spans: List[Tuple[int, int]] = [own]
-        starts: List[int] = []
+        found: List[Tuple[int, int]] = []
 
-        def _overlaps(s: int, e: int) -> bool:
-            return any(s < oe and e > os_ for os_, oe in spans)
+        def _add(s: int, e: int) -> None:
+            if not any(s < oe and e > os_ for os_, oe in spans):
+                spans.append((s, e))
+                found.append((s, e))
 
         for other in sorted(others, key=len, reverse=True):
             for m in re.finditer(re.escape(other), sentence):
-                if not _overlaps(m.start(), m.end()):
-                    spans.append((m.start(), m.end()))
-                    starts.append(m.start())
+                _add(m.start(), m.end())
         for other in others:
             surname = _surname(other)
-            if not surname or surname == own_surname:
+            if (
+                not surname
+                or surname == own_surname
+                or surname in _TEAM_ALIASES
+                or surname in _TEAM_NICKNAMES
+            ):
                 continue
             for m in re.finditer(r"\b" + re.escape(surname) + r"\b", sentence):
-                if not _overlaps(m.start(), m.end()):
-                    spans.append((m.start(), m.end()))
-                    starts.append(m.start())
-        # A capitalised word opening a clause ("... after Lawrence was
-        # ruled out") is another subject even when that player was never
-        # named in full, so it was not a candidate.
-        for brk in _CLAUSE_BREAK.finditer(sentence):
-            if brk.group(0) in "()":
-                continue  # "Kelce (Achilles) ruled out": a note, not a subject
+                _add(m.start(), m.end())
+        # A capitalised word right after a connector ("... after Lawrence
+        # was ruled out") is another subject even when that player was
+        # never named in full. Only connector WORDS qualify: after a colon
+        # or comma a capital usually opens a predicate ("Deebo Samuel:
+        # Questionable for Week 14"), and a word that itself starts a
+        # status phrase is never a subject.
+        for brk in _CONNECTOR.finditer(sentence):
             m = _CLAUSE_SUBJECT.match(sentence, brk.end())
             if m is None:
                 continue
             word = _strip_possessive(m.group(1))
-            if word in _NOT_A_SUBJECT or word in _TEAM_ALIASES:
+            if (
+                word in _NOT_A_SUBJECT
+                or word in _TEAM_ALIASES
+                or word in _LEADING_NON_NAMES
+                or _starts_status_phrase(sentence, m.start(1))
+            ):
                 continue
-            if not _overlaps(m.start(1), m.end(1)):
-                spans.append((m.start(1), m.end(1)))
-                starts.append(m.start(1))
-        return sorted(starts)
+            _add(m.start(1), m.end(1))
+        return sorted(found)
 
     @staticmethod
-    def _own_clause(
-        sentence: str, own: Tuple[int, int], other_starts: List[int]
-    ) -> Optional[str]:
-        """Return the clause holding the scored mention, or None if shared.
+    def _own_scope(
+        sentence: str, own: Tuple[int, int], others: List[Tuple[int, int]]
+    ) -> str:
+        """Text in which a status trigger belongs to the scored mention.
+
+        Rule, for a sentence naming several players:
+
+        * A parenthetical is an aside: a mention outside it ignores the
+          aside's text and names ("Trevor Lawrence (backup: Quinn Ewers)
+          ruled out" -> Lawrence); a mention inside it sees only the aside.
+        * The rest is split into clauses on ``_CLAUSE_BREAK``; a clause
+          naming nobody joins the clause before it.
+        * Within a clause, a trigger belongs to the nearest name BEFORE it,
+          so the scope runs from this mention to the next name in the
+          clause ("Mike Macdonald confirms Jadarian Price is out" -> Price).
+          A trigger before every name in its clause belongs to no one.
+        * A clause with nothing but list filler after its last name
+          ("Riq Woolen," / "Malik Nabers and") is a list item: its last
+          name shares the predicate of the next non-list clause.
 
         Args:
             sentence: One sentence naming several players.
             own: (start, end) of the scored player's mention.
-            other_starts: Start offsets of other players' mentions.
+            others: Spans of other players' mentions.
 
         Returns:
-            The clause text, or None when another player shares it.
+            The scope text (blank-padded where asides were masked), or an
+            empty string when nothing can be attributed to this mention.
         """
-        cuts = [0] + [m.start() for m in _CLAUSE_BREAK.finditer(sentence)]
-        cuts.append(len(sentence))
-        # (start, end, own_count, other_count) per raw segment
-        segments = []
+        view = _mask_asides(sentence, own[0])
+        mentions = sorted([own] + [sp for sp in others if not view[sp[0]].isspace()])
+        cuts = [0] + [m.start() for m in _CLAUSE_BREAK.finditer(view)]
+        cuts.append(len(view))
+
+        clauses: List[List[Any]] = []  # [start, end, [mention spans]]
+        pending: Optional[int] = None
         for a, b in zip(cuts, cuts[1:]):
             if a == b:
                 continue
-            own_n = 1 if a <= own[0] < b else 0
-            other_n = sum(1 for s in other_starts if a <= s < b)
-            segments.append([a, b, own_n, other_n])
-
-        clauses: List[List[int]] = []
-        pending_start: Optional[int] = None
-        for seg in segments:
-            named = seg[2] or seg[3]
-            if not named:
+            inside = [sp for sp in mentions if a <= sp[0] < b]
+            if not inside:
                 if clauses:
-                    clauses[-1][1] = seg[1]
-                elif pending_start is None:
-                    pending_start = seg[0]
+                    clauses[-1][1] = b
+                elif pending is None:
+                    pending = a
                 continue
-            if pending_start is not None:
-                seg[0] = pending_start
-                pending_start = None
-            clauses.append(seg)
+            if pending is not None:
+                a, pending = pending, None
+            clauses.append([a, b, inside])
 
-        for a, b, own_n, other_n in clauses:
-            if own_n:
-                return None if other_n else sentence[a:b]
-        return None
+        def _is_list_item(clause: List[Any]) -> bool:
+            tail = view[clause[2][-1][1] : clause[1]]
+            return bool(_LIST_FILLER.match(tail))
+
+        for i, (a, b, inside) in enumerate(clauses):
+            if own not in inside:
+                continue
+            start = own[0]
+            if inside[0] == own:
+                # First name of its clause: a trigger before it in the
+                # clause is its own ("The Seahawks ruled out Abraham
+                # Lucas"), back through a list it closes ("... Lucas and
+                # cornerback Nehemiah Pritchett"), when that lead-in names
+                # no unknown subject.
+                k = i
+                while k > 0 and _is_list_item(clauses[k - 1]):
+                    k -= 1
+                lead = view[clauses[k][0] : clauses[k][2][0][0]]
+                if _anonymous_lead(lead):
+                    start = clauses[k][0]
+            later = [sp for sp in inside if sp[0] > own[0]]
+            if later:
+                return view[start : later[0][0]]
+            end = b
+            j = i
+            while j < len(clauses) and _is_list_item(clauses[j]):
+                j += 1
+                if j < len(clauses):
+                    end = clauses[j][1]
+            return view[start:end]
+        return ""
 
     def _find_matches(self, text: str) -> List[Tuple[float, str, Dict[str, bool]]]:
         """Find all pattern matches in the text.

@@ -1394,6 +1394,15 @@ class SentimentPipeline:
         records: List[Dict[str, Any]] = []
         for signal in signals:
             player_id = self.resolver.resolve(signal.player_name)
+            if player_id is None and signal.player_name:
+                # Same rule as _process_doc: an unresolvable person-name
+                # ("Lions' Jahmyr", "Jacksonville Jaguars") is extractor
+                # noise, not a signal, and must not reach Silver.
+                logger.debug(
+                    "Dropped unresolvable subject '%s' — not an NFL player",
+                    signal.player_name,
+                )
+                continue
             record = self._build_silver_record(
                 doc=doc,
                 signal=signal,

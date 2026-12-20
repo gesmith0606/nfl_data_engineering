@@ -470,12 +470,38 @@ class TestClauseAttribution(unittest.TestCase):
         )
         self.assertFalse(getattr(by_name.get("Quinn Ewers"), "is_ruled_out", False))
 
-    def test_shared_clause_is_left_unattributed(self) -> None:
-        """Two players in one clause: unknown beats a guess."""
+    def test_coordinated_subjects_share_the_predicate(self) -> None:
+        """'A and B were ruled out' / 'A, B ruled out': both are out."""
+        for body in (
+            "Patrick Mahomes and Travis Kelce were ruled out.",
+            "Patrick Mahomes, Travis Kelce ruled out.",
+        ):
+            by_name = self._by_name({"title": "x", "body_text": body})
+            for name in ("Patrick Mahomes", "Travis Kelce"):
+                self.assertTrue(by_name[name].is_ruled_out, body)
+
+    def test_team_subject_ruling_out_a_list_of_players(self) -> None:
+        by_name = self._by_name(
+            {
+                "title": "Seahawks rule out two, list DT Jarran Reed as doubtful",
+                "body_text": (
+                    "The Seahawks ruled out right tackle Abraham Lucas (ankle) "
+                    "and cornerback Nehemiah Pritchett (hamstring) for Sunday's "
+                    "game against the Giants."
+                ),
+            }
+        )
+        self.assertTrue(by_name["Abraham Lucas"].is_ruled_out)
+        self.assertTrue(by_name["Nehemiah Pritchett"].is_ruled_out)
+
+    def test_lead_in_naming_an_unknown_subject_is_left_unattributed(self) -> None:
+        """'Reporter Smith ruled out ...' style lead-in: unknown beats a guess."""
         by_name = self._by_name(
             {
                 "title": "x",
-                "body_text": "Patrick Mahomes and Travis Kelce were ruled out.",
+                "body_text": (
+                    "Per Schefter ruled out: Patrick Mahomes; Travis Kelce will start."
+                ),
             }
         )
         for name in ("Patrick Mahomes", "Travis Kelce"):
@@ -497,6 +523,100 @@ class TestClauseAttribution(unittest.TestCase):
         denied = self.extractor.misattributed_status(self.EWERS_DOC)
         self.assertIn("is_ruled_out", denied.get("Quinn Ewers", frozenset()))
         self.assertNotIn("Trevor Lawrence", denied)
+
+
+_STATUS = (
+    "is_ruled_out",
+    "is_inactive",
+    "is_questionable",
+    "is_suspended",
+    "is_returning",
+    "is_activated",
+)
+
+
+class TestAttributionRegressions(unittest.TestCase):
+    """Real committed headlines that an earlier version of the clause rule
+    broke (Codex review of fix/news-injury-attribution)."""
+
+    def setUp(self) -> None:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        self.extractor = RuleExtractor()
+
+    def _by_name(self, title: str, body: str = "") -> dict:
+        """Signals by name; also asserts the read-time re-check agrees."""
+        doc = {"title": title, "body_text": body}
+        by_name = {s.player_name: s for s in self.extractor.extract(doc)}
+        denied = self.extractor.misattributed_status(doc)
+        for name, signal in by_name.items():
+            held = {f for f in _STATUS if getattr(signal, f)}
+            self.assertFalse(held & denied.get(name, frozenset()), (title, name))
+        return by_name
+
+    def test_team_nickname_is_not_another_players_surname(self) -> None:
+        by_name = self._by_name(
+            "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+            "The Bills will be without Greg Rousseau on Sunday.",
+        )
+        self.assertTrue(by_name["Greg Rousseau"].is_inactive)
+        self.assertNotIn("The Bills", by_name)
+
+    def test_status_after_headline_colon(self) -> None:
+        by_name = self._by_name(
+            "Deebo Samuel: Questionable for Week 14",
+            "Nick Wagoner of ESPN reports Samuel is questionable.",
+        )
+        self.assertTrue(by_name["Deebo Samuel"].is_questionable)
+        by_name = self._by_name(
+            "Jordan Addison: Full participant in Tuesday's walkthrough"
+        )
+        self.assertTrue(by_name["Jordan Addison"].is_returning)
+
+    def test_negated_clearance_is_not_returning(self) -> None:
+        doc = {
+            "title": "Michael Penix update",
+            "body_text": "Michael Penix has still not been fully cleared to return.",
+        }
+        for s in self.extractor.extract(doc):
+            self.assertFalse(s.is_returning)
+
+    def test_city_first_name_is_a_player(self) -> None:
+        by_name = self._by_name(
+            "Dallas Goedert ruled out, won't return vs. Seahawks on Saturday"
+        )
+        self.assertTrue(by_name["Dallas Goedert"].is_ruled_out)
+
+    def test_parenthetical_player_does_not_take_the_outer_predicate(self) -> None:
+        by_name = {
+            s.player_name: s
+            for s in self.extractor.extract(
+                {
+                    "title": "Trevor Lawrence (backup: Quinn Ewers) ruled out for Sunday",
+                    "body_text": "",
+                }
+            )
+        }
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        self.assertFalse(getattr(by_name.get("Quinn Ewers"), "is_ruled_out", False))
+
+    def test_list_headlines_keep_every_player(self) -> None:
+        by_name = self._by_name("Riq Woolen, Dallas Goedert ruled out for Eagles")
+        self.assertTrue(by_name["Riq Woolen"].is_ruled_out)
+        self.assertTrue(by_name["Dallas Goedert"].is_ruled_out)
+        by_name = self._by_name(
+            "NY Giants news: Cam Skattebo out Sunday, Malik Nabers and Abdul "
+            "Carter questionable, more"
+        )
+        self.assertTrue(by_name["Malik Nabers"].is_questionable)
+        self.assertTrue(by_name["Abdul Carter"].is_questionable)
+        self.assertFalse(getattr(by_name.get("Cam Skattebo"), "is_questionable", False))
+        by_name = self._by_name(
+            "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night"
+        )
+        self.assertTrue(by_name["Mike Evans"].is_questionable)
+        self.assertFalse(by_name["Mike Evans"].is_ruled_out)
+        self.assertTrue(by_name["Deommodore Lenoir"].is_ruled_out)
 
 
 class TestNameCandidates(unittest.TestCase):

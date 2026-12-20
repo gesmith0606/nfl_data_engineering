@@ -424,9 +424,7 @@ def test_claude_primary_run_writes_envelope_with_is_claude_primary_flag(
             "source_excerpt": "Bears hire new offensive coordinator.",
         },
     ]
-    _register_fixture_sha_for_batch(
-        fake, pipeline._extractor, items, response
-    )
+    _register_fixture_sha_for_batch(fake, pipeline._extractor, items, response)
 
     result = pipeline.run(season=2025, week=17, dry_run=False)
 
@@ -649,6 +647,35 @@ def test_batch_failure_falls_back_to_rule_per_doc(
         envelope = json.loads(files[0].read_text())
         for rec in envelope["records"]:
             assert rec["extractor"] == "rule"
+
+
+def test_rule_fallback_drops_unresolvable_names(
+    hermetic_tmp_tree: Path,
+    fake_resolver: Any,
+) -> None:
+    """The per-doc rule fallback must not write names that do not resolve.
+
+    Same rule as the legacy ``_process_doc`` path: the week 13-15 2026
+    Silver files carried "Jacksonville Jaguars" / "Lions' Jahmyr" records
+    with ``player_id=None`` because only this path kept them.
+    """
+    from src.sentiment.processing.pipeline import SentimentPipeline
+
+    pipeline = SentimentPipeline(
+        extractor_mode="claude_primary",
+        claude_client=FakeClaudeClient(strict=True),
+        resolver=fake_resolver,
+    )
+    doc = {
+        "external_id": "doc-B",
+        "title": "Patrick Mahomes ruled out",
+        "body_text": "Unknown Player was ruled out. Patrick Mahomes ruled out.",
+    }
+    records = pipeline._fallback_per_doc(doc, "rss", 2026, 15)
+    names = {r["player_name"] for r in records}
+    assert "Patrick Mahomes" in names
+    assert "Unknown Player" not in names
+    assert all(r["player_id"] for r in records)
 
 
 def test_legacy_auto_mode_run_does_not_set_is_claude_primary(
