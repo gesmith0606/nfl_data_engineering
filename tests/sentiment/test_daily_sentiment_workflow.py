@@ -105,6 +105,27 @@ def test_run_step_keeps_existing_env_keys(workflow_doc: dict) -> None:
     assert "ENABLE_LLM_ENRICHMENT" in env
 
 
+def test_run_step_passes_subscription_token(workflow_doc: dict) -> None:
+    """The Claude Code CLI backend gets its token from a secret, not a literal."""
+    run_step = _step_named(workflow_doc, "Run daily sentiment pipeline")
+    env = run_step.get("env", {})
+    assert env.get("CLAUDE_CODE_OAUTH_TOKEN") == (
+        "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"
+    )
+
+
+def test_claude_cli_installed_only_when_enrichment_on(workflow_doc: dict) -> None:
+    """The pinned CLI install runs before the pipeline and only behind the flag."""
+    steps = workflow_doc["jobs"]["sentiment"]["steps"]
+    names = [s.get("name") for s in steps]
+    install = _step_named(workflow_doc, "Install Claude Code CLI")
+    assert install["if"] == "vars.ENABLE_LLM_ENRICHMENT == 'true'"
+    assert "@anthropic-ai/claude-code@2.1.170" in install["run"]
+    assert names.index("Install Claude Code CLI") < names.index(
+        "Run daily sentiment pipeline"
+    )
+
+
 def test_health_step_logs_extractor_mode(
     workflow_text: str, workflow_doc: dict
 ) -> None:

@@ -308,6 +308,7 @@ def test_api_key_missing_critical_when_enrichment_enabled(monkeypatch):
     """SANITY-07: env flag on but key unset must CRITICAL-block the gate."""
     monkeypatch.setenv("ENABLE_LLM_ENRICHMENT", "true")
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("CLAUDE_CODE_OAUTH_TOKEN", raising=False)
 
     criticals, warnings = sanity._assert_api_key_when_enrichment_enabled()
 
@@ -326,6 +327,25 @@ def test_api_key_ok_when_enrichment_disabled(monkeypatch):
     """SANITY-07: when flag off, key presence is irrelevant -> no criticals."""
     monkeypatch.setenv("ENABLE_LLM_ENRICHMENT", "false")
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+
+    criticals, warnings = sanity._assert_api_key_when_enrichment_enabled()
+
+    assert criticals == []
+    assert warnings == []
+
+
+# --- Test 8b: subscription token alone satisfies SANITY-07 ----------------
+
+
+def test_api_key_ok_when_only_oauth_token_set(monkeypatch):
+    """SANITY-07: CLAUDE_CODE_OAUTH_TOKEN alone is a valid LLM credential.
+
+    The gate checks credentials, not the claude binary (deploy-web's runner
+    never installs the CLI).
+    """
+    monkeypatch.setenv("ENABLE_LLM_ENRICHMENT", "true")
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("CLAUDE_CODE_OAUTH_TOKEN", "test-token-not-real")
 
     criticals, warnings = sanity._assert_api_key_when_enrichment_enabled()
 

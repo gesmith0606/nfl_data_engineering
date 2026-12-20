@@ -32,6 +32,11 @@ from typing import (
     runtime_checkable,
 )
 
+from src.sentiment.processing.claude_cli_client import (
+    ClaudeCliClient,
+    claude_cli_available,
+)
+
 logger = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
@@ -593,16 +598,23 @@ class ClaudeExtractor:
     # ------------------------------------------------------------------
 
     def _build_client(self) -> Optional[Any]:
-        """Create the Anthropic client if the API key is available.
+        """Create a Claude client from the environment.
+
+        A subscription token (``CLAUDE_CODE_OAUTH_TOKEN``) with the
+        ``claude`` CLI installed wins and yields a ``ClaudeCliClient``;
+        otherwise ``ANTHROPIC_API_KEY`` yields the SDK client.
 
         Returns:
-            An ``anthropic.Anthropic`` client instance, or None if the key
-            is absent or the SDK is not importable.
+            A ``ClaudeCliClient`` or ``anthropic.Anthropic`` instance, or None
+            if no backend is configured or the SDK is not importable.
         """
+        if claude_cli_available():
+            return ClaudeCliClient()
         api_key = os.environ.get("ANTHROPIC_API_KEY")
         if not api_key:
             logger.warning(
-                "ClaudeExtractor: ANTHROPIC_API_KEY not set. "
+                "ClaudeExtractor: neither CLAUDE_CODE_OAUTH_TOKEN (with the "
+                "claude CLI installed) nor ANTHROPIC_API_KEY is set. "
                 "Extraction will be skipped for all documents."
             )
             return None
@@ -1156,7 +1168,8 @@ class ClaudeExtractor:
         if self._client is None:
             logger.warning(
                 "ClaudeExtractor.extract_batch_primary: no client available "
-                "(ANTHROPIC_API_KEY unset and no DI-injected client). "
+                "(no CLAUDE_CODE_OAUTH_TOKEN+claude CLI, no ANTHROPIC_API_KEY, "
+                "and no DI-injected client). "
                 "Returning empty result."
             )
             return {}, []

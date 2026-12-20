@@ -15,3 +15,15 @@ def _isolate_llm_cost_ledger(tmp_path_factory, monkeypatch):
     throwaway ledger unless it passes its own ``base_dir``.
     """
     monkeypatch.setenv("LLM_COST_LOG_DIR", str(tmp_path_factory.mktemp("llm_costs")))
+
+
+@pytest.fixture(autouse=True)
+def _no_claude_subscription_token(monkeypatch):
+    """Never let a developer's exported subscription token reach a test.
+
+    With ``CLAUDE_CODE_OAUTH_TOKEN`` set and ``claude`` on PATH, the sentiment
+    clients build a ``ClaudeCliClient``, so tests that only unset
+    ``ANTHROPIC_API_KEY`` to force the rule path would start real
+    ``claude -p`` calls. Tests that need the token set it themselves.
+    """
+    monkeypatch.delenv("CLAUDE_CODE_OAUTH_TOKEN", raising=False)

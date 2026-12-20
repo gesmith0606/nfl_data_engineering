@@ -88,12 +88,31 @@ jobs:
         run: python scripts/resolve_pipeline_week.py
 
       # ----------------------------------------------------------------
+      # 3c. Claude Code CLI for the subscription-token LLM backend. Only
+      #     installed when LLM enrichment is on; pinned so the flag set the
+      #     sandboxed `claude -p` call relies on (no tools/MCP/settings,
+      #     see src/sentiment/processing/claude_cli_client.py) stays valid.
+      # ----------------------------------------------------------------
+      - name: Set up Node.js (Claude Code CLI)
+        if: vars.ENABLE_LLM_ENRICHMENT == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 20
+
+      - name: Install Claude Code CLI
+        if: vars.ENABLE_LLM_ENRICHMENT == 'true'
+        run: npm install -g @anthropic-ai/claude-code@2.1.170
+
+      # ----------------------------------------------------------------
       # 4. Run pipeline
-      # ANTHROPIC_API_KEY is OPTIONAL per D-06 (phase 61 CONTEXT):
-      # - Missing key = rule-based extraction only (model path uses rule signals).
-      # - Present key = optional website enrichment (Plan 06), gated by
+      # LLM credentials are OPTIONAL per D-06 (phase 61 CONTEXT). Two backends:
+      # - CLAUDE_CODE_OAUTH_TOKEN (Claude subscription, run through the
+      #   `claude -p` CLI installed above) — preferred when set.
+      # - ANTHROPIC_API_KEY (Anthropic SDK, billed per token) — fallback.
+      # - Neither = rule-based extraction only (model path uses rule signals).
+      # - Either = optional LLM extraction/enrichment, gated by the
       #   ENABLE_LLM_ENRICHMENT env var (default false).
-      # - The pipeline NEVER fails because this key is missing.
+      # - The pipeline NEVER fails because a credential is missing.
       #
       # D-04 feature flag: ENABLE_LLM_ENRICHMENT is read from a repo variable
       # (Settings → Secrets and variables → Actions → Variables tab) and
@@ -110,6 +129,7 @@ jobs:
       # ----------------------------------------------------------------
       - name: Run daily sentiment pipeline
         env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ENABLE_LLM_ENRICHMENT: ${{ vars.ENABLE_LLM_ENRICHMENT || 'false' }}
           # Phase 71 LLM-02: route the SentimentPipeline to the batched

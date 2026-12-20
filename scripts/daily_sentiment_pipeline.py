@@ -10,7 +10,8 @@ Orchestrates the full sentiment pipeline (5 sources + 4 processing steps):
 5. Ingest from Pro Football Talk RSS (NEW in 61-04)
 6. Extract signals (rule-based ALWAYS runs per D-06; Claude is optional)
 6.5. LLM Enrichment (OPTIONAL per D-04; only when ENABLE_LLM_ENRICHMENT=true
-     AND ANTHROPIC_API_KEY is set; writes signals_enriched sidecar files)
+     AND CLAUDE_CODE_OAUTH_TOKEN (+ claude CLI) or ANTHROPIC_API_KEY is
+     set; writes signals_enriched sidecar files)
 7. Aggregate player-level sentiment
 8. Aggregate team-level sentiment
 
@@ -362,7 +363,8 @@ def _run_extraction(season: int, week: int, dry_run: bool, verbose: bool) -> Ste
         extractor_type = type(pipeline.extractor).__name__
         if isinstance(pipeline.extractor, RuleExtractor):
             logger.info(
-                "Event-only path: ANTHROPIC_API_KEY unset, using "
+                "Event-only path: no LLM backend (CLAUDE_CODE_OAUTH_TOKEN "
+                "or ANTHROPIC_API_KEY), using "
                 "RuleExtractor (rule-first per D-06)"
             )
         else:
@@ -394,8 +396,9 @@ def _run_extraction(season: int, week: int, dry_run: bool, verbose: bool) -> Ste
             sentinel_msg = (
                 "claude_primary extraction produced ZERO successful Claude "
                 f"calls ({result.claude_failed_count}/{result.processed_count} "
-                "docs fell back to rules). Check ANTHROPIC_API_KEY validity "
-                "and the Anthropic account credit balance — the pipeline is "
+                "docs fell back to rules). Check CLAUDE_CODE_OAUTH_TOKEN / "
+                "ANTHROPIC_API_KEY validity and the subscription usage limit "
+                "or Anthropic account credit balance — the pipeline is "
                 "fail-open and will keep reporting success without this "
                 "warning."
             )
@@ -412,7 +415,8 @@ def _run_extraction(season: int, week: int, dry_run: bool, verbose: bool) -> Ste
             logger.warning(
                 "Extraction ran RULE-ONLY on %d docs: keyword matching, no "
                 "language understanding. Set ENABLE_LLM_ENRICHMENT=true with "
-                "a funded ANTHROPIC_API_KEY for comprehension-grade signal.",
+                "CLAUDE_CODE_OAUTH_TOKEN (claude CLI) or a funded "
+                "ANTHROPIC_API_KEY for comprehension-grade signal.",
                 _processed,
             )
             step.detail += " [rule-only: keyword-grade signal]"
@@ -456,12 +460,15 @@ def _run_llm_enrichment(
     step = StepResult(name="LLM Enrichment")
     t0 = time.monotonic()
 
-    # Never log the key value — only its presence (T-61-06-01).
-    key_present = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    # Never log a credential value — only backend availability (T-61-06-01).
+    from src.sentiment.processing.claude_cli_client import llm_backend_available
+
+    backend_present = llm_backend_available()
     logger.info(
-        "LLM Enrichment: enabled=%s, API key present=%s",
+        "LLM Enrichment: enabled=%s, LLM backend (subscription token or API "
+        "key) present=%s",
         enabled,
-        key_present,
+        backend_present,
     )
 
     if not enabled:

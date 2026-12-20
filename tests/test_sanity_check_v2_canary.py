@@ -322,6 +322,7 @@ def test_canary_detects_all_six_regressions(tmp_path, monkeypatch):
     # --- Regression #5 env trigger: ENABLE_LLM_ENRICHMENT=true, key missing -
     monkeypatch.setenv("ENABLE_LLM_ENRICHMENT", "true")
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("CLAUDE_CODE_OAUTH_TOKEN", raising=False)
 
     # --- Run all relevant checks ---------------------------------------------
     with patch.object(
