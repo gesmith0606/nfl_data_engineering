@@ -14,7 +14,10 @@ import { TEAM_FULL_NAMES, getTeamFullName } from '@/lib/nfl/team-meta';
 import {
   buildLeagueContextPrompt,
   parseAdvisorLeagues,
-  type AdvisorLeague
+  type AdvisorLeague,
+  buildFocusPrompt,
+  describeBasisChanges,
+  parseAdvisorFocus
 } from './league-context';
 import { projectionToolStatus } from '@/lib/nfl/projection-status';
 
@@ -204,6 +207,30 @@ async function resolvePlayerId(
   return { player_id: match.player_id, player_name: match.player_name };
 }
 
+type LeagueDecisionPayload = {
+  available: boolean;
+  message: string | null;
+  basis: {
+    key: string;
+    season: number;
+    week: number | null;
+    roster_snapshot: string;
+    scoring_hash: string;
+    board_file: string | null;
+    data_timestamp: string | null;
+    source: string;
+    decision_rule: string;
+    missing_inputs: string[];
+    fallback_reason: string | null;
+  };
+  player: Record<string, unknown> | null;
+  bid: { available: boolean; amount: number | null; reason: string };
+  capabilities: {
+    platform: string;
+    capabilities: Array<{ feature: string; status: string; detail: string }>;
+  };
+};
+
 export async function POST(req: Request) {
   // Premium gate: the advisor UI is behind PremiumGuard, but this route is
   // what actually spends LLM tokens — enforce the same server-side verdict
@@ -227,9 +254,9 @@ export async function POST(req: Request) {
       }
     );
 
-  let body: { messages: UIMessage[]; leagues?: unknown };
+  let body: { messages: UIMessage[]; leagues?: unknown; focus?: unknown };
   try {
-    body = (await req.json()) as { messages: UIMessage[]; leagues?: unknown };
+    body = (await req.json()) as { messages: UIMessage[]; leagues?: unknown; focus?: unknown };
   } catch {
     return Response.json({ error: 'Invalid request.' }, { status: 400 });
   }
@@ -242,12 +269,20 @@ export async function POST(req: Request) {
   // Connected Sleeper leagues sent by the client (see use-persistent-chat).
   // Sanitized server-side; the first entry is the primary league.
   const leagues = parseAdvisorLeagues(body.leagues);
+  // What the user is looking at (selected league, week, player, comparison,
+  // and the shared decision result on screen) — see lib/nfl/advisor-focus.
+  const focus = parseAdvisorFocus(body.focus, leagues);
   // An explicit-but-unknown leagueId returns null (surfaced as noLeagueMessage)
-  // rather than silently substituting the primary league.
+  // rather than silently substituting the primary league. With no leagueId the
+  // league on screen wins over the first connected one.
   const resolveLeague = (leagueId?: string): AdvisorLeague | null => {
     if (leagueId) return leagues.find((l) => l.league_id === leagueId) ?? null;
+    if (focus.league_id) return leagues.find((l) => l.league_id === focus.league_id) ?? null;
     return leagues[0] ?? null;
   };
+  // The week on screen applies only to the league it was selected in.
+  const focusWeekFor = (league: AdvisorLeague): number | null =>
+    focus.league_id === league.league_id ? focus.week : null;
   const noLeagueMessage =
     'No Sleeper league is connected. Ask the user to connect their league at /dashboard/leagues, then try again.';
 
@@ -255,7 +290,7 @@ export async function POST(req: Request) {
 
   const result = streamText({
     model,
-    system: SYSTEM_PROMPT + buildLeagueContextPrompt(leagues),
+    system: SYSTEM_PROMPT + buildLeagueContextPrompt(leagues) + buildFocusPrompt(focus, leagues),
     messages: await convertToModelMessages(messages),
     stopWhen: stepCountIs(5),
     tools: {
@@ -1442,6 +1477,8 @@ export async function POST(req: Request) {
           });
           if (league.season) params.set('season', league.season);
           if (position) params.set('position', position);
+          const focusWeek = focusWeekFor(league);
+          if (horizon === 'week' && focusWeek) params.set('week', String(focusWeek));
           const result = await fastapiGet<WaiversPayload>(
             `/api/league/${encodeURIComponent(league.league_id)}/waivers?${params}`
           );
@@ -1494,6 +1531,70 @@ export async function POST(req: Request) {
             note: weekly
               ? `projected_points are league-scored projections for week ${data.week} of ${data.season} only.`
               : 'projected_season_points are season-long totals (research, not a this-week answer).'
+          };
+        }
+      }),
+
+      getMyDecision: tool({
+        description:
+          "The shared weekly decision result for the user's league — the same result My Week and Waiver Targets show. Use for 'would he start for me?' (pass player), 'why did this change?' and 'what would I bid?'. Returns the result's provenance (board, publication time, missing inputs, fallback), a start/sit verdict for the player, bid guidance (available=false when no calibrated bid exists — then say so, never invent an amount), the platform's unsupported features, and changes_since_viewed (what differs from the result the user saw on screen). Defaults to the league and week on screen.",
+        inputSchema: z.object({
+          leagueId: z
+            .string()
+            .optional()
+            .describe('Sleeper league_id — omit to use the league on screen'),
+          player: z
+            .string()
+            .max(80)
+            .optional()
+            .describe('Player name for a start/sit verdict'),
+          week: z
+            .number()
+            .int()
+            .min(1)
+            .max(18)
+            .optional()
+            .describe('NFL week — omit for the week on screen (or the current week)')
+        }),
+        execute: async ({ leagueId, player, week }) => {
+          const league = resolveLeague(leagueId);
+          if (!league) {
+            return { found: false, message: noLeagueMessage };
+          }
+          const params = new URLSearchParams({ user_id: league.user_id });
+          if (league.season) params.set('season', league.season);
+          const useWeek = week ?? focusWeekFor(league);
+          if (useWeek) params.set('week', String(useWeek));
+          const who = player ?? focus.player ?? undefined;
+          if (who) params.set('player', who);
+          const result = await fastapiGet<LeagueDecisionPayload>(
+            `/api/league/${encodeURIComponent(league.league_id)}/decision?${params}`
+          );
+          if (!result.ok) {
+            return { found: false, message: result.message };
+          }
+          const d = result.data;
+          const viewed = focus.league_id === league.league_id ? focus.viewed : null;
+          return {
+            found: true,
+            league_id: league.league_id,
+            league_name: league.league_name,
+            scoring_format: league.scoring_format_label,
+            available: d.available,
+            message: d.message,
+            week: d.basis.week,
+            season: d.basis.season,
+            basis: d.basis,
+            player: d.player,
+            bid: d.bid,
+            unsupported_features: d.capabilities.capabilities
+              .filter((c) => c.status !== 'supported')
+              .map((c) => ({ feature: c.feature, status: c.status, detail: c.detail })),
+            comparison: focus.comparison.length > 1 ? focus.comparison : null,
+            changes_since_viewed: viewed ? describeBasisChanges(viewed, d.basis) : null,
+            note: viewed
+              ? 'changes_since_viewed compares this result with the one on the user’s screen; per-player differences between the two are not stored.'
+              : 'No on-screen result to compare with; explain this result from its basis and the player verdict.'
           };
         }
       }),

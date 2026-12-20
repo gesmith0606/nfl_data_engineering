@@ -22,6 +22,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { nflSeasonYear } from '@/lib/nfl/season';
 import type { ReactNode } from 'react';
 import {
+  fetchLeagueCapabilities,
   fetchLeagueDraftPrep,
   fetchLeagueMyWeek,
   fetchLeagueOverview,
@@ -36,6 +37,7 @@ import {
   upsertConnectedLeague as upsertConnected,
   removeConnectedLeague as removeConnected
 } from '@/lib/nfl/connected-leagues';
+import { updateAdvisorFocus, viewedBasis } from '@/lib/nfl/advisor-focus';
 import { getPositionBadgeClass } from '@/lib/nfl/position-colors';
 import { DANGER_TEXT, SUCCESS_TEXT, WARN_TEXT } from '@/lib/nfl/semantic-colors';
 import { useInfobar, type InfobarContent } from '@/components/ui/infobar';
@@ -59,6 +61,8 @@ import {
 import type {
   BestAvailablePlayer,
   ConnectedLeague,
+  DecisionBasis,
+  PlatformCapabilities,
   DropCandidate,
   KeeperCandidate,
   LeagueDraftPrepResponse,
@@ -590,6 +594,11 @@ function LeagueHome({
   const [reportError, setReportError] = useState<string | null>(null);
   const [tab, setTab] = useState<'myweek' | 'report' | 'waivers'>('myweek');
 
+  // GX-01 answers about the league on screen, not just the first connected.
+  useEffect(() => {
+    updateAdvisorFocus({ league_id: league.league_id });
+  }, [league.league_id]);
+
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
@@ -742,9 +751,105 @@ function LeagueHome({
           {/* Waivers tab — owns its fetch so Retry / horizon switches don't
               reload the whole view */}
           {showTabs && tab === 'waivers' && <WaiversView league={league} />}
+
+          {/* Explicit platform limits: imported roster vs verified pool vs history */}
+          <PlatformCapabilitiesNote platform='sleeper' />
         </div>
       </DataLoadReveal>
     </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Shared decision provenance + platform capabilities
+// ---------------------------------------------------------------------------
+
+/** Where this week's answer came from: board, publication time, gaps and any
+ *  fallback. My Week, Waiver Targets and GX-01 share this result (one key). */
+export function DecisionBasisNote({ basis }: { basis?: DecisionBasis | null }) {
+  if (!basis) return null;
+  const unprojected = basis.missing_inputs.filter((m) => m.startsWith('projection:')).length;
+  const otherMissing = basis.missing_inputs.filter((m) => !m.startsWith('projection:'));
+  const published = basis.data_timestamp
+    ? basis.data_timestamp.replace('T', ' ').slice(0, 16)
+    : null;
+  return (
+    <div className='space-y-0.5 text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>
+      <p>
+        {basis.source === 'weekly_board'
+          ? `GIQ weekly board${published ? `, published ${published}` : ''}, re-scored for this league.`
+          : 'No weekly board for this week.'}
+        {unprojected > 0 &&
+          ` ${unprojected} of your players ${unprojected === 1 ? 'has' : 'have'} no weekly projection and ${unprojected === 1 ? 'is' : 'are'} left out.`}
+        {otherMissing.length > 0 && ` Missing: ${otherMissing.join(', ').replace(/_/g, ' ')}.`}
+      </p>
+      {basis.fallback_reason && <p className={WARN_TEXT}>{basis.fallback_reason}</p>}
+    </div>
+  );
+}
+
+const CAPABILITY_LABEL: Record<string, string> = {
+  supported: 'Supported',
+  partial: 'Partial',
+  unsupported: 'Not supported',
+  unknown: 'Unknown'
+};
+
+const FEATURE_LABEL: Record<string, string> = {
+  roster_import: 'Rosters',
+  free_agent_pool: 'Free-agent pool',
+  weekly_decisions: 'Weekly lineup & waivers',
+  transaction_history: 'Transaction history',
+  faab_budgets: 'FAAB budgets',
+  competition_demand: 'Rival demand',
+  bid_recommendation: 'Bid recommendation',
+  writes: 'Lineup / claim changes'
+};
+
+/** What the site can read for a platform. Unsupported features are listed,
+ *  and unknown rival demand is shown as unknown — never as zero. */
+export function PlatformCapabilitiesNote({ platform }: { platform: string }) {
+  const [caps, setCaps] = useState<PlatformCapabilities | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    fetchLeagueCapabilities()
+      .then((all) => {
+        if (!cancelled) setCaps(all.find((c) => c.platform === platform) ?? null);
+      })
+      .catch(() => {
+        if (!cancelled) setFailed(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [platform]);
+
+  if (failed) {
+    return (
+      <p className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>
+        Couldn&apos;t load what this site can read from {platform}; treat bids and rival demand as unknown.
+      </p>
+    );
+  }
+  if (!caps) return null;
+  return (
+    <details className='rounded-md border px-3 py-2 text-xs'>
+      <summary className='cursor-pointer font-medium text-muted-foreground'>
+        What this site can read from {platform === 'sleeper' ? 'Sleeper' : platform}
+      </summary>
+      <ul className='mt-2 space-y-1'>
+        {caps.capabilities.map((c) => (
+          <li key={c.feature} className='flex flex-wrap gap-x-2'>
+            <span className='font-medium'>{FEATURE_LABEL[c.feature] ?? c.feature}:</span>
+            <span className={c.status === 'supported' ? SUCCESS_TEXT : c.status === 'partial' || c.status === 'unknown' ? WARN_TEXT : DANGER_TEXT}>
+              {CAPABILITY_LABEL[c.status] ?? c.status}
+            </span>
+            <span className='text-muted-foreground'>{c.detail}</span>
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }
 
@@ -845,7 +950,13 @@ function MyWeekView({
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
     fetchLeagueMyWeek(league.league_id, league.user_id, seasonYear, week)
       .then((d) => {
-        if (!cancelled) setData(d);
+        if (cancelled) return;
+        setData(d);
+        updateAdvisorFocus({
+          league_id: league.league_id,
+          week: d.week ?? undefined,
+          basis: viewedBasis(d.basis)
+        });
       })
       .catch((err: unknown) => {
         if (!cancelled) {
@@ -923,6 +1034,8 @@ function MyWeekView({
               Ask GX-01 about this week
             </Button>
           </div>
+
+          <DecisionBasisNote basis={data.basis} />
 
           {/* Start/Sit callout */}
           {isOptimal ? (
@@ -1216,7 +1329,9 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
     fetchLeagueWaivers(league.league_id, league.user_id, seasonYear, horizon)
       .then((d) => {
-        if (!cancelled) setData(d);
+        if (cancelled) return;
+        setData(d);
+        if (d.basis) updateAdvisorFocus({ league_id: league.league_id, basis: viewedBasis(d.basis) });
       })
       .catch((err: unknown) => {
         if (!cancelled) {
@@ -1299,6 +1414,7 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
               </Button>
             )}
           </div>
+          {data.horizon === 'week' && <DecisionBasisNote basis={data.basis} />}
           <BroadcastTable
             columns={buildWaiverColumns(data.horizon, data.week)}
             rows={data.targets}

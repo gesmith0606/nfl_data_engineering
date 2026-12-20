@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { act, render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { SleeperLeagueView } from '../sleeper-league-view';
 import {
+  fetchLeagueCapabilities,
   fetchLeagueRosterReport,
   fetchLeagueWaivers,
   fetchLeagueDraftPrep,
@@ -27,6 +28,7 @@ vi.mock('@/lib/nfl/api', () => ({
   fetchLeagueRosterReport: vi.fn(),
   fetchLeagueWaivers: vi.fn(),
   fetchLeagueDraftPrep: vi.fn(),
+  fetchLeagueCapabilities: vi.fn(() => Promise.resolve([])),
   fetchLeagueMyWeek: vi.fn()
 }));
 
@@ -226,5 +228,101 @@ describe('LeagueHome — league switch never shows stale results', () => {
     openTab('Waiver Targets');
     expect(await screen.findByText(/Week 15/)).toBeInTheDocument();
     expect(screen.queryByText(/alpha waivers down/)).not.toBeInTheDocument();
+  });
+});
+
+describe('LeagueHome — shared decision provenance and capabilities', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    localStorage.clear();
+    sessionStorage.clear();
+    vi.mocked(fetchLeagueDraftPrep).mockResolvedValue(null as never);
+    vi.mocked(fetchLeagueRosterReport).mockImplementation((id: string) =>
+      Promise.resolve(report(id, id === '111' ? 'Josh Allen' : 'Lamar Jackson'))
+    );
+    vi.mocked(fetchLeagueMyWeek).mockImplementation((id: string) =>
+      Promise.resolve(myWeek(id, id === '111' ? 'alpha week' : 'bravo week'))
+    );
+  });
+
+  const BASIS = {
+    key: 'abcabcabcabc',
+    platform: 'sleeper',
+    league_id: '111',
+    season: 2026,
+    week: 15,
+    scoring_format_label: 'Full PPR (league)',
+    scoring_hash: 'aaaaaaaaaaaa',
+    roster_snapshot: 'bbbbbbbbbbbb',
+    source: 'weekly_board',
+    decision_rule: 'rule',
+    board_file: 'projections_ppr_20261215_093000.parquet',
+    data_timestamp: '2026-12-15T09:30:00',
+    missing_inputs: ['projection:S10'],
+    fallback_reason: 'No half-PPR board for this week; used the ppr board.'
+  };
+
+  it('shows where the weekly waiver answer came from', async () => {
+    connect(LEAGUE_A);
+    vi.mocked(fetchLeagueWaivers).mockResolvedValue({
+      league_id: '111',
+      user_id: 'U1',
+      horizon: 'week',
+      mode: 'weekly',
+      season: 2026,
+      week: 15,
+      position: null,
+      message: null,
+      unavailable_reason: null,
+      retryable: false,
+      roster_positions: [],
+      targets: [],
+      basis: BASIS
+    } as WaiversResponse);
+    render(<SleeperLeagueView />);
+    await screen.findByText('alpha week');
+    openTab('Waiver Targets');
+    expect(await screen.findByText(/published 2026-12-15 09:30/)).toBeInTheDocument();
+    expect(screen.getByText(/1 of your players has no weekly projection/)).toBeInTheDocument();
+    expect(screen.getByText(/used the ppr board/)).toBeInTheDocument();
+    // The advisor now carries this league and the result it saw.
+    const focus = JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}');
+    expect(focus.league_id).toBe('111');
+    expect(focus.basis.key).toBe('abcabcabcabc');
+  });
+
+  it('lists unsupported features and unknown demand explicitly', async () => {
+    connect(LEAGUE_A);
+    vi.mocked(fetchLeagueCapabilities).mockResolvedValue([
+      {
+        platform: 'sleeper',
+        capabilities: [
+          { feature: 'transaction_history', status: 'unsupported', detail: 'Not loaded.' },
+          { feature: 'competition_demand', status: 'unknown', detail: 'Never zero.' }
+        ]
+      }
+    ]);
+    render(<SleeperLeagueView />);
+    await screen.findByText('alpha week');
+    expect(await screen.findByText('Transaction history:')).toBeInTheDocument();
+    expect(screen.getByText('Not supported')).toBeInTheDocument();
+    expect(screen.getByText('Rival demand:')).toBeInTheDocument();
+    expect(screen.getByText('Unknown')).toBeInTheDocument();
+  });
+
+  it('switching leagues moves the advisor focus and drops the old result', async () => {
+    connect(LEAGUE_A, LEAGUE_B);
+    sessionStorage.setItem(
+      'nfl.advisorFocus',
+      JSON.stringify({ league_id: '111', week: 15, basis: BASIS, player: 'Josh Allen' })
+    );
+    render(<SleeperLeagueView />);
+    await screen.findByText('alpha week');
+    fireEvent.click(screen.getByRole('button', { name: 'Bravo League' }));
+    await screen.findByText('bravo week');
+    const focus = JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}');
+    expect(focus.league_id).toBe('222');
+    expect(focus.basis).toBeUndefined();
+    expect(focus.week).toBeUndefined();
   });
 });
