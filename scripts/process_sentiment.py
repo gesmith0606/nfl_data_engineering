@@ -243,8 +243,9 @@ def main() -> int:
             needs_key = (extractor_mode in _MODES_REQUIRING_API_KEY)
             if needs_key and not pipeline.extractor.is_available:
                 logger.warning(
-                    "ANTHROPIC_API_KEY is not set. Extraction will be skipped. "
-                    "Set the environment variable and re-run, or use --skip-extraction "
+                    "No LLM backend: set CLAUDE_CODE_OAUTH_TOKEN (with the claude "
+                    "CLI installed) or ANTHROPIC_API_KEY. Extraction will be skipped. "
+                    "Set one and re-run, or use --skip-extraction "
                     "if Silver signals already exist."
                 )
             result = pipeline.run(season=season, week=week, dry_run=dry_run)

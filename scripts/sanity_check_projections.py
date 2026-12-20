@@ -2476,7 +2476,11 @@ _DQAL_MAX_RANK_GAP = 25
 
 
 def _assert_api_key_when_enrichment_enabled() -> Tuple[List[str], List[str]]:
-    """SANITY-07: when LLM enrichment is on, ANTHROPIC_API_KEY must be set.
+    """SANITY-07: when LLM enrichment is on, an LLM credential must be set.
+
+    Either ``CLAUDE_CODE_OAUTH_TOKEN`` (subscription, run via the ``claude``
+    CLI) or ``ANTHROPIC_API_KEY`` satisfies it. Only credentials are checked,
+    not the CLI binary: this gate runs on runners that never install it.
 
     This catches the 2026-04-20 regression where ``ENABLE_LLM_ENRICHMENT=true``
     was configured but ``ANTHROPIC_API_KEY`` was never set on Railway, causing
@@ -2496,15 +2500,21 @@ def _assert_api_key_when_enrichment_enabled() -> Tuple[List[str], List[str]]:
     if enrichment_flag not in ("true", "1", "yes"):
         print("  [PASS] LLM enrichment disabled — API key check skipped")
         return criticals, warnings
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    if not (
+        os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY")
+    ):
         criticals.append(
-            "API KEY MISSING: ENABLE_LLM_ENRICHMENT=true but ANTHROPIC_API_KEY "
-            "is unset. This silently no-ops the news extractor (the 2026-04-20 "
-            "audit regression)."
+            "API KEY MISSING: ENABLE_LLM_ENRICHMENT=true but "
+            "CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY are both unset. This "
+            "silently no-ops the news extractor (the 2026-04-20 audit "
+            "regression)."
         )
-        print("  [FAIL] ANTHROPIC_API_KEY unset while ENABLE_LLM_ENRICHMENT=true")
+        print(
+            "  [FAIL] CLAUDE_CODE_OAUTH_TOKEN and ANTHROPIC_API_KEY both unset "
+            "while ENABLE_LLM_ENRICHMENT=true"
+        )
     else:
-        print("  [PASS] ANTHROPIC_API_KEY is set (ENABLE_LLM_ENRICHMENT=true)")
+        print("  [PASS] LLM credential is set (ENABLE_LLM_ENRICHMENT=true)")
     return criticals, warnings
 
 

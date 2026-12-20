@@ -37,6 +37,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from src.sentiment.processing.claude_cli_client import (
+    ClaudeCliClient,
+    claude_cli_available,
+)
+
 logger = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
@@ -114,17 +119,23 @@ class LLMEnrichment:
     def _build_client(self) -> Optional[Any]:
         """Build the Anthropic client, or return None on any failure.
 
-        Never raises. Checks ``ANTHROPIC_API_KEY`` first; if set, attempts
-        to import the ``anthropic`` SDK and construct a client. Any error
-        at any stage is logged as a warning and None is returned.
+        Never raises. A subscription token (``CLAUDE_CODE_OAUTH_TOKEN``) with
+        the ``claude`` CLI installed wins and yields a ``ClaudeCliClient``.
+        Otherwise checks ``ANTHROPIC_API_KEY``; if set, attempts to import
+        the ``anthropic`` SDK and construct a client. Any error at any stage
+        is logged as a warning and None is returned.
 
         Returns:
-            An ``anthropic.Anthropic`` instance, or None if unavailable.
+            A ``ClaudeCliClient`` or ``anthropic.Anthropic`` instance, or None
+            if unavailable.
         """
+        if claude_cli_available():
+            return ClaudeCliClient()
         api_key = os.environ.get("ANTHROPIC_API_KEY")
         if not api_key:
             logger.info(
-                "LLMEnrichment: ANTHROPIC_API_KEY unset -- "
+                "LLMEnrichment: neither CLAUDE_CODE_OAUTH_TOKEN (with the "
+                "claude CLI) nor ANTHROPIC_API_KEY set -- "
                 "enrichment disabled (D-04 opt-in)."
             )
             return None
@@ -377,7 +388,8 @@ def enrich_silver_records(
         # / SDK was not. Pipeline still returns 0 gracefully.
         logger.warning(
             "LLMEnrichment: enrichment requested but unavailable "
-            "(missing ANTHROPIC_API_KEY or anthropic SDK); skipping %d envelope(s).",
+            "(no CLAUDE_CODE_OAUTH_TOKEN+claude CLI, and no ANTHROPIC_API_KEY or "
+            "anthropic SDK); skipping %d envelope(s).",
             len(envelopes),
         )
         return 0

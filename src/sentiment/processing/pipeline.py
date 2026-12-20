@@ -424,7 +424,8 @@ class SentimentPipeline:
             if not extractor.is_available:
                 logger.warning(
                     "claude_primary requested but no client available "
-                    "(no ANTHROPIC_API_KEY and no DI'd client). "
+                    "(no CLAUDE_CODE_OAUTH_TOKEN+claude CLI, no ANTHROPIC_API_KEY, "
+                    "and no DI'd client). "
                     "Falling back to RuleExtractor for this run."
                 )
                 # Clear the flag so the run loop takes the legacy path.
