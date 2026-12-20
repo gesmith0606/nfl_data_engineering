@@ -1031,7 +1031,8 @@ def main() -> int:
         )
         return 0
 
-    ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    # UTC: readers (board_selection.filename_timestamp) take the stamp as UTC
+    ts = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d_%H%M%S")
     any_refreshed = False
     # ppr/standard differ from half_ppr only in reception points, so when
     # half_ppr is in this run they are DERIVED from its refreshed board (same

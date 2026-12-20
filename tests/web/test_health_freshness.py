@@ -557,3 +557,24 @@ def test_daily_dataset_30h_old_in_season_is_stale(tmp_data_root, in_season_week1
 
     assert resp.odds.stale is True
     assert resp.sentiment.stale is True
+
+
+def test_unresolvable_expected_week_reads_stale_not_500(tmp_path, monkeypatch):
+    """A resolver failure must mark the weekly datasets stale, not raise."""
+    from web.api.routers import health_freshness as hf
+
+    def boom(_root):
+        raise RuntimeError("schedule parquet unreadable")
+
+    monkeypatch.setattr(hf, "expected_week", boom)
+    monkeypatch.setattr(hf, "is_in_season", lambda: True)
+    hf.set_data_root(tmp_path)
+    try:
+        resp = hf.get_freshness()
+    finally:
+        hf.set_data_root(None)
+    weekly = [
+        d for d in resp.model_dump().values() if isinstance(d, dict) and d.get("detail")
+    ]
+    assert weekly and all(d["stale"] for d in weekly)
+    assert all("expected week unresolved" in d["detail"] for d in weekly)

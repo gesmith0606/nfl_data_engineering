@@ -381,7 +381,16 @@ def _check_dataset(
     threshold = config.in_season_threshold if in_season else config.preseason_threshold
 
     if in_season and config.weekly:
-        expected = expected_week(data_root)
+        try:
+            expected = expected_week(data_root)
+        except Exception as exc:  # unreadable schedule, resolver not shipped
+            # A monitor that 500s is blind: report the dataset stale instead.
+            return FreshDataset(
+                age_hours=None,
+                stale=True,
+                newest_file=None,
+                detail=f"expected week unresolved: {exc}",
+            )
         if expected is not None:
             return _check_weekly(
                 config, data_root.joinpath(*config.rel_path), *expected

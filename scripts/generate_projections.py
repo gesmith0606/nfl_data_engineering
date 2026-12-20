@@ -16,7 +16,7 @@ import os
 import argparse
 import logging
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -885,7 +885,8 @@ def main():
     has_aws = all(creds.values())
 
     fetcher = NFLDataFetcher()
-    ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+    # UTC: readers (board_selection.filename_timestamp) take the stamp as UTC
+    ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
 
     print(f"\nNFL Fantasy Football Projection Generator")
     print(f"Season: {args.season} | Scoring: {args.scoring.upper()}")
