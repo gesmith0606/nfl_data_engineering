@@ -608,13 +608,13 @@ function NewsCard({ item }: { item: NewsItem }) {
               rel='noopener noreferrer'
               className='flex items-start gap-[var(--space-1)] group'
             >
-              <span className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] font-medium group-hover:underline line-clamp-3'>
+              <span className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] min-w-0 break-words font-medium group-hover:underline line-clamp-3'>
                 {item.title ?? 'Untitled'}
               </span>
               <Icons.externalLink className='h-[var(--space-3)] w-[var(--space-3)] mt-0.5 shrink-0 text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity' />
             </a>
           ) : (
-            <p className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] font-medium line-clamp-3'>
+            <p className='break-words text-[length:var(--fs-sm)] leading-[var(--lh-sm)] font-medium line-clamp-3'>
               {item.title ?? item.body_snippet ?? 'Untitled'}
             </p>
           )}
