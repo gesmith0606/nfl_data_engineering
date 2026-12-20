@@ -126,7 +126,7 @@ export function AlertsBell() {
     <Sheet open={open} onOpenChange={handleOpenChange}>
       <SheetTrigger
         aria-label={unread > 0 ? `Alerts (${unread} unread)` : 'Alerts'}
-        className='relative flex h-9 w-9 items-center justify-center rounded-full text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)] focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-[var(--wc-mint,#91edd0)]'
+        className='relative flex h-11 w-11 items-center md:h-9 md:w-9 justify-center rounded-full text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)] focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-[var(--wc-mint,#91edd0)]'
       >
         <Icons.notification className='h-[18px] w-[18px]' />
         {unread > 0 && (

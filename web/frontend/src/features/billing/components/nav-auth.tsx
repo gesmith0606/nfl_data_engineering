@@ -19,7 +19,7 @@ export function NavAuth() {
       <SignedOut>
         <Link
           href='/auth/sign-in'
-          className='wc-display whitespace-nowrap text-[15px] tracking-[0.1em] text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)]'
+          className='wc-display flex min-h-11 items-center whitespace-nowrap text-[15px] tracking-[0.1em] text-[#cfd6e4] transition-colors hover:text-[var(--wc-mint,#91edd0)]'
         >
           Sign In
         </Link>
