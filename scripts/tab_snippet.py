@@ -33,6 +33,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
 from src import config  # noqa: E402
+from src import waiver_record  # noqa: E402
 from src import waiver_claims as wc  # noqa: E402
 from src import waiver_sites as ws  # noqa: E402
 
@@ -48,11 +49,21 @@ def ledger_row(
     bid: int,
     verdict: str,
     msg: str = "",
+    priority: Optional[int] = None,
 ) -> str:
-    """One claims_ledger.jsonl line (same fields submit_claims.py writes)."""
+    """One claims_ledger.jsonl line (same fields submit_claims.py writes).
+
+    ``season`` / ``week`` are the waiver period being decided and ``priority``
+    the claim's order, so a row joins to its report and claims file without
+    guessing from the timestamp.
+    """
+    season, week = waiver_record.decision_period()
     return json.dumps(
         {
             "ts": dt.datetime.now().isoformat(timespec="seconds"),
+            "season": season,
+            "week": week,
+            "priority": priority,
             "league": league,
             "add": add,
             "add_id": str(add_id),
@@ -168,6 +179,7 @@ def main(argv: Optional[list] = None) -> int:
         p.add_argument("--drop")
         p.add_argument("--drop-id")
         p.add_argument("--bid", type=int, required=True)
+        p.add_argument("--priority", type=int, help="claim order, for the ledger")
         p.add_argument(
             "--force",
             action="store_true",
@@ -188,6 +200,7 @@ def main(argv: Optional[list] = None) -> int:
     r.add_argument("--add-id", default="")
     r.add_argument("--drop")
     r.add_argument("--bid", type=int, default=0)
+    r.add_argument("--priority", type=int, help="claim order, for the ledger")
     r.add_argument("--verdict", required=True, choices=VERDICTS)
     r.add_argument("--msg", default="")
     a = ap.parse_args(argv)
@@ -198,7 +211,16 @@ def main(argv: Optional[list] = None) -> int:
     if a.cmd == "record":
         with LEDGER.open("a", encoding="utf-8") as fh:
             fh.write(
-                ledger_row(a.league, a.add, a.add_id, a.drop, a.bid, a.verdict, a.msg)
+                ledger_row(
+                    a.league,
+                    a.add,
+                    a.add_id,
+                    a.drop,
+                    a.bid,
+                    a.verdict,
+                    a.msg,
+                    priority=a.priority,
+                )
                 + "\n"
             )
         print(f"ledger: {a.league} {a.add} -> {a.verdict}")
@@ -240,6 +262,7 @@ def main(argv: Optional[list] = None) -> int:
                     a.bid,
                     "POSTING",
                     "via claude-in-chrome tab_snippet",
+                    priority=a.priority,
                 )
                 + "\n"
             )

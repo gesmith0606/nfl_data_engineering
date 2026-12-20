@@ -23,6 +23,8 @@ import time
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
+from src.waiver_scorecard import decision_cutoff
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RECORD_ROOT = REPO_ROOT / "data" / "waivers" / "reports"
 SCHEMA = 1
@@ -135,6 +137,70 @@ def candidate_row(list_name: str, rank: int, r: Mapping[str, Any]) -> Dict[str, 
             "role_ending": bool(r.get("blocked_returning")),
             "bye": bool(r.get("bye")),
         }
+    )
+
+
+def decision_period(
+    today: Optional[dt.date] = None,
+) -> "tuple[Optional[int], Optional[int]]":
+    """``(season, week)`` of the waiver run being decided today, else ``(None, None)``.
+
+    The claims ledger used to carry only a timestamp, so a row could be tied to
+    a waiver period only by guessing from the date. This is the same resolver
+    the weekly cron uses (the upcoming week per the committed schedule).
+    """
+    import importlib.util
+
+    try:
+        spec = importlib.util.spec_from_file_location(
+            "resolve_pipeline_week", REPO_ROOT / "scripts" / "resolve_pipeline_week.py"
+        )
+        mod = importlib.util.module_from_spec(spec)  # type: ignore[arg-type]
+        spec.loader.exec_module(mod)  # type: ignore[union-attr]
+        season, week, _ = mod.resolve_target_week(today or dt.date.today())
+        return int(season), int(week)
+    except Exception:  # noqa: BLE001 - a ledger row is still written without it
+        return None, None
+
+
+def record_purpose(generated_at: str, week: int, week1_start: Optional[int]) -> str:
+    """``live`` for a report written before its waiver run, else ``rerun``.
+
+    The boundary is the decision cutoff (``waiver_scorecard.decision_cutoff``,
+    Wednesday 04:00 UTC of the waiver week), the same one the decision replay
+    uses to call a record a reconstruction. A record written after it was built
+    from data that has since moved (claims processed, rosters, injuries,
+    Sleeper's revised projections) and must never be graded as the advice
+    given; every week-7 record on disk in December 2026 was one of these.
+    ``unknown`` when the schedule (``week1_start``, epoch ms) could not be read.
+    """
+    if week1_start is None:
+        return "unknown"
+    made = dt.datetime.fromisoformat(str(generated_at))
+    if made.tzinfo is None:
+        made = made.replace(tzinfo=dt.timezone.utc)
+    made_ms = int(made.timestamp() * 1000)
+    return "live" if made_ms < decision_cutoff(int(week), int(week1_start)) else "rerun"
+
+
+def pool_rows(fas: Sequence[Mapping[str, Any]]) -> List[Dict[str, Any]]:
+    """The free agents the ranking drew from, not only the names it listed.
+
+    Without this a missed player cannot be placed: "not free", "free but
+    filtered out before ranking" and "ranked low" all look the same later.
+    """
+    return _clean(
+        [
+            {
+                "sid": r.get("sid"),
+                "name": r.get("name"),
+                "pos": r.get("pos"),
+                "team": r.get("team"),
+                "blend": r.get("blend"),
+                "adds_48h": r.get("adds"),
+            }
+            for r in fas
+        ]
     )
 
 
