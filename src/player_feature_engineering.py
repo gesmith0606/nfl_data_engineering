@@ -1300,9 +1300,16 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
         season: NFL season year.
 
     Returns:
-        DataFrame with RED_ZONE_FEATURE_COLUMNS joined.
+        DataFrame with RED_ZONE_FEATURE_COLUMNS and the separate
+        RED_ZONE_DEFENSE_FEATURE_COLUMNS joined (the latter is not in any
+        shipped model's feature list).
     """
-    from graph_red_zone import RED_ZONE_FEATURE_COLUMNS
+    from graph_red_zone import (
+        RED_ZONE_DEFENSE_FEATURE_COLUMNS,
+        RED_ZONE_FEATURE_COLUMNS,
+    )
+
+    rz_all_cols = RED_ZONE_FEATURE_COLUMNS + RED_ZONE_DEFENSE_FEATURE_COLUMNS
 
     # Try cached Silver parquet first
     rz_dir = os.path.join(SILVER_DIR, "graph_features", f"season={season}")
@@ -1391,7 +1398,7 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
     if not rz_df.empty:
         avail = [c for c in join_cols if c in rz_df.columns and c in df.columns]
         if len(avail) >= 3:
-            feat_cols = [c for c in RED_ZONE_FEATURE_COLUMNS if c in rz_df.columns]
+            feat_cols = [c for c in rz_all_cols if c in rz_df.columns]
             df = df.merge(
                 rz_df[avail + feat_cols],
                 on=avail,
@@ -1410,7 +1417,7 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
             df = df.drop(columns=dup, errors="ignore")
 
     # Fill missing columns with NaN for schema consistency
-    for col in RED_ZONE_FEATURE_COLUMNS:
+    for col in rz_all_cols:
         if col not in df.columns:
             df[col] = np.nan
 
@@ -1782,7 +1789,9 @@ def _join_pbp_advanced_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
                 df = df.merge(adv_slim, on=avail, how="left", suffixes=("", "__adv"))
             dup = [c for c in df.columns if c.endswith("__adv")]
             df = df.drop(columns=dup, errors="ignore")
-            logger.info("Joined %d PBP-advanced trailing feature columns", len(feat_cols))
+            logger.info(
+                "Joined %d PBP-advanced trailing feature columns", len(feat_cols)
+            )
 
     # Fill missing columns with NaN for schema consistency
     for col in PBP_ADVANCED_FEATURE_COLUMNS:

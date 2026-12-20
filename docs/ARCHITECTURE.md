@@ -1138,7 +1138,7 @@ PBP Participation Data (Bronze)
         ├─ 1 Defender alignment: defenders_in_box
         ├─ 5 QB-WR Chemistry: epa_roll3, pair_comp_rate_roll3, pair_target_share, games_together, td_rate
         ├─ 6 Game Script: usage_when_trailing_roll3, usage_when_leading_roll3, garbage_time_share_roll3, clock_killer_share_roll3, script_volatility, predicted_script_boost
-        ├─ 7 Red Zone: rz_target_share_roll3, rz_carry_share_roll3, rz_td_rate_roll3, rz_usage_vs_general, team_rz_trips_roll3, rz_td_regression, opp_rz_td_rate_allowed_roll3
+        ├─ 7 Red Zone: rz_target_share_roll3, rz_carry_share_roll3, rz_td_rate_roll3, rz_usage_vs_general, team_rz_trips_roll3, rz_td_regression, opp_rz_td_rate_allowed_roll3 (misnamed: opponent OFFENSE rate, kept for shipped models); plus opp_def_rz_td_rate_allowed_roll3 (true defense-allowed, separate constant, not in GRAPH_FEATURE_SET)
         └─ 26 Advanced position-specific: +8 RB (contact/stacked box/goal line), +9 WR (contested/deep/slot), +5 TE (inline/seam/matchup), +4 college prospect features
         ↓
     Store in data/silver/graph_features/ (35 parquet files, 2020-2025)
