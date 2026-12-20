@@ -15,6 +15,7 @@ import logging
 import os
 import sys
 from pathlib import Path
+from typing import Optional
 
 import pandas as pd
 
@@ -34,11 +35,16 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 
 
-def _latest_parquet(directory: Path) -> Path:
-    """Return the most-recently modified Parquet file in *directory*."""
-    parquets = sorted(directory.glob("*.parquet"), key=lambda p: p.stat().st_mtime)
+def _latest_parquet(directory: Path, prefix: str = "") -> Path:
+    """Return the newest Parquet file in *directory* by filename timestamp.
+
+    Files are named ``<prefix><YYYYMMDD_HHMMSS>.parquet`` so the lexicographic
+    maximum is the newest; mtime is unreliable (checkouts rewrite it).  Pass
+    *prefix* (e.g. ``projections_half_ppr_``) to restrict to one scoring format.
+    """
+    parquets = sorted(directory.glob(f"{prefix}*.parquet"), key=lambda p: p.name)
     if not parquets:
-        raise FileNotFoundError(f"No parquet files in {directory}")
+        raise FileNotFoundError(f"No {prefix}*.parquet files in {directory}")
     return parquets[-1]
 
 
@@ -88,8 +94,41 @@ _PREDICTION_COLS = [
 ]
 
 
-def _upsert_projections(conn, df: pd.DataFrame, scoring_format: str) -> int:
-    """Upsert projection rows.  Returns number of rows written."""
+def _first_scalar(df: pd.DataFrame, names) -> Optional[int]:
+    """First non-null value among the named columns (None if absent)."""
+    for n in names:
+        if n in df.columns:
+            vals = df[n].dropna()
+            if len(vals):
+                return vals.iloc[0]
+    return None
+
+
+def _upsert_projections(
+    conn,
+    df: pd.DataFrame,
+    scoring_format: str,
+    season: Optional[int] = None,
+    week: Optional[int] = None,
+) -> int:
+    """Upsert projection rows.  Returns number of rows written.
+
+    ``season``/``week`` are the target partition and are bound as scalars to
+    every row.  Real boards carry ``season``/``week`` (often null) alongside
+    ``proj_season``/``proj_week`` (0 on 2026 boards), so the frame's own
+    columns are never trusted; when omitted they are taken from the first
+    non-null ``season``/``proj_season`` (``week``/``proj_week``) value.
+    """
+    if season is None:
+        season = _first_scalar(df, ("season", "proj_season"))
+    if week is None:
+        week = _first_scalar(df, ("week", "proj_week"))
+    if season is None or week is None:
+        raise ValueError("season and week must be given or present in the frame")
+    season, week = int(season), int(week)
+    df = df.drop(
+        columns=["season", "week", "proj_season", "proj_week"], errors="ignore"
+    )
     # Normalise column names (match service layer rename logic)
     rename_map = {
         "recent_team": "team",
@@ -100,10 +139,11 @@ def _upsert_projections(conn, df: pd.DataFrame, scoring_format: str) -> int:
         "proj_receptions": "proj_rec",
         "proj_receiving_yards": "proj_rec_yards",
         "proj_receiving_tds": "proj_rec_tds",
-        "proj_season": "season",
-        "proj_week": "week",
     }
     df = df.rename(columns={k: v for k, v in rename_map.items() if k in df.columns})
+    df = df.copy()
+    df["season"] = season
+    df["week"] = week
     df["scoring_format"] = scoring_format
 
     # Ensure required columns exist (fill missing with None)
@@ -129,6 +169,11 @@ def _upsert_projections(conn, df: pd.DataFrame, scoring_format: str) -> int:
     with conn.cursor() as cur:
         for _, row in df.iterrows():
             values = [_to_db_val(row.get(c)) for c in _PROJECTION_COLS]
+            for c, v in zip(_PROJECTION_COLS, values):
+                if isinstance(v, (pd.Series, pd.DataFrame, list, tuple, dict)):
+                    raise TypeError(
+                        f"Non-scalar value bound for column {c!r}: {type(v)}"
+                    )
             cur.execute(sql, values)
             count += 1
     conn.commit()
@@ -223,10 +268,10 @@ def main() -> None:
             week_dir = (
                 GOLD_PROJECTIONS_DIR / f"season={args.season}" / f"week={args.week}"
             )
-            pq = _latest_parquet(week_dir)
+            pq = _latest_parquet(week_dir, f"projections_{args.scoring}_")
             logger.info("Loading projections from %s", pq)
             df = pd.read_parquet(pq)
-            n = _upsert_projections(conn, df, args.scoring)
+            n = _upsert_projections(conn, df, args.scoring, args.season, args.week)
             logger.info("Upserted %d projection rows", n)
 
         if args.type in ("predictions", "all"):
