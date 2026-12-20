@@ -190,9 +190,9 @@ export function RankingsTable() {
 
       {/* Summary stats */}
       {!isLoading && !isError && (
-        <div className='flex items-center gap-[var(--gap-section)] px-[var(--space-1)] text-[length:var(--fs-sm)] leading-[var(--lh-sm)] text-muted-foreground'>
+        <div className='flex flex-wrap items-center gap-x-[var(--gap-section)] gap-y-[var(--space-2)] px-[var(--space-1)] text-[length:var(--fs-sm)] leading-[var(--lh-sm)] text-muted-foreground'>
           <span>{filteredPlayers.length} players</span>
-          <span className='flex items-center gap-[var(--space-2)]'>
+          <span className='flex flex-wrap items-center gap-[var(--space-2)]'>
             {Object.entries(TIER_CONFIG).map(([key, cfg]) => {
               const count = filteredPlayers.filter((p) => p.tier === key).length;
               if (count === 0) return null;
