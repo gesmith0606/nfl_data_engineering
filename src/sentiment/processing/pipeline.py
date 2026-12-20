@@ -827,12 +827,35 @@ class SentimentPipeline:
         Returns:
             List of Silver record dicts (one per resolved player mention).
         """
-        signals = self.extractor.extract(doc)
-        if not signals:
-            return []
+        return self._signals_to_records(
+            doc, self.extractor.extract(doc), season, week, source
+        )
 
+    def _signals_to_records(
+        self,
+        doc: Dict[str, Any],
+        signals: List[Any],
+        season: int,
+        week: Optional[int],
+        source: str,
+    ) -> List[Dict[str, Any]]:
+        """Resolve signal names and build Silver records for one document.
+
+        Shared by the legacy path and the claude_primary per-doc rule
+        fallback, so both drop names that resolve to no player.
+
+        Args:
+            doc: Bronze document dict.
+            signals: Extracted ``PlayerSignal`` objects for ``doc``.
+            season: NFL season year.
+            week: Optional NFL week number.
+            source: Source identifier (e.g. "rss_espn").
+
+        Returns:
+            List of Silver record dicts (one per resolved player mention).
+        """
         records: List[Dict[str, Any]] = []
-        for signal in signals:
+        for signal in signals or []:
             player_id = self.resolver.resolve(signal.player_name)
             if player_id is None and signal.player_name:
                 # Same rule as _records_for_doc: an unresolvable person-name is
@@ -1391,28 +1414,9 @@ class SentimentPipeline:
             )
             return []
 
-        records: List[Dict[str, Any]] = []
-        for signal in signals:
-            player_id = self.resolver.resolve(signal.player_name)
-            if player_id is None and signal.player_name:
-                # Same rule as _process_doc: an unresolvable person-name
-                # ("Lions' Jahmyr", "Jacksonville Jaguars") is extractor
-                # noise, not a signal, and must not reach Silver.
-                logger.debug(
-                    "Dropped unresolvable subject '%s' — not an NFL player",
-                    signal.player_name,
-                )
-                continue
-            record = self._build_silver_record(
-                doc=doc,
-                signal=signal,
-                player_id=player_id,
-                season=season,
-                week=week,
-                source=source,
-            )
-            records.append(record)
-        return records
+        # Same resolve-and-drop as the legacy path: an unresolvable name
+        # ("Lions' Jahmyr", "Jacksonville Jaguars") must not reach Silver.
+        return self._signals_to_records(doc, signals, season, week, source)
 
     # ------------------------------------------------------------------
     # Helpers

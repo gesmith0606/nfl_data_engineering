@@ -527,6 +527,8 @@ class TestGetPlayerSentiment:
 
 _LAWRENCE = "00-0036971"
 _EWERS = "00-0040234"
+_WADDLE = "00-0037262"
+_SEWELL = "00-0036916"
 _EWERS_TITLE = (
     "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion"
 )
@@ -569,6 +571,55 @@ def _rule_signal(
         "extractor": "rule",
         "raw_excerpt": raw_excerpt[:500],
     }
+
+
+def _write_rosters(root: Path, live: bool = True) -> None:
+    """Season roster partition (stale: April, Ewers on MIA) + live file.
+
+    Mirrors the committed data: ``rosters/season=2026`` is from April 2026
+    and still has Ewers on MIA; the daily Sleeper ``rosters_live`` file has
+    him on JAX.
+    """
+    players = root / "bronze" / "players"
+    season_dir = players / "rosters" / "season=2026"
+    season_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(
+        [
+            {
+                "player_id": _LAWRENCE,
+                "player_name": "Trevor Lawrence",
+                "team": "JAX",
+                "position": "QB",
+            },
+            {
+                "player_id": _EWERS,
+                "player_name": "Quinn Ewers",
+                "team": "MIA",
+                "position": "QB",
+            },
+            {
+                "player_id": _WADDLE,
+                "player_name": "Jaylen Waddle",
+                "team": "MIA",
+                "position": "WR",
+            },
+            {
+                "player_id": _SEWELL,
+                "player_name": "Penei Sewell",
+                "team": "DET",
+                "position": "OT",
+            },
+        ]
+    ).to_parquet(season_dir / "rosters_20260430_174712.parquet", index=False)
+    if live:
+        live_dir = players / "rosters_live" / "season=2026"
+        live_dir.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(
+            [
+                {"name_key": "trevor lawrence", "team": "JAX", "status": "Active"},
+                {"name_key": "quinn ewers", "team": "JAX", "status": "Active"},
+            ]
+        ).to_parquet(live_dir / "sleeper_rosters_20261220_121306.parquet", index=False)
 
 
 def _write_bronze_rss(root: Path, items: List[Dict[str, Any]]) -> None:
@@ -614,6 +665,7 @@ def attribution_data(tmp_data_root: Path):
         ),
     ]
     _write_silver_file(tmp_data_root, 2026, 15, records)
+    _write_rosters(tmp_data_root)
     _write_bronze_rss(
         tmp_data_root,
         [
@@ -669,11 +721,6 @@ def attribution_data(tmp_data_root: Path):
         patch.object(
             news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
         ),
-        patch.object(
-            news_service,
-            "_player_id_team_map",
-            return_value={_LAWRENCE: "JAX", _EWERS: "JAX"},
-        ),
     ]
     for p in patches:
         p.start()
@@ -727,8 +774,7 @@ class TestEventAttribution:
         from web.api.services import news_service
 
         rec = _rule_signal("d", "Lions' Jahmyr", None, "x", is_questionable=True)
-        with patch.object(news_service, "_player_id_team_map", return_value={}):
-            item = news_service._build_news_item_from_silver(rec)
+        item = news_service._build_news_item_from_silver(rec)
         assert item["is_questionable"] is False
         assert item["event_flags"] == []
         assert item["team"] is None
@@ -779,3 +825,181 @@ class TestEventAttribution:
         # Ewers' only ruled-out came from Lawrence's clause; the zeroed
         # multiplier is an artifact of that flag, so no alert at all.
         assert "Quinn Ewers" not in alerts
+
+
+_WADDLE_TITLE = "Jaylen Waddle questionable, could see limited snaps vs. Jets"
+
+
+class TestAttributionAcrossSurfaces:
+    """Codex review of fix/news-injury-attribution: findings 6-11."""
+
+    def _fresh_ewers_article(self, root: Path) -> None:
+        """What the CURRENT extractor writes for the two-QB article: only a
+        Lawrence signal, while Bronze resolves both quarterbacks."""
+        excerpt = f"{_EWERS_TITLE}\n\n{_EWERS_BODY}"
+        _write_silver_file(
+            root,
+            2026,
+            15,
+            [
+                _rule_signal(
+                    "doc-ewers",
+                    "Trevor Lawrence",
+                    _LAWRENCE,
+                    excerpt,
+                    is_ruled_out=True,
+                )
+            ],
+        )
+
+    def test_requested_player_without_signal_keeps_an_unflagged_item(
+        self, attribution_data: Path
+    ) -> None:
+        from web.api.services import news_service
+
+        self._fresh_ewers_article(attribution_data)
+        item = _feed_by_doc(player_id=_EWERS)["doc-ewers"]
+        assert item["player_id"] == _EWERS
+        assert item["player_name"] == "Quinn Ewers"
+        assert item["event_flags"] == []
+        assert item["sentiment"] is None
+        news = news_service.get_player_news(_EWERS, season=2026, week=15)
+        assert [n["doc_id"] for n in news] == ["doc-ewers"]
+        assert news[0]["is_ruled_out"] is False
+
+    def test_requested_player_signals_are_ranked_not_first_found(
+        self, attribution_data: Path
+    ) -> None:
+        _write_silver_file(
+            attribution_data,
+            2026,
+            15,
+            [
+                _rule_signal("doc-waddle", "Jaylen Waddle", _WADDLE, _WADDLE_TITLE),
+                _rule_signal(
+                    "doc-waddle",
+                    "Jaylen Waddle",
+                    _WADDLE,
+                    _WADDLE_TITLE,
+                    is_questionable=True,
+                ),
+            ],
+        )
+        _write_bronze_rss(
+            attribution_data,
+            [
+                {
+                    "external_id": "doc-waddle",
+                    "title": _WADDLE_TITLE,
+                    "body_text": "",
+                    "source": "rss_espn",
+                    "published_at": "2026-12-19T10:00:00+00:00",
+                    "resolved_player_ids": [_WADDLE],
+                }
+            ],
+        )
+        general = _feed_by_doc()["doc-waddle"]
+        filtered = _feed_by_doc(player_id=_WADDLE)["doc-waddle"]
+        assert general["event_flags"] == filtered["event_flags"] == ["Questionable"]
+
+    def test_team_uses_live_roster_over_stale_season_roster(
+        self, attribution_data: Path
+    ) -> None:
+        item = _feed_by_doc(player_id=_EWERS)["doc-ewers"]
+        assert item["team"] == "JAX"  # roster file says MIA (April), live JAX
+
+    def test_stale_roster_without_live_coverage_shows_no_team(
+        self, attribution_data: Path
+    ) -> None:
+        import shutil
+
+        shutil.rmtree(attribution_data / "bronze" / "players" / "rosters_live")
+        # Roster MIA vs the article's JAX hint: sources disagree -> no team.
+        rec = {
+            "external_id": "doc-x",
+            "title": "Quinn Ewers to start",
+            "team_hint": "JAX",
+            "resolved_player_ids": [_EWERS],
+        }
+        from web.api.services import news_service
+
+        roster = news_service._RosterLookup(2026)
+        item = news_service._build_news_item_from_bronze(rec, None, roster)
+        assert item["team"] is None
+        # Live file present but missing a fantasy-position player -> no team.
+        _write_rosters(attribution_data, live=True)
+        roster = news_service._RosterLookup(2026)
+        assert roster.team(_WADDLE, None) is None
+        # Non-fantasy position: season roster when the article agrees.
+        assert roster.team(_SEWELL, "DET") == "DET"
+        assert roster.team(_SEWELL, "MIN") is None
+
+    def test_sentiment_rankings_drop_rejected_status(
+        self, attribution_data: Path
+    ) -> None:
+        from datetime import datetime, timezone
+
+        from web.api.services import news_service
+
+        records = news_service._load_silver_records(
+            news_service._find_silver_files(2026, 15)
+        )
+        for rec in records:
+            rec["_published_dt"] = datetime(2026, 12, 20, tzinfo=timezone.utc)
+        with patch.object(
+            news_service, "_load_recent_signal_records", return_value=records
+        ):
+            ranks = news_service.get_sentiment_rankings("day")
+        fallers = {e["player_name"]: e for e in ranks["fallers"]}
+        assert "Quinn Ewers" not in fallers
+        assert "Ruled Out" in fallers["Trevor Lawrence"]["event_flags"]
+        assert fallers["Trevor Lawrence"]["team"] == "JAX"
+
+    def test_surviving_alert_drops_rejected_override_multiplier(
+        self, attribution_data: Path
+    ) -> None:
+        from web.api.services import news_service
+
+        excerpt = f"{_EWERS_TITLE}\n\n{_EWERS_BODY}"
+        _write_silver_file(
+            attribution_data,
+            2026,
+            15,
+            [
+                _rule_signal(
+                    "doc-ewers", "Quinn Ewers", _EWERS, excerpt, is_ruled_out=True
+                ),
+                _rule_signal(
+                    "doc-q",
+                    "Quinn Ewers",
+                    _EWERS,
+                    "Quinn Ewers is questionable with an ankle injury.",
+                    is_questionable=True,
+                ),
+            ],
+        )
+        _write_gold_file(
+            attribution_data,
+            2026,
+            15,
+            _make_gold_sentiment_df(
+                player_id=_EWERS,
+                player_name="Quinn Ewers",
+                sentiment_multiplier=0.0,
+                is_ruled_out=True,
+                is_questionable=True,
+            ),
+        )
+        alerts = {a["player_name"]: a for a in news_service.get_active_alerts(2026, 15)}
+        assert alerts["Quinn Ewers"]["alert_type"] == "questionable"
+        assert alerts["Quinn Ewers"]["sentiment_multiplier"] is None
+
+    def test_roster_is_resolved_once_per_feed_request(
+        self, attribution_data: Path
+    ) -> None:
+        from web.api.services import news_service
+
+        real = news_service._RosterLookup
+        with patch.object(news_service, "_RosterLookup", side_effect=real) as spy:
+            _feed_by_doc()
+        assert spy.call_count == 1
