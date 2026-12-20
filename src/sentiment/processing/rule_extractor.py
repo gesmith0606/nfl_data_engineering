@@ -334,8 +334,7 @@ def _compile_patterns() -> List[_PatternEntry]:
         # is_rumored_destination — speculation that names a specific team
         # (different from generic is_trade_buzz which does not name one).
         (
-            r"\b(?:rumored\s+to\s+land|rumored\s+destination"
-            r"|could\s+land\s+in)\b",
+            r"\b(?:rumored\s+to\s+land|rumored\s+destination" r"|could\s+land\s+in)\b",
             0.0,
             "trade",
             {"is_rumored_destination": True},
@@ -367,8 +366,7 @@ def _compile_patterns() -> List[_PatternEntry]:
         ),
         # is_cap_cut — release driven by salary-cap considerations.
         (
-            r"\b(?:cap\s+(?:cut|casualty)"
-            r"|salary[\s-]?cap\s+(?:cut|release))\b",
+            r"\b(?:cap\s+(?:cut|casualty)" r"|salary[\s-]?cap\s+(?:cut|release))\b",
             -0.4,
             "trade",
             {"is_cap_cut": True},
@@ -546,8 +544,8 @@ class RuleExtractor:
             # flag is also set, the higher 0.7 ceiling stands so we do
             # not regress existing pattern confidence.
             event_keys = {k for k, v in events.items() if v}
-            only_draft_season = (
-                bool(event_keys) and event_keys.issubset(_DRAFT_SEASON_FLAGS)
+            only_draft_season = bool(event_keys) and event_keys.issubset(
+                _DRAFT_SEASON_FLAGS
             )
             confidence = (
                 _DRAFT_SEASON_CONFIDENCE if only_draft_season else _RULE_CONFIDENCE
@@ -576,9 +574,7 @@ class RuleExtractor:
                 is_weather_risk=events.get("is_weather_risk", False),
                 # Draft-season events (Plan 72-01)
                 is_drafted=events.get("is_drafted", False),
-                is_rumored_destination=events.get(
-                    "is_rumored_destination", False
-                ),
+                is_rumored_destination=events.get("is_rumored_destination", False),
                 is_coaching_change=events.get("is_coaching_change", False),
                 is_trade_buzz=events.get("is_trade_buzz", False),
                 is_holdout=events.get("is_holdout", False),

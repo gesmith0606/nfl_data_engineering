@@ -299,8 +299,7 @@ class TestMultiPattern(unittest.TestCase):
         doc = {
             "title": "Injury report: multiple players",
             "body_text": (
-                "Patrick Mahomes is questionable. "
-                "Travis Kelce has been ruled out."
+                "Patrick Mahomes is questionable. " "Travis Kelce has been ruled out."
             ),
         }
         signals = self.extractor.extract(doc)

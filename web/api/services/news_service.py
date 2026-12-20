@@ -444,9 +444,7 @@ def _load_enriched_summary_index_all() -> Dict[str, Dict[str, Any]]:
     if not week_dirs:
         return {}
     token = max(p.stat().st_mtime for p in week_dirs)
-    return _load_enriched_summary_index_all_cached(
-        str(_SILVER_ENRICHED_DIR), token
-    )
+    return _load_enriched_summary_index_all_cached(str(_SILVER_ENRICHED_DIR), token)
 
 
 @lru_cache(maxsize=2)

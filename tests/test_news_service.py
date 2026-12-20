@@ -104,7 +104,14 @@ def _write_silver_file(
     week: int,
     records: List[Dict[str, Any]],
 ) -> Path:
-    week_dir = root / "silver" / "sentiment" / "signals" / f"season={season}" / f"week={week:02d}"
+    week_dir = (
+        root
+        / "silver"
+        / "sentiment"
+        / "signals"
+        / f"season={season}"
+        / f"week={week:02d}"
+    )
     week_dir.mkdir(parents=True, exist_ok=True)
     path = week_dir / "signals_20260407_120000.json"
     path.write_text(json.dumps({"records": records}), encoding="utf-8")
@@ -130,8 +137,16 @@ class TestGetPlayerNews:
         from web.api.services import news_service
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
             items = news_service.get_player_news("00-0023459", season=2026, week=1)
 
@@ -148,8 +163,16 @@ class TestGetPlayerNews:
         _write_silver_file(tmp_data_root, 2026, 1, records)
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
             items = news_service.get_player_news("00-0023459", season=2026, week=1)
 
@@ -169,10 +192,20 @@ class TestGetPlayerNews:
         _write_silver_file(tmp_data_root, 2026, 1, records)
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
-            items = news_service.get_player_news("00-0023459", season=2026, week=1, limit=3)
+            items = news_service.get_player_news(
+                "00-0023459", season=2026, week=1, limit=3
+            )
 
         assert len(items) == 3
 
@@ -188,8 +221,16 @@ class TestGetPlayerNews:
         _write_silver_file(tmp_data_root, 2026, 1, [record])
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
             items = news_service.get_player_news("00-0023459", season=2026, week=1)
 
@@ -207,8 +248,16 @@ class TestGetPlayerNews:
         _write_silver_file(tmp_data_root, 2026, 1, records)
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
             items = news_service.get_player_news("UNKNOWN-PLAYER", season=2026, week=1)
 
@@ -219,15 +268,27 @@ class TestGetPlayerNews:
         from web.api.services import news_service
 
         signals_dir = (
-            tmp_data_root / "silver" / "sentiment" / "signals"
-            / "season=2026" / "week=01"
+            tmp_data_root
+            / "silver"
+            / "sentiment"
+            / "signals"
+            / "season=2026"
+            / "week=01"
         )
         signals_dir.mkdir(parents=True, exist_ok=True)
         (signals_dir / "bad.json").write_text("NOT JSON {{{", encoding="utf-8")
 
         with (
-            patch.object(news_service, "_SILVER_SIGNALS_DIR", tmp_data_root / "silver" / "sentiment" / "signals"),
-            patch.object(news_service, "_BRONZE_SENTIMENT_DIR", tmp_data_root / "bronze" / "sentiment"),
+            patch.object(
+                news_service,
+                "_SILVER_SIGNALS_DIR",
+                tmp_data_root / "silver" / "sentiment" / "signals",
+            ),
+            patch.object(
+                news_service,
+                "_BRONZE_SENTIMENT_DIR",
+                tmp_data_root / "bronze" / "sentiment",
+            ),
         ):
             items = news_service.get_player_news("00-0023459", season=2026, week=1)
 
@@ -244,7 +305,9 @@ class TestGetActiveAlerts:
         """Should return [] when Gold sentiment directory does not exist."""
         from web.api.services import news_service
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert alerts == []
@@ -261,7 +324,9 @@ class TestGetActiveAlerts:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert len(alerts) == 1
@@ -279,7 +344,9 @@ class TestGetActiveAlerts:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert len(alerts) == 1
@@ -295,7 +362,9 @@ class TestGetActiveAlerts:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert len(alerts) == 1
@@ -312,7 +381,9 @@ class TestGetActiveAlerts:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert alerts == []
@@ -359,7 +430,9 @@ class TestGetActiveAlerts:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             alerts = news_service.get_active_alerts(season=2026, week=1)
 
         assert len(alerts) == 2
@@ -377,8 +450,12 @@ class TestGetPlayerSentiment:
         """Should return None when no Gold sentiment Parquet exists."""
         from web.api.services import news_service
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
-            result = news_service.get_player_sentiment("00-0023459", season=2026, week=1)
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
+            result = news_service.get_player_sentiment(
+                "00-0023459", season=2026, week=1
+            )
 
         assert result is None
 
@@ -395,8 +472,12 @@ class TestGetPlayerSentiment:
         )
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
-            result = news_service.get_player_sentiment("00-0023459", season=2026, week=1)
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
+            result = news_service.get_player_sentiment(
+                "00-0023459", season=2026, week=1
+            )
 
         assert result is not None
         assert result["player_id"] == "00-0023459"
@@ -414,7 +495,9 @@ class TestGetPlayerSentiment:
         df = _make_gold_sentiment_df(player_id="00-0023459")
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
             result = news_service.get_player_sentiment("UNKNOWN", season=2026, week=1)
 
         assert result is None
@@ -427,8 +510,12 @@ class TestGetPlayerSentiment:
         df["sentiment_score_avg"] = float("nan")
         _write_gold_file(tmp_data_root, 2026, 1, df)
 
-        with patch.object(news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"):
-            result = news_service.get_player_sentiment("00-0023459", season=2026, week=1)
+        with patch.object(
+            news_service, "_GOLD_SENTIMENT_DIR", tmp_data_root / "gold" / "sentiment"
+        ):
+            result = news_service.get_player_sentiment(
+                "00-0023459", season=2026, week=1
+            )
 
         assert result is not None
         assert result["sentiment_score_avg"] is None
