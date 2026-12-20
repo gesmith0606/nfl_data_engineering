@@ -566,6 +566,51 @@ class TestProbeLiveFeatureColumns:
         assert result == {"feat_a", "feat_b"}
 
 
+class TestProbeSeasonSelection:
+    @staticmethod
+    def _patch(monkeypatch, available):
+        import player_feature_engineering as pfe
+
+        calls = []
+
+        def _assemble(season):
+            calls.append(season)
+            if season in available:
+                return pd.DataFrame({"player_id": ["a"], "feat_a": [1.0]})
+            return pd.DataFrame()
+
+        monkeypatch.setattr(pfe, "assemble_player_features", _assemble)
+        monkeypatch.setattr(pfe, "get_player_feature_columns", lambda d: ["feat_a"])
+        return calls
+
+    def test_default_is_current_forecast_season(self, monkeypatch):
+        import config
+
+        calls = self._patch(monkeypatch, {config.DEFAULT_SEASON})
+        cols, season, label = cmf.probe_live_feature_schema()
+        assert calls[0] == config.DEFAULT_SEASON
+        assert season == config.DEFAULT_SEASON
+        assert "fallback" not in label and str(season) in label
+
+    def test_explicit_season_is_probed(self, monkeypatch):
+        calls = self._patch(monkeypatch, {2024})
+        cols, season, label = cmf.probe_live_feature_schema(2024)
+        assert calls == [2024] and season == 2024 and cols == {"feat_a"}
+
+    def test_unavailable_season_falls_back_and_is_labelled(self, monkeypatch):
+        import config
+
+        latest = max(config.PLAYER_DATA_SEASONS)
+        self._patch(monkeypatch, {latest})
+        cols, season, label = cmf.probe_live_feature_schema(2031)
+        assert season == latest and cols == {"feat_a"}
+        assert f"probed {latest}; 2031 unavailable" in label
+
+    def test_nothing_available_returns_none(self, monkeypatch):
+        self._patch(monkeypatch, set())
+        assert cmf.probe_live_feature_schema(2031) is None
+
+
 # ---------------------------------------------------------------------------
 # print_report — exit code aggregation
 # ---------------------------------------------------------------------------

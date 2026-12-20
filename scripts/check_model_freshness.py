@@ -41,7 +41,7 @@ import sys
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Set
+from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
 # ---------------------------------------------------------------------------
 # Paths — module globals so tests can monkeypatch them (same pattern as
@@ -103,12 +103,18 @@ def _mtime_iso(path: Path) -> Optional[str]:
 # ---------------------------------------------------------------------------
 
 
-def probe_live_feature_columns(season: Optional[int] = None) -> Optional[Set[str]]:
-    """Assemble a real, current player-feature frame and return its columns.
+def probe_live_feature_schema(
+    season: Optional[int] = None,
+) -> Optional[Tuple[Set[str], int, str]]:
+    """Assemble a real player-feature frame; return (columns, season, label).
+
+    Defaults to the current forecast season (config.DEFAULT_SEASON). If that
+    season has no assembled frame, falls back to the latest training season
+    and says so in ``label`` ("probed 2025; 2026 unavailable").
 
     Best-effort: returns None (never raises) when Silver data isn't present
-    locally (e.g. a fresh CI clone — data/silver/ is gitignored, see
-    CLAUDE.md's data-layer notes) or any other import/read failure occurs.
+    locally (e.g. a fresh CI clone — data/silver/ is gitignored) or on any
+    import/read failure.
     """
     try:
         import config
@@ -119,19 +125,35 @@ def probe_live_feature_columns(season: Optional[int] = None) -> Optional[Set[str
     except Exception:
         return None
 
-    try:
-        probe_season = season if season is not None else max(config.PLAYER_DATA_SEASONS)
-        df = assemble_player_features(probe_season)
-    except Exception:
-        return None
+    requested = season if season is not None else config.DEFAULT_SEASON
+    candidates = [requested]
+    fallback = max(config.PLAYER_DATA_SEASONS)
+    if fallback != requested:
+        candidates.append(fallback)
 
-    if df is None or df.empty:
-        return None
+    for probe_season in candidates:
+        try:
+            df = assemble_player_features(probe_season)
+        except Exception:
+            continue
+        if df is None or df.empty:
+            continue
+        try:
+            cols = set(get_player_feature_columns(df))
+        except Exception:
+            cols = set(df.columns)
+        if probe_season == requested:
+            label = f"probed {probe_season}"
+        else:
+            label = f"probed {probe_season}; {requested} unavailable (fallback to latest training season)"
+        return cols, probe_season, label
+    return None
 
-    try:
-        return set(get_player_feature_columns(df))
-    except Exception:
-        return set(df.columns)
+
+def probe_live_feature_columns(season: Optional[int] = None) -> Optional[Set[str]]:
+    """Columns-only wrapper over :func:`probe_live_feature_schema`."""
+    res = probe_live_feature_schema(season)
+    return res[0] if res else None
 
 
 def find_newest_silver_timestamp(data_root: Optional[Path] = None) -> Optional[datetime]:
@@ -564,7 +586,7 @@ def bayesian_family_results(
 # ---------------------------------------------------------------------------
 
 
-def run_checks(probe: bool = True) -> List[CheckResult]:
+def run_checks(probe: bool = True, season: Optional[int] = None) -> List[CheckResult]:
     """Run every family's checks and return the full CheckResult list.
 
     Args:
@@ -572,11 +594,21 @@ def run_checks(probe: bool = True) -> List[CheckResult]:
             Silver-staleness scan. Both degrade to WARN-tier "skipped"
             results on their own if data/silver/ isn't present (e.g. CI) —
             probe=False just skips the (slow, ~5s) attempt outright.
+        season: Season whose feature frame is probed (default: the current
+            forecast season, falling back to the latest training season).
     """
-    live_columns = probe_live_feature_columns() if probe else None
+    probed = probe_live_feature_schema(season) if probe else None
+    live_columns = probed[0] if probed else None
     silver_newest = find_newest_silver_timestamp() if probe else None
 
     results: List[CheckResult] = []
+    if probe:
+        results.append(
+            CheckResult(
+                "schema_probe", "WARN", True,
+                probed[2] if probed else "no feature frame assembled (live-schema checks skipped)",
+            )
+        )
     results.extend(residual_family_results(MODELS_DIR / "residual", live_columns, silver_newest))
     results.extend(quantile_family_results(MODELS_DIR / "quantile", live_columns, silver_newest))
     results.extend(ensemble_family_results(MODELS_DIR / "ensemble", silver_newest))
@@ -635,9 +667,13 @@ def main() -> int:
         "--no-probe", action="store_true",
         help="Skip the live-schema probe and Silver staleness scan (artifact-only checks; faster).",
     )
+    parser.add_argument(
+        "--season", type=int, default=None,
+        help="Season to probe the live feature schema for (default: current forecast season).",
+    )
     args = parser.parse_args()
 
-    results = run_checks(probe=not args.no_probe)
+    results = run_checks(probe=not args.no_probe, season=args.season)
     return print_report(results)
 
 
