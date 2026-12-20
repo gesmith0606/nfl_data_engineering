@@ -7,6 +7,9 @@ import { getSeasonPhase, getInSeasonCadence } from '@/lib/nfl/season-phase';
 import { SectionHeading } from './section-heading';
 import modelMetrics from '../config/model-metrics.json';
 
+/** Connected-manager decisions block — renders first on the home hub. */
+export { TeamDecisions } from './team-decisions';
+
 const CONSENSUS = modelMetrics.consensus;
 const LIVE = modelMetrics.live2026;
 
