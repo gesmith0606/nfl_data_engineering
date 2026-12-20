@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import { updateAdvisorFocus } from '@/lib/nfl/advisor-focus';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { fetchRosRankings, fetchStartSitCompare } from '@/lib/nfl/api';
 import type { RosPlayer, ToolsComparePlayer } from '@/lib/nfl/types';
@@ -141,6 +142,15 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
   }, [seeded, ros, initialPlayerIds]);
   const ids = useMemo(() => picked.map((p) => p.player_id), [picked]);
   const excluded = useMemo(() => new Set(ids), [ids]);
+
+  // GX-01 carries the comparison on screen ("would he start for me?").
+  useEffect(() => {
+    if (picked.length === 0) return;
+    updateAdvisorFocus({
+      player: picked[0].player_name,
+      comparison: picked.map((p) => p.player_name)
+    });
+  }, [picked]);
 
   const {
     data: cmp,

@@ -782,6 +782,7 @@ import type {
   RosterReportResponse,
   WaiverHorizon,
   WaiversResponse,
+  PlatformCapabilities,
 } from './types';
 
 // ---------------------------------------------------------------------------
@@ -847,6 +848,11 @@ export async function fetchLeagueWaivers(
   return request<WaiversResponse>(
     `/api/league/${leagueId}/waivers?${params}`,
   )
+}
+
+/** What the site can read per platform (Sleeper, ESPN, Yahoo). Read-only. */
+export async function fetchLeagueCapabilities(): Promise<PlatformCapabilities[]> {
+  return request<PlatformCapabilities[]>('/api/league/capabilities')
 }
 
 /**

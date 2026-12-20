@@ -384,6 +384,8 @@ export interface WaiversResponse {
   retryable: boolean
   roster_positions: string[]
   targets: WaiverTarget[]
+  /** Shared weekly result identity + provenance (week horizon only). */
+  basis?: DecisionBasis | null
 }
 
 // ---------------------------------------------------------------------------
@@ -443,6 +445,8 @@ export interface MyWeekResponse {
   changes: LineupChanges | null
   waiver_targets: MyWeekWaiverTarget[]
   unmatched_player_ids: string[]
+  /** Shared weekly result identity + provenance. */
+  basis?: DecisionBasis | null
 }
 
 // ---------------------------------------------------------------------------
@@ -1587,4 +1591,42 @@ export interface YahooTeam {
 export interface YahooTeamsResponse {
   league_key: string;
   teams: YahooTeam[];
+}
+
+// ---------------------------------------------------------------------------
+// Shared league decision result (/api/league/{id}/decision, /capabilities)
+// ---------------------------------------------------------------------------
+
+/** Identity + provenance of the one weekly result My Week, Waivers and the
+ *  Advisor answer from. Equal `key` = the same answer. */
+export interface DecisionBasis {
+  key: string;
+  platform: string;
+  league_id: string;
+  season: number;
+  week: number | null;
+  scoring_format_label: string;
+  scoring_hash: string;
+  roster_snapshot: string;
+  /** 'weekly_board' or 'none' (no weekly answer). */
+  source: string;
+  decision_rule: string;
+  board_file: string | null;
+  /** Board publication time from its file name (ISO, no zone). */
+  data_timestamp: string | null;
+  missing_inputs: string[];
+  fallback_reason: string | null;
+}
+
+export type CapabilityStatus = 'supported' | 'partial' | 'unsupported' | 'unknown';
+
+export interface PlatformCapability {
+  feature: string;
+  status: CapabilityStatus;
+  detail: string;
+}
+
+export interface PlatformCapabilities {
+  platform: string;
+  capabilities: PlatformCapability[];
 }
