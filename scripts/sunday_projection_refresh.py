@@ -72,6 +72,12 @@ from projection_engine import (  # noqa: E402
     add_floor_ceiling,
     apply_injury_adjustments,
 )
+from band_calibration import (  # noqa: E402
+    BAND_SOURCE_COL,
+    apply_calibrated_bands,
+    fit_band_offsets,
+    load_completed_player_weeks,
+)
 from ranking_score import apply_ranking_scores, assign_ranks  # noqa: E402
 from scoring_derivation import DERIVED_FORMATS, derive_board  # noqa: E402
 
@@ -337,13 +343,36 @@ def assert_ranges_valid(
         )
 
 
-def _sync_ranges(refreshed: pd.DataFrame, original: pd.DataFrame) -> pd.DataFrame:
+def _fit_band_offsets_for(season: int, week: int, scoring: str) -> dict:
+    """Refit the week's band lines from the same settled history the Tuesday
+    run used (weeks strictly before ``week``). Empty dict when it cannot."""
+    try:
+        return fit_band_offsets(
+            load_completed_player_weeks(
+                season, week, os.path.join(PROJECT_ROOT, "data"), scoring
+            )
+        )
+    except Exception as exc:  # fail open: the refresh still publishes inactives
+        print(f"::warning::Sunday refresh: band refit failed ({exc})")
+        return {}
+
+
+def _sync_ranges(
+    refreshed: pd.DataFrame,
+    original: pd.DataFrame,
+    offsets: Optional[dict] = None,
+) -> pd.DataFrame:
     """Move floor/ceiling with the points for every row the refresh changed.
 
-    Zeroed rows get floor = ceiling = 0; rows scaled from a positive value get
-    their stored (calibrated) band scaled by the same ratio; rows that were at
-    0 and now have points get a fresh band from ``add_floor_ceiling``. Rows
-    whose points did not change are left byte-identical.
+    Zeroed rows get floor = ceiling = 0. Rows moved from one positive value to
+    another get the calibrated band recomputed at the new points when
+    ``offsets`` has a line for their position: the line has an intercept, so
+    scaling the stored band by the points ratio is wrong (2026 w15: Gibbs
+    7.99 -> 19.98 took his ceiling from 30.74 to 76.87). Without a fitted line
+    the band is scaled by the ratio and marked ``uncalibrated_fallback``. Rows
+    that were at 0 and now have points get a fresh band from
+    ``add_floor_ceiling``. Rows whose points did not change are left
+    byte-identical.
     """
     cols = ("projected_floor", "projected_ceiling")
     if not set(cols).issubset(refreshed.columns) or len(refreshed) != len(original):
@@ -368,9 +397,20 @@ def _sync_ranges(refreshed: pd.DataFrame, original: pd.DataFrame) -> pd.DataFram
     fresh = changed & (new > 0.0) & (old <= 0.0)
 
     out.loc[zero, list(cols)] = 0.0
-    ratio = (new / old.where(old > 0.0)).where(scale)
+    refit = scale & False
+    if offsets and "position" in out.columns:
+        refit = scale & out["position"].isin(list(offsets))
+    ratio_rows = scale & ~refit
+    ratio = (new / old.where(old > 0.0)).where(ratio_rows)
     for c in cols:
-        out.loc[scale, c] = (out.loc[scale, c] * ratio[scale]).round(2)
+        out.loc[ratio_rows, c] = (out.loc[ratio_rows, c] * ratio[ratio_rows]).round(2)
+    if refit.any():
+        banded, _ = apply_calibrated_bands(out.loc[refit], offsets)
+        for c in cols:
+            out.loc[refit, c] = banded[c]
+    if BAND_SOURCE_COL in out.columns:
+        out.loc[refit, BAND_SOURCE_COL] = "calibrated"
+        out.loc[ratio_rows, BAND_SOURCE_COL] = "uncalibrated_fallback"
     if fresh.any():
         bands = add_floor_ceiling(out.loc[fresh])
         for c in cols:
@@ -384,10 +424,14 @@ def _sync_ranges(refreshed: pd.DataFrame, original: pd.DataFrame) -> pd.DataFram
     return out
 
 
-def _undo_and_reapply(df: pd.DataFrame, new_injuries_df: pd.DataFrame) -> tuple:
+def _undo_and_reapply(
+    df: pd.DataFrame,
+    new_injuries_df: pd.DataFrame,
+    offsets: Optional[dict] = None,
+) -> tuple:
     """Undo/re-apply the injury layer, then move ranges with changed points."""
     refreshed, summary = _undo_and_reapply_points(df, new_injuries_df)
-    return _sync_ranges(refreshed, df), summary
+    return _sync_ranges(refreshed, df, offsets), summary
 
 
 def _undo_and_reapply_points(
@@ -1108,7 +1152,9 @@ def main() -> int:
             half_inherited = inherited
 
         # Undo old multipliers and re-apply fresh ones
-        refreshed, summary = _undo_and_reapply(gold_df, injuries_df)
+        refreshed, summary = _undo_and_reapply(
+            gold_df, injuries_df, _fit_band_offsets_for(season, week, scoring)
+        )
 
         # Live players the undo step left at 0.0 take the consensus number,
         # then both ranks are recomputed: the refresh moves points, and the

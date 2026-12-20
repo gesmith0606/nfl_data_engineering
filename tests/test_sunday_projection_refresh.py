@@ -759,6 +759,37 @@ class TestRangesFollowRefresh(unittest.TestCase):
             self.assertEqual(a.projected_floor, b.projected_floor)
             self.assertEqual(a.projected_ceiling, b.projected_ceiling)
 
+    def test_restored_player_gets_refit_band_not_ratio_scaled(self):
+        """2026 w15 Gibbs: 0.4x -> Active took a 30.74 ceiling to 76.87."""
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        gold.loc[1, ["projected_points", "injury_status", "injury_multiplier"]] = [
+            7.99,
+            "Out (unconfirmed)",
+            0.4,
+        ]
+        gold.loc[1, ["projected_floor", "projected_ceiling"]] = [0.0, 30.74]
+        offsets = {"RB": (-6.0, -0.3, 9.0, 0.25)}
+        out, _ = _undo_and_reapply(gold, pd.DataFrame(), offsets)
+        row = out[out.player_id == "p2"].iloc[0]
+        pts = row.projected_points
+        self.assertGreater(pts, 7.99)
+        self.assertAlmostEqual(row.projected_ceiling, round(pts * 1.25 + 9.0, 2), 2)
+        self.assertAlmostEqual(row.projected_floor, round(pts * 0.7 - 6.0, 2), 2)
+        self.assertEqual(row.band_source, "calibrated")
+        # Repeating the refresh changes nothing.
+        again, _ = _undo_and_reapply(out, pd.DataFrame(), offsets)
+        pd.testing.assert_frame_equal(out, again[out.columns])
+
+    def test_no_fitted_line_scales_and_marks_fallback(self):
+        gold = self._gold()
+        gold["band_source"] = "calibrated"
+        out, _ = _undo_and_reapply(gold, _inj_df("Active Player", "Doubtful"), {})
+        row = out[out.player_id == "p1"].iloc[0]
+        self.assertEqual(row.band_source, "uncalibrated_fallback")
+        self.assertAlmostEqual(row.projected_ceiling, 19.0, 2)
+        self.assertEqual(out[out.player_id == "p4"].iloc[0].band_source, "calibrated")
+
     def test_write_refuses_broken_range(self):
         from scripts.sunday_projection_refresh import RangeInvariantError
 
