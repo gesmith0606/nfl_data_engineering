@@ -1,0 +1,105 @@
+{
+  "fetch_run_id": "0da46162-06c4-4b5e-8f4e-0b778143901d",
+  "source": "rotowire",
+  "fetched_at": "2026-12-20T12:12:58.100389+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl654169",
+      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "permalink": "",
+      "title": "Denzel Boston: Expected to be active Sunday",
+      "body_text": "Boston (quad) is expected to play Sunday against the Giants, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T04:08:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Denzel Boston",
+        "Sunday Boston",
+        "Tom Pelissero"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "nfl654168",
+      "url": "https://www.rotowire.com//football/player/khalil-shakir-15892",
+      "permalink": "",
+      "title": "Khalil Shakir: Goes for 100-plus yards, TD in Week 15",
+      "body_text": "Shakir hauled in all five of his targets for 130 yards and one touchdown and rushed once for 10 yards during Saturday's 34-28 win against the Bears. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-19T10:46:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Khalil Shakir"
+      ],
+      "resolved_player_ids": [
+        "00-0037261"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "nfl654167",
+      "url": "https://www.rotowire.com//football/player/kyle-monangai-18520",
+      "permalink": "",
+      "title": "Kyle Monangai: Posts 59 total yards, rush TD in loss",
+      "body_text": "Monangai rushed nine times for 42 yards and a touchdown and brought in his only target for 17 yards in the Bears' 34-28 loss to the Bills on Saturday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-19T09:50:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0040236"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "nfl654166",
+      "url": "https://www.rotowire.com//football/player/rome-odunze-17020",
+      "permalink": "",
+      "title": "Rome Odunze: Team-high yardage total in loss",
+      "body_text": "Odunze brought in five of six targets for 102 yards in the Bears' 34-28 loss to the Bills on Saturday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-19T09:45:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rome Odunze"
+      ],
+      "resolved_player_ids": [
+        "00-0039919"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "nfl654165",
+      "url": "https://www.rotowire.com//football/player/luther-burden-18548",
+      "permalink": "",
+      "title": "Luther Burden: Productive performance in loss",
+      "body_text": "Burden brought in six of six of eight targets for 92 yards and a touchdown in the Bears' 34-28 loss to the Bills on Saturday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-19T09:41:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Luther Burden"
+      ],
+      "resolved_player_ids": [
+        "00-0040735"
+      ],
+      "team_hint": "BUF"
+    }
+  ]
+}

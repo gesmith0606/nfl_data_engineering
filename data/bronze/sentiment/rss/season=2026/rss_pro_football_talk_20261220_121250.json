@@ -1,0 +1,467 @@
+{
+  "fetch_run_id": "7369602c-2aca-45d6-a579-0176a534978d",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-20T12:12:50.413295+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-finish-4-0-against-the-nfc-north-rest-of-nfl-is-4-31",
+      "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
+      "body_text": "The NFC North is the best division in the NFL.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-20T11:29:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-defends-onside-kick-decision-gave-us-the-opportunity-to-control-the-game",
+      "title": "Ben Johnson defends onside kick decision: Gave us the opportunity to control the game",
+      "body_text": "Less than 10 percent of onside kicks are recovered in the NFL, which makes them a last-gasp, desperation play.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-20T10:26:30+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ben Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0034557"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-on-his-ankle-injury-im-going-to-try-my-best-to-get-back-out-there",
+      "title": "Joe Milton on his ankle injury: \"I'm going to try my best to get back out there\"",
+      "body_text": "Eagles quarterback Joe Milton III exited Saturday's loss to the Seahawks in the fourth quarter, after being sacked on a fourth-down play by Seattle defensive tackle Byron Murphy II.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T05:59:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Milton",
+        "Joe Milton III",
+        "Byron Murphy II"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-on-being-eliminated-i-fight-until-the-very-end",
+      "title": "Nick Sirianni on being eliminated: \"I fight until the very end\"",
+      "body_text": "The Eagles had qualified for the postseason in each of coach Nick Sirianni's first five seasons, with a pair of Super Bowl appearances and one NFL championship.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T05:24:20+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Nick Sirianni",
+        "The Eagles",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-clinch-afc-east-with-34-28-win-over-bears",
+      "title": "Bills clinch AFC East with 34-28 win over Bears",
+      "body_text": "Bills wide receiver DJ Moore caught six passes for 113 yards and two touchdowns against his former team.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T04:44:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bears Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars, Broncos, Panthers, Bears, Lions and Vikings can all clinch playoff berths this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-20T04:31:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allens-fourth-td-throw-has-bills-back-up-by-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allens-fourth-td-throw-has-bills-back-up-by-10",
+      "title": "Josh Allen's fourth TD throw has Bills back up by 10",
+      "body_text": "Josh Allen threw his fourth touchdown pass, and Keon Coleman's 10-yard score with 4:48 remaining might be the death kneel for the Bears.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T04:15:16+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Allen",
+        "Keon Coleman"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0039901"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swifts-td-run-has-bears-back-to-within-24-21",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swifts-td-run-has-bears-back-to-within-24-21",
+      "title": "D'Andre Swift's TD run has Bears back to within 24-21",
+      "body_text": "The Bears scored on their first two drives before going six drives without any points.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T04:07:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Andre Swift",
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-throws-third-td-as-bills-take-24-14-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-throws-third-td-as-bills-take-24-14-lead",
+      "title": "Josh Allen throws third TD as Bills take 24-14 lead",
+      "body_text": "The Bears might be in trouble.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T03:59:16+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Allen",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moores-second-td-gives-bills-17-14-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moores-second-td-gives-bills-17-14-lead",
+      "title": "DJ Moore's second TD gives Bills 17-14 lead",
+      "body_text": "Bills wide receiver DJ Moore is having a day against his former team.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T03:34:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+      "title": "Bears have five healthy DBs remaining in second half",
+      "body_text": "The Bears have only five healthy defensive backs available for the rest of the second half tonight.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T03:26:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-dominate-first-half-but-lead-bills-only-14-9-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-dominate-first-half-but-lead-bills-only-14-9-at-halftime",
+      "title": "Bears dominate first half but lead Bills only 14-9 at halftime",
+      "body_text": "The Bears outgained the Bills 307 to 151, but failed to score on drives to the Buffalo 34, 42 and 34.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T02:56:55+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
+      "title": "There's an easy fix for the annual NFL vs. CFP Saturday showdown",
+      "body_text": "The expansion of the College Football Playoff has created an unfortunate (for college football) dynamic in the first round of action.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T02:49:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "College Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-cb-josh-jobe-has-sprained-mcl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-cb-josh-jobe-has-sprained-mcl",
+      "title": "Seahawks CB Josh Jobe has sprained MCL",
+      "body_text": "Seahawks cornerback Josh Jobe left Saturday's game late in the first half, and he did not return due to a knee injury.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T02:40:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Josh Jobe"
+      ],
+      "resolved_player_ids": [
+        "00-0037137"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-texas-make-easy-work-of-boise-state-in-cfp",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-texas-make-easy-work-of-boise-state-in-cfp",
+      "title": "Arch Manning, Texas make easy work of Boise State in CFP",
+      "body_text": "Arch Manning has a decision to make, sooner than later.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T02:14:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Arch Manning",
+        "Boise State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-scores-td-vs-his-former-team-as-bills-pull-to-within-14-6-of-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-scores-td-vs-his-former-team-as-bills-pull-to-within-14-6-of-bears",
+      "title": "DJ Moore scores TD vs. his former team as Bills pull to within 14-6 of Bears",
+      "body_text": "DJ Moore spent three seasons in Chicago and caught 244 passes for 3,012 yards and 20 touchdowns.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T02:04:46+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation",
+      "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
+      "body_text": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T01:54:42+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Travis Hunter",
+        "On Monday"
+      ],
+      "resolved_player_ids": [
+        "00-0040718"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lead-14-0-after-caleb-williams-first-rushing-td-since-week-1",
+      "title": "Bears lead 14-0 after Caleb Williams' first rushing TD since Week 1",
+      "body_text": "Caleb Williams had two rushing touchdowns in the season opener against the Panthers.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T01:53:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Caleb Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-db-kyler-gordon-ruled-out-after-being-injured-in-pregame-warmups",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-db-kyler-gordon-ruled-out-after-being-injured-in-pregame-warmups",
+      "title": "Bears DB Kyler Gordon ruled out after injuring hamstring in pregame warmups",
+      "body_text": "Bears defensive back Kyler Gordon was not among the team's inactives, but he will not play tonight.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T01:41:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyler Gordon"
+      ],
+      "resolved_player_ids": [
+        "00-0038111"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-70-yards-on-opening-drive-for-7-0-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-70-yards-on-opening-drive-for-7-0-lead",
+      "title": "Bears go 70 yards on opening drive for 7-0 lead",
+      "body_text": "The Bills opened the game with a kickoff for the first time all season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T01:34:15+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-has-no-injury-designation-for-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-has-no-injury-designation-for-monday-night",
+      "title": "Patrick Mahomes has no injury designation for Monday night",
+      "body_text": "Late in Kansas City's Week 14 loss to the Bengals, Chiefs quarterback Patrick Mahomes grabbed at his hamstring.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T01:39:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Kansas City"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-beat-eagles-25-17-maintain-position-as-nfcs-no-7-seed",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-beat-eagles-25-17-maintain-position-as-nfcs-no-7-seed",
+      "title": "Seahawks beat Eagles 25-17, maintain position as NFC's No. 7 seed",
+      "body_text": "Jaxon Smith-Njigba set a new franchise record with his 15th touchdown of 2026 in the win.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T01:02:03+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-carted-with-left-ankle-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-carted-with-left-ankle-injury",
+      "title": "Joe Milton carted with left ankle injury",
+      "body_text": "The Eagles quarterback was injured on a sack by Seattle defensive tackle Byron Murphy in the fourth quarter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T00:47:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Milton",
+        "The Eagles",
+        "Byron Murphy"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-on-week-14-headset-issue-verizon-has-acknowledged-responsibility",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-on-week-14-headset-issue-verizon-has-acknowledged-responsibility",
+      "title": "NFL on Week 14 headset issue: \"Verizon has acknowledged responsibility\"",
+      "body_text": "Last Sunday, when the headsets simultaneously shat the bed during the 1:00 p.m.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-20T00:38:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Last Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
+      "title": "Zach Charbonnet ruled out due to a concussion",
+      "body_text": "The Seahawks have now lost their starting running back for at least the rest of Saturday's game against the Eagles.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T00:36:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zach Charbonnet",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cooper-kupp-touchdown-catch-gives-seahawks-22-17-lead-in-fourth-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cooper-kupp-touchdown-catch-gives-seahawks-22-17-lead-in-fourth-quarter",
+      "title": "Cooper Kupp touchdown catch gives Seahawks 22-17 lead in fourth quarter",
+      "body_text": "For the first time on Saturday, the Seahawks have a lead over the Eagles.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T00:23:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Cooper Kupp"
+      ],
+      "resolved_player_ids": [
+        "00-0033908"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-sets-new-single-season-franchise-record-for-receiving-touchdowns",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-sets-new-single-season-franchise-record-for-receiving-touchdowns",
+      "title": "Jaxon Smith-Njigba sets new single-season franchise record for receiving touchdowns",
+      "body_text": "Smith-Njigba caught his 15th TD of the season, but Seattle still trails Philadelphia 17-15 at the start of the fourth quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T00:03:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jaxon Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears",
+      "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+      "body_text": "The Bills won't have outside linebacker Greg Rousseau for a second consecutive game.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T00:02:05+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Greg Rousseau",
+        "Bears The"
+      ],
+      "resolved_player_ids": [
+        "00-0036914"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smiths-73-yard-touchdown-gives-eagles-17-9-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/devonta-smiths-73-yard-touchdown-gives-eagles-17-9-lead",
+      "title": "DeVonta Smith's 73-yard touchdown gives Eagles 17-9 lead",
+      "body_text": "Smith used his considerable speed to outrun Seattle's defense midway through the third quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-19T23:48:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-elevate-qb-carter-bradley-from-the-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-elevate-qb-carter-bradley-from-the-practice-squad",
+      "title": "Jaguars elevate QB Carter Bradley from the practice squad",
+      "body_text": "With Trevor Lawrence in concussion protocol and out for Sunday's game, the Jaguars activated quarterback Carter Bradley from the practice squad.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-19T23:47:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Carter Bradley",
+        "With Trevor"
+      ],
+      "resolved_player_ids": [
+        "00-0039534"
+      ],
+      "team_hint": "JAX"
+    }
+  ]
+}

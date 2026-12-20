@@ -1,0 +1,778 @@
+{
+  "fetch_run_id": "7369602c-2aca-45d6-a579-0176a534978d",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-20T12:12:51.384847+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "13f21399-8863-4e5e-ac20-852fae1d1d10",
+      "url": "https://sports.yahoo.com/nfl/article/cleveland-browns-vs-new-york-giants-how-to-watch-todays-nfl-game-tv-channel-where-to-stream-and-more-120000792.html",
+      "title": "Cleveland Browns vs. New York Giants: How to watch today's NFL game, TV channel, where to stream and more",
+      "body_text": "Find out how to watch the Cleveland Browns vs. New York Giants game this Sunday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "3b45da11-f03a-32f3-93d8-b361556d9871",
+      "url": "https://sports.yahoo.com/fantasy/articles/browns-giants-fantasy-prop-bets-120000657.html",
+      "title": "Browns-Giants fantasy and prop bets: Bet on Raheim Sanders",
+      "body_text": "We have three bets you can make in the Browns-Giants game.",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Raheim Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040466"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "4fed86e4-6eff-3b81-bde5-0dde6a2aaeb4",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-nyj-looks-120000636.html",
+      "title": "New York Jets News: NYJ Looks to get Back to Winning Ways vs. Cardinals",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Winning Ways",
+        "Cardinals Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "74055f66-eb4a-3d04-a703-629d178eeab3",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-vs-dolphins-game-primer-120000155.html",
+      "title": "Packers vs. Dolphins Game Primer: How and when to watch",
+      "body_text": "Here are the details on how and when to tune in for today’s matchup.",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dolphins Game"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "a3b158da-5926-339b-8808-cc1efba6073c",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-tryout-cfl-standout-120000956.html",
+      "title": "Steelers give tryout to CFL standout",
+      "body_text": "Could the Steelers turn to Canada to improve their wide receiver room?",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "b0cb78f0-6ac7-3611-a8b9-7f35aff8f105",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-stephen-jones-no-120000717.html",
+      "title": "Cowboys news: Stephen Jones has no interest in trading Dak Prescott",
+      "body_text": "Here's today's Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Stephen Jones",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0037551",
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c007f93f-9d3a-4cab-ba92-543d25a3daa5",
+      "url": "https://sports.yahoo.com/nfl/article/dallas-cowboys-vs-los-angeles-rams-how-to-watch-todays-nfl-game-plus-tv-channel-and-streaming-info-120000093.html",
+      "title": "Dallas Cowboys vs. Los Angeles Rams: How to watch today's NFL game, plus TV channel and streaming info",
+      "body_text": "Find out how to watch the Dallas Cowboys vs. Los Angeles Rams game this Sunday.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c376d41b-17e3-30c6-9bd5-6d0a65ce967a",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-raiders-watch-game-120000834.html",
+      "title": "Broncos vs. Raiders: How to watch, game time, TV schedule, game preview and more",
+      "body_text": "Here’s how to watch today’s game between the Denver Broncos and Las Vegas Raiders in Week 15.",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "efa5012a-ea2e-3e2e-b64b-3dd6a05f8277",
+      "url": "https://sports.yahoo.com/nfl/articles/subtle-difference-joe-burrow-changed-120000431.html",
+      "title": "The subtle difference in Joe Burrow that’s changed everything for Bengals",
+      "body_text": "Joe Burrow; Joe Burrow's trainer, Dak Notestine.Joe Burrow changed the way he moved on the field, playing with more fluidity, which has led to the impressive season he’s put together...",
+      "author": "",
+      "published_at": "2026-12-20T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Bengals Joe",
+        "Dak Notestine"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "5da6f554-eac5-34c3-9619-21a643cd384b",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-panthers-news-pregame-114000043.html",
+      "title": "Bengals vs Panthers News and Pregame Discussion",
+      "body_text": "The Bengals need to take care of their own business Sunday.",
+      "author": "",
+      "published_at": "2026-12-20T11:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Panthers News",
+        "Pregame Discussion",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "28a2b397-87dd-3ddc-8510-973bdfcd6bcc",
+      "url": "https://sports.yahoo.com/nfl/articles/boye-mafe-continues-tremendous-value-113000892.html",
+      "title": "Boye Mafe continues to be a tremendous value signing for the Bengals",
+      "body_text": "Mafe has a great case for being the top free agent signing of the year.",
+      "author": "",
+      "published_at": "2026-12-20T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Boye Mafe",
+        "Bengals Mafe"
+      ],
+      "resolved_player_ids": [
+        "00-0038133"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "f27624b1-daa2-3d79-a83e-9b845c524c5c",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-giants-ain-113000124.html",
+      "title": "Cleveland Browns news: The Giants? They ain’t so bad!",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 20 edition of the Sunday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-20T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "The Giants",
+        "Sunday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "58b66867-bcce-36c7-8ce6-54d68256631b",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-finish-4-0-against-112940379.html",
+      "title": "Bills finish 4-0 against the NFC North, rest of NFL is 4-31",
+      "body_text": "The NFC North is the best division in the NFL.",
+      "author": "",
+      "published_at": "2026-12-20T11:29:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "39955ee1-f671-4e67-b6eb-ffce934c76bd",
+      "url": "https://sports.yahoo.com/nfl/article/cincinnati-bengals-vs-carolina-panthers-how-to-watch-todays-nfl-game-plus-tv-channel-and-streaming-info-111500893.html",
+      "title": "Cincinnati Bengals vs. Carolina Panthers: How to watch today's NFL game, plus TV channel and streaming info",
+      "body_text": "How to watch today's Bengals vs. Panthers game.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-20T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cincinnati Bengals",
+        "Carolina Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "a3d53f38-1254-316f-baef-f1fca7f3d54c",
+      "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-playing-today-latest-110513844.html",
+      "title": "Is Jahmyr Gibbs playing today? Latest updates on Lions RB's Week 15 status",
+      "body_text": "The Lions are preparing for a pivotal Week 15 game against the Vikings. Will they have Jahmyr Gibbs at their disposal for it?",
+      "author": "",
+      "published_at": "2026-12-20T11:05:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Jahmyr",
+        "The Lions",
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "811a4730-0b1e-3eb8-bc13-77fc565f9ac5",
+      "url": "https://sports.yahoo.com/nfl/articles/bucky-irving-done-24-why-110507941.html",
+      "title": "Is Bucky Irving done at 24? Why the Bucs star isn't playing today",
+      "body_text": "Bucky Irving's Instagram posts about closing a chapter, a sideline blowup in Baltimore and a sore ankle have NFL's fourth-leading rusher sidelined.",
+      "author": "",
+      "published_at": "2026-12-20T11:05:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Bucky",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "c9b371df-8012-3b3e-864a-a2e5549b01b8",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-mason-rudolph-cant-afford-110403416.html",
+      "title": "Steelers' Mason Rudolph can't afford struggles as schedule softens",
+      "body_text": "Coach Mike McCarthy supported his veteran starter this week, but that support could erode if he struggles against the Ravens, Titans and Panthers down the stretch.",
+      "author": "",
+      "published_at": "2026-12-20T11:04:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mason Rudolph",
+        "Coach Mike"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "745b5076-d3e5-3245-a384-3e0de26b01ea",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-panthers-watch-game-110400682.html",
+      "title": "Bengals vs. Panthers: How to watch, game time, TV info, online stream, weather report, and more",
+      "body_text": "Can the Bengals offense get hot again against the Panthers?",
+      "author": "",
+      "published_at": "2026-12-20T11:04:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "9a267c92-b454-394f-9c45-b23cd56c0892",
+      "url": "https://sports.yahoo.com/nfl/articles/quinn-ewers-jaguars-qb-starting-110344850.html",
+      "title": "Who is Quinn Ewers? Jaguars QB starting Week 15 after Trevor Lawrence concussion",
+      "body_text": "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting quarterback after Trevor Lawrence was ruled out due to a concussion. Get to know Ewers.",
+      "author": "",
+      "published_at": "2026-12-20T11:03:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Quinn Ewers",
+        "Trevor Lawrence",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [
+        "00-0040234",
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "7dec59b7-0dfc-33aa-a278-a51a22bc0525",
+      "url": "https://sports.yahoo.com/nfl/articles/why-isnt-trevor-lawrence-playing-110337381.html",
+      "title": "Why isn't Trevor Lawrence playing today? Injury update, return timeline for Jaguars QB",
+      "body_text": "Trevor Lawrence will miss Sunday's Jaguars-Texans game with a concussion, leaving backup Quinn Ewers to start at quarterback for Jacksonville.",
+      "author": "",
+      "published_at": "2026-12-20T11:03:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Quinn Ewers"
+      ],
+      "resolved_player_ids": [
+        "00-0036971",
+        "00-0040234"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "09068e8e-53b0-3084-b716-50ff9ac64347",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-15-110324983.html",
+      "title": "What NFL games are on today? Week 15 TV channels, Sunday schedule, results",
+      "body_text": "The NFL Week 15 schedule features several games that will impact the 2026 playoff picture. Here's how to watch every matchup.",
+      "author": "",
+      "published_at": "2026-12-20T11:03:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7371d75f-c895-38eb-bfa0-dfcb8fad3ecb",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-game-tv-area-today-110317171.html",
+      "title": "What NFL game is on TV in your area today? Week 15 coverage map",
+      "body_text": "Find the NFL Week 15 games airing in your area Sunday with FOX and CBS coverage maps, broadcast information and TV assignments.",
+      "author": "",
+      "published_at": "2026-12-20T11:03:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7dcef7e5-7eba-358a-a768-16fd3793bbb4",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-teams-play-christmas-guide-110259580.html",
+      "title": "What NFL teams play on Christmas? Your guide to holiday football in 2026",
+      "body_text": "The NFL is gifting fans with a tripleheader on Christmas Day in 2026. Here's what teams are playing and what times to watch this year.",
+      "author": "",
+      "published_at": "2026-12-20T11:02:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0bf8b478-7dbf-354d-a31a-325028d38d61",
+      "url": "https://sports.yahoo.com/nfl/articles/watch-steelers-vs-ravens-110000313.html",
+      "title": "How to watch Steelers vs. Ravens",
+      "body_text": "How to watch Steelers vs. Ravens in Week 15.",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ravens How"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "2a981504-fad1-3e4e-a79d-91e863b99568",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-country-showing-strength-beyond-110000736.html",
+      "title": "Broncos Country showing its strength beyond Denver",
+      "body_text": "Broncos fans show up in droves on the road, giving Denver a traveling fan base that makes its presence seen and felt.",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Broncos Country",
+        "Denver Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "40c8aaac-b809-3ef7-bc4b-2799ac00922f",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-2026-watch-110000063.html",
+      "title": "Falcons vs. Commanders 2026: How to watch, start time, TV, and odds for Week 15",
+      "body_text": "The Commanders are looking at a playoff spot, while the Falcons are looking for some dignity.",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "4ee549ec-e864-32c2-b494-c2fbca00ae27",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-vs-jets-week-15-110000895.html",
+      "title": "Cardinals vs. Jets Week 15 TV Map",
+      "body_text": "This is a winnable game, but who can watch?",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jets Week",
+        "Map This"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "8963804a-d7a6-3bc4-94cc-47079a6e2bca",
+      "url": "https://sports.yahoo.com/nfl/articles/discussion-last-minute-predictions-ravens-110000338.html",
+      "title": "Discussion: last-minute predictions for Ravens-Steelers!",
+      "body_text": "Share your last-minute prediction for the Ravens’ Week 15 matchup with the Steelers!",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "b44cd689-9c88-32ef-b571-3fa2fd35871d",
+      "url": "https://sports.yahoo.com/nfl/articles/sunday-patriots-notes-tommy-devito-110000157.html",
+      "title": "Sunday Patriots Notes: Tommy DeVito looking to fix deep ball struggles",
+      "body_text": "Notes and thoughts on Tommy DeVito, recent roster moves, and more.",
+      "author": "",
+      "published_at": "2026-12-20T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "b9d763a1-5f7d-4a50-b063-620eed63519b",
+      "url": "https://sports.yahoo.com/nfl/article/how-to-watch-every-sunday-nfl-football-game-during-week-15-of-the-2026-season-104847652.html",
+      "title": "How to watch every Sunday NFL football game during Week 15 of the 2026 season",
+      "body_text": "How you can keep up with every NFL game this Sunday.",
+      "author": "Danica Creahan",
+      "published_at": "2026-09-12T19:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "355b0891-2004-3a14-ab85-a1177a7b102c",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-vikings-100000764.html",
+      "title": "Golden Nuggets: Go… Vikings?",
+      "body_text": "Your daily San Francisco 49ers news for Sunday, December 20th, 2026",
+      "author": "",
+      "published_at": "2026-12-20T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "8b2ac482-2817-37af-bbd5-5c7da7a7df5a",
+      "url": "https://sports.yahoo.com/nfl/articles/luther-burden-reawakens-big-game-071751194.html",
+      "title": "Luther Burden reawakens with big game in Week 15",
+      "body_text": "Luther Burden flashed his early-season form in Week 15 against the Bills, finishing with a touchdown and 92 yards receiving.",
+      "author": "",
+      "published_at": "2026-12-20T07:17:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Luther Burden"
+      ],
+      "resolved_player_ids": [
+        "00-0040735"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0b4b6629-1526-313f-af17-535aa622e582",
+      "url": "https://sports.yahoo.com/nfl/articles/rome-odunze-continues-season-surge-070343490.html",
+      "title": "Rome Odunze continues late-season surge with 102 yards vs. BUF",
+      "body_text": "Rome Odunze delivers 100-plus yards for the second time in three games against the Bills in Week 15.",
+      "author": "",
+      "published_at": "2026-12-20T07:03:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Rome Odunze"
+      ],
+      "resolved_player_ids": [
+        "00-0039919"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "9fc696dc-80d8-30a8-9283-71ee4d4665d0",
+      "url": "https://sports.yahoo.com/college-football/articles/good-bad-ugly-texas-tech-070109936.html",
+      "title": "The Good, The Bad, and The Ugly: Texas Tech Red Raiders College Football Playoff 2026 Edition",
+      "body_text": "Miami rallied to beat Texas Tech and advance to the CFP Quarterfinals for a second consecutive season",
+      "author": "",
+      "published_at": "2026-12-20T07:01:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Good",
+        "The Bad",
+        "The Ugly",
+        "Texas Tech",
+        "Red Raiders",
+        "College Football",
+        "Edition Miami"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "b82c855f-b906-3132-a1b4-81760036c2e6",
+      "url": "https://sports.yahoo.com/nfl/articles/rookies-makai-lemon-eli-stowers-070000222.html",
+      "title": "Rookies Makai Lemon, Eli Stowers give Eagles a glimpse of the future",
+      "body_text": "The Eagles' rookie duo of Makai Lemon and Eli Stowers continues to show promise as the team looks toward its offensive future.",
+      "author": "",
+      "published_at": "2026-12-20T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Rookies Makai",
+        "Eli Stowers",
+        "The Eagles",
+        "Makai Lemon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a027ada7-6043-3c5c-b6b8-e8033a87be4d",
+      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-fans-gif-reactions-064304965.html",
+      "title": "Buffalo Bills fans’ GIF reactions to Week 15 win over Chicago Bears",
+      "body_text": "GIF us your reaction to the Buffalo Bills’ win over the Chicago Bears in Week 15",
+      "author": "",
+      "published_at": "2026-12-20T06:55:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "7c228d65-b31c-3f5a-8529-75a7043f3eed",
+      "url": "https://sports.yahoo.com/nfl/articles/c-j-gardner-johnson-looking-065526469.html",
+      "title": "Is C.J. Gardner-Johnson looking to reunite with the Bears?",
+      "body_text": "In his postgame presser, Bears head coach Ben Johnson said, “We’ll see if we need to go outside” for secondary help, so could C.J. Gardner-Johnson be that help?",
+      "author": "",
+      "published_at": "2026-12-20T06:55:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ben Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0034557"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "b200645b-32c4-31f1-9b4a-57eeec4cc196",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-week-15-065323414.html",
+      "title": "Bills vs. Bears, Week 15 analysis: Buffalo turns it on after halftime",
+      "body_text": "Once again, the Buffalo Bills overcame a slow start and halftime deficit to take down an NFC Super Bowl favorite",
+      "author": "",
+      "published_at": "2026-12-20T06:53:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "eadc190a-9ceb-3922-a966-6872054cb44a",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-provides-somewhat-promising-063643890.html",
+      "title": "Mike Macdonald provides somewhat promising Josh Jobe injury update",
+      "body_text": "The Seahawks are down another cornerback during their playoff push.",
+      "author": "",
+      "published_at": "2026-12-20T06:36:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Macdonald",
+        "Josh Jobe",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0037137"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "e25702b3-7f68-3d8b-90ff-628325bdbda6",
+      "url": "https://sports.yahoo.com/nfl/articles/words-prey-seahawks-eagles-seattle-054752934.html",
+      "title": "Words of Prey, Seahawks-Eagles: Seattle workin’ 9-5",
+      "body_text": "Seahawks run winning streak vs. Eagles to nine straight.",
+      "author": "",
+      "published_at": "2026-12-20T05:47:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ada9a6c5-2c33-3e30-84c0-f1ac0151c14d",
+      "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-career-best-passing-054310429.html",
+      "title": "Caleb Williams' career-best passing day not enough against Bills",
+      "body_text": "Caleb Williams' 439 yards of total offense not enough to best Josh Allen and the Bills in a battle between two conference titans.",
+      "author": "",
+      "published_at": "2026-12-20T05:43:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Bills Caleb",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "4ed41f23-2cdc-362f-965c-07b73af0ad0d",
+      "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-rally-beat-texas-053529077.html",
+      "title": "Miami Hurricanes rally to beat Texas Tech 35-33 in double overtime, advance to Fiesta Bowl",
+      "body_text": "MIAMI GARDENS, FLORIDA - DECEMBER 19: Mark Fletcher Jr. 4 of the Miami Hurricanes celebrates after scoring a touchdown during the second quarter against the Texas Tech Red Raiders in the 2026 College Football Playoff First Round game at Hard Rock Stadium on December 19, 2026 in Miami Gardens, Florida.",
+      "author": "",
+      "published_at": "2026-12-20T05:35:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Hurricanes",
+        "Texas Tech",
+        "Fiesta Bowl",
+        "Mark Fletcher Jr",
+        "Red Raiders",
+        "College Football",
+        "Playoff First",
+        "Hard Rock",
+        "Miami Gardens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "8a2d52fd-b1b7-36d5-82a1-368eea79d943",
+      "url": "https://sports.yahoo.com/nfl/articles/just-two-names-left-james-052816291.html",
+      "title": "Just two names left for James Cook III to catch",
+      "body_text": "In just his fifth NFL season, James Cook III has climbed to third among the list of the Buffalo Bills’ all-time rushing yards leaders",
+      "author": "",
+      "published_at": "2026-12-20T05:28:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "James Cook III",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0037248"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "28811322-a7b6-3305-87a4-3297010926f5",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-east-belongs-buffalo-again-052324565.html",
+      "title": "The AFC East belongs to Buffalo again!",
+      "body_text": "The Buffalo Bills have reclaimed the AFC East crown, winning their sixth division championship in seven seasons",
+      "author": "",
+      "published_at": "2026-12-20T05:23:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Buffalo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "a08f2a83-956f-3c4d-93f6-0525523f4787",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-move-nfc-north-lead-052238239.html",
+      "title": "The Vikings can move into the NFC North lead on Sunday",
+      "body_text": "The Vikings can make a big move on Sunday after the Bears lost on Saturday.",
+      "author": "",
+      "published_at": "2026-12-20T05:22:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Vikings",
+        "Sunday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "99d0b213-9ccd-398f-8942-559304a250b3",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-one-win-top-afc-050418259.html",
+      "title": "Bills one win from top AFC seed after key win over Bears",
+      "body_text": "Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears and clinch Buffalo its sixth AFC East title in seven years.",
+      "author": "",
+      "published_at": "2026-12-20T05:04:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears Josh",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "b6a758ee-881e-330a-ba64-619aab3fa266",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-win-over-bears-means-050416622.html",
+      "title": "What the Bills’ win over the Bears means for the NFL playoff picture",
+      "body_text": "The Bills beat the Bears on Saturday night and both the AFC and NFC playoff pictures were impacted by the outcome.",
+      "author": "",
+      "published_at": "2026-12-20T05:04:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "56eb2dd5-58c0-379f-8819-233e24dbda5d",
+      "url": "https://sports.yahoo.com/nfl/articles/shorthanded-bears-fall-bills-shootout-045624597.html",
+      "title": "Shorthanded Bears fall to Bills in Shootout",
+      "body_text": "The Bears have been decimated by injuries but put up a good fight against the top team in the AFC",
+      "author": "",
+      "published_at": "2026-12-20T04:56:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Shorthanded Bears",
+        "Shootout The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "5984d014-89f6-3f48-8732-1fad3621254a",
+      "url": "https://sports.yahoo.com/nfl/articles/where-bears-stand-nfc-playoff-045413474.html",
+      "title": "Where do the Bears stand in the NFC playoff picture after their game Saturday?",
+      "body_text": "After Saturday night’s loss in Buffalo, where do the Bears sit in the NFC playoff picture?",
+      "author": "",
+      "published_at": "2026-12-20T04:54:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "After Saturday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "95808672-29fe-394d-ae34-a105b22aa31e",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-first-rest-nfc-playoff-045134774.html",
+      "title": "The 49ers are in first, but what’s the rest of the NFC playoff picture look like?",
+      "body_text": "We know the 49ers are in first place, but what does the rest of the NFC playoff picture look like?",
+      "author": "",
+      "published_at": "2026-12-20T04:51:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    }
+  ]
+}
