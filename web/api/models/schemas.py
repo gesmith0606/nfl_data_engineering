@@ -8,6 +8,8 @@ from typing import Dict, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
+from .league_decision import DecisionBasis
+
 
 class PlayerProjection(BaseModel):
     """Fantasy projection for a single player-week."""
@@ -1817,6 +1819,13 @@ class WaiversResponse(BaseModel):
     )
     roster_positions: List[str] = Field(default_factory=list)
     targets: List[WaiverTarget] = Field(default_factory=list)
+    basis: Optional[DecisionBasis] = Field(
+        None,
+        description=(
+            "Identity + provenance of the shared weekly result (week horizon); "
+            "None for season research"
+        ),
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -1927,6 +1936,9 @@ class MyWeekResponse(BaseModel):
     unmatched_player_ids: List[str] = Field(
         default_factory=list,
         description="Sleeper player_ids with no matching weekly projection row",
+    )
+    basis: Optional[DecisionBasis] = Field(
+        None, description="Identity + provenance of the shared weekly result"
     )
 
 

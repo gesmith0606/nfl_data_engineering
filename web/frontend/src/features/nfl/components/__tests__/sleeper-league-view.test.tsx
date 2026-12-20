@@ -16,6 +16,7 @@ vi.mock('@/lib/nfl/api', () => ({
   fetchLeagueRosterReport: vi.fn(() => new Promise(() => {})),
   fetchLeagueWaivers: vi.fn(() => new Promise(() => {})),
   fetchLeagueDraftPrep: vi.fn(() => new Promise(() => {})),
+  fetchLeagueCapabilities: vi.fn(() => Promise.resolve([])),
   fetchLeagueMyWeek: vi.fn(() => new Promise(() => {}))
 }));
 

@@ -1,6 +1,7 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { updateAdvisorFocus } from '@/lib/nfl/advisor-focus';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { fetchRosRankings, fetchStartSitCompare } from '@/lib/nfl/api';
 import type { RosPlayer, ToolsComparePlayer } from '@/lib/nfl/types';
@@ -13,6 +14,8 @@ import { FadeIn } from '@/lib/motion-primitives';
 import { toolSeason } from '@/lib/nfl/season';
 import { BroadcastTable, type BroadcastColumn } from '@/components/nfl/broadcast-table';
 import { BroadcastPanel } from '@/components/nfl/broadcast-panel';
+import { normalizePlayerName } from '@/lib/alerts/assemble';
+import { StartSitCloseCalls } from './start-sit-close-calls';
 
 /**
  * Confidence heuristic (market-gap redesign, 2026-08): how far the
@@ -113,7 +116,7 @@ function RangeBand({
   );
 }
 
-export function StartSitView() {
+export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: string[] }) {
   const { data: cw } = useQuery(currentWeekQueryOptions());
   const season = toolSeason(cw?.season);
   const week = cw?.week ?? 1;
@@ -128,8 +131,26 @@ export function StartSitView() {
   });
 
   const [picked, setPicked] = useState<RosPlayer[]>([]);
+  // Seed from ?players= (news links) once the pool has loaded; ids not in the
+  // pool are dropped, and manual search keeps working either way.
+  const [seeded, setSeeded] = useState(false);
+  useEffect(() => {
+    if (seeded || !ros || initialPlayerIds.length === 0) return;
+    setSeeded(true);
+    const byId = new Map(ros.players.map((p) => [p.player_id, p]));
+    setPicked(initialPlayerIds.map((id) => byId.get(id)).filter((p): p is RosPlayer => !!p));
+  }, [seeded, ros, initialPlayerIds]);
   const ids = useMemo(() => picked.map((p) => p.player_id), [picked]);
   const excluded = useMemo(() => new Set(ids), [ids]);
+
+  // GX-01 carries the comparison on screen ("would he start for me?").
+  useEffect(() => {
+    if (picked.length === 0) return;
+    updateAdvisorFocus({
+      player: picked[0].player_name,
+      comparison: picked.map((p) => p.player_name)
+    });
+  }, [picked]);
 
   const {
     data: cmp,
@@ -249,6 +270,19 @@ export function StartSitView() {
           </CardTitle>
         </CardHeader>
         <CardContent className='space-y-4'>
+          <StartSitCloseCalls
+            season={season}
+            week={week}
+            onCompare={(c) => {
+              const pool = ros?.players ?? [];
+              const find = (name: string | null) =>
+                pool.find((p) => normalizePlayerName(p.player_name) === normalizePlayerName(name));
+              const pair = [find(c.starter.player_name), find(c.bench.player_name)].filter(
+                (p): p is RosPlayer => !!p
+              );
+              if (pair.length === 2) setPicked(pair);
+            }}
+          />
           <RosPlayerPicker
             pool={ros?.players ?? []}
             exclude={excluded}

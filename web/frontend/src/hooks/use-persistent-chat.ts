@@ -9,6 +9,7 @@ import {
 import * as React from 'react';
 
 import { loadConnectedLeagues } from '@/lib/nfl/connected-leagues';
+import { loadAdvisorFocus } from '@/lib/nfl/advisor-focus';
 
 // ---------------------------------------------------------------------------
 // Public types
@@ -122,7 +123,8 @@ export function usePersistentChat(
       // Resolved per request so the advisor always sees the user's current
       // connected Sleeper leagues (roster, scoring, identity) — see
       // /api/chat/route.ts, which injects these into the system prompt.
-      body: () => ({ leagues: loadConnectedLeagues() })
+      // `focus` = the league/week/player/comparison on screen right now.
+      body: () => ({ leagues: loadConnectedLeagues(), focus: loadAdvisorFocus() })
     });
   }
 
