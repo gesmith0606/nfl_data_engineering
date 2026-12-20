@@ -2,7 +2,11 @@ import PageContainer from '@/components/layout/page-container';
 import { OverviewStatCards } from '@/features/nfl/components/stat-cards';
 import { MAEByPositionChart } from '@/features/nfl/components/mae-chart';
 import { WeeklyAccuracyChart } from '@/features/nfl/components/accuracy-chart';
-import { ProofStrip, PhaseModule } from '@/features/nfl/components/home-modules';
+import {
+  ProofStrip,
+  PhaseModule,
+  TeamDecisions
+} from '@/features/nfl/components/home-modules';
 import { ModelsPicks } from '@/features/nfl/components/models-picks';
 import { FadeIn } from '@/lib/motion-primitives';
 import { getSeasonPhase } from '@/lib/nfl/season-phase';
@@ -64,9 +68,20 @@ export default function Dashboard() {
         {/* Broadcast page header: condensed-caps title + yellow context segment. */}
         <HubPageHeader />
 
+        {/* Team decisions first: league switcher, needs attention,
+            recommended moves and roster news (GIQ_WEB_APP_REVIEW P2).
+            Anonymous visitors get the weekday focus and a connect prompt. */}
+        <TeamDecisions />
+
+        {/* Below the decisions: research tiles, model performance and game
+            picks stay one scroll away. */}
+        <FadeIn delay={0.08} rise={6}>
+          <PhaseModule />
+        </FadeIn>
+
         {/* Proof strip — real model-vs-consensus credibility, links to the
             full track record. Broadcast stat-pill treatment. */}
-        <FadeIn delay={0.08} rise={6}>
+        <FadeIn delay={0.12} rise={6}>
           <ProofStrip />
         </FadeIn>
 
@@ -74,11 +89,6 @@ export default function Dashboard() {
             collapses (offseason / backend down) so it never breaks the page,
             and renders its own skeleton while loading. */}
         <ModelsPicks />
-
-        {/* Phase-aware "what to do now" tiles (draft-prep in July). */}
-        <FadeIn delay={0.12} rise={6}>
-          <PhaseModule />
-        </FadeIn>
 
         {/* At-a-glance model metrics — broadcast stat-pill cards. */}
         <OverviewStatCards />
