@@ -52,6 +52,7 @@ from kicker_analytics import (  # noqa: E402
 )
 from kicker_projection import generate_kicker_projections  # noqa: E402
 from scoring_calculator import list_scoring_formats  # noqa: E402
+from scoring_derivation import stamp_partition_keys  # noqa: E402
 from utils import download_latest_parquet, latest_parquet_per_dir  # noqa: E402
 from sleeper_consensus_anchor import (  # noqa: E402
     SUPPORTED_POSITIONS as SUPPORTED_CONSENSUS_ANCHOR_POSITIONS,
@@ -164,20 +165,6 @@ def enforce_sidelined_invariants(
             resurrected = int((sidelined & (projections["projected_points"] > 0)).sum())
             projections.loc[sidelined, cols] = 0.0
     return projections, revived_bye, resurrected
-
-
-def stamp_partition_keys(df: pd.DataFrame, season: int, week: int) -> pd.DataFrame:
-    """Write the board's partition season/week onto every row.
-
-    Sets ``season``/``week`` and, when present, ``proj_season``/``proj_week``.
-    """
-    out = df.copy()
-    out["season"] = int(season)
-    out["week"] = int(week)
-    for col, val in (("proj_season", season), ("proj_week", week)):
-        if col in out.columns:
-            out[col] = int(val)
-    return out
 
 
 def _load_implied_totals(
