@@ -118,7 +118,7 @@
   },
   "live2026": {
     "source": "output/grading/season=2026/scorecard.csv",
-    "weeks": "1–7, 11, 13",
+    "weeks": "1–7, 11, 13, 15",
     "weeks_covered": [
       1,
       2,
@@ -128,73 +128,74 @@
       6,
       7,
       11,
-      13
+      13,
+      15
     ],
-    "ourMae": 5.474,
-    "sleeperMae": 5.2768,
-    "trailing3Mae": 5.9507,
-    "gap": 0.1972,
+    "ourMae": 5.4789,
+    "sleeperMae": 5.2607,
+    "trailing3Mae": 5.9074,
+    "gap": 0.2181,
     "overall": {
-      "n": 1411,
-      "ourMae": 5.474,
-      "sleeperMae": 5.2768,
-      "trailing3Mae": 5.9507,
-      "gap": 0.1972,
+      "n": 1420,
+      "ourMae": 5.4789,
+      "sleeperMae": 5.2607,
+      "trailing3Mae": 5.9074,
+      "gap": 0.2181,
       "rhoOurs": 0.327,
-      "rhoSleeper": 0.384,
-      "bandCoverage": 0.52
+      "rhoSleeper": 0.389,
+      "bandCoverage": 0.528
     },
     "positions": [
       {
         "position": "QB",
-        "n": 252,
-        "ourMae": 6.3536,
-        "sleeperMae": 5.9677,
-        "trailing3Mae": 6.9543,
-        "gap": 0.3858,
-        "rhoOurs": 0.204,
-        "rhoSleeper": 0.34,
+        "n": 255,
+        "ourMae": 6.3395,
+        "sleeperMae": 5.9055,
+        "trailing3Mae": 6.8271,
+        "gap": 0.434,
+        "rhoOurs": 0.215,
+        "rhoSleeper": 0.356,
         "bandCoverage": 0.667
       },
       {
         "position": "RB",
-        "n": 384,
-        "ourMae": 5.5002,
-        "sleeperMae": 5.2198,
-        "trailing3Mae": 6.0441,
-        "gap": 0.2804,
-        "rhoOurs": 0.499,
-        "rhoSleeper": 0.543,
-        "bandCoverage": 0.539
+        "n": 387,
+        "ourMae": 5.5254,
+        "sleeperMae": 5.2203,
+        "trailing3Mae": 6.0105,
+        "gap": 0.3051,
+        "rhoOurs": 0.494,
+        "rhoSleeper": 0.541,
+        "bandCoverage": 0.543
       },
       {
         "position": "WR",
-        "n": 547,
-        "ourMae": 5.3012,
-        "sleeperMae": 5.2361,
-        "trailing3Mae": 5.6556,
-        "gap": 0.0651,
-        "rhoOurs": 0.362,
-        "rhoSleeper": 0.399,
-        "bandCoverage": 0.466
+        "n": 549,
+        "ourMae": 5.3118,
+        "sleeperMae": 5.2379,
+        "trailing3Mae": 5.6629,
+        "gap": 0.0739,
+        "rhoOurs": 0.351,
+        "rhoSleeper": 0.404,
+        "bandCoverage": 0.479
       },
       {
         "position": "TE",
-        "n": 228,
-        "ourMae": 4.8723,
-        "sleeperMae": 4.7071,
-        "trailing3Mae": 5.392,
-        "gap": 0.1652,
+        "n": 229,
+        "ourMae": 4.8427,
+        "sleeperMae": 4.666,
+        "trailing3Mae": 5.2953,
+        "gap": 0.1767,
         "rhoOurs": 0.245,
         "rhoSleeper": 0.254,
-        "bandCoverage": 0.456
+        "bandCoverage": 0.467
       }
     ],
     "generated_from": {
       "path": "output/grading/season=2026/scorecard.csv",
-      "last_commit_date": "2026-12-15"
+      "last_commit_date": "2026-12-20"
     },
-    "updated": "2026-12-15",
+    "updated": "2026-12-20",
     "ats": {
       "value": 47.1,
       "record": "41-46-6",

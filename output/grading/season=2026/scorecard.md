@@ -2,6 +2,14 @@
 
 Published board vs Sleeper (consensus) vs trailing-3-game average, matched player-weeks (played, consensus >= 5, on our board). Gap = ours - Sleeper MAE (positive = we are worse).
 
+Week 8, 9, 10, 12, 14: no published board - excluded from every number below.
+
+- Week 8: no board file
+- Week 9: no board file
+- Week 10: no board file
+- Week 12: no board file
+- Week 14: no board file
+
 Kickoff cutoff: each player is graded on the last board and the last Sleeper snapshot captured before his own kickoff (board = filename timestamp, UTC; Sleeper = `projected_at`; kickoffs = schedule ET -> UTC).
 
 Excluded player-weeks (not graded on a later file): 22 - no board before kickoff: 22. Listed in `scorecard_excluded*.csv`; capture times of every graded row in `scorecard_player_weeks*.csv`.
@@ -10,11 +18,11 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 
 | Pos | n elig | missing | fallback | n | MAE ours | MAE Sleeper | MAE t3 | gap | gap (no fallback) | gap (miss=0) | rho ours | rho Sleeper | rho t3 | band cov | SD ratio |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | 255 | 6 | 3 | 249 | 6.30 | 5.89 | 6.86 | +0.411 | +0.424 | +0.615 | 0.215 | 0.356 | 0.181 | 0.67 | 1.20 |
-| RB | 393 | 13 | 1 | 380 | 5.54 | 5.24 | 6.04 | +0.299 | +0.299 | +0.486 | 0.494 | 0.541 | 0.444 | 0.53 | 1.08 |
-| WR | 550 | 15 | 5 | 535 | 5.32 | 5.23 | 5.64 | +0.089 | +0.082 | +0.244 | 0.355 | 0.398 | 0.322 | 0.47 | 0.86 |
-| TE | 230 | 5 | 1 | 225 | 4.86 | 4.71 | 5.35 | +0.156 | +0.157 | +0.259 | 0.245 | 0.254 | 0.136 | 0.46 | 1.41 |
-| ALL | 1428 | 39 | 10 | 1389 | 5.48 | 5.27 | 5.92 | +0.215 | +0.215 | +0.379 | 0.327 | 0.387 | 0.271 | 0.52 | 1.02 |
+| QB | 261 | 6 | 3 | 255 | 6.34 | 5.91 | 6.83 | +0.434 | +0.447 | +0.632 | 0.215 | 0.356 | 0.181 | 0.67 | 1.19 |
+| RB | 400 | 13 | 1 | 387 | 5.53 | 5.22 | 6.01 | +0.305 | +0.306 | +0.489 | 0.494 | 0.541 | 0.444 | 0.54 | 1.07 |
+| WR | 564 | 15 | 5 | 549 | 5.31 | 5.24 | 5.66 | +0.074 | +0.066 | +0.225 | 0.351 | 0.404 | 0.310 | 0.48 | 0.86 |
+| TE | 234 | 5 | 1 | 229 | 4.84 | 4.67 | 5.30 | +0.177 | +0.177 | +0.277 | 0.245 | 0.254 | 0.136 | 0.47 | 1.40 |
+| ALL | 1459 | 39 | 10 | 1420 | 5.48 | 5.26 | 5.91 | +0.218 | +0.218 | +0.379 | 0.327 | 0.389 | 0.269 | 0.53 | 1.01 |
 
 ## By week (all positions)
 
@@ -29,6 +37,7 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 7 | 141 | 1 | 0 | 5.23 | 5.09 | 5.24 | +0.146 | +0.146 | +0.228 |
 | 11 | 148 | 4 | 4 | 4.72 | 4.52 | 5.48 | +0.199 | +0.181 | +0.361 |
 | 13 | 157 | 3 | 6 | 5.76 | 5.20 | 6.34 | +0.552 | +0.580 | +0.636 |
+| 15 | 31 | 0 | 0 | 5.40 | 5.05 | 5.34 | +0.355 | +0.355 | +0.355 |
 
 ## Week x position
 
@@ -70,6 +79,10 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 13 | RB | 41 | 2 | 5.21 | 3.80 | 6.59 | +0.72 | 0.367 | 0.600 |
 | 13 | WR | 61 | 1 | 5.68 | 5.86 | 5.93 | -0.18 | 0.379 | 0.391 |
 | 13 | TE | 24 | 0 | 4.92 | 4.17 | 3.64 | +0.88 | 0.257 | 0.564 |
+| 15 | QB | 6 | 0 | 8.13 | 6.75 | 5.36 | -8.13 | - | - |
+| 15 | RB | 7 | 0 | 4.65 | 3.99 | 4.63 | -0.01 | - | - |
+| 15 | WR | 14 | 0 | 5.09 | 5.61 | 6.50 | -2.83 | 0.319 | 0.455 |
+| 15 | TE | 4 | 0 | 3.72 | 2.38 | 2.45 | +0.77 | - | - |
 
 ## Graded rows by projection_source
 
@@ -84,5 +97,6 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 7 | 0 | 0 | 140 |
 | 11 | 4 | 0 | 140 |
 | 13 | 6 | 19 | 129 |
+| 15 | 0 | 4 | 27 |
 
 Definitions: MAE/bias pool matched rows. rho = mean of within (week, position) Spearman, groups of >= 10 (`src/consensus_metrics.py`). `gap (miss=0)` scores eligible players with no board row as 0. `consensus_fallback` rows carry Sleeper's own number, so `gap` flatters us by their share; `gap (no fallback)` drops them from both sides. band cov = share with floor <= actual <= ceiling. SD ratio = SD(ours)/SD(Sleeper) on matched rows. t3 columns skip players with no prior game (n_t3 in the CSV).
