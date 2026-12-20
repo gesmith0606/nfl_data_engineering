@@ -396,6 +396,11 @@ function NewsCard({ data }: { data: NewsFeedResult }) {
 
 export default function AdvisorPage() {
   const [input, setInput] = useState('');
+  // Deep links (e.g. from News) pre-fill the question; never auto-sent.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q) setInput(q.slice(0, 500));
+  }, []);
   const [lastUserMessage, setLastUserMessage] = useState('');
   const bottomRef = useRef<HTMLDivElement>(null);
 

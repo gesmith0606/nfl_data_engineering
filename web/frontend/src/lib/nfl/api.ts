@@ -1056,3 +1056,19 @@ export async function fetchYahooLeagues(season?: number): Promise<import('./type
 export async function fetchYahooTeams(leagueKey: string): Promise<import('./types').YahooTeamsResponse> {
   return request(`/api/yahoo/league/${encodeURIComponent(leagueKey)}/teams`);
 }
+
+/**
+ * Before/after projection around one news event, from real dated boards only.
+ * `impact_status === 'not_estimated'` carries a reason and no numbers.
+ */
+export async function fetchPlayerImpact(
+  playerId: string,
+  season: number,
+  week: number,
+  event: string,
+  eventAt: string | null,
+): Promise<import('@/lib/news/impact-types').PlayerImpact> {
+  const params = new URLSearchParams({ season: String(season), week: String(week), event });
+  if (eventAt) params.set('event_at', eventAt);
+  return request(`/api/news/player-impact/${encodeURIComponent(playerId)}?${params}`);
+}

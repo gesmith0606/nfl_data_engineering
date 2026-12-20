@@ -1,12 +1,16 @@
 'use client';
 
-import { parseAsInteger, useQueryStates } from 'nuqs';
+import { parseAsInteger, parseAsStringLiteral, useQueryStates } from 'nuqs';
 import PageContainer from '@/components/layout/page-container';
 import { NewsFeed } from '@/features/nfl/components/news-feed';
 import {
   SentimentPulse,
   newsPhaseCopy
 } from '@/features/nfl/components/sentiment-pulse';
+import {
+  NewsLensTabs,
+  PlayerNewsLens
+} from '@/features/nfl/components/player-news-lens';
 import { TeamEventDensityGrid } from '@/features/nfl/components/TeamEventDensityGrid';
 import {
   Card,
@@ -39,11 +43,12 @@ export default function NewsPage() {
   // URL-backed season/week so views are bookmarkable (codebase nuqs
   // convention). Season defaults to the latest season with sentiment
   // data; week=null means "all weeks" on the feed.
-  const [{ season, week: weekParam }, setParams] = useQueryStates({
+  const [{ season, week: weekParam, lens }, setParams] = useQueryStates({
     // Default to the upcoming season, all weeks — offseason/preseason
     // articles land under season=2026 week=01 before games are played.
     season: parseAsInteger.withDefault(2026),
-    week: parseAsInteger.withDefault(0)
+    week: parseAsInteger.withDefault(0),
+    lens: parseAsStringLiteral(['all', 'mine', 'opportunities'] as const).withDefault('all')
   });
   const week = weekParam < 1 ? undefined : weekParam;
 
@@ -58,6 +63,12 @@ export default function NewsPage() {
       pageDescription={`Live sentiment analysis ${newsPhaseCopy()} — top stories, player sentiment rankings, and event signals from all news sources`}
     >
       <FadeIn className='space-y-[var(--gap-stack)]'>
+        <NewsLensTabs value={lens} onChange={(l) => setParams({ lens: l })} />
+
+        {lens !== 'all' ? (
+          <PlayerNewsLens lens={lens} season={season} week={week} />
+        ) : (
+          <>
         {/* Season Sentiment Pulse — live trailing-window top stories +
             player sentiment rankings (day / week / month). */}
         <SentimentPulse />
@@ -118,6 +129,8 @@ export default function NewsPage() {
         </Card>
 
         <NewsFeed season={season} week={week} />
+          </>
+        )}
       </FadeIn>
     </PageContainer>
   );
