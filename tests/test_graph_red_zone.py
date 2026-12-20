@@ -21,6 +21,7 @@ import pytest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from graph_red_zone import (
+    RED_ZONE_DEFENSE_FEATURE_COLUMNS,
     RED_ZONE_FEATURE_COLUMNS,
     compute_red_zone_features,
     compute_red_zone_usage,
@@ -577,3 +578,131 @@ class TestComputeRedZoneFeatures:
                 expected = (usage_w1.iloc[0] + usage_w2.iloc[0]) / 2.0
                 actual = wr01_w3["rz_target_share_roll3"].iloc[0]
                 assert abs(actual - expected) < 1e-6
+
+
+# ---------------------------------------------------------------------------
+# Tests: defense-allowed red zone TD rate (opp_def_rz_td_rate_allowed_roll3)
+# ---------------------------------------------------------------------------
+
+
+def _drive_plays(week, posteam, defteam, receiver, td_flags, start_play):
+    """One red zone pass play per drive; ``td_flags`` gives each drive's TD."""
+    return [
+        {
+            "game_id": f"2024_{week:02d}_{posteam}_{defteam}",
+            "play_id": start_play + i,
+            "season": 2024,
+            "week": week,
+            "posteam": posteam,
+            "defteam": defteam,
+            "yardline_100": 10,
+            "play_type": "pass",
+            "receiver_player_id": receiver,
+            "rusher_player_id": None,
+            "touchdown": td,
+            "drive": i + 1,
+        }
+        for i, td in enumerate(td_flags)
+    ]
+
+
+def _def_allowed_pbp(wk2_td=0):
+    """Week 1: A-C and B-D; week 2: A-B.
+
+    A offense 2/2 TD (1.0) but A defense allows 2/3 (C scores on 2 of 3 trips).
+    B offense 1/3 but B defense allows 0/3 (D never scores).
+    """
+    plays = []
+    plays += _drive_plays(1, "A", "C", "pa", [1, 1], 100)
+    plays += _drive_plays(1, "C", "A", "pc", [1, 1, 0], 200)
+    plays += _drive_plays(1, "B", "D", "pb", [1, 0, 0], 300)
+    plays += _drive_plays(1, "D", "B", "pd", [0, 0, 0], 400)
+    plays += _drive_plays(2, "A", "B", "pa", [wk2_td, wk2_td], 500)
+    plays += _drive_plays(2, "B", "A", "pb", [wk2_td, wk2_td], 600)
+    return pd.DataFrame(plays)
+
+
+@pytest.fixture
+def def_allowed_weekly():
+    rows = []
+    for pid, team in [("pa", "A"), ("pb", "B"), ("pc", "C"), ("pd", "D")]:
+        opp = {"A": "C", "C": "A", "B": "D", "D": "B"}[team]
+        rows.append(
+            dict(
+                player_id=pid,
+                season=2024,
+                week=1,
+                position="WR",
+                opponent_team=opp,
+                target_share=0.2,
+            )
+        )
+    rows.append(
+        dict(
+            player_id="pa",
+            season=2024,
+            week=2,
+            position="WR",
+            opponent_team="B",
+            target_share=0.2,
+        )
+    )
+    rows.append(
+        dict(
+            player_id="pb",
+            season=2024,
+            week=2,
+            position="WR",
+            opponent_team="A",
+            target_share=0.2,
+        )
+    )
+    return pd.DataFrame(rows)
+
+
+def _features(pbp, weekly):
+    usage = compute_red_zone_usage(pbp, pd.DataFrame())
+    return compute_red_zone_features(usage, weekly).set_index(["player_id", "week"])
+
+
+class TestDefenseAllowedRedZone:
+    def test_constant_is_separate_from_shipped_columns(self):
+        assert RED_ZONE_DEFENSE_FEATURE_COLUMNS == ["opp_def_rz_td_rate_allowed_roll3"]
+        assert not set(RED_ZONE_DEFENSE_FEATURE_COLUMNS) & set(RED_ZONE_FEATURE_COLUMNS)
+
+    def test_reflects_defense_allowed_not_offense(self, def_allowed_weekly):
+        res = _features(_def_allowed_pbp(), def_allowed_weekly)
+        # pb faces A in week 2: A's defense allowed 2/3, A's offense scored 1.0.
+        assert res.loc[("pb", 2), "opp_def_rz_td_rate_allowed_roll3"] == pytest.approx(
+            2 / 3
+        )
+        assert res.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(1.0)
+        # pa faces B: B's defense allowed 0, B's offense scored 1/3.
+        assert res.loc[("pa", 2), "opp_def_rz_td_rate_allowed_roll3"] == pytest.approx(
+            0.0
+        )
+        assert res.loc[("pa", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(
+            1 / 3
+        )
+
+    def test_week1_nan_and_no_same_week_leakage(self, def_allowed_weekly):
+        base = _features(_def_allowed_pbp(0), def_allowed_weekly)
+        alt = _features(_def_allowed_pbp(1), def_allowed_weekly)
+        col = "opp_def_rz_td_rate_allowed_roll3"
+        assert base.loc[("pb", 1), col] != base.loc[("pb", 1), col]  # NaN
+        assert base.loc[("pb", 2), col] == alt.loc[("pb", 2), col]
+        assert base.loc[("pa", 2), col] == alt.loc[("pa", 2), col]
+
+    def test_legacy_column_values_unchanged(self, def_allowed_weekly):
+        """Values pinned from origin/main's implementation on this fixture."""
+        res = _features(_def_allowed_pbp(), def_allowed_weekly)
+        old = res["opp_rz_td_rate_allowed_roll3"]
+        assert old.loc[("pb", 2)] == pytest.approx(1.0)
+        assert old.loc[("pa", 2)] == pytest.approx(1 / 3)
+        assert old.loc[[("pa", 1), ("pb", 1), ("pc", 1), ("pd", 1)]].isna().all()
+
+    def test_missing_defteam_gives_nan(self, def_allowed_weekly):
+        pbp = _def_allowed_pbp().drop(columns=["defteam"])
+        res = _features(pbp, def_allowed_weekly)
+        assert res["opp_def_rz_td_rate_allowed_roll3"].isna().all()
+        assert res.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(1.0)
