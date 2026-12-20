@@ -299,8 +299,7 @@ class TestMultiPattern(unittest.TestCase):
         doc = {
             "title": "Injury report: multiple players",
             "body_text": (
-                "Patrick Mahomes is questionable. "
-                "Travis Kelce has been ruled out."
+                "Patrick Mahomes is questionable. " "Travis Kelce has been ruled out."
             ),
         }
         signals = self.extractor.extract(doc)
@@ -365,6 +364,306 @@ class TestPlayerSignalFormat(unittest.TestCase):
             self.assertIn("player_name", d)
             self.assertIn("sentiment", d)
             self.assertIn("events", d)
+
+
+class TestClauseAttribution(unittest.TestCase):
+    """A status event belongs to the player in the trigger's own clause.
+
+    Regression for GIQ review P0-2: "Quinn Ewers will start after Trevor
+    Lawrence was ruled out" marked BOTH quarterbacks ruled out (plus a
+    "Jacksonville Jaguars" pseudo-player), and the News feed showed
+    "Quinn Ewers · Ruled Out".
+    """
+
+    EWERS_DOC = {
+        "title": (
+            "Who is Quinn Ewers? Jaguars QB starting Week 15 after "
+            "Trevor Lawrence concussion"
+        ),
+        "body_text": (
+            "Quinn Ewers will be the Jaguars' starting quarterback in Week 15 "
+            "after Trevor Lawrence was ruled out with a concussion."
+        ),
+    }
+
+    def setUp(self) -> None:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        self.extractor = RuleExtractor()
+
+    def _by_name(self, doc: dict) -> dict:
+        return {s.player_name: s for s in self.extractor.extract(doc)}
+
+    def test_two_quarterback_article(self) -> None:
+        by_name = self._by_name(self.EWERS_DOC)
+        self.assertIn("Trevor Lawrence", by_name)
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        if "Quinn Ewers" in by_name:
+            self.assertFalse(by_name["Quinn Ewers"].is_ruled_out)
+        self.assertFalse(any("Jaguars" in n for n in by_name))
+
+    def test_two_quarterback_article_real_body(self) -> None:
+        """The stored week-15 body text: team possessive inside the sentence."""
+        doc = {
+            "title": self.EWERS_DOC["title"],
+            "body_text": (
+                "Quinn Ewers will be the Jacksonville Jaguars' Week 15 starting "
+                "quarterback after Trevor Lawrence was ruled out due to a "
+                "concussion. Get to know Ewers."
+            ),
+        }
+        by_name = self._by_name(doc)
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        self.assertFalse(getattr(by_name.get("Quinn Ewers"), "is_ruled_out", False))
+        self.assertNotIn("Jacksonville Jaguars", by_name)
+
+    def test_later_correction_is_returning_not_ruled_out(self) -> None:
+        by_name = self._by_name(
+            {"title": "Trevor Lawrence cleared, will start Week 16", "body_text": ""}
+        )
+        lawrence = by_name["Trevor Lawrence"]
+        self.assertTrue(lawrence.is_returning)
+        self.assertFalse(lawrence.is_ruled_out)
+
+    def test_cleared_waivers_is_not_returning(self) -> None:
+        by_name = self._by_name(
+            {"title": "Trevor Lawrence cleared waivers on Tuesday", "body_text": ""}
+        )
+        self.assertFalse(getattr(by_name.get("Trevor Lawrence"), "is_returning", False))
+
+    def test_injury_report_headline(self) -> None:
+        doc = {
+            "title": (
+                "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, "
+                "Rams' Myles Garrett questionable"
+            ),
+            "body_text": "",
+        }
+        by_name = self._by_name(doc)
+        self.assertTrue(by_name["Myles Garrett"].is_questionable)
+        self.assertFalse(by_name["Jahmyr Gibbs"].is_questionable)
+        self.assertNotIn("Lions' Jahmyr", by_name)
+        self.assertNotIn("Rams' Myles", by_name)
+        self.assertFalse(any("'" in n for n in by_name))
+
+    def test_one_status_each_across_sentences_still_works(self) -> None:
+        # Same shape as TestMultiPattern's regression (candidates are
+        # two-word names, so the sentence uses full names).
+        by_name = self._by_name(
+            {
+                "title": "x",
+                "body_text": (
+                    "Patrick Mahomes is questionable. Travis Kelce has been ruled out."
+                ),
+            }
+        )
+        self.assertTrue(by_name["Patrick Mahomes"].is_questionable)
+        self.assertFalse(by_name["Patrick Mahomes"].is_ruled_out)
+        self.assertTrue(by_name["Travis Kelce"].is_ruled_out)
+
+    def test_surname_only_second_player_is_still_another_subject(self) -> None:
+        by_name = self._by_name(
+            {
+                "title": "Quinn Ewers starts after Lawrence was ruled out",
+                "body_text": "",
+            }
+        )
+        self.assertFalse(getattr(by_name.get("Quinn Ewers"), "is_ruled_out", False))
+
+    def test_coordinated_subjects_share_the_predicate(self) -> None:
+        """'A and B were ruled out' / 'A, B ruled out': both are out."""
+        for body in (
+            "Patrick Mahomes and Travis Kelce were ruled out.",
+            "Patrick Mahomes, Travis Kelce ruled out.",
+        ):
+            by_name = self._by_name({"title": "x", "body_text": body})
+            for name in ("Patrick Mahomes", "Travis Kelce"):
+                self.assertTrue(by_name[name].is_ruled_out, body)
+
+    def test_team_subject_ruling_out_a_list_of_players(self) -> None:
+        by_name = self._by_name(
+            {
+                "title": "Seahawks rule out two, list DT Jarran Reed as doubtful",
+                "body_text": (
+                    "The Seahawks ruled out right tackle Abraham Lucas (ankle) "
+                    "and cornerback Nehemiah Pritchett (hamstring) for Sunday's "
+                    "game against the Giants."
+                ),
+            }
+        )
+        self.assertTrue(by_name["Abraham Lucas"].is_ruled_out)
+        self.assertTrue(by_name["Nehemiah Pritchett"].is_ruled_out)
+
+    def test_lead_in_naming_an_unknown_subject_is_left_unattributed(self) -> None:
+        """'Reporter Smith ruled out ...' style lead-in: unknown beats a guess."""
+        by_name = self._by_name(
+            {
+                "title": "x",
+                "body_text": (
+                    "Per Schefter ruled out: Patrick Mahomes; Travis Kelce will start."
+                ),
+            }
+        )
+        for name in ("Patrick Mahomes", "Travis Kelce"):
+            self.assertFalse(getattr(by_name.get(name), "is_ruled_out", False))
+
+    def test_single_player_sentence_keeps_status(self) -> None:
+        for title in (
+            "Travis Kelce (Achilles) ruled out",
+            "Travis Kelce was ruled out after Sunday's game",
+            "Travis Kelce ruled out with a knee injury",
+            "Myles Garrett listed as questionable for Sunday",
+        ):
+            signals = self.extractor.extract({"title": title, "body_text": ""})
+            self.assertEqual(len(signals), 1, title)
+            s = signals[0]
+            self.assertTrue(s.is_ruled_out or s.is_questionable, title)
+
+    def test_misattributed_status_flags_stale_cross_attribution(self) -> None:
+        denied = self.extractor.misattributed_status(self.EWERS_DOC)
+        self.assertIn("is_ruled_out", denied.get("Quinn Ewers", frozenset()))
+        self.assertNotIn("Trevor Lawrence", denied)
+
+
+_STATUS = (
+    "is_ruled_out",
+    "is_inactive",
+    "is_questionable",
+    "is_suspended",
+    "is_returning",
+    "is_activated",
+)
+
+
+class TestAttributionRegressions(unittest.TestCase):
+    """Real committed headlines that an earlier version of the clause rule
+    broke (Codex review of fix/news-injury-attribution)."""
+
+    def setUp(self) -> None:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        self.extractor = RuleExtractor()
+
+    def _by_name(self, title: str, body: str = "") -> dict:
+        """Signals by name; also asserts the read-time re-check agrees."""
+        doc = {"title": title, "body_text": body}
+        by_name = {s.player_name: s for s in self.extractor.extract(doc)}
+        denied = self.extractor.misattributed_status(doc)
+        for name, signal in by_name.items():
+            held = {f for f in _STATUS if getattr(signal, f)}
+            self.assertFalse(held & denied.get(name, frozenset()), (title, name))
+        return by_name
+
+    def test_team_nickname_is_not_another_players_surname(self) -> None:
+        by_name = self._by_name(
+            "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+            "The Bills will be without Greg Rousseau on Sunday.",
+        )
+        self.assertTrue(by_name["Greg Rousseau"].is_inactive)
+        self.assertNotIn("The Bills", by_name)
+
+    def test_status_after_headline_colon(self) -> None:
+        by_name = self._by_name(
+            "Deebo Samuel: Questionable for Week 14",
+            "Nick Wagoner of ESPN reports Samuel is questionable.",
+        )
+        self.assertTrue(by_name["Deebo Samuel"].is_questionable)
+        by_name = self._by_name(
+            "Jordan Addison: Full participant in Tuesday's walkthrough"
+        )
+        self.assertTrue(by_name["Jordan Addison"].is_returning)
+
+    def test_negated_clearance_is_not_returning(self) -> None:
+        doc = {
+            "title": "Michael Penix update",
+            "body_text": "Michael Penix has still not been fully cleared to return.",
+        }
+        for s in self.extractor.extract(doc):
+            self.assertFalse(s.is_returning)
+
+    def test_city_first_name_is_a_player(self) -> None:
+        by_name = self._by_name(
+            "Dallas Goedert ruled out, won't return vs. Seahawks on Saturday"
+        )
+        self.assertTrue(by_name["Dallas Goedert"].is_ruled_out)
+
+    def test_parenthetical_player_does_not_take_the_outer_predicate(self) -> None:
+        by_name = {
+            s.player_name: s
+            for s in self.extractor.extract(
+                {
+                    "title": "Trevor Lawrence (backup: Quinn Ewers) ruled out for Sunday",
+                    "body_text": "",
+                }
+            )
+        }
+        self.assertTrue(by_name["Trevor Lawrence"].is_ruled_out)
+        self.assertFalse(getattr(by_name.get("Quinn Ewers"), "is_ruled_out", False))
+
+    def test_list_headlines_keep_every_player(self) -> None:
+        by_name = self._by_name("Riq Woolen, Dallas Goedert ruled out for Eagles")
+        self.assertTrue(by_name["Riq Woolen"].is_ruled_out)
+        self.assertTrue(by_name["Dallas Goedert"].is_ruled_out)
+        by_name = self._by_name(
+            "NY Giants news: Cam Skattebo out Sunday, Malik Nabers and Abdul "
+            "Carter questionable, more"
+        )
+        self.assertTrue(by_name["Malik Nabers"].is_questionable)
+        self.assertTrue(by_name["Abdul Carter"].is_questionable)
+        self.assertFalse(getattr(by_name.get("Cam Skattebo"), "is_questionable", False))
+        by_name = self._by_name(
+            "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night"
+        )
+        self.assertTrue(by_name["Mike Evans"].is_questionable)
+        self.assertFalse(by_name["Mike Evans"].is_ruled_out)
+        self.assertTrue(by_name["Deommodore Lenoir"].is_ruled_out)
+
+
+class TestNameCandidates(unittest.TestCase):
+    """Team names and possessive fragments never become player names."""
+
+    def setUp(self) -> None:
+        from src.sentiment.processing.rule_extractor import RuleExtractor
+
+        self.extractor = RuleExtractor()
+
+    def test_team_possessive_prefix_is_skipped(self) -> None:
+        names = self.extractor._extract_names(
+            "Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable"
+        )
+        self.assertEqual(names, ["Jahmyr Gibbs", "Myles Garrett"])
+
+    def test_team_names_are_dropped(self) -> None:
+        names = self.extractor._extract_names(
+            "The Jacksonville Jaguars' Week 15 starter. Los Angeles Rams "
+            "and Kansas City face off."
+        )
+        self.assertNotIn("Jacksonville Jaguars", names)
+        self.assertNotIn("Los Angeles", names)
+        self.assertNotIn("Kansas City", names)
+
+    def test_trailing_possessive_is_stripped(self) -> None:
+        names = self.extractor._extract_names("but Isiah Pacheco's ankle is a concern")
+        self.assertEqual(names, ["Isiah Pacheco"])
+
+    def test_initials_first_name(self) -> None:
+        names = self.extractor._extract_names(
+            "A.J. Brown out for season, Trevor Lawrence in concussion protocol"
+        )
+        self.assertEqual(names, ["A.J. Brown", "Trevor Lawrence"])
+        by_name = {
+            s.player_name: s
+            for s in self.extractor.extract(
+                {
+                    "title": (
+                        "NFL news, live updates: A.J. Brown out for season, "
+                        "Trevor Lawrence in concussion protocol"
+                    )
+                }
+            )
+        }
+        self.assertTrue(by_name["A.J. Brown"].is_ruled_out)
+        self.assertFalse(getattr(by_name.get("Trevor Lawrence"), "is_ruled_out", False))
 
 
 if __name__ == "__main__":
