@@ -223,8 +223,14 @@ def clear_league_cache() -> Any:
 def _patch_all(
     weekly_df: Optional[pd.DataFrame] = "default",  # type: ignore[assignment]
     league: Optional[Dict[str, Any]] = None,
+    registry: Optional[Dict[str, Any]] = None,
+    season_df: Optional[pd.DataFrame] = None,
 ):
-    """Context managers patching all Sleeper + projection + ADP I/O."""
+    """Context managers patching all Sleeper + projection + ADP I/O.
+
+    ``season_df`` feeds the preseason (season-horizon) board; ``None`` means
+    no preseason parquet exists.
+    """
     if isinstance(weekly_df, str):
         weekly_df = _make_weekly_df()
     return (
@@ -238,11 +244,15 @@ def _patch_all(
         ),
         patch(
             "web.api.routers.sleeper_user.load_sleeper_players",
-            return_value=dict(_REGISTRY),
+            return_value=dict(registry or _REGISTRY),
         ),
         patch(
             "web.api.routers.sleeper_user._load_weekly_projections",
             return_value=weekly_df,
+        ),
+        patch(
+            "web.api.routers.sleeper_user._load_projections",
+            return_value=season_df,
         ),
         patch("web.api.routers.sleeper_user._load_adp", return_value={}),
     )
@@ -495,3 +505,174 @@ class TestMyWeekErrors:
     def test_422_week_out_of_range(self):
         resp = _get_my_week(params={"week": 25})
         assert resp.status_code == 422
+
+
+# ---------------------------------------------------------------------------
+# /waivers horizons — one weekly answer shared with My Week
+# ---------------------------------------------------------------------------
+
+
+def _season_row(name: str, pos: str, team: str, season_pts: float) -> Dict[str, Any]:
+    """Preseason board row whose half-PPR re-score equals ``season_pts``."""
+    return {
+        "player_name": name,
+        "position": pos,
+        "team": team,
+        "projected_season_points": season_pts,
+        "passing_yards": 0.0,
+        "passing_tds": 0.0,
+        "interceptions": 0.0,
+        "rushing_yards": season_pts * 10.0,
+        "rushing_tds": 0.0,
+        "receptions": 0.0,
+        "receiving_yards": 0.0,
+        "receiving_tds": 0.0,
+    }
+
+
+def _make_season_df() -> pd.DataFrame:
+    """Preseason board whose free-agent order REVERSES the weekly one.
+
+    Weekly: Love 22 > White 16 > Doubs 9.  Season: Doubs 250 > White 180 >
+    Love 150.  Mahomes (rostered by the other team) outscores everyone in
+    both and must never appear.
+    """
+    return pd.DataFrame(
+        [
+            _season_row("Jordan Love", "QB", "GB", 150.0),
+            _season_row("Rachaad White", "RB", "TB", 180.0),
+            _season_row("Romeo Doubs", "WR", "GB", 250.0),
+            _season_row("Patrick Mahomes", "QB", "KC", 400.0),
+            _season_row("Josh Allen", "QB", "BUF", 380.0),
+        ]
+    )
+
+
+#: 25 extra free-agent RBs that all out-project every original free agent
+#: this week, so the WR (Romeo Doubs, 9.0) sits outside the unfiltered top 20.
+_EXTRA_RB_IDS = [f"X{i}" for i in range(25)]
+
+
+def _crowded_registry() -> Dict[str, Any]:
+    reg = dict(_REGISTRY)
+    for i, pid in enumerate(_EXTRA_RB_IDS):
+        reg[pid] = _reg(f"Extra Back{i}", "RB", "MIA", f"00-09{i:02d}")
+    return reg
+
+
+def _crowded_weekly_df() -> pd.DataFrame:
+    rows = [dict(r) for r in _WEEKLY_ROWS]
+    for i in range(len(_EXTRA_RB_IDS)):
+        rows.append(_wk(f"00-09{i:02d}", f"E.Back{i}", "RB", "MIA", 40.0 - i * 0.5))
+    return pd.DataFrame(rows)
+
+
+def _get_waivers(params: Optional[Dict[str, Any]] = None, **patch_kwargs):
+    merged: Dict[str, Any] = {"user_id": USER_ID, "season": SEASON, "week": WEEK}
+    merged.update(params or {})
+    merged = {k: v for k, v in merged.items() if v is not None}
+    patch_kwargs.setdefault("season_df", _make_season_df())
+    with ExitStack() as stack:
+        for cm in _patch_all(**patch_kwargs):
+            stack.enter_context(cm)
+        return client.get(f"/api/league/{LEAGUE_ID}/waivers", params=merged)
+
+
+def _names(data: Dict[str, Any]) -> List[str]:
+    return [t["player_name"] for t in data["targets"]]
+
+
+class TestWaiversHorizon:
+    def test_week_and_season_orders_reverse(self):
+        weekly = _get_waivers().json()
+        assert weekly["horizon"] == "week"
+        assert weekly["mode"] == "weekly"
+        assert weekly["season"] == SEASON
+        assert weekly["week"] == WEEK
+        assert _names(weekly) == ["Jordan Love", "Rachaad White", "Romeo Doubs"]
+        assert [t["projected_points"] for t in weekly["targets"]] == [22.0, 16.0, 9.0]
+        assert all(t["projected_season_points"] is None for t in weekly["targets"])
+
+        season = _get_waivers({"horizon": "season", "week": None}).json()
+        assert season["horizon"] == "season"
+        assert season["mode"] == "season"
+        assert season["week"] is None
+        assert _names(season) == ["Romeo Doubs", "Rachaad White", "Jordan Love"]
+        assert all(t["projected_points"] is None for t in season["targets"])
+
+    def test_rostered_players_never_appear(self):
+        rostered = {"Patrick Mahomes", "Josh Allen", "Jalen Hurts"}
+        for params in ({}, {"horizon": "season"}):
+            data = _get_waivers(params).json()
+            assert data["targets"], params
+            assert rostered.isdisjoint(_names(data)), params
+
+    def test_missing_weekly_board_is_unavailable_not_season(self):
+        resp = _get_waivers(weekly_df=None)
+        assert resp.status_code == 200
+        data = resp.json()
+        assert data["horizon"] == "week"
+        assert data["mode"] == "unavailable"
+        assert data["unavailable_reason"] == "weekly_board_missing"
+        assert data["retryable"] is True
+        assert data["week"] == WEEK
+        assert data["message"]
+        # The preseason board exists, but its numbers must not stand in.
+        assert data["targets"] == []
+
+    def test_position_filter_applies_before_truncation(self):
+        crowded = dict(registry=_crowded_registry(), weekly_df=_crowded_weekly_df())
+        unfiltered = _get_waivers(**crowded).json()
+        assert len(unfiltered["targets"]) == 20
+        assert "Romeo Doubs" not in _names(unfiltered)
+
+        wr = _get_waivers({"position": "wr"}, **crowded).json()
+        assert wr["position"] == "WR"
+        assert _names(wr) == ["Romeo Doubs"]
+
+        season_wr = _get_waivers({"horizon": "season", "position": "WR"}).json()
+        assert _names(season_wr) == ["Romeo Doubs"]
+
+    def test_my_week_targets_are_first_ten_of_weekly_waivers(self):
+        crowded = dict(registry=_crowded_registry(), weekly_df=_crowded_weekly_df())
+        my_week = _get_my_week(**crowded).json()
+        waivers = _get_waivers(**crowded).json()
+        keys = (
+            "sleeper_player_id",
+            "projected_points",
+            "upgrades_over",
+            "upgrade_slot",
+        )
+        mw = [tuple(t[k] for k in keys) for t in my_week["waiver_targets"]]
+        wv = [tuple(t[k] for k in keys) for t in waivers["targets"]]
+        assert len(mw) == 10
+        assert wv[:10] == mw
+
+    def test_default_horizon_is_week_in_season(self):
+        cw = CurrentWeekResponse(season=SEASON, week=WEEK, source="schedule")
+        with patch("web.api.routers.sleeper_user._get_current_week", return_value=cw):
+            data = _get_waivers({"week": None}).json()
+        assert data["horizon"] == "week"
+        assert data["week"] == WEEK
+
+    def test_default_horizon_is_season_offseason(self):
+        cw = CurrentWeekResponse(season=2025, week=18, source="fallback")
+        with patch("web.api.routers.sleeper_user._get_current_week", return_value=cw):
+            data = _get_waivers({"week": None}).json()
+        assert data["horizon"] == "season"
+        assert data["mode"] == "season"
+
+    def test_explicit_week_horizon_offseason_is_unavailable(self):
+        cw = CurrentWeekResponse(season=2025, week=18, source="fallback")
+        with patch("web.api.routers.sleeper_user._get_current_week", return_value=cw):
+            data = _get_waivers({"week": None, "horizon": "week"}).json()
+        assert data["mode"] == "unavailable"
+        assert data["unavailable_reason"] == "no_current_week"
+        assert data["retryable"] is False
+        assert data["targets"] == []
+
+    def test_unknown_position_is_422(self):
+        assert _get_waivers({"position": "K"}).status_code == 422
+
+    def test_user_not_in_league_is_404(self):
+        assert _get_waivers({"user_id": "NOBODY"}).status_code == 404

@@ -532,7 +532,12 @@ class TestLeagueRosterReportEndpoint:
 
 
 class TestLeagueWaiversEndpoint:
-    """GET /api/league/{league_id}/waivers?user_id=..."""
+    """GET /api/league/{league_id}/waivers?user_id=...&horizon=season (season ranking).
+
+    The default horizon is now ``week`` in season, so these season-ranking
+    tests ask for ``horizon=season`` explicitly; the week horizon is covered
+    in tests/web/test_waivers_horizon.py.
+    """
 
     def test_waivers_200_returns_targets(self):
         cms = _patch_all()
@@ -541,7 +546,7 @@ class TestLeagueWaiversEndpoint:
                 stack.enter_context(cm)
             resp = client.get(
                 f"/api/league/{LEAGUE_ID}/waivers",
-                params={"user_id": USER_ID},
+                params={"user_id": USER_ID, "horizon": "season"},
             )
         assert resp.status_code == 200
         data = resp.json()
@@ -560,7 +565,7 @@ class TestLeagueWaiversEndpoint:
                 stack.enter_context(cm)
             resp = client.get(
                 f"/api/league/{LEAGUE_ID}/waivers",
-                params={"user_id": USER_ID},
+                params={"user_id": USER_ID, "horizon": "season"},
             )
         data = resp.json()
         for target in data["targets"]:
@@ -576,7 +581,7 @@ class TestLeagueWaiversEndpoint:
                 stack.enter_context(cm)
             resp = client.get(
                 f"/api/league/{LEAGUE_ID}/waivers",
-                params={"user_id": USER_ID},
+                params={"user_id": USER_ID, "horizon": "season"},
             )
         data = resp.json()
         pts = [t["projected_season_points"] for t in data["targets"]
@@ -595,7 +600,7 @@ class TestLeagueWaiversEndpoint:
                 stack.enter_context(cm)
             resp = client.get(
                 f"/api/league/{LEAGUE_ID}/waivers",
-                params={"user_id": USER_ID},
+                params={"user_id": USER_ID, "horizon": "season"},
             )
         data = resp.json()
         # At least one target must have upgrades_over set (Jordan Love is QB free agent).
@@ -613,14 +618,14 @@ class TestLeagueWaiversEndpoint:
              patch("web.api.routers.sleeper_user._load_projections", return_value=None):
             resp = client.get(
                 f"/api/league/{LEAGUE_ID}/waivers",
-                params={"user_id": USER_ID},
+                params={"user_id": USER_ID, "horizon": "season"},
             )
         assert resp.status_code == 503
 
     def test_waivers_400_non_numeric_id(self):
         resp = client.get(
             "/api/league/not-a-number/waivers",
-            params={"user_id": USER_ID},
+            params={"user_id": USER_ID, "horizon": "season"},
         )
         assert resp.status_code == 400
 
