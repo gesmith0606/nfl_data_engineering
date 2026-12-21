@@ -459,7 +459,7 @@ def test_incomplete_results_when_a_scheduled_team_has_no_stats():
     assert sc.incomplete_results_reason(thursday_only, {}) is None
 
 
-def _run_main(tmp_path, monkeypatch, actual_weeks, board_weeks_, partial=()):
+def _run_main(tmp_path, monkeypatch, actual_weeks, board_weeks_, partial=(), grade_kind=None):
     """main() on synthetic data: weeks in ``partial`` have only KC's stats."""
     teams = ["LA", "KC", "ATL", "DET", "LV", "DEN"]
     rows = []
@@ -472,6 +472,14 @@ def _run_main(tmp_path, monkeypatch, actual_weeks, board_weeks_, partial=()):
         _board(tmp_path, w, "projections_half_ppr_20261201_092334.parquet", [("a", 1.0)])
 
     def fake_grade(_root, _season, wk, *_a, **_k):
+        kind = (grade_kind or {}).get(wk)
+        if kind == "empty":
+            return _fixture().iloc[0:0], pd.DataFrame(columns=sc.EXCLUDED_COLS)
+        if kind == "unmatched":
+            return (
+                _fixture().assign(week=wk, on_board=False, projection_source="heuristic"),
+                pd.DataFrame(columns=sc.EXCLUDED_COLS),
+            )
         pw = _fixture().assign(week=wk, projection_source="heuristic")
         return pw, pd.DataFrame(columns=sc.EXCLUDED_COLS)
 
@@ -507,3 +515,39 @@ def test_main_week_status_all_graded(tmp_path, monkeypatch):
     rc, st, _ = _run_main(tmp_path, monkeypatch, actual_weeks=[1, 2], board_weeks_=[1, 2])
     assert rc == 0
     assert list(st["status"]) == ["graded", "graded"]
+
+
+def test_tbd_kickoff_game_still_counts_as_scheduled():
+    sched = _schedule()
+    sched.loc[sched.index[0], "gametime"] = None  # TBD kickoff
+    kickoffs = sc.team_kickoffs_utc(sched, 13)
+    scheduled = sc.scheduled_teams(sched, 13)
+    assert len(scheduled) == 6 and len(kickoffs) < 6
+    have = _actuals([(t, 2026, 13, "WR", t, 5.0) for t in sorted(set(kickoffs))])
+    assert sc.incomplete_results_reason(have, kickoffs, scheduled) is not None
+    assert sc.incomplete_results_reason(have, kickoffs) is None  # old behaviour
+
+
+def test_main_no_week_graded_still_writes_week_status(tmp_path, monkeypatch, capsys):
+    rc, st, out = _run_main(tmp_path, monkeypatch, actual_weeks=[1], board_weeks_=[2])
+    assert rc == 2
+    assert st.to_dict("records") == [
+        {"week": 1, "status": "no_board", "reason": "no board file"},
+        {"week": 2, "status": "awaiting_results", "reason": "no results yet"},
+    ]  # fmt: skip
+    err = capsys.readouterr().err
+    assert "No week could be graded" in err and "No boards found" not in err
+
+
+def test_zero_matched_week_is_not_graded_and_no_eligible_in_markdown(
+    tmp_path, monkeypatch
+):
+    rc, st, out = _run_main(
+        tmp_path, monkeypatch, actual_weeks=[1, 2, 3], board_weeks_=[1, 2, 3],
+        grade_kind={2: "unmatched", 3: "empty"},
+    )  # fmt: skip
+    assert rc == 0
+    assert list(st["status"]) == ["graded", "no_matches", "no_eligible"]
+    rows = pd.read_csv(out / "scorecard.csv", dtype={"week": str})
+    assert sorted(set(rows["week"]) - {"ALL"}) == ["1"]
+    assert "Week 2, 3: not graded yet" in (out / "scorecard.md").read_text()

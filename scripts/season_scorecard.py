@@ -31,7 +31,7 @@ Writes ``output/grading/season=YYYY/scorecard.{csv,md}``,
 times), ``scorecard_excluded.csv`` (who was excluded and why) and
 ``scorecard_weeks.csv`` (every week up to the newest with results or a board:
 ``graded``, or ``no_board`` / ``awaiting_results`` / ``partial_results`` /
-``no_eligible`` with a reason; a week is graded only once every scheduled team
+``no_eligible`` / ``no_matches`` with a reason; a week is graded only once every scheduled team
 has stats, so a mid-week run never grades the early games alone). Unlike
 the old grading reports, ``output/grading/`` is tracked, so a scorecard
 survives past the CI run that produced it.
@@ -558,7 +558,20 @@ def render_markdown(
 WEEK_STATUS_COLS = ["week", "status", "reason"]
 
 
-def incomplete_results_reason(actuals_w: pd.DataFrame, kickoffs: dict) -> Optional[str]:
+def scheduled_teams(schedule: Optional[pd.DataFrame], week: int) -> set:
+    """Every team with a game in ``week``, read from the schedule rows themselves.
+
+    Unlike ``team_kickoffs_utc`` this keeps a game whose kickoff is TBD/unreadable.
+    """
+    if schedule is None or schedule.empty:
+        return set()
+    wk = schedule[schedule["week"] == week]
+    return {str(t) for col in ("home_team", "away_team") for t in wk[col].dropna()}
+
+
+def incomplete_results_reason(
+    actuals_w: pd.DataFrame, kickoffs: dict, scheduled: Optional[set] = None
+) -> Optional[str]:
     """Why a week's results are not complete yet, or None when every scheduled team has stats.
 
     A week is graded only once every team with a scheduled game has player stats: a
@@ -566,7 +579,7 @@ def incomplete_results_reason(actuals_w: pd.DataFrame, kickoffs: dict) -> Option
     publish a handful of early games as that week's grade. No schedule = cannot tell,
     so the week is not held back on this rule.
     """
-    scheduled = set(kickoffs)
+    scheduled = set(kickoffs) | set(scheduled or ())
     if not scheduled:
         return None
     teams = (
@@ -657,7 +670,9 @@ def main(argv: Optional[List[str]] = None) -> int:
             not_ready.append((wk, "no results yet"))
             status.append((wk, "awaiting_results", "no results yet"))
             continue
-        partial = incomplete_results_reason(actuals_w, kickoffs)
+        partial = incomplete_results_reason(
+            actuals_w, kickoffs, scheduled_teams(schedule, wk)
+        )
         if partial:
             not_ready.append((wk, partial))
             status.append((wk, "partial_results", partial))
@@ -666,14 +681,31 @@ def main(argv: Optional[List[str]] = None) -> int:
             args.data_root, args.season, wk, args.scoring, actuals_w, kickoffs,
             args.board_subdir, args.min_consensus,
         )  # fmt: skip
-        if not pw_w.empty:
+        if pw_w.empty:
+            status.append((wk, "no_eligible", "no gradable player-weeks"))
+            not_ready.append((wk, "no gradable player-weeks"))
+        elif not pw_w["on_board"].any():
+            status.append((wk, "no_matches", "no player matched the board"))
+            not_ready.append((wk, "no player matched the board"))
+        else:
             pws.append(pw_w)
             status.append((wk, "graded", ""))
-        else:
-            status.append((wk, "no_eligible", "no gradable player-weeks"))
         excl.append(ex_w)
+    out_dir = args.out_dir or os.path.join(
+        _ROOT, "output", "grading", f"season={args.season}"
+    )
+    os.makedirs(out_dir, exist_ok=True)
+    # One row per week considered: graded, or why not. The website reads this to say
+    # "graded through week N" and name every missing week with its reason.
+    pd.DataFrame(status, columns=WEEK_STATUS_COLS).to_csv(
+        os.path.join(out_dir, f"scorecard_weeks{args.label}.csv"), index=False
+    )
     if not pws:
-        print("No boards found for the requested weeks.", file=sys.stderr)
+        print(
+            "No week could be graded (no board, results not in, or no player "
+            f"matched); per-week reasons in scorecard_weeks{args.label}.csv.",
+            file=sys.stderr,
+        )
         return 2
     pw = pd.concat(pws, ignore_index=True)
     excluded = (
@@ -692,10 +724,6 @@ def main(argv: Optional[List[str]] = None) -> int:
         else None
     )
 
-    out_dir = args.out_dir or os.path.join(
-        _ROOT, "output", "grading", f"season={args.season}"
-    )
-    os.makedirs(out_dir, exist_ok=True)
     rows.round(6).to_csv(
         os.path.join(out_dir, f"scorecard{args.label}.csv"), index=False
     )
@@ -725,11 +753,6 @@ def main(argv: Optional[List[str]] = None) -> int:
         os.path.join(out_dir, f"scorecard_excluded{args.label}.csv"),
         index=False,
         float_format="%.4f",
-    )
-    # One row per week considered: graded, or why not. The website reads this to say
-    # "graded through week N" and name every missing week with its reason.
-    pd.DataFrame(status, columns=WEEK_STATUS_COLS).to_csv(
-        os.path.join(out_dir, f"scorecard_weeks{args.label}.csv"), index=False
     )
     md = render_markdown(
         rows,

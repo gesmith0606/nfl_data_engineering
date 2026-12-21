@@ -319,3 +319,16 @@ def test_sunday_refresh_writer_stamps_partition_keys(tmp_path, monkeypatch):
     _assert_keys(out)
     assert out["player_id"].tolist() == board["player_id"].tolist()
     assert out["projected_points"].tolist() == board["projected_points"].tolist()
+
+
+def test_sunday_refresh_writer_refuses_conflicting_partition_keys(
+    tmp_path, monkeypatch
+):
+    import sunday_projection_refresh as spr
+
+    monkeypatch.setattr(spr, "GOLD_DIR", str(tmp_path))
+    board = _board()
+    board["week"] = WEEK - 1  # source board is for another week
+    with pytest.raises(ValueError, match="conflicts with partition"):
+        spr._write_gold_output(board, SEASON, WEEK, "half_ppr", TS)
+    assert not list(tmp_path.rglob("*.parquet"))

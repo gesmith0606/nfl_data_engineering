@@ -188,6 +188,8 @@ def build_coverage(csv_path: Path, graded: list, player_weeks: int) -> dict:
     about later weeks.
     """
     weeks_path = csv_path.with_name(csv_path.name.replace("scorecard", "scorecard_weeks", 1))
+    if weeks_path == csv_path:  # custom name without "scorecard": never read itself
+        weeks_path = csv_path.with_name(f"{csv_path.stem}_weeks{csv_path.suffix}")
     known: dict = {}
     source = None
     if weeks_path.exists() and weeks_path.stat().st_size > 0:
