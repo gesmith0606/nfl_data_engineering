@@ -21,7 +21,7 @@ from ..models.schemas import (
     TeamSentiment,
     TopStoriesResponse,
 )
-from ..services import news_service
+from ..services import news_impact_service, news_service
 
 logger = logging.getLogger(__name__)
 
@@ -392,3 +392,29 @@ def get_player_badges(
         }
 
     return PlayerEventBadges(**data)
+
+
+@router.get("/player-impact/{player_id}", response_model=news_impact_service.PlayerImpact)
+def get_player_impact(
+    player_id: str,
+    season: int = Query(..., ge=1999, le=2030, description="NFL season"),
+    week: int = Query(..., ge=1, le=18, description="Week number"),
+    scoring: Literal["ppr", "half_ppr", "standard"] = Query("half_ppr"),
+    event: Literal[
+        "ruled_out", "inactive", "suspended", "questionable", "returning", "other"
+    ] = Query("other", description="Event kind the story reports"),
+    event_at: Optional[str] = Query(None, description="ISO publish time of the story"),
+) -> news_impact_service.PlayerImpact:
+    """Before/after projection around one news event (real dated boards only).
+
+    ``impact_status="not_estimated"`` with a ``reason`` when two dated boards
+    do not bracket the story -- never a fabricated or zero delta.
+    """
+    return news_impact_service.get_player_impact(
+        player_id=player_id,
+        season=season,
+        week=week,
+        scoring_format=scoring,
+        event=event,
+        event_at=event_at,
+    )

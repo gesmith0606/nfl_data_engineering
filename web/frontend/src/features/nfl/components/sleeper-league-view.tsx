@@ -18,10 +18,12 @@
  * markup. All data flow / handlers are unchanged from the pre-pass version.
  */
 
+import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { nflSeasonYear } from '@/lib/nfl/season';
 import type { ReactNode } from 'react';
 import {
+  fetchLeagueCapabilities,
   fetchLeagueDraftPrep,
   fetchLeagueMyWeek,
   fetchLeagueOverview,
@@ -36,6 +38,7 @@ import {
   upsertConnectedLeague as upsertConnected,
   removeConnectedLeague as removeConnected
 } from '@/lib/nfl/connected-leagues';
+import { updateAdvisorFocus, viewedBasis } from '@/lib/nfl/advisor-focus';
 import { getPositionBadgeClass } from '@/lib/nfl/position-colors';
 import { DANGER_TEXT, SUCCESS_TEXT, WARN_TEXT } from '@/lib/nfl/semantic-colors';
 import { useInfobar, type InfobarContent } from '@/components/ui/infobar';
@@ -59,6 +62,8 @@ import {
 import type {
   BestAvailablePlayer,
   ConnectedLeague,
+  DecisionBasis,
+  PlatformCapabilities,
   DropCandidate,
   KeeperCandidate,
   LeagueDraftPrepResponse,
@@ -555,7 +560,10 @@ export function SleeperLeagueView() {
 
       {/* Active league home */}
       {activeLeague(connected, activeLeagueId) && step.kind === 'idle' && (
+        // Keyed by league: switching leagues remounts the whole home, so no
+        // state (report, week, horizon, in-flight results) crosses leagues.
         <LeagueHome
+          key={activeLeague(connected, activeLeagueId)!.league_id}
           league={activeLeague(connected, activeLeagueId)!}
           onDisconnect={() => handleDisconnect(activeLeague(connected, activeLeagueId)!.league_id)}
         />
@@ -582,13 +590,22 @@ function LeagueHome({
   const [report, setReport] = useState<RosterReportResponse | null>(null);
   const [prep, setPrep] = useState<LeagueDraftPrepResponse | null>(null);
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  // Roster-report failure only: My Week and Waiver Targets own their own
+  // fetches, so one failed request never blanks the tabs that did load.
+  const [reportError, setReportError] = useState<string | null>(null);
   const [tab, setTab] = useState<'myweek' | 'report' | 'waivers'>('myweek');
+
+  // GX-01 answers about the league on screen, not just the first connected.
+  useEffect(() => {
+    updateAdvisorFocus({ league_id: league.league_id });
+  }, [league.league_id]);
 
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
-    setError(null);
+    setReportError(null);
+    setReport(null);
+    setPrep(null);
 
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
 
@@ -606,7 +623,7 @@ function LeagueHome({
       .catch((err: unknown) => {
         if (!cancelled) {
           const msg = err instanceof Error ? err.message : String(err);
-          setError(`Failed to load league data: ${msg}`);
+          setReportError(`Failed to load the roster report: ${msg}`);
         }
       })
       .finally(() => {
@@ -618,9 +635,11 @@ function LeagueHome({
     };
   }, [league.league_id, league.user_id, league.season]);
 
-  const isEmptyRoster = !report || report.roster_size === 0;
-  const isMatchFailure =
-    report !== null && report.roster_size === 0 && report.unmatched_player_ids.length > 0;
+  const isEmptyRoster = report !== null && report.roster_size === 0;
+  const isMatchFailure = isEmptyRoster && report.unmatched_player_ids.length > 0;
+  // Tabs need a roster — or a failed roster report, whose tabs still load
+  // their own data (My Week, Waiver Targets) independently.
+  const showTabs = reportError !== null || (report !== null && report.roster_size > 0);
   // Draft prep keys off the league's DRAFT status, not roster emptiness —
   // dynasty rosters carry players year-round, so an empty roster can't be
   // the pre-draft signal. Empty-roster (redraft) leagues stay covered as a
@@ -669,7 +688,7 @@ function LeagueHome({
           for either tab; DraftPrepView owns the whole panel then). Content
           renders below, gated the same way it always was — during loading
           `report` is still null so `isEmptyRoster` naturally hides this. */}
-      {!isEmptyRoster && (
+      {showTabs && (
         <div className='sticky top-0 z-10 bg-background'>
           <Tabs value={tab} onValueChange={(v) => setTab(v as 'myweek' | 'report' | 'waivers')}>
             <TabsList className={WC_TABS_LIST}>
@@ -689,14 +708,14 @@ function LeagueHome({
 
       <DataLoadReveal loading={loading} skeleton={<TableSkeleton rows={8} />}>
         <div className='space-y-4'>
-          {error && (
+          {reportError && tab === 'report' && (
             <BroadcastPanel railColor='var(--danger)' className='p-4'>
-              <p className={`text-sm ${DANGER_TEXT}`}>{error}</p>
+              <p className={`text-sm ${DANGER_TEXT}`}>{reportError}</p>
             </BroadcastPanel>
           )}
 
           {/* Match-failure warning — roster exists but projections couldn't be matched */}
-          {!error && isMatchFailure && report && (
+          {isMatchFailure && report && (
             <BroadcastPanel railColor='var(--wc-yellow,#ffd84d)' className='space-y-2 p-6 text-center'>
               <p className={`text-sm font-medium ${WARN_TEXT}`}>Roster Found — Projections Pending</p>
               <p className='text-sm text-muted-foreground'>
@@ -709,8 +728,8 @@ function LeagueHome({
 
           {/* Draft-prep panel — league draft status is pre_draft/drafting
               (dynasty rosters stay populated, so roster emptiness can't gate this) */}
-          {!error && showDraftPrep && prep && <DraftPrepView prep={prep} />}
-          {!error && showDraftPrep && !prep && (
+          {showDraftPrep && prep && <DraftPrepView prep={prep} />}
+          {showDraftPrep && !prep && (
             <BroadcastPanel
               railColor='var(--wc-yellow,#ffd84d)'
               className='space-y-2 border-dashed p-6 text-center'
@@ -723,19 +742,115 @@ function LeagueHome({
 
           {/* My Week tab — weekly command center; owns its own fetch so the
               week selector can refetch without reloading the whole view */}
-          {!error && !isEmptyRoster && tab === 'myweek' && (
+          {showTabs && tab === 'myweek' && (
             <MyWeekView league={league} onShowReport={() => setTab('report')} />
           )}
 
           {/* Roster report tab */}
-          {!error && !isEmptyRoster && tab === 'report' && report && <RosterReportView report={report} />}
+          {showTabs && tab === 'report' && report && <RosterReportView report={report} />}
 
           {/* Waivers tab — owns its fetch so Retry / horizon switches don't
               reload the whole view */}
-          {!error && !isEmptyRoster && tab === 'waivers' && <WaiversView league={league} />}
+          {showTabs && tab === 'waivers' && <WaiversView league={league} />}
+
+          {/* Explicit platform limits: imported roster vs verified pool vs history */}
+          <PlatformCapabilitiesNote platform='sleeper' />
         </div>
       </DataLoadReveal>
     </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Shared decision provenance + platform capabilities
+// ---------------------------------------------------------------------------
+
+/** Where this week's answer came from: board, publication time, gaps and any
+ *  fallback. My Week, Waiver Targets and GX-01 share this result (one key). */
+export function DecisionBasisNote({ basis }: { basis?: DecisionBasis | null }) {
+  if (!basis) return null;
+  const unprojected = basis.missing_inputs.filter((m) => m.startsWith('projection:')).length;
+  const otherMissing = basis.missing_inputs.filter((m) => !m.startsWith('projection:'));
+  const published = basis.data_timestamp
+    ? basis.data_timestamp.replace('T', ' ').slice(0, 16)
+    : null;
+  return (
+    <div className='space-y-0.5 text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>
+      <p>
+        {basis.source === 'weekly_board'
+          ? `GIQ weekly board${published ? `, published ${published}` : ''}, re-scored for this league.`
+          : 'No weekly board for this week.'}
+        {unprojected > 0 &&
+          ` ${unprojected} of your players ${unprojected === 1 ? 'has' : 'have'} no weekly projection and ${unprojected === 1 ? 'is' : 'are'} left out.`}
+        {otherMissing.length > 0 && ` Missing: ${otherMissing.join(', ').replace(/_/g, ' ')}.`}
+      </p>
+      {basis.fallback_reason && <p className={WARN_TEXT}>{basis.fallback_reason}</p>}
+    </div>
+  );
+}
+
+const CAPABILITY_LABEL: Record<string, string> = {
+  supported: 'Supported',
+  partial: 'Partial',
+  unsupported: 'Not supported',
+  unknown: 'Unknown'
+};
+
+const FEATURE_LABEL: Record<string, string> = {
+  roster_import: 'Rosters',
+  free_agent_pool: 'Free-agent pool',
+  weekly_decisions: 'Weekly lineup & waivers',
+  transaction_history: 'Transaction history',
+  faab_budgets: 'FAAB budgets',
+  competition_demand: 'Rival demand',
+  bid_recommendation: 'Bid recommendation',
+  writes: 'Lineup / claim changes'
+};
+
+/** What the site can read for a platform. Unsupported features are listed,
+ *  and unknown rival demand is shown as unknown — never as zero. */
+export function PlatformCapabilitiesNote({ platform }: { platform: string }) {
+  const [caps, setCaps] = useState<PlatformCapabilities | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    fetchLeagueCapabilities()
+      .then((all) => {
+        if (!cancelled) setCaps(all.find((c) => c.platform === platform) ?? null);
+      })
+      .catch(() => {
+        if (!cancelled) setFailed(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [platform]);
+
+  if (failed) {
+    return (
+      <p className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>
+        Couldn&apos;t load what this site can read from {platform}; treat bids and rival demand as unknown.
+      </p>
+    );
+  }
+  if (!caps) return null;
+  return (
+    <details className='rounded-md border px-3 py-2 text-xs'>
+      <summary className='cursor-pointer font-medium text-muted-foreground'>
+        What this site can read from {platform === 'sleeper' ? 'Sleeper' : platform}
+      </summary>
+      <ul className='mt-2 space-y-1'>
+        {caps.capabilities.map((c) => (
+          <li key={c.feature} className='flex flex-wrap gap-x-2'>
+            <span className='font-medium'>{FEATURE_LABEL[c.feature] ?? c.feature}:</span>
+            <span className={c.status === 'supported' ? SUCCESS_TEXT : c.status === 'partial' || c.status === 'unknown' ? WARN_TEXT : DANGER_TEXT}>
+              {CAPABILITY_LABEL[c.status] ?? c.status}
+            </span>
+            <span className='text-muted-foreground'>{c.detail}</span>
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }
 
@@ -836,7 +951,13 @@ function MyWeekView({
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
     fetchLeagueMyWeek(league.league_id, league.user_id, seasonYear, week)
       .then((d) => {
-        if (!cancelled) setData(d);
+        if (cancelled) return;
+        setData(d);
+        updateAdvisorFocus({
+          league_id: league.league_id,
+          week: d.week ?? undefined,
+          basis: viewedBasis(d.basis)
+        });
       })
       .catch((err: unknown) => {
         if (!cancelled) {
@@ -914,6 +1035,8 @@ function MyWeekView({
               Ask GX-01 about this week
             </Button>
           </div>
+
+          <DecisionBasisNote basis={data.basis} />
 
           {/* Start/Sit callout */}
           {isOptimal ? (
@@ -1207,7 +1330,17 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
     const seasonYear = parseInt(league.season, 10) || nflSeasonYear();
     fetchLeagueWaivers(league.league_id, league.user_id, seasonYear, horizon)
       .then((d) => {
-        if (!cancelled) setData(d);
+        if (cancelled) return;
+        setData(d);
+        // The focus follows the answer on screen: a weekly answer carries its
+        // own week with its basis (never a historical week My Week left
+        // behind); a season-long answer clears the weekly focus.
+        const weekly = d.horizon === 'week';
+        updateAdvisorFocus({
+          league_id: league.league_id,
+          week: weekly ? (d.week ?? undefined) : undefined,
+          basis: weekly ? viewedBasis(d.basis) : undefined
+        });
       })
       .catch((err: unknown) => {
         if (!cancelled) {
@@ -1267,6 +1400,12 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
                 ? `Top ${data.targets.length} available free agents for Week ${data.week ?? '?'}, ranked by league-scored weekly projection`
                 : `Season-long research: top ${data.targets.length} available free agents ranked by league-scored season projection — not a this-week answer`}
             </div>
+            <Link
+              href={`/dashboard/waivers?league=${encodeURIComponent(league.league_id)}`}
+              className='inline-flex min-h-[44px] items-center text-xs underline underline-offset-4'
+            >
+              Review claims, drops and budget
+            </Link>
             {data.horizon === 'season' && horizon === 'season' && (
               <Button
                 type='button'
@@ -1290,6 +1429,7 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
               </Button>
             )}
           </div>
+          {data.horizon === 'week' && <DecisionBasisNote basis={data.basis} />}
           <BroadcastTable
             columns={buildWaiverColumns(data.horizon, data.week)}
             rows={data.targets}

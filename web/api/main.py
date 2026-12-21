@@ -39,6 +39,7 @@ from .routers import (
     weekly_report,
     yahoo,
 )
+from .routers import waiver_review  # P3 waiver review page
 
 app = FastAPI(
     title=API_TITLE,
@@ -151,6 +152,7 @@ app.include_router(espn.router, prefix="/api")
 app.include_router(yahoo.router, prefix="/api")
 app.include_router(dynasty.router, prefix="/api")
 app.include_router(weekly_report.router, prefix="/api")
+app.include_router(waiver_review.router, prefix="/api")
 
 
 # ---------------------------------------------------------------------------

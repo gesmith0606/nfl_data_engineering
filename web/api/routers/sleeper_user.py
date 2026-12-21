@@ -69,6 +69,13 @@ from ..models.schemas import (
     WaiverTarget,
     WaiversResponse,
 )
+from ..models.league_decision import (
+    DecisionBasis,
+    LeagueDecisionResponse,
+    PlatformCapabilities,
+    PlayerVerdict,
+)
+from ..services import league_decision as decision_svc
 from ..services.projection_service import _latest_parquet
 from ..services.team_roster_service import canonical_team
 from ..services.team_roster_service import get_current_week as _get_current_week
@@ -1152,11 +1159,11 @@ def _weekly_waivers(
     position: Optional[str],
     week_failed: bool = False,
 ) -> WaiversResponse:
-    """``/waivers`` week horizon: My Week's ranking, or a typed unavailable result."""
+    """``/waivers`` week horizon: a slice of the shared weekly decision result."""
     rosters = _cached_rosters(league_id)
     _require_user_roster(rosters, user_id, league_id)
-
-    def _unavailable(reason: str, message: str, retryable: bool) -> WaiversResponse:
+    decision = _weekly_decision(league_id, user_id, ctx, week, week_failed)
+    if decision.view is None:
         return WaiversResponse(
             league_id=league_id,
             user_id=user_id,
@@ -1165,42 +1172,14 @@ def _weekly_waivers(
             season=ctx.use_season,
             week=week,
             position=position,
-            message=message,
-            unavailable_reason=reason,
-            retryable=retryable,
+            message=decision.message,
+            unavailable_reason=decision.unavailable_reason,
+            retryable=decision.retryable,
             roster_positions=ctx.roster_positions,
+            basis=decision.basis,
         )
-
-    if week is None and week_failed:
-        return _unavailable(
-            "week_resolution_failed",
-            "Couldn't determine the current NFL week right now, so there is no "
-            "weekly waiver list. Try again shortly; season-long numbers are "
-            "not substituted.",
-            True,
-        )
-    if week is None:
-        return _unavailable(
-            "no_current_week",
-            f"No NFL week of the {ctx.use_season} season is in progress, so "
-            "there is no weekly waiver list. Season-long rankings are "
-            "available as horizon=season.",
-            False,
-        )
-    weekly = _league_weekly_projections(
-        league_id, ctx.use_season, week, ctx.scoring_settings
-    )
-    if weekly is None or weekly.empty:
-        return _unavailable(
-            "weekly_board_missing",
-            f"Weekly projections for {ctx.use_season} week {week} aren't "
-            "available yet, so there is no weekly waiver list. Try again "
-            "later; season-long numbers are not substituted.",
-            True,
-        )
-
-    view = _weekly_roster_view(league_id, user_id, ctx, weekly)
-    ranked = _rank_weekly_free_agents(view, position=position, limit=_WAIVERS_LIMIT)
+    # Filter before truncation; the ranking itself is shared with My Week.
+    ranked = [t for t in decision.free_agents if not position or t.position == position]
     return WaiversResponse(
         league_id=league_id,
         user_id=user_id,
@@ -1210,7 +1189,8 @@ def _weekly_waivers(
         week=week,
         position=position,
         roster_positions=ctx.roster_positions,
-        targets=[WaiverTarget(**t.model_dump()) for t in ranked],
+        targets=[WaiverTarget(**t.model_dump()) for t in ranked[:_WAIVERS_LIMIT]],
+        basis=decision.basis,
     )
 
 
@@ -1235,7 +1215,7 @@ _WEEKLY_STAT_RENAMES: Dict[str, str] = {
 }
 
 #: Injury designations that mean the player cannot play this week.
-_OUT_STATUSES = frozenset({"OUT", "IR", "PUP", "NFI", "SUSPENDED"})
+_OUT_STATUSES = decision_svc.OUT_STATUSES
 
 
 #: ``projections_<format>_<timestamp>.parquet`` -> the format the board was published in.
@@ -1275,6 +1255,8 @@ def _load_weekly_projections(season: int, week: int) -> Optional[pd.DataFrame]:
     # the league re-score adds only the difference from it.
     fmt = _BOARD_FORMAT_RE.match(Path(parquet_path).name)
     df["published_format"] = fmt.group(1) if fmt else None
+    # Which file answered — the shared decision result's data timestamp.
+    df["board_file"] = Path(parquet_path).name
     return df
 
 
@@ -1415,6 +1397,7 @@ def _to_my_week_player(row: Dict[str, Any]) -> MyWeekPlayer:
         injury_status=status_str,
         is_bye_week=is_bye,
         is_out=bool(status_str and status_str.upper() in _OUT_STATUSES),
+        roster_slot=row.get("roster_slot") or None,
     )
 
 
@@ -1482,11 +1465,18 @@ def _weekly_roster_view(
 ) -> _WeeklyRosterView:
     """Join the user's roster to a weekly board and build the optimal lineup.
 
+    Taxi and reserve players stay in ``matched`` (tagged ``roster_slot``) and
+    are listed at the end of the lineup's bench, but never enter the lineup
+    pool: they need a roster move before they can start. Same baseline as
+    ``waiver_review.build_review``.
+
     Raises:
         HTTPException 404: the user has no roster in the league.
     """
     rosters = _cached_rosters(league_id)
     roster, player_ids = _require_user_roster(rosters, user_id, league_id)
+    roster_slot = {str(p): "taxi" for p in (roster.get("taxi") or []) if p}
+    roster_slot.update({str(p): "reserve" for p in (roster.get("reserve") or []) if p})
 
     player_index = _cached_player_index()
     raw_registry = _cached_raw_registry()
@@ -1506,11 +1496,15 @@ def _weekly_roster_view(
         # registry full name instead.
         if meta.get("full_name"):
             enriched["player_name"] = meta["full_name"]
+        enriched["roster_slot"] = roster_slot.get(pid)
         matched.append(enriched)
 
     lineup = optimal_lineup(
-        matched, ctx.roster_format, roster_positions=ctx.roster_positions or None
+        [p for p in matched if not p["roster_slot"]],
+        ctx.roster_format,
+        roster_positions=ctx.roster_positions or None,
     )
+    lineup["bench"] = lineup["bench"] + [p for p in matched if p["roster_slot"]]
     return _WeeklyRosterView(
         rosters=rosters,
         roster=roster,
@@ -1608,12 +1602,159 @@ def _rank_weekly_free_agents(
     return targets
 
 
+class _WeeklyDecision(NamedTuple):
+    """The one weekly result My Week, /waivers and /decision answer from.
+
+    ``view`` is ``None`` when there is no weekly answer; then
+    ``unavailable_reason`` / ``message`` / ``retryable`` say why and
+    ``free_agents`` is empty — season numbers are never substituted.
+    """
+
+    basis: DecisionBasis
+    view: Optional[_WeeklyRosterView]
+    free_agents: List[MyWeekWaiverTarget]
+    unavailable_reason: Optional[str]
+    message: Optional[str]
+    retryable: bool
+
+
+def _board_provenance(
+    weekly: pd.DataFrame, rescored: bool = True
+) -> Tuple[Optional[str], Optional[str]]:
+    """Return ``(board_file, fallback_reason)`` for a league-scored weekly frame.
+
+    ``rescored`` is False when the league has no scoring settings, in which
+    case the published points are served unchanged and nothing fell back.
+    """
+
+    def _first(col: str) -> Optional[str]:
+        if col not in weekly.columns:
+            return None
+        vals = weekly[col].dropna()
+        return str(vals.iloc[0]) if not vals.empty else None
+
+    board_file = _first("board_file")
+    fmt = _first("published_format")
+    if not rescored:
+        return board_file, None
+    if fmt is None:
+        return board_file, (
+            "The board's scoring format is unknown, so points were rebuilt from "
+            "its stat lines under league scoring."
+        )
+    if fmt != "half_ppr":
+        return board_file, (
+            f"No half-PPR board for this week; used the {fmt} board and adjusted "
+            "it to league scoring."
+        )
+    return board_file, None
+
+
+def _weekly_decision(
+    league_id: str,
+    user_id: str,
+    ctx: "_LeagueContext",
+    week: Optional[int],
+    week_failed: bool = False,
+) -> _WeeklyDecision:
+    """Build (or reuse) the shared weekly decision result for one user.
+
+    Keyed by league, user, roster snapshot, scoring, season, week and board
+    file (``DecisionBasis.key``); the full free-agent ranking is cached under
+    that key so every surface slices the same list.
+
+    Raises:
+        HTTPException 404: a weekly board exists but the user has no roster.
+    """
+    rosters = _cached_rosters(league_id)
+    label = _scoring_format_label(ctx.scoring_settings)
+
+    def _basis(
+        board_file: Optional[str],
+        source: str,
+        missing: List[str],
+        fallback: Optional[str] = None,
+    ) -> DecisionBasis:
+        return decision_svc.build_basis(
+            league_id=league_id,
+            user_id=user_id,
+            season=ctx.use_season,
+            week=week,
+            scoring_settings=ctx.scoring_settings,
+            scoring_format_label=label,
+            rosters=rosters,
+            board_file=board_file,
+            source=source,
+            missing_inputs=missing,
+            fallback_reason=fallback,
+        )
+
+    def _none(
+        reason: str, message: str, retryable: bool, missing: str
+    ) -> _WeeklyDecision:
+        return _WeeklyDecision(
+            _basis(None, "none", [missing]), None, [], reason, message, retryable
+        )
+
+    if week is None and week_failed:
+        return _none(
+            "week_resolution_failed",
+            "Couldn't determine the current NFL week right now, so there is no "
+            "weekly waiver list. Try again shortly; season-long numbers are "
+            "not substituted.",
+            True,
+            "current_week",
+        )
+    if week is None:
+        return _none(
+            "no_current_week",
+            f"No NFL week of the {ctx.use_season} season is in progress, so "
+            "there is no weekly waiver list. Season-long rankings are "
+            "available as horizon=season.",
+            False,
+            "current_week",
+        )
+    weekly = _league_weekly_projections(
+        league_id, ctx.use_season, week, ctx.scoring_settings
+    )
+    if weekly is None or weekly.empty:
+        return _none(
+            "weekly_board_missing",
+            f"Weekly projections for {ctx.use_season} week {week} aren't "
+            "available yet, so there is no weekly waiver list. Try again "
+            "later; season-long numbers are not substituted.",
+            True,
+            "weekly_board",
+        )
+
+    view = _weekly_roster_view(league_id, user_id, ctx, weekly)
+    board_file, fallback = _board_provenance(weekly, bool(ctx.scoring_settings))
+    basis = _basis(
+        board_file,
+        "weekly_board",
+        [f"projection:{pid}" for pid in view.unmatched_ids],
+        fallback,
+    )
+    # One entry per league/user/season/week, tagged with the basis key: a new
+    # basis (board, roster snapshot, scoring) replaces the old ranking instead
+    # of adding another entry that would live as long as the process.
+    cache_key = f"decision_fa:{league_id}:{user_id}:{ctx.use_season}:{week}"
+    cached = _cache_get(cache_key)
+    if cached is not None and cached[0] == basis.key:
+        free_agents = cached[1]
+    else:
+        free_agents = _rank_weekly_free_agents(view)
+        _cache_set(cache_key, (basis.key, free_agents))
+    return _WeeklyDecision(basis, view, free_agents, None, None, False)
+
+
 def _preseason_my_week(
     league_id: str,
     user_id: str,
     ctx: "_LeagueContext",
     week: Optional[int],
     message: Optional[str] = None,
+    basis: Optional[DecisionBasis] = None,
 ) -> MyWeekResponse:
     """Empty-payload preseason response with an explicit explanation."""
     return MyWeekResponse(
@@ -1630,6 +1771,7 @@ def _preseason_my_week(
         ),
         scoring_format_label=_scoring_format_label(ctx.scoring_settings),
         roster_positions=ctx.roster_positions,
+        basis=basis,
     )
 
 
@@ -1671,29 +1813,25 @@ def league_my_week(
     ctx = _build_league_context(league_id, season)
 
     resolved_week, week_failed = _resolve_week(ctx, week)
-    if resolved_week is None:
+    decision = _weekly_decision(league_id, user_id, ctx, resolved_week, week_failed)
+    if decision.view is None:
+        # No weekly answer: explain it; never substitute season numbers.
         return _preseason_my_week(
             league_id,
             user_id,
             ctx,
-            None,
+            resolved_week,
             message=(
                 "Couldn't determine the current NFL week right now — try "
                 "again shortly."
-                if week_failed
+                if decision.unavailable_reason == "week_resolution_failed"
                 else None
             ),
+            basis=decision.basis,
         )
 
-    # --- weekly projections re-scored for the league -------------------------
-    weekly = _league_weekly_projections(
-        league_id, ctx.use_season, resolved_week, ctx.scoring_settings
-    )
-    if weekly is None or weekly.empty:
-        return _preseason_my_week(league_id, user_id, ctx, resolved_week)
-
     # --- user roster + current starters --------------------------------------
-    view = _weekly_roster_view(league_id, user_id, ctx, weekly)
+    view = decision.view
     roster, matched, unmatched_ids, lineup = (
         view.roster,
         view.matched,
@@ -1757,7 +1895,7 @@ def league_my_week(
     bench_players = [_to_my_week_player(p) for p in lineup["bench"]]
 
     # --- weekly waiver targets (shared with /waivers horizon=week) ------------
-    waiver_targets = _rank_weekly_free_agents(view, limit=_MY_WEEK_WAIVER_LIMIT)
+    waiver_targets = decision.free_agents[:_MY_WEEK_WAIVER_LIMIT]
 
     return MyWeekResponse(
         league_id=league_id,
@@ -1772,6 +1910,105 @@ def league_my_week(
         changes=changes,
         waiver_targets=waiver_targets,
         unmatched_player_ids=unmatched_ids,
+        basis=decision.basis,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Shared decision result + platform capabilities (read-only)
+# ---------------------------------------------------------------------------
+
+
+@league_router.get("/capabilities", response_model=List[PlatformCapabilities])
+def league_capabilities() -> List[PlatformCapabilities]:
+    """What the site can read per platform (Sleeper, ESPN, Yahoo).
+
+    Distinguishes imported rosters from verified free-agent pools and
+    transaction history; unsupported features are listed as such and rival
+    demand is ``unknown`` — never zero. The site never writes to a league.
+    """
+    return [decision_svc.capabilities_for(p) for p in ("sleeper", "espn", "yahoo")]
+
+
+@league_router.get("/{league_id}/decision", response_model=LeagueDecisionResponse)
+def league_decision(
+    league_id: str,
+    user_id: str = Query(..., description="Sleeper user_id"),
+    season: Optional[int] = Query(
+        None, description="Season year (defaults to current)"
+    ),
+    week: Optional[int] = Query(
+        None, ge=1, le=18, description="NFL week (defaults to current week)"
+    ),
+    player: Optional[str] = Query(
+        None, max_length=80, description="Player name for a start/sit verdict"
+    ),
+) -> LeagueDecisionResponse:
+    """Return the shared weekly decision result for the Advisor.
+
+    Same result (``basis.key``) My Week and ``/waivers?horizon=week`` answer
+    from, plus: a "would he start for me?" verdict for ``player``, honest bid
+    guidance (no calibrated bid exists, so none is offered) and the
+    platform's capabilities. Read-only.
+
+    Raises:
+        HTTPException 400: non-numeric league_id.
+        HTTPException 404: league not found or user not in league.
+    """
+    ctx = _build_league_context(league_id, season)
+    rosters = _cached_rosters(league_id)
+    user_roster, user_ids = _require_user_roster(rosters, user_id, league_id)
+    resolved_week, week_failed = _resolve_week(ctx, week)
+    decision = _weekly_decision(league_id, user_id, ctx, resolved_week, week_failed)
+    query = (player or "").strip()
+
+    verdict: Optional[PlayerVerdict] = None
+    view = decision.view
+    if view is None:
+        if query:
+            verdict = PlayerVerdict(
+                query=query,
+                status="unavailable",
+                explanation=decision.message or "No weekly result is available.",
+            )
+    elif query:
+        own = set(user_ids)
+        elsewhere: Dict[str, Dict[str, Any]] = {}
+        for r in view.rosters:
+            if not isinstance(r, dict) or r is user_roster:
+                continue
+            for pid in r.get("players") or []:
+                pid = str(pid)
+                if pid and pid not in own and pid in view.player_index:
+                    elsewhere[pid] = dict(view.player_index[pid])
+        unprojected = {
+            pid: dict(view.player_index.get(pid) or {"full_name": pid})
+            for pid in view.unmatched_ids
+        }
+        current_starters = [
+            str(p) for p in (view.roster.get("starters") or []) if p and str(p) != "0"
+        ]
+        verdict = decision_svc.player_verdict(
+            query,
+            matched=view.matched,
+            lineup=view.lineup,
+            current_starter_ids=current_starters,
+            free_agents=[t.model_dump() for t in decision.free_agents],
+            rostered_elsewhere=elsewhere,
+            own_unprojected=unprojected,
+            roster_format=ctx.roster_format,
+            roster_positions=ctx.roster_positions or None,
+        )
+
+    return LeagueDecisionResponse(
+        league_id=league_id,
+        user_id=user_id,
+        basis=decision.basis,
+        available=view is not None,
+        message=decision.message,
+        player=verdict,
+        bid=decision_svc.bid_guidance(),
+        capabilities=decision_svc.capabilities_for("sleeper"),
     )
 
 
