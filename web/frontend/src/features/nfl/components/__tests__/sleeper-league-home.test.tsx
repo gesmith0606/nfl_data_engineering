@@ -291,6 +291,68 @@ describe('LeagueHome — shared decision provenance and capabilities', () => {
     expect(focus.basis.key).toBe('abcabcabcabc');
   });
 
+  it('opening Waiver Targets writes its own week with the basis, replacing a historical week', async () => {
+    connect(LEAGUE_A);
+    sessionStorage.setItem(
+      'nfl.advisorFocus',
+      JSON.stringify({ league_id: '111', week: 9, basis: { ...BASIS, key: 'old', week: 9 } })
+    );
+    vi.mocked(fetchLeagueWaivers).mockResolvedValue({
+      league_id: '111',
+      user_id: 'U1',
+      horizon: 'week',
+      mode: 'weekly',
+      season: 2026,
+      week: 15,
+      position: null,
+      message: null,
+      unavailable_reason: null,
+      retryable: false,
+      roster_positions: [],
+      targets: [],
+      basis: BASIS
+    } as WaiversResponse);
+    render(<SleeperLeagueView />);
+    await screen.findByText('alpha week');
+    openTab('Waiver Targets');
+    await screen.findByText(/published 2026-12-15 09:30/);
+    const focus = JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}');
+    expect(focus.week).toBe(15);
+    expect(focus.basis.key).toBe('abcabcabcabc');
+  });
+
+  it('a season-long waiver answer clears the weekly focus', async () => {
+    connect(LEAGUE_A);
+    sessionStorage.setItem(
+      'nfl.advisorFocus',
+      JSON.stringify({ league_id: '111', week: 9, basis: { ...BASIS, key: 'old', week: 9 } })
+    );
+    vi.mocked(fetchLeagueWaivers).mockResolvedValue({
+      league_id: '111',
+      user_id: 'U1',
+      horizon: 'season',
+      mode: 'season',
+      season: 2026,
+      week: null,
+      position: null,
+      message: null,
+      unavailable_reason: null,
+      retryable: false,
+      roster_positions: [],
+      targets: [],
+      basis: null
+    } as WaiversResponse);
+    render(<SleeperLeagueView />);
+    await screen.findByText('alpha week');
+    openTab('Waiver Targets');
+    await waitFor(() => {
+      const focus = JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}');
+      expect(focus.league_id).toBe('111');
+      expect(focus.week).toBeUndefined();
+      expect(focus.basis).toBeUndefined();
+    });
+  });
+
   it('lists unsupported features and unknown demand explicitly', async () => {
     connect(LEAGUE_A);
     vi.mocked(fetchLeagueCapabilities).mockResolvedValue([

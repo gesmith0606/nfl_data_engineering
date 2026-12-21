@@ -51,16 +51,16 @@ export function loadAdvisorFocus(): AdvisorFocus | null {
 
 /**
  * Merge `patch` into the stored focus. Selecting a different league drops
- * the previous league's week, player and basis so they never leak across.
+ * the previous league's week, player, comparison and basis so they never
+ * leak across; the patch may supply new ones. A key the patch sets to
+ * `undefined` is cleared.
  */
 export function updateAdvisorFocus(patch: AdvisorFocus): void {
   const s = storage();
   if (!s) return;
   const current = loadAdvisorFocus() ?? {};
   const switching = patch.league_id !== undefined && patch.league_id !== current.league_id;
-  const base: AdvisorFocus = switching
-    ? { player: current.player, comparison: current.comparison }
-    : current;
+  const base: AdvisorFocus = switching ? {} : current;
   try {
     s.setItem(ADVISOR_FOCUS_KEY, JSON.stringify({ ...base, ...patch }));
   } catch {

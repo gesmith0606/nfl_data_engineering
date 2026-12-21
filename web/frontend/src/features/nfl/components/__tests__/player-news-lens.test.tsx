@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { PlayerNewsLens } from '../player-news-lens';
 import {
@@ -45,8 +45,10 @@ const change = (id: string, name: string, before: unknown, after: unknown) => ({
   player_id: id, player_name: name, team: 'DET', position: 'RB', before, after
 });
 
-function renderLens(lens: 'mine' | 'opportunities') {
-  const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+function renderLens(
+  lens: 'mine' | 'opportunities',
+  qc = new QueryClient({ defaultOptions: { queries: { retry: false } } })
+) {
   return render(
     <QueryClientProvider client={qc}>
       <PlayerNewsLens lens={lens} season={2026} />
@@ -125,5 +127,83 @@ describe('Opportunities', () => {
     });
     renderLens('opportunities');
     await waitFor(() => expect(screen.getAllByText(/Free agent/).length).toBeGreaterThan(0));
+  });
+});
+
+describe('beneficiary availability', () => {
+  it('finds an abbreviated Gold beneficiary who IS on the roster', async () => {
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE]));
+    (fetchLeagueOverview as any).mockResolvedValue({
+      user_roster: [
+        { sleeper_player_id: 's1', player_name: 'Jahmyr Gibbs', position: 'RB', team: 'DET' },
+        { sleeper_player_id: 's2', player_name: 'David Montgomery', position: 'RB', team: 'DET' }
+      ]
+    });
+    (fetchPlayerImpact as any).mockResolvedValue({
+      impact_status: 'not_estimated', reason: 'x', week: 15,
+      subject: change('g1', 'Jahmyr Gibbs', null, null),
+      beneficiary: change('00-0036', 'D.Montgomery', null, null),
+      beneficiary_basis: 'basis'
+    });
+    renderLens('mine');
+    await waitFor(() => expect(screen.getByText(/D\.Montgomery \(RB, DET\)/)).toBeTruthy());
+    expect(screen.getAllByText('On your roster', { exact: false }).length).toBe(2);
+    expect(screen.queryByText(/Not on your roster/)).toBeNull();
+  });
+
+  it('says availability was not checked when no confident match exists', async () => {
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE]));
+    (fetchPlayerImpact as any).mockResolvedValue({
+      impact_status: 'not_estimated', reason: 'x', week: 15,
+      subject: change('g1', 'Jahmyr Gibbs', null, null),
+      beneficiary: change('00-0099', 'C.Reynolds', null, null),
+      beneficiary_basis: 'basis'
+    });
+    renderLens('mine');
+    expect(await screen.findByText(/Availability not checked/)).toBeTruthy();
+  });
+});
+
+describe('failures are not an all-clear', () => {
+  it('a failed news request shows an unavailable state with retry, not "no news"', async () => {
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE]));
+    (fetchNewsFeed as any).mockRejectedValueOnce(new Error('503'));
+    renderLens('mine');
+    expect(await screen.findByText('News is unavailable right now')).toBeTruthy();
+    expect(screen.queryByText('No news on your players')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Retry' }));
+    expect(await screen.findByText('Gibbs ruled out')).toBeTruthy();
+  });
+
+  it('notes leagues whose roster could not be loaded', async () => {
+    const B = { ...LEAGUE, league_id: 'B', league_name: 'League B' };
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE, B]));
+    (fetchLeagueOverview as any).mockImplementation(async (id: string) => {
+      if (id === 'B') throw new Error('down');
+      return { user_roster: [{ sleeper_player_id: 's1', player_name: 'Jahmyr Gibbs', position: 'RB', team: 'DET' }] };
+    });
+    renderLens('mine');
+    expect(await screen.findByText('Gibbs ruled out')).toBeTruthy();
+    expect(screen.getByText('Roster could not be loaded for 1 league.')).toBeTruthy();
+  });
+
+  it('an all-failed roster load is not reported as "no news on your players"', async () => {
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE]));
+    (fetchLeagueOverview as any).mockRejectedValue(new Error('down'));
+    renderLens('mine');
+    expect(await screen.findByText('Roster could not be loaded for 1 league.')).toBeTruthy();
+  });
+});
+
+describe('roster cache scope', () => {
+  it('reconnecting the same league as another user fetches that user’s roster', async () => {
+    const qc = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([LEAGUE]));
+    const first = renderLens('mine', qc);
+    await waitFor(() => expect(fetchLeagueOverview).toHaveBeenCalledWith('A', 'u1'));
+    first.unmount();
+    localStorage.setItem(CONNECTED_LEAGUES_KEY, JSON.stringify([{ ...LEAGUE, user_id: 'u2' }]));
+    renderLens('mine', qc);
+    await waitFor(() => expect(fetchLeagueOverview).toHaveBeenCalledWith('A', 'u2'));
   });
 });

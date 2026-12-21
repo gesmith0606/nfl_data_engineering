@@ -15,6 +15,7 @@ import {
   advisorHref,
   advisorQuestion,
   availabilityByLeague,
+  beneficiaryAvailability,
   eventKind,
   startSitHref,
   type LeagueAvailability,
@@ -29,6 +30,7 @@ const AVAILABILITY_COPY: Record<LeagueAvailability["status"], string> = {
   rostered: "On your roster",
   free_agent: "Free agent",
   unknown: "Not on your roster (waiver pool not checked)",
+  not_checked: "Availability not checked",
 };
 
 function utc(iso: string): string {
@@ -86,6 +88,8 @@ interface Props {
   leagues: { league_id: string; league_name: string }[];
   index: RosterIndex;
   freeAgentNames: Record<string, Set<string>>;
+  /** Per league: `shortNameKey`s of the visible free agents (beneficiary join). */
+  freeAgentKeys?: Record<string, Set<string>>;
 }
 
 export function PlayerChangeCard({
@@ -95,6 +99,7 @@ export function PlayerChangeCard({
   leagues,
   index,
   freeAgentNames,
+  freeAgentKeys = {},
 }: Props) {
   const badges = itemBadges(item);
   const event = eventKind(badges);
@@ -129,13 +134,9 @@ export function PlayerChangeCard({
     freeAgentNames,
   );
   const ben = impact?.beneficiary ?? null;
+  // The beneficiary is a GSIS id + Gold abbreviated name: join on identity, not id.
   const benAvail = ben
-    ? availabilityByLeague(
-        { player_id: ben.player_id, player_name: ben.player_name },
-        leagues,
-        index,
-        freeAgentNames,
-      )
+    ? beneficiaryAvailability(ben, leagues, index, freeAgentNames, freeAgentKeys)
     : [];
   const rosteredNames = subjectAvail
     .filter((a) => a.status === "rostered")

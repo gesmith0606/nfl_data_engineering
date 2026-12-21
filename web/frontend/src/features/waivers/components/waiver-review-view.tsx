@@ -9,6 +9,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { loadAdvisorFocus, updateAdvisorFocus } from '@/lib/nfl/advisor-focus';
 import { loadConnectedLeagues } from '@/lib/nfl/connected-leagues';
 import { nflSeasonYear } from '@/lib/nfl/season';
 import { getPositionBadgeClass } from '@/lib/nfl/position-colors';
@@ -65,6 +66,17 @@ export const OUTCOME_LABEL: Record<OutcomeKind, string> = {
   failed: 'Failed',
   unknown: 'Outcome unknown'
 };
+
+/**
+ * Label for an outcome; a value this page does not know (the API may add
+ * one) shows the raw result text instead of borrowing a known label.
+ */
+export function outcomeLabel(row: Pick<HistoryRow, 'outcome_kind' | 'result'>): string {
+  return (
+    (Object.hasOwn(OUTCOME_LABEL, row.outcome_kind) ? OUTCOME_LABEL[row.outcome_kind] : null) ??
+    ((row.result ?? '').trim() || 'Outcome not recognised')
+  );
+}
 
 function NotAvailable({ children }: { children: React.ReactNode }) {
   return <p className={`text-xs ${MUTED}`}>Not available: {children}</p>;
@@ -415,7 +427,7 @@ function historyColumns(): BroadcastColumn<HistoryRow>[] {
       header: 'Result',
       accessor: (r) => (
         <span>
-          {OUTCOME_LABEL[r.outcome_kind]}
+          {outcomeLabel(r)}
           {r.winner_bid != null && <span className={`block text-xs ${MUTED}`}>winner ${r.winner_bid}</span>}
         </span>
       )
@@ -480,8 +492,21 @@ export function WaiverReviewView() {
     setHistory(null);
     setError(null);
     const season = parseInt(league.season, 10) || nflSeasonYear();
+    // GX-01 answers about the league on this page, not the last one viewed.
+    updateAdvisorFocus({ league_id: league.league_id });
     fetchWaiverReview(league.league_id, league.user_id, season)
-      .then((d) => live && setData(d))
+      .then((d) => {
+        if (!live) return;
+        setData(d);
+        const week = d.mode === 'weekly' ? (d.week ?? undefined) : undefined;
+        // This page carries no shared basis; drop one from another week.
+        const stale = loadAdvisorFocus()?.basis?.week !== week;
+        updateAdvisorFocus({
+          league_id: league.league_id,
+          week,
+          ...(stale ? { basis: undefined } : {})
+        });
+      })
       .catch((e: unknown) => live && setError(e instanceof Error ? e.message : String(e)));
     return () => {
       live = false;

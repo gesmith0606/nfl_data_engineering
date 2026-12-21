@@ -265,6 +265,27 @@ describe('WaiverHistory', () => {
     expect(screen.getByText('Outcome unknown')).toBeInTheDocument();
   });
 
+  it('an unrecognised outcome shows the raw result, never "won uncontested"', () => {
+    const data: HistoryResponse = {
+      league_id: '123',
+      season: 2026,
+      available: true,
+      reason: null,
+      decisions: [
+        hrow('Ledger Guy', {
+          outcome_kind: 'won_competition_unknown' as HistoryRow['outcome_kind'],
+          result: 'WON (competition not observed)'
+        }),
+        hrow('Blank Guy', { outcome_kind: 'something_new' as HistoryRow['outcome_kind'], result: '' })
+      ],
+      unknown_outcomes: []
+    };
+    render(<WaiverHistory data={data} />);
+    expect(screen.getByText('WON (competition not observed)')).toBeInTheDocument();
+    expect(screen.getByText('Outcome not recognised')).toBeInTheDocument();
+    expect(screen.queryByText('Won, uncontested')).not.toBeInTheDocument();
+  });
+
   it('renders the reason when history is not available', () => {
     render(
       <WaiverHistory
@@ -301,5 +322,33 @@ describe('WaiverReviewView', () => {
     await waitFor(() => expect(fetchWaiverReview).toHaveBeenCalledWith('123', 'U1', 2026));
     expect(await screen.findByText('Review only. GIQ never files claims.')).toBeInTheDocument();
     expect(screen.getByText('Rachaad White')).toBeInTheDocument();
+  });
+
+  it('the league selector moves the advisor focus to the league and week on screen', async () => {
+    const other = { ...LEAGUE, league_id: '456', league_name: 'Other League' };
+    localStorage.setItem('nfl.connectedLeagues', JSON.stringify([LEAGUE, other]));
+    sessionStorage.setItem(
+      'nfl.advisorFocus',
+      JSON.stringify({ league_id: '123', week: 9, player: 'Josh Allen' })
+    );
+    vi.mocked(fetchWaiverReview).mockImplementation(async (id: string) => ({
+      ...REVIEW,
+      league_id: id,
+      week: id === '456' ? 14 : 15
+    }));
+    render(<WaiverReviewView />);
+    await waitFor(() =>
+      expect(JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}')).toMatchObject({
+        league_id: '123',
+        week: 15
+      })
+    );
+    fireEvent.change(screen.getByLabelText('League'), { target: { value: '456' } });
+    await waitFor(() => {
+      const focus = JSON.parse(sessionStorage.getItem('nfl.advisorFocus') ?? '{}');
+      expect(focus.league_id).toBe('456');
+      expect(focus.week).toBe(14);
+      expect(focus.player).toBeUndefined();
+    });
   });
 });

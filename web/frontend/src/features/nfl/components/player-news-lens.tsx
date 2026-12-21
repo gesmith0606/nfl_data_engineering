@@ -14,13 +14,14 @@ import { useEffect, useMemo, useState } from "react";
 import { useQueries, useQuery } from "@tanstack/react-query";
 import { fetchLeagueWaivers } from "@/lib/nfl/api";
 import { loadConnectedLeagues } from "@/lib/nfl/connected-leagues";
-import { fetchRosterEntries } from "@/features/alerts/api/service";
+import { fetchRosterEntriesReport } from "@/features/alerts/api/service";
 import { normalizePlayerName } from "@/lib/alerts/assemble";
 import {
   buildRosterIndex,
   isOpportunity,
   isPlayerSubject,
   rosteredLeagues,
+  shortNameKey,
 } from "@/lib/news/player-changes";
 import type { ConnectedLeague } from "@/lib/nfl/types";
 import { currentWeekQueryOptions, newsFeedQueryOptions } from "../api/queries";
@@ -89,18 +90,29 @@ export function PlayerNewsLens({
   const { data: cw } = useQuery(currentWeekQueryOptions());
   const impactWeek = cw && cw.season === season ? cw.week : null;
 
-  const { data: feed, isLoading: feedLoading } = useQuery(
-    newsFeedQueryOptions(season, week, undefined, undefined, 100, 0),
-  );
+  const {
+    data: feed,
+    isLoading: feedLoading,
+    isError: feedError,
+    refetch: refetchFeed,
+  } = useQuery(newsFeedQueryOptions(season, week, undefined, undefined, 100, 0));
 
-  const leagueKey = (leagues ?? []).map((l) => l.league_id).join(",");
-  const { data: entries, isLoading: rosterLoading } = useQuery({
+  // Rosters are per manager: the same league reconnected as another user
+  // must not reuse the previous user's roster.
+  const leagueKey = (leagues ?? [])
+    .map((l) => `${l.league_id}:${l.user_id}`)
+    .join(",");
+  const { data: rosters, isLoading: rosterLoading } = useQuery({
     queryKey: ["news-lens", "rosters", leagueKey],
-    queryFn: () => fetchRosterEntries(leagues as ConnectedLeague[]),
+    queryFn: () => fetchRosterEntriesReport(leagues as ConnectedLeague[]),
     enabled: !!leagues && leagues.length > 0,
     staleTime: 5 * 60 * 1000,
   });
-  const index = useMemo(() => buildRosterIndex(entries ?? []), [entries]);
+  const index = useMemo(
+    () => buildRosterIndex(rosters?.entries ?? []),
+    [rosters],
+  );
+  const failedRosters = rosters?.failedLeagues ?? 0;
 
   // Top free-agent targets per league: the only league-wide pool we can see.
   const waiverResults = useQueries({
@@ -112,17 +124,23 @@ export function PlayerNewsLens({
       retry: false,
     })),
   });
-  const freeAgentNames = useMemo(() => {
-    const out: Record<string, Set<string>> = {};
+  const { freeAgentNames, freeAgentKeys } = useMemo(() => {
+    const names: Record<string, Set<string>> = {};
+    const keys: Record<string, Set<string>> = {};
     (leagues ?? []).forEach((l, i) => {
       const targets = waiverResults[i]?.data?.targets;
       if (targets) {
-        out[l.league_id] = new Set(
+        names[l.league_id] = new Set(
           targets.map((t) => normalizePlayerName(t.player_name)),
+        );
+        keys[l.league_id] = new Set(
+          targets
+            .map((t) => shortNameKey(t.player_name, t.team, t.position))
+            .filter(Boolean),
         );
       }
     });
-    return out;
+    return { freeAgentNames: names, freeAgentKeys: keys };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [leagues, waiverResults.map((r) => r.dataUpdatedAt).join(",")]);
 
@@ -147,6 +165,30 @@ export function PlayerNewsLens({
   if (lens === "mine" && rosterLoading)
     return <Skeleton className="h-40 w-full" />;
 
+  // A failed feed is an outage, not an all-clear.
+  if (feedError) {
+    return (
+      <EmptyState
+        icon={Icons.news}
+        title="News is unavailable right now"
+        description="The news feed did not respond, so we cannot say whether anything changed for your players."
+        action={
+          <Button variant="outline" onClick={() => void refetchFeed()}>
+            Retry
+          </Button>
+        }
+      />
+    );
+  }
+
+  const rosterNote =
+    failedRosters > 0 ? (
+      <p className="text-muted-foreground text-[length:var(--fs-xs)]">
+        Roster could not be loaded for {failedRosters} league
+        {failedRosters > 1 ? "s" : ""}.
+      </p>
+    ) : null;
+
   const items = (feed ?? []).filter((item) => {
     if (!isPlayerSubject(item)) return false;
     return lens === "mine"
@@ -155,8 +197,19 @@ export function PlayerNewsLens({
   });
 
   if (items.length === 0) {
+    if (lens === "mine" && failedRosters >= leagues.length) {
+      return (
+        <EmptyState
+          icon={Icons.news}
+          title={`Roster could not be loaded for ${failedRosters} league${failedRosters > 1 ? "s" : ""}.`}
+          description="Without your roster we cannot tell which stories are about your players. Try again shortly."
+        />
+      );
+    }
     return (
-      <EmptyState
+      <div className="space-y-[var(--gap-stack)]">
+        {rosterNote}
+        <EmptyState
         icon={Icons.news}
         title={
           lens === "mine"
@@ -168,12 +221,14 @@ export function PlayerNewsLens({
             ? "None of the players on your connected rosters appear in the current feed."
             : "No ruled-out, inactive or suspended player stories right now."
         }
-      />
+        />
+      </div>
     );
   }
 
   return (
     <div className="space-y-[var(--gap-stack)]">
+      {rosterNote}
       <div className="grid grid-cols-1 gap-[var(--space-3)] md:grid-cols-2">
         {items.slice(0, shown).map((item, i) => (
           <PlayerChangeCard
@@ -184,6 +239,7 @@ export function PlayerNewsLens({
             leagues={leagues}
             index={index}
             freeAgentNames={freeAgentNames}
+            freeAgentKeys={freeAgentKeys}
           />
         ))}
       </div>

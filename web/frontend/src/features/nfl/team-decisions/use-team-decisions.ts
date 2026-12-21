@@ -19,6 +19,7 @@ import { useQueries, useQuery } from '@tanstack/react-query';
 
 import { fetchLeagueMyWeek } from '@/lib/nfl/api';
 import { CONNECTED_LEAGUES_KEY, loadConnectedLeagues } from '@/lib/nfl/connected-leagues';
+import { nflSeasonYear } from '@/lib/nfl/season';
 import type { ConnectedLeague, MyWeekResponse } from '@/lib/nfl/types';
 import { gamesQueryOptions, newsFeedQueryOptions } from '../api/queries';
 
@@ -55,11 +56,16 @@ export interface LeagueWeekState {
   refetch: () => void;
 }
 
+/** The league's own season (as League Sync derives it), so an old league gets no live week. */
+export function leagueSeason(l: ConnectedLeague): number {
+  return parseInt(l.season, 10) || nflSeasonYear();
+}
+
 export function useLeagueWeeks(leagues: ConnectedLeague[]): LeagueWeekState[] {
   const results = useQueries({
     queries: leagues.map((l) => ({
-      queryKey: ['nfl', 'team-decisions', 'my-week', l.league_id, l.user_id] as const,
-      queryFn: () => fetchLeagueMyWeek(l.league_id, l.user_id),
+      queryKey: ['nfl', 'team-decisions', 'my-week', l.league_id, l.user_id, leagueSeason(l)] as const,
+      queryFn: () => fetchLeagueMyWeek(l.league_id, l.user_id, leagueSeason(l)),
       staleTime: 5 * 60 * 1000,
       retry: 1
     }))
