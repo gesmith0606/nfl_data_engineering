@@ -1,6 +1,6 @@
 'use client';
 
-import { useQuery } from '@tanstack/react-query';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { parseAsInteger, useQueryState } from 'nuqs';
 import { Skeleton } from '@/components/ui/skeleton';
 import {
@@ -27,8 +27,8 @@ import {
   TOTAL_WEEKS,
   candidateSlate,
   clampWeek,
-  defaultSlate,
-  slateHasScores
+  MAX_OUTAGE_PROBES,
+  findScoredSlate
 } from './default-slate';
 import type { GameResult } from '../../api/types';
 
@@ -209,28 +209,54 @@ export function GameResultsGrid() {
   const [urlSeason, setSeason] = useQueryState('season', parseAsInteger);
   const [urlWeek, setWeek] = useQueryState('week', parseAsInteger);
 
-  const { data: seasonsData } = useQuery(gameSeasonsQueryOptions());
-  const { data: cw, isError: cwError } = useQuery(currentWeekQueryOptions());
-  const availableSeasons = seasonsData?.seasons ?? [];
+  const queryClient = useQueryClient();
+  const seasonsQuery = useQuery(gameSeasonsQueryOptions());
+  const cwQuery = useQuery(currentWeekQueryOptions());
+  const cw = cwQuery.data;
+  const availableSeasons = seasonsQuery.data?.seasons ?? [];
+  const needsDefault = urlSeason === null || urlWeek === null;
 
-  // If the current-week endpoint is down, open on the newest season's last week.
+  // If the current-week endpoint is down, start from the newest season's last
+  // week and walk back to the latest week that has scores.
   const latestSeason = Math.max(0, ...availableSeasons.map((s) => s.season));
+  const outage = !cw && cwQuery.isError;
   const current =
-    cw ?? (cwError && latestSeason > 0 ? { season: latestSeason, week: 18 } : undefined);
+    cw ?? (outage && latestSeason > 0 ? { season: latestSeason, week: 18 } : undefined);
   const candidate = candidateSlate(
     current,
     availableSeasons.map((s) => s.season)
   );
-  const needsDefault = urlSeason === null || urlWeek === null;
-  const { data: candidateData, isFetched: candidateFetched } = useQuery({
-    ...gamesQueryOptions(candidate?.season ?? 0, candidate?.week ?? 1),
-    enabled: !!candidate && needsDefault
+  // Current week unknown and no season list to fall back on: nothing to probe.
+  const unresolvable =
+    needsDefault && outage && !seasonsQuery.isPending && !candidate;
+
+  // Resolve the default slate. Probe responses land in the games cache, so the
+  // slate that wins is not fetched twice. A failed probe rejects (-> error
+  // state with retry) instead of reading as an unplayed week.
+  const slateQuery = useQuery({
+    queryKey: [
+      'nfl',
+      'default-slate',
+      candidate?.season ?? 0,
+      candidate?.week ?? 0,
+      outage
+    ] as const,
+    queryFn: () =>
+      findScoredSlate(candidate!, outage ? MAX_OUTAGE_PROBES : 1, async (s, w) => {
+        try {
+          return (await queryClient.fetchQuery(gamesQueryOptions(s, w))).games;
+        } catch (err) {
+          if (err instanceof ApiError && err.status === 404) return undefined;
+          throw err;
+        }
+      }),
+    enabled: !!candidate && needsDefault,
+    staleTime: 60 * 1000
   });
-  const fallback = candidate
-    ? defaultSlate(candidate, slateHasScores(candidateData?.games))
-    : undefined;
-  // Don't flash the unplayed week while the candidate probe is in flight.
-  const defaultReady = !needsDefault || (!!candidate && candidateFetched);
+  const fallback = slateQuery.data;
+  const defaultFailed = needsDefault && (unresolvable || slateQuery.isError);
+  // Don't flash the unplayed week while the default is being resolved.
+  const defaultReady = !needsDefault || !!fallback;
 
   const season = urlSeason ?? fallback?.season ?? candidate?.season ?? cw?.season ?? 0;
   // Clamp hand-edited URLs (?week=99) into the valid range — the backend
@@ -241,7 +267,16 @@ export function GameResultsGrid() {
     ...gamesQueryOptions(season, week),
     enabled: season > 0 && defaultReady
   });
-  const isLoading = gamesLoading || !defaultReady;
+  const isLoading = !defaultFailed && (gamesLoading || !defaultReady);
+
+  const retryDefault = () => {
+    if (unresolvable) {
+      void cwQuery.refetch();
+      void seasonsQuery.refetch();
+    } else {
+      void slateQuery.refetch();
+    }
+  };
 
   const isNotFound =
     isError && error instanceof ApiError && error.status === 404;
@@ -287,7 +322,22 @@ export function GameResultsGrid() {
       </div>
 
       {/* Cards */}
-      {isLoading ? (
+      {defaultFailed ? (
+        <EmptyState
+          icon={Icons.alertCircle}
+          title='Unable to load scores'
+          description='The scores feed is unavailable right now. Please try again in a moment.'
+          action={
+            <button
+              type='button'
+              onClick={retryDefault}
+              className='text-sm underline underline-offset-4'
+            >
+              Retry
+            </button>
+          }
+        />
+      ) : isLoading ? (
         <div className='grid grid-cols-1 gap-[var(--gap-stack)] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
           {Array.from({ length: 8 }).map((_, i) => (
             <GameCardSkeleton key={i} />

@@ -39,8 +39,19 @@ describe('liveCoverage', () => {
     expect(coverageHeadline(c)).toBe('No 2026 week graded yet');
   });
 
-  it('labels unknown status codes as unknown', () => {
-    expect(notGradedLabel('something_new')).toBe('reason unknown');
+  it('falls back to a neutral label for any unrecognised status', () => {
+    expect(notGradedLabel('something_new')).toBe('not graded');
+    expect(notGradedLabel('')).toBe('not graded');
+    expect(notGradedLabel('constructor')).toBe('not graded');
+    expect(notGradedLabel('unknown')).toBe('reason unknown');
+  });
+
+  it('does not claim games remain for partial_results', () => {
+    expect(notGradedLabel('partial_results')).not.toMatch(/still to play/);
+    expect(notGradedLabel('partial_results')).toMatch(/no statistics yet/);
+  });
+
+  it('labels known status codes', () => {
     expect(notGradedLabel('no_board')).toMatch(/no projections were published/);
   });
 });
