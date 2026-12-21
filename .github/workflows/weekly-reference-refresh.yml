@@ -23,10 +23,17 @@ name: Weekly Reference Data Refresh
 # file per season partition — git history preserves the old ones; the
 # working tree (and the Railway/HF images built from it) stays one file per
 # partition.
+#
+# Scores-only runs (added 2026-12-21): Sunday, Monday and Friday 09:00 UTC
+# refresh schedules alone, so the Scores page shows Thursday, Saturday and
+# Sunday results the next morning instead of the following Tuesday. Depth
+# charts stay Tuesday-only: the prune step keeps one file per partition, and
+# the lineup builder needs the snapshot taken BEFORE the week's first kickoff.
 # ---------------------------------------------------------------------------
 on:
   schedule:
     - cron: "0 8 * * 2"
+    - cron: "0 9 * * 0,1,5"
 
   workflow_dispatch:
     inputs:
@@ -92,6 +99,7 @@ jobs:
             --data-type schedules
 
       - name: Ingest depth charts
+        if: github.event.schedule != '0 9 * * 0,1,5'
         env:
           SEASON: ${{ steps.season.outputs.season }}
         run: |

@@ -423,6 +423,19 @@ class TestMyWeekWaivers:
         assert by_name["Rachaad White"]["upgrade_slot"] == "FLEX"
         assert by_name["Jordan Love"]["upgrades_over"] is None
 
+    def test_upgrade_found_across_positions_through_flex(self):
+        """A free-agent TE (10.0) does not beat the TE starter (LaPorta,
+        12.0) but takes the FLEX from Tyjae Spears (8.0). The waiver review
+        reports that add as a lineup gain, so My Week must flag it too."""
+        registry = dict(_REGISTRY)
+        registry["F4"] = _reg("Free Tight", "TE", "ATL", "00-0104")
+        rows = [dict(r) for r in _WEEKLY_ROWS]
+        rows.append(_wk("00-0104", "F.Tight", "TE", "ATL", 10.0))
+        data = _get_my_week(registry=registry, weekly_df=pd.DataFrame(rows)).json()
+        target = {t["player_name"]: t for t in data["waiver_targets"]}["Free Tight"]
+        assert target["upgrades_over"] == "Tyjae Spears"
+        assert target["upgrade_slot"] == "FLEX"
+
     def test_targets_capped_at_ten(self):
         data = _get_my_week().json()
         assert len(data["waiver_targets"]) <= 10
