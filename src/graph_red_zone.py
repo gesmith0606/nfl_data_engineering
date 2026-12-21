@@ -8,6 +8,8 @@ Exports:
     RED_ZONE_FEATURE_COLUMNS: List of output feature column names.
     compute_red_zone_usage: Per-player per-week red zone raw stats.
     compute_red_zone_features: Rolling features with temporal lag.
+    compute_red_zone_defense_history: Per defense team-week RZ TD rate allowed.
+    attach_opp_def_rz_td_rate_allowed: Lagged opponent-defense value per row.
 """
 
 import logging
@@ -33,8 +35,10 @@ RED_ZONE_FEATURE_COLUMNS = [
 ]
 
 # Correctly defined defense-allowed feature. Deliberately NOT part of
-# RED_ZONE_FEATURE_COLUMNS / hybrid_projection.GRAPH_FEATURE_SET: shipped models
-# select columns from their own metadata, and future training opts in explicitly.
+# RED_ZONE_FEATURE_COLUMNS / hybrid_projection.GRAPH_FEATURE_SET, and excluded
+# from player_feature_engineering.get_player_feature_columns unless a caller
+# passes include_opt_in. Built from the defense team-week table
+# (compute_red_zone_defense_history), never from RZ-usage player rows.
 RED_ZONE_DEFENSE_FEATURE_COLUMNS = ["opp_def_rz_td_rate_allowed_roll3"]
 
 
@@ -62,9 +66,7 @@ def compute_red_zone_usage(
         DataFrame with columns: player_id, team, season, week,
         rz_targets, rz_carries, rz_touches, rz_tds, rz_opportunities,
         rz_target_share, rz_carry_share, rz_td_rate,
-        team_rz_trips, team_rz_td_rate, team_rz_pass_rate,
-        def_rz_td_rate_allowed (this team's defense, same trips/TD definition;
-        NaN if pbp has no defteam).
+        team_rz_trips, team_rz_td_rate, team_rz_pass_rate.
         Empty DataFrame if inputs are insufficient.
     """
     if pbp_df.empty:
@@ -132,37 +134,6 @@ def compute_red_zone_usage(
         team_rz["team_rz_pass_plays"] / team_rz["team_rz_plays"],
         np.nan,
     )
-
-    # --- Defense-allowed red zone stats (same filter/definition, by defteam) ---
-    if "defteam" in rz.columns:
-        def_keys = ["defteam", "season", "week"]
-        def_rz = (
-            rz.groupby(def_keys)
-            .agg(def_plays=("play_type", "count"), def_tds=("touchdown", "sum"))
-            .reset_index()
-        )
-        if "drive" in rz.columns:
-            def_trips = (
-                rz.groupby(def_keys)["drive"]
-                .nunique()
-                .reset_index()
-                .rename(columns={"drive": "def_trips"})
-            )
-            def_rz = def_rz.merge(def_trips, on=def_keys, how="left")
-        else:
-            def_rz["def_trips"] = (def_rz["def_plays"] / 3.5).clip(lower=1).round()
-        def_rz["def_rz_td_rate_allowed"] = np.where(
-            def_rz["def_trips"] > 0, def_rz["def_tds"] / def_rz["def_trips"], np.nan
-        )
-        team_rz = team_rz.merge(
-            def_rz.rename(columns={"defteam": "posteam"})[
-                ["posteam", "season", "week", "def_rz_td_rate_allowed"]
-            ],
-            on=["posteam", "season", "week"],
-            how="left",
-        )
-    else:
-        team_rz["def_rz_td_rate_allowed"] = np.nan
 
     # --- Per-player red zone targets ---
     receiver_rz = pd.DataFrame()
@@ -262,7 +233,6 @@ def compute_red_zone_usage(
         "team_rz_trips",
         "team_rz_td_rate",
         "team_rz_pass_rate",
-        "def_rz_td_rate_allowed",
     ]
     for c in out_cols:
         if c not in player_rz.columns:
@@ -293,9 +263,8 @@ def compute_red_zone_features(
     - rz_td_regression: player's RZ TD rate vs position expected rate
     - opp_rz_td_rate_allowed_roll3: MISNOMER. The opponent's own OFFENSIVE RZ TD
       rate (rolling 3, shift(1)). Kept unchanged because shipped models were
-      trained on it; use opp_def_rz_td_rate_allowed_roll3 for the defense.
-    - opp_def_rz_td_rate_allowed_roll3: RZ TD rate the opponent's DEFENSE allowed
-      (aggregated by defteam, rolling 3, shift(1)); NaN without defteam.
+      trained on it. The defense-allowed rate is NOT produced here: see
+      compute_red_zone_defense_history / attach_opp_def_rz_td_rate_allowed.
 
     All rolling features use shift(1) to prevent temporal leakage.
 
@@ -306,8 +275,8 @@ def compute_red_zone_features(
             season, week, position, targets, target_share columns.
 
     Returns:
-        DataFrame with player_id, season, week, RED_ZONE_FEATURE_COLUMNS and
-        RED_ZONE_DEFENSE_FEATURE_COLUMNS. Empty DataFrame if inputs are insufficient.
+        DataFrame with player_id, season, week and RED_ZONE_FEATURE_COLUMNS.
+        Empty DataFrame if inputs are insufficient.
     """
     if rz_usage_df.empty:
         return pd.DataFrame()
@@ -396,7 +365,7 @@ def compute_red_zone_features(
     # posteam), and joins it on the player's opponent. It is therefore the
     # opponent's own offense, not what its defense allows. Shipped QB/RB/WR
     # residual models were trained on it as-is. The correct defensive version is
-    # opp_def_rz_td_rate_allowed_roll3, computed below.
+    # opp_def_rz_td_rate_allowed_roll3 (attach_opp_def_rz_td_rate_allowed).
     def_rz = (
         rz[["team", "season", "week", "team_rz_td_rate"]]
         .drop_duplicates(subset=["team", "season", "week"])
@@ -437,48 +406,8 @@ def compute_red_zone_features(
     else:
         rz["opp_rz_td_rate_allowed_roll3"] = np.nan
 
-    # --- Opponent DEFENSE RZ TD rate allowed (rolling 3, shift(1)) ---
-    # Same temporal convention as above, but from the opponent's defense
-    # (defteam aggregate), not its offense. Needs a team-week row from usage,
-    # so a team with no skill-player RZ rows that week contributes no value.
-    new_col = RED_ZONE_DEFENSE_FEATURE_COLUMNS[0]
-    rz[new_col] = np.nan
-    opp_name = next(
-        (c for c in ("opponent_team", "opponent") if c in player_weekly_df.columns),
-        None,
-    )
-    if "def_rz_td_rate_allowed" in rz.columns and opp_name is not None:
-        def_hist = (
-            rz[["team", "season", "week", "def_rz_td_rate_allowed"]]
-            .drop_duplicates(subset=["team", "season", "week"])
-            .sort_values(["team", "season", "week"])
-        )
-        def_hist[new_col] = def_hist.groupby(["team", "season"])[
-            "def_rz_td_rate_allowed"
-        ].transform(lambda s: s.shift(1).rolling(3, min_periods=1).mean())
-        opp_lookup = (
-            player_weekly_df[["player_id", "season", "week", opp_name]]
-            .drop_duplicates(subset=["player_id", "season", "week"])
-            .rename(columns={opp_name: "_opp_team"})
-        )
-        keyed = rz[["player_id", "season", "week"]].merge(
-            opp_lookup, on=["player_id", "season", "week"], how="left"
-        )
-        keyed = keyed.merge(
-            def_hist[["team", "season", "week", new_col]].rename(
-                columns={"team": "_opp_team"}
-            ),
-            on=["_opp_team", "season", "week"],
-            how="left",
-        )
-        rz[new_col] = keyed[new_col].to_numpy()
-
     # --- Output ---
-    out_cols = (
-        ["player_id", "season", "week"]
-        + RED_ZONE_FEATURE_COLUMNS
-        + RED_ZONE_DEFENSE_FEATURE_COLUMNS
-    )
+    out_cols = ["player_id", "season", "week"] + RED_ZONE_FEATURE_COLUMNS
     for c in out_cols:
         if c not in rz.columns:
             rz[c] = np.nan
@@ -490,4 +419,140 @@ def compute_red_zone_features(
         result["player_id"].nunique(),
         result["week"].nunique() if not result.empty else 0,
     )
+    return result
+
+
+# ---------------------------------------------------------------------------
+# Defense-allowed red zone TD rate (opp_def_rz_td_rate_allowed_roll3)
+# ---------------------------------------------------------------------------
+
+
+def _offense_td_flags(rz: pd.DataFrame) -> pd.Series:
+    """1 where the OFFENSE scored a touchdown on the play, else 0.
+
+    The PBP ``touchdown`` flag also marks interception/fumble return TDs by the
+    defense, which are not touchdowns the defense allowed. Prefers nflverse's
+    ``pass_touchdown``/``rush_touchdown``, then ``td_team == posteam``; falls
+    back to ``touchdown`` (with a warning) when neither is present.
+    """
+    if {"pass_touchdown", "rush_touchdown"}.issubset(rz.columns):
+        scored = rz["pass_touchdown"].fillna(0) + rz["rush_touchdown"].fillna(0)
+        return (scored > 0).astype(int)
+    if "td_team" in rz.columns:
+        return (rz["td_team"].notna() & (rz["td_team"] == rz["posteam"])).astype(int)
+    logger.warning(
+        "PBP has no pass_touchdown/rush_touchdown/td_team: defense-allowed RZ TDs "
+        "fall back to the touchdown flag (includes defensive return TDs)"
+    )
+    return rz["touchdown"].fillna(0).astype(int) if "touchdown" in rz else 0
+
+
+def compute_red_zone_defense_history(pbp_df: pd.DataFrame) -> pd.DataFrame:
+    """Per defense team-week red zone TD rate allowed, from defensive plays only.
+
+    Uses the same red zone filter and trip definition as
+    compute_red_zone_usage (yardline_100 <= 20, pass/run plays, trips =
+    distinct drives, else plays / 3.5), grouped by ``defteam``. It does not
+    depend on the defense's own offense reaching the red zone that week.
+    Touchdowns count only when the offense scored (see _offense_td_flags).
+
+    Args:
+        pbp_df: Play-by-play with yardline_100, play_type, posteam, defteam,
+            season, week (drive, pass_touchdown, rush_touchdown optional).
+
+    Returns:
+        DataFrame with team (the defense), season, week, def_rz_trips,
+        def_rz_tds, def_rz_td_rate_allowed; one row per defense team-week that
+        faced at least one red zone play. Empty if inputs are insufficient.
+    """
+    out_cols = [
+        "team",
+        "season",
+        "week",
+        "def_rz_trips",
+        "def_rz_tds",
+        "def_rz_td_rate_allowed",
+    ]
+    required = {"yardline_100", "play_type", "posteam", "defteam", "season", "week"}
+    if pbp_df.empty or not required.issubset(pbp_df.columns):
+        return pd.DataFrame(columns=out_cols)
+
+    rz = pbp_df[
+        pbp_df["yardline_100"].notna()
+        & (pbp_df["yardline_100"] <= 20)
+        & pbp_df["play_type"].isin(["pass", "run"])
+        & pbp_df["defteam"].notna()
+    ].copy()
+    if rz.empty:
+        return pd.DataFrame(columns=out_cols)
+
+    rz["_off_td"] = _offense_td_flags(rz)
+    keys = ["defteam", "season", "week"]
+    hist = (
+        rz.groupby(keys)
+        .agg(def_rz_plays=("play_type", "count"), def_rz_tds=("_off_td", "sum"))
+        .reset_index()
+    )
+    if "drive" in rz.columns:
+        trips = rz.groupby(keys)["drive"].nunique().rename("def_rz_trips")
+        hist = hist.merge(trips.reset_index(), on=keys, how="left")
+    else:
+        hist["def_rz_trips"] = (hist["def_rz_plays"] / 3.5).clip(lower=1).round()
+    hist["def_rz_td_rate_allowed"] = np.where(
+        hist["def_rz_trips"] > 0, hist["def_rz_tds"] / hist["def_rz_trips"], np.nan
+    )
+    hist = hist.rename(columns={"defteam": "team"})
+    return hist[out_cols].sort_values(["team", "season", "week"], ignore_index=True)
+
+
+def attach_opp_def_rz_td_rate_allowed(
+    player_df: pd.DataFrame,
+    def_history_df: pd.DataFrame,
+    opp_col: str = "opponent_team",
+) -> pd.Series:
+    """Lagged red zone TD rate allowed by each row's opponent defense.
+
+    For a row in week W, the value is the mean def_rz_td_rate_allowed over the
+    opponent defense's last three team-weeks strictly before W in the same
+    season (the shift(1) rolling-3 convention, as-of W). Nothing from week W
+    is used, and the value does not depend on the row's own red zone usage,
+    so every player-week with an opponent gets it.
+
+    Args:
+        player_df: Rows with ``opp_col``, season, week (any index).
+        def_history_df: Output of compute_red_zone_defense_history.
+        opp_col: Opponent team column in ``player_df``.
+
+    Returns:
+        Float Series aligned to ``player_df.index`` (NaN without history).
+    """
+    result = pd.Series(np.nan, index=player_df.index, dtype=float)
+    needed = {opp_col, "season", "week"}
+    if (
+        def_history_df is None
+        or def_history_df.empty
+        or not needed.issubset(player_df.columns)
+    ):
+        return result
+
+    keys = (
+        player_df[[opp_col, "season", "week"]]
+        .dropna()
+        .drop_duplicates()
+        .rename(columns={opp_col: "team"})
+    )
+    hist = def_history_df[["team", "season", "week", "def_rz_td_rate_allowed"]]
+    hist = hist.dropna().rename(columns={"week": "_hist_week"})
+    pairs = keys.merge(hist, on=["team", "season"], how="inner")
+    pairs = pairs[pairs["_hist_week"] < pairs["week"]].sort_values("_hist_week")
+    lagged = (
+        pairs.groupby(["team", "season", "week"])
+        .tail(3)
+        .groupby(["team", "season", "week"])["def_rz_td_rate_allowed"]
+        .mean()
+    )
+    idx = pd.MultiIndex.from_frame(
+        player_df[[opp_col, "season", "week"]].rename(columns={opp_col: "team"})
+    )
+    result[:] = lagged.reindex(idx).to_numpy(dtype=float)
     return result

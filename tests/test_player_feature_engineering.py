@@ -1401,3 +1401,113 @@ class TestJoinFtnFeaturesRoleMatch:
         # Must equal the receiver-role value (0.90), not
         # mean(0.90, 0.20) == 0.55 -- the old meaningless composite.
         assert result["ftn_catchable_rate_roll4"].iloc[0] == pytest.approx(0.90)
+
+
+class TestRedZoneDefenseColumn:
+    """opp_def_rz_td_rate_allowed_roll3: served per opponent team-week to every
+    player-week, sourced only from the defense team-week table, opt-in only."""
+
+    COL = "opp_def_rz_td_rate_allowed_roll3"
+
+    def _df(self):
+        return pd.DataFrame(
+            {
+                "player_id": ["P1", "P_NO_RZ", "P3"],
+                "season": [2024, 2024, 2024],
+                "week": [3, 3, 3],
+                "opponent_team": ["Y", "Y", "Q"],
+            }
+        )
+
+    def _rz_cache(self):
+        # Legacy cache: only P1 had a red-zone touch in week 3.
+        return pd.DataFrame(
+            {
+                "player_id": ["P1"],
+                "season": [2024],
+                "week": [3],
+                "rz_target_share_roll3": [0.4],
+            }
+        )
+
+    def _def_cache(self):
+        return pd.DataFrame(
+            {
+                "team": ["Y", "Y", "Y"],
+                "season": [2024, 2024, 2024],
+                "week": [1, 2, 3],
+                "def_rz_trips": [2, 2, 1],
+                "def_rz_tds": [1, 2, 0],
+                "def_rz_td_rate_allowed": [0.5, 1.0, 0.0],
+            }
+        )
+
+    def _run(self, files, frames, caplog=None):
+        from player_feature_engineering import _join_red_zone_features
+
+        def fake_glob(pattern):
+            name = os.path.basename(pattern)
+            return [f for f in files if f.startswith(name.split("*")[0])]
+
+        with (
+            patch("player_feature_engineering.glob.glob", side_effect=fake_glob),
+            patch(
+                "player_feature_engineering.pd.read_parquet",
+                side_effect=lambda f, *a, **k: frames[f],
+            ),
+        ):
+            return _join_red_zone_features(self._df(), 2024)
+
+    def test_every_player_week_gets_lagged_opponent_value(self):
+        files = ["graph_red_zone_1.parquet", "graph_rz_defense_1.parquet"]
+        frames = dict(zip(files, [self._rz_cache(), self._def_cache()]))
+        out = self._run(files, frames).set_index("player_id")
+        # Weeks 1-2 only (week 3's 0.0 must not enter week 3's value).
+        assert out.loc["P1", self.COL] == pytest.approx(0.75)
+        assert out.loc["P_NO_RZ", self.COL] == pytest.approx(0.75)
+        assert np.isnan(out.loc["P3", self.COL])  # no history for Q
+        # Legacy column untouched by the new path.
+        assert out.loc["P1", "rz_target_share_roll3"] == pytest.approx(0.4)
+        assert np.isnan(out.loc["P_NO_RZ", "rz_target_share_roll3"])
+
+    def test_player_row_value_in_rz_cache_is_ignored(self):
+        rz = self._rz_cache().assign(**{self.COL: [0.123]})
+        files = ["graph_red_zone_1.parquet", "graph_rz_defense_1.parquet"]
+        frames = dict(zip(files, [rz, self._def_cache()]))
+        out = self._run(files, frames).set_index("player_id")
+        assert out.loc["P1", self.COL] == pytest.approx(0.75)
+
+    def test_cache_without_defense_table_warns_and_stays_nan(self, caplog):
+        files = ["graph_red_zone_1.parquet"]
+        frames = {files[0]: self._rz_cache()}
+        with caplog.at_level("WARNING", logger="player_feature_engineering"):
+            out = self._run(files, frames)
+        assert out[self.COL].isna().all()
+        msgs = " ".join(r.getMessage() for r in caplog.records)
+        assert self.COL in msgs
+        assert "graph_red_zone_1.parquet" in msgs
+
+    def test_default_selector_excludes_it_opt_in_includes_it(self):
+        from player_feature_engineering import get_player_feature_columns
+
+        df = pd.DataFrame(
+            {
+                "player_id": ["P1"],
+                "season": [2024],
+                "week": [3],
+                "rz_target_share_roll3": [0.4],
+                self.COL: [0.5],
+            }
+        )
+        assert self.COL not in get_player_feature_columns(df)
+        assert "rz_target_share_roll3" in get_player_feature_columns(df)
+        assert self.COL in get_player_feature_columns(df, include_opt_in=[self.COL])
+
+    def test_opt_in_all_nan_column_is_not_selected(self, caplog):
+        from player_feature_engineering import get_player_feature_columns
+
+        df = pd.DataFrame({"player_id": ["P1"], self.COL: [np.nan]})
+        with caplog.at_level("WARNING", logger="player_feature_engineering"):
+            cols = get_player_feature_columns(df, include_opt_in=[self.COL])
+        assert self.COL not in cols
+        assert self.COL in " ".join(r.getMessage() for r in caplog.records)
