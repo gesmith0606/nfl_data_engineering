@@ -82,7 +82,7 @@ from band_calibration import (  # noqa: E402
 )
 from ranking_score import apply_ranking_scores, assign_ranks  # noqa: E402
 from scoring_derivation import DERIVED_FORMATS, derive_board  # noqa: E402
-from scoring_derivation import stamp_partition_keys  # noqa: E402
+from scoring_derivation import _partition_value, stamp_partition_keys  # noqa: E402
 
 logging.basicConfig(
     format="%(asctime)s %(levelname)-8s %(message)s",
@@ -868,6 +868,11 @@ def _write_gold_output(
     # Re-stamp the partition keys: the refresh rewrites the source board as-is,
     # so a null season or a proj_week zeroed by an old Out row would otherwise
     # be carried forward (2026 Week 15: M.Willis revived at 11.34, proj_week 0).
+    # Refuse a board that already carries a different non-null season/week:
+    # stamping would publish a mislabelled source under this partition.
+    probe = refreshed.copy()
+    _partition_value(probe, "season", season)
+    _partition_value(probe, "week", week)
     refreshed = stamp_partition_keys(refreshed, season, week)
     partition = os.path.join(GOLD_DIR, f"projections/season={season}/week={week}")
     os.makedirs(partition, exist_ok=True)

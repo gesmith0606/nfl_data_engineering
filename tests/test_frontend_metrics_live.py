@@ -110,3 +110,15 @@ def test_frontend_metrics_empty_scorecard_raises(tmp_path):
     p.write_text("")
     with pytest.raises(Exception):
         build_live_section(p)
+
+
+def test_custom_scorecard_name_is_not_read_as_its_own_status_file(tmp_path):
+    p = tmp_path / "results.csv"
+    p.write_text(HEADER + "\n".join(ROWS) + "\n")
+    cov = build_live_section(p)["coverage"]  # used to raise: no week/status columns
+    assert cov["statusSource"] is None
+    assert cov["notGraded"] == [{"week": 3, "status": "unknown", "reason": "unknown"}]
+    (tmp_path / "results_weeks.csv").write_text("week,status,reason\n3,no_board,none\n")
+    assert build_live_section(p)["coverage"]["statusSource"].endswith(
+        "results_weeks.csv"
+    )
