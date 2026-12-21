@@ -1306,6 +1306,10 @@ function buildWaiverColumns(horizon: WaiverHorizon, week: number | null): Broadc
           <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
             upgrades over {t.upgrades_over}
           </span>
+        ) : t.upgrade_slot ? (
+          <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
+            fills empty {t.upgrade_slot} slot
+          </span>
         ) : (
           <span className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>depth</span>
         )
