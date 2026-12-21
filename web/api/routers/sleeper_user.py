@@ -1535,7 +1535,8 @@ def _rank_weekly_free_agents(
     ``/waivers?horizon=week``: every player rostered anywhere in the league is
     excluded, the market-relevance filter applies, the optional ``position``
     filter runs BEFORE truncation to ``limit``, and each target is annotated
-    with the starter it would push out of the best weekly lineup, if any.
+    with the slot it would start in and the starter it would push out of the
+    best weekly lineup (none when it fills an empty starting slot).
     """
     all_rostered_ids: set = set()
     for r in view.rosters:
@@ -1589,30 +1590,35 @@ def _rank_weekly_free_agents(
         for slot, players in view.lineup["starters"].items()
         for p in players
     }
-    weakest_pts = min(
-        (_weekly_points(p) for p, _ in base_starters.values()), default=None
-    )
-
     targets: List[MyWeekWaiverTarget] = []
     for row in fa_rows:
         pts = _weekly_points(row)
         upgrades_over: Optional[str] = None
         upgrade_slot: Optional[str] = None
-        if weakest_pts is not None and pts > weakest_pts:
+        if pool:
             with_add = optimal_lineup(
                 pool + [row],
                 view.roster_format,
                 roster_positions=view.roster_positions,
             )
-            kept = {id(p) for group in with_add["starters"].values() for p in group}
+            new_slot = {
+                id(p): slot
+                for slot, group in with_add["starters"].items()
+                for p in group
+            }
             pushed_out = [
-                (p, slot) for key, (p, slot) in base_starters.items() if key not in kept
+                p for key, (p, _) in base_starters.items() if key not in new_slot
             ]
-            if id(row) in kept and len(pushed_out) == 1:
-                starter, slot = pushed_out[0]
-                if pts > _weekly_points(starter):
-                    upgrades_over = str(starter.get("player_name") or "")
-                    upgrade_slot = slot
+            if id(row) in new_slot and not pushed_out and pts > 0:
+                # Fills a starting slot nobody on the roster could fill.
+                upgrade_slot = new_slot[id(row)]
+            elif id(row) in new_slot and len(pushed_out) == 1:
+                if pts > _weekly_points(pushed_out[0]):
+                    upgrades_over = str(pushed_out[0].get("player_name") or "")
+                    # The slot the free agent himself lands in. After a
+                    # reshuffle the pushed-out starter's old slot can be one
+                    # the free agent is not eligible for.
+                    upgrade_slot = new_slot[id(row)]
         targets.append(
             MyWeekWaiverTarget(
                 upgrades_over=upgrades_over,
