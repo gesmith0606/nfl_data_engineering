@@ -1,0 +1,101 @@
+{
+  "fetch_run_id": "ae62dd67-3ea5-41ee-93a1-8bf9ed1c0d59",
+  "source": "rotowire",
+  "fetched_at": "2026-12-21T12:14:54.410899+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl654479",
+      "url": "https://www.rotowire.com//football/player/tj-hockenson-13610",
+      "permalink": "",
+      "title": "T.J. Hockenson: Finds paydirt against former team",
+      "body_text": "Hockenson (chest/illness) caught six of eight targets for 32 yards and a touchdown in Sunday's 27-24 loss to the Lions. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T09:36:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "nfl654478",
+      "url": "https://www.rotowire.com//football/player/jordan-mason-16163",
+      "permalink": "",
+      "title": "Jordan Mason: Outplayed by Jones in Week 15",
+      "body_text": "Mason rushed eight times for 26 yards while catching his lone target for two yards in Sunday's 27-24 loss to the Lions. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T09:35:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jordan Mason"
+      ],
+      "resolved_player_ids": [
+        "00-0037525"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "nfl654477",
+      "url": "https://www.rotowire.com//football/player/aaron-jones-11763",
+      "permalink": "",
+      "title": "Aaron Jones: Marginally better than Mason in loss",
+      "body_text": "Jones rushed eight times for 32 yards while catching four of five targets for 21 yards in Sunday's 27-24 loss to the Lions. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T09:34:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Aaron Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0033293"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "nfl654473",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "permalink": "",
+      "title": "Jordan Addison: Rounds into form with 91 rec yards, TD",
+      "body_text": "Addison caught seven of nine targets for 91 yards and a touchdown in Sunday's 27-24 loss to the Lions. He also rushed once for 15 yards. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T09:16:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jordan Addison"
+      ],
+      "resolved_player_ids": [
+        "00-0038994"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "nfl654472",
+      "url": "https://www.rotowire.com//football/player/kirk-cousins-8057",
+      "permalink": "",
+      "title": "Kirk Cousins: Litters stat sheet in Week 15 loss",
+      "body_text": "Cousins completed 35 of 44 passes for 262 yards, three touchdowns and two interceptions in Sunday's 27-24 loss to the Lions. He also rushed once for three yards. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-20T09:14:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "DET"
+    }
+  ]
+}

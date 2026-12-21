@@ -1,0 +1,793 @@
+{
+  "fetch_run_id": "8f38d3af-09f6-4ad4-913d-d74f3808af4b",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-21T12:14:47.522416+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "9d6e057e-3da9-34c9-b104-ae1bdd67d438",
+      "url": "https://sports.yahoo.com/betting/articles/lions-vs-giants-odds-opening-120443160.html",
+      "title": "Lions vs. Giants odds: Opening lines for Week 16 matchup",
+      "body_text": "Opening betting odds for the Week 16 matchup between the Detroit Lions and the New York Giants.",
+      "author": "",
+      "published_at": "2026-12-21T12:04:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "bc35b3e2-8fad-368c-8d4d-912f10ff21d9",
+      "url": "https://sports.yahoo.com/betting/articles/titans-vs-raiders-odds-opening-120334177.html",
+      "title": "Titans vs. Raiders odds: Opening lines for Week 16 matchup",
+      "body_text": "Can the Titans pull of back-to-back wins?",
+      "author": "",
+      "published_at": "2026-12-21T12:03:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "0d45488c-260c-3cff-b96d-81de9e2f36d4",
+      "url": "https://sports.yahoo.com/nfl/articles/week-quarterback-hope-died-nfl-120000220.html",
+      "title": "The week quarterback hope died in the NFL",
+      "body_text": "It was a bad week to feel good about an inconsistent QB.",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "4b32486f-cd5e-3f06-924d-26f84e352954",
+      "url": "https://sports.yahoo.com/nfl/articles/hope-fades-black-washington-loss-120000916.html",
+      "title": "Hope fades to black with Washington’s loss to Falcons - Daily Slop",
+      "body_text": "Washington let too many opportunities slip away on Sunday vs Atlanta — and 2 weeks ago against the Titans",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Daily Slop"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "50654692-89f4-3761-a685-c22e9d1cc77c",
+      "url": "https://sports.yahoo.com/nfl/articles/orleans-saints-news-saints-surprise-120000372.html",
+      "title": "New Orleans Saints News: Saints get surprise win",
+      "body_text": "Here are today's Saints news links",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New Orleans",
+        "Saints News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "6279f44a-a7d5-3348-95c2-e592d32825c8",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-vs-jets-winners-losers-120000856.html",
+      "title": "Cardinals vs. Jets Winners & Losers: Beaks & Geeks – Arizona loses to lowly Jets 35-14",
+      "body_text": "Santa Claus is coming to town",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jets Winners",
+        "Santa Claus"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "75aee685-3b0b-3bcc-ac1f-606433d00376",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-dallas-loses-rams-120000246.html",
+      "title": "Cowboys news: Dallas loses to the Rams, officially eliminating them from the playoffs",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b39f4778-d730-3e1e-90c0-823fab0595f7",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-victory-monday-120000215.html",
+      "title": "New York Jets News: Victory Monday, how Sweet it is!",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Victory Monday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "fe82490f-668f-3ce2-ab03-f70a700dfd9e",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-clinched-eliminated-120000590.html",
+      "title": "NFL playoff picture: Who clinched, who was eliminated, and more from Week 15",
+      "body_text": "How Week 15 shaped the NFL playoff chase",
+      "author": "",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "How Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "d0a19e9a-0820-3d2a-9243-bcdee6a470e3",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-ja-marr-chase-114500635.html",
+      "title": "Joe Burrow and Ja’Marr Chase don’t mince words in loss to the Panthers",
+      "body_text": "Frustrations are mounting in the Bengals’ locker room.",
+      "author": "",
+      "published_at": "2026-12-21T11:45:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Marr Chase",
+        "Panthers Frustrations"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "121567b0-721c-3394-ba46-0401b4180749",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-news-recapping-good-bad-114234169.html",
+      "title": "Bills news: Recapping the good, the bad, and the ugly from win over Bears",
+      "body_text": "Buffalo’s offense erupted for 25 second-half points, the defense adjusted after a slow start, and the Bills won 34-28.",
+      "author": "",
+      "published_at": "2026-12-21T11:42:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears Buffalo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "079eff90-5e26-3657-865a-cdaad25735ea",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-opponent-preview-chiefs-more-113949450.html",
+      "title": "Patriots opponent preview: The Chiefs are more than Patrick Mahomes",
+      "body_text": "The Patriots will visit the AFC West team on Monday Night Football.",
+      "author": "",
+      "published_at": "2026-12-21T11:39:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Chiefs",
+        "Patrick Mahomes",
+        "The Patriots",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "c1423039-8ae2-3415-a446-00bb7d984cbe",
+      "url": "https://sports.yahoo.com/betting/articles/colts-bengals-opening-odds-saturday-111904950.html",
+      "title": "Colts-Bengals opening odds: A Saturday showdown",
+      "body_text": "Saturday features Christmas cheer between two neighbors.",
+      "author": "",
+      "published_at": "2026-12-21T11:19:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "26e7db8b-adb4-30e7-9f73-9ac4ccda6fac",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-played-wants-110708628.html",
+      "title": "Giants' Malik Nabers played how he wants to be treated – like true star wide receiver",
+      "body_text": "New York Giants wide receiver Malik Nabers had 6 catches for 94 yards and a touchdown in his team's 21-13 win over the Cleveland Browns.",
+      "author": "",
+      "published_at": "2026-12-21T11:07:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malik Nabers",
+        "New York",
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "eebd2932-89f1-365d-8da9-e28ac5f64a63",
+      "url": "https://sports.yahoo.com/nfl/articles/taylor-swift-chiefs-game-status-110116163.html",
+      "title": "Is Taylor Swift at the Chiefs game? Status for 'MNF' vs. Patriots",
+      "body_text": "Taylor Swift has been a fixture at Chiefs home games this season. Will she attend 'Monday Night Football' in Kansas City?",
+      "author": "",
+      "published_at": "2026-12-21T11:01:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Taylor",
+        "Patriots Taylor",
+        "Monday Night",
+        "Kansas City"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "00616361-9d11-388c-8f55-6b39c436892c",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-ugly-day-110000396.html",
+      "title": "Cleveland Browns news: An ugly day. But the season is not lost. Yet.",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 21 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "0f2b9fd3-fc1d-3df4-9b4b-c019889bdf58",
+      "url": "https://sports.yahoo.com/nfl/articles/15-winners-4-losers-detroit-110000488.html",
+      "title": "15 winners, 4 losers from Detroit Lions’ win over Vikings",
+      "body_text": "Who emerged as a winner or loser in the Detroit Lions’ pivotal win over the Minnesota Vikings?",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Vikings Who",
+        "Minnesota Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "6128be8c-986b-36f9-80e8-1737f7d6c4dd",
+      "url": "https://sports.yahoo.com/nfl/articles/where-ravens-stand-2027-nfl-110000685.html",
+      "title": "Where the Ravens stand in the 2027 NFL Draft order",
+      "body_text": "The Ravens’ 13-13 tie with the Steelers on Sunday dropped them to the No. 9 pick in the 2027 NFL Draft order.",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Ravens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "624c653f-6087-3630-8da3-40905fd7b407",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-bring-secondary-110000855.html",
+      "title": "The Bear’s Den: Bears bring in secondary help following injuries",
+      "body_text": "Defensive injuries, a short Green Bay Packers week challenge Ben Johnson, Chicago Bears",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Green Bay",
+        "Ben Johnson",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0034557"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "6d123cb1-f38a-3d43-960b-a5204e8de740",
+      "url": "https://sports.yahoo.com/nfl/articles/swanson-myles-garrett-reminds-critics-110000320.html",
+      "title": "Swanson: Myles Garrett reminds his critics how much of a game-changer he can be for Rams",
+      "body_text": "Myles Garrett hasn't had a record-setting season, but his ability to rack up sacks, force fumbles and bait teams into penalties is helping the Rams.",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "Rams Myles"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "e0b65b7c-7c14-3376-89ba-8c6a5c603acc",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-patrick-mahomes-playing-110000908.html",
+      "title": "Chiefs News: Patrick Mahomes playing through Grade 1 Hamstring strain",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "084f1f33-3f1e-3667-810b-e70dbc1b8a0b",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-15-winners-losers-105816147.html",
+      "title": "NFL Week 15 winners and losers: An all-around putrid day for AFC North",
+      "body_text": "Even with two teams from the division facing one another, the AFC North somehow left Week 15 without a win as its teams went 0-2-2.",
+      "author": "",
+      "published_at": "2026-12-21T10:58:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "North Even"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "23edb599-1999-35c7-a211-50867cbf23be",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoffs-far-clinched-division-101025854.html",
+      "title": "Who is in the NFL playoffs so far? Who’s clinched, division winners, bracket matchups",
+      "body_text": "Four NFL teams have clinched playoff berths with NFL Week 15 winding down. Here's an updated look at the playoff bracket.",
+      "author": "",
+      "published_at": "2026-12-21T10:10:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "fef84b8f-d591-37be-bef9-1e3a9e94054b",
+      "url": "https://sports.yahoo.com/nfl/articles/miserable-sisyphean-steelers-holding-nfl-100032571.html",
+      "title": "The miserable, Sisyphean Steelers are holding NFL fans hostage",
+      "body_text": "A month removed from Aaron Rodgers’s public meltdown, Pittsburgh have a putrid offense, an ageing defense – and still a good chance at a playoff spot",
+      "author": "",
+      "published_at": "2026-12-21T10:00:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sisyphean Steelers",
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "02b63ed2-57bd-3dd0-9527-7af9ad31d0bc",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-kirk-cousins-let-100000388.html",
+      "title": "Golden Nuggets: Kirk Cousins let our Uncs down",
+      "body_text": "Your daily San Francisco 49ers news for Monday, December 21st, 2026",
+      "author": "",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Kirk Cousins",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "03fa11fb-124d-3e8e-96e8-69b4f42b4dd4",
+      "url": "https://sports.yahoo.com/nfl/articles/netflixs-one-giant-upset-review-080034548.html",
+      "title": "Netflix's 'One Giant Upset' review: A slog through a familiar, oft-told tale",
+      "body_text": "Untold: 'One Giant Upset' a new Netflix documentary, details the Super Bowl 42 upset of the New England Patriots by the underdog New York Giants.",
+      "author": "",
+      "published_at": "2026-12-21T08:00:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "One Giant",
+        "Super Bowl",
+        "New England",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "a9330908-0286-35b2-b5fd-e09f8f88096e",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-week-15-stock-market-072059774.html",
+      "title": "Vikings Week 15 Stock Market Report",
+      "body_text": "The Minnesota Vikings lost 27-24 to the Detroit Lions at U.S. Bank Stadium in primetime Sunday Night Football with the lead in the NFC North at stake. It was a particularly disappointing result considering the Vikings had extra time to prepare compared to the Lions, and yet seemed outcoached on both sides of the ball.The […]",
+      "author": "",
+      "published_at": "2026-12-21T07:20:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Week",
+        "Stock Market",
+        "Report The",
+        "Minnesota Vikings",
+        "Detroit Lions",
+        "Bank Stadium",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "6c1e879c-c915-374c-b9d7-fe52de59f5b3",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-snap-counts-eli-stowers-070000843.html",
+      "title": "Eagles snap counts: Eli Stowers finally more involved",
+      "body_text": "Here's a complete look at Eagles snap counts from their loss to the Seahawks on Saturday.",
+      "author": "",
+      "published_at": "2026-12-21T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eli Stowers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "21587dfe-d8f9-4f2f-8af5-b5948a041c4d",
+      "url": "https://sports.yahoo.com/nfl/article/6-instant-takeaways-from-nfl-week-15-lions--bills-are-dangerous-the-fight-for-the-first-overall-pick-065859005.html",
+      "title": "6 INSTANT takeaways from NFL Week 15: Lions & Bills are dangerous, the fight for the first overall pick",
+      "body_text": "Nate Tice & Hayden Winks give their instant takeaways from Week 15 of NFL action.",
+      "author": "Nate Tice,Hayden Winks",
+      "published_at": "2026-12-21T06:58:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nate Tice",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ed6c5b2a-f9be-3d3e-993b-3d26d8f3885c",
+      "url": "https://sports.yahoo.com/nfl/articles/panthers-jags-clinch-division-titles-064131788.html",
+      "title": "Panthers and Jags clinch division titles - NFL week 15",
+      "body_text": "Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.",
+      "author": "",
+      "published_at": "2026-12-21T06:41:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "23510ae7-b3ca-3999-ace6-851ca5cf61c4",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-numbers-stats-week-15-063741196.html",
+      "title": "Packers By The Numbers: Stats from the Week 15 win over the Dolphins",
+      "body_text": "Digging into some numbers from the Packers Week 15 win over the Dolphins",
+      "author": "",
+      "published_at": "2026-12-21T06:37:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "By The",
+        "Dolphins Digging",
+        "Packers Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "4e818bb8-c97f-313b-8c56-8b449a62ef24",
+      "url": "https://sports.yahoo.com/nfl/articles/malik-nabers-delivers-electric-giants-060249876.html",
+      "title": "Malik Nabers delivers ‘electric’ Giants performance as targets he’s pleaded for kept coming",
+      "body_text": "There were no angry outbursts or viral clips of him screaming on the sideline Sunday.",
+      "author": "",
+      "published_at": "2026-12-21T06:02:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malik Nabers"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "794a6c4a-0f11-4901-86e1-5a04ed77c7c9",
+      "url": "https://sports.yahoo.com/nfl/article/packers-lb-tyron-hopper-lost-his-front-teeth-in-win-over-dolphins-i-cant-walk-around-like-this-054904817.html",
+      "title": "Packers LB Ty'Ron Hopper lost his front teeth in win over Dolphins: 'I can't walk around like this'",
+      "body_text": "Ty'Ron Hopper tackled Jaylen Wright on Sunday afternoon at Lambeau Field, and felt his teeth crunch.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-21T05:49:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ron Hopper",
+        "Jaylen Wright",
+        "Lambeau Field"
+      ],
+      "resolved_player_ids": [
+        "00-0039874"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "81b6ece3-02ae-37bc-961e-738fc3d722cb",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-090035563.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "author": "",
+      "published_at": "2026-12-21T05:31:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "f97b4b16-629e-3f2a-b2e7-a684f321e1c5",
+      "url": "https://sports.yahoo.com/nfl/articles/lions-critical-nfc-north-win-052223845.html",
+      "title": "Lions’ critical NFC North win over Vikings comes with Amon-Ra St. Brown injury concern",
+      "body_text": "The Detroit Lions got yet another gritty win under coach Dan Campbell.",
+      "author": "",
+      "published_at": "2026-12-21T05:22:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Detroit",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "22e10744-1391-3828-9c39-cd3bdcd643fd",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-pressure-rattles-browns-shedeur-051916925.html",
+      "title": "Giants’ pressure rattles Browns’ Shedeur Sanders into three turnovers: ‘Hit him a lot’",
+      "body_text": "With a chance to take out all his old draft-weekend frustrations on the Giants, Shedeur Sanders went from possible Grinch to gift-giver.",
+      "author": "",
+      "published_at": "2026-12-21T05:19:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "60d343db-3b2f-33d7-a737-433d5aa5ba10",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-playoff-hopes-crippled-3-050000672.html",
+      "title": "Commanders playoff hopes crippled by 3 turnovers – All aTwitter",
+      "body_text": "2 interceptions & a lost fumble vs the Falcons doom Washington’s NFC East title bid",
+      "author": "",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "ff5c360c-1977-3fb6-a33e-a0fce549ffca",
+      "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-ruled-032214978.html",
+      "title": "Dan Campbell provides update on Amon-Ra St. Brown injury",
+      "body_text": "Detroit Lions WR Amon-Ra St. Brown left the Vikings game twice with a rib injury.",
+      "author": "",
+      "published_at": "2026-12-21T04:59:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dan Campbell",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "8fdf66f6-215f-3b29-8e04-94ba1137b368",
+      "url": "https://sports.yahoo.com/nfl/articles/kyren-williams-catches-td-week-045752472.html",
+      "title": "Kyren Williams catches TD in Week 15",
+      "body_text": "Los Angeles Rams RB Kyren Williams finishes with nine touches",
+      "author": "",
+      "published_at": "2026-12-21T04:57:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kyren Williams",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "876f6382-4261-3ad4-b855-cbecba37719e",
+      "url": "https://sports.yahoo.com/nfl/articles/6-takeaways-lions-massive-win-045718518.html",
+      "title": "6 takeaways from Lions’ massive win against Vikings",
+      "body_text": "6 takeaways from the Detroit Lions’ massive win against the Minnesota Vikings, 27-24 on Sunday Night Football",
+      "author": "",
+      "published_at": "2026-12-21T04:57:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Minnesota Vikings",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0f37e596-bf94-3222-a6ba-ac30ff0acf3d",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-eliminated-brian-schottenheimers-future-045635037.html",
+      "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
+      "body_text": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+      "author": "",
+      "published_at": "2026-12-21T04:56:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "With Cowboys",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "7028eb7a-d78e-3ab3-900c-cfb7608116e9",
+      "url": "https://sports.yahoo.com/betting/articles/chargers-vs-dolphins-opening-odds-045521969.html",
+      "title": "Chargers vs. Dolphins Opening Odds: Bolts battle against NFL’s worst",
+      "body_text": "The Los Angeles Chargers are turning the page to their next game against the Miami Dolphins.",
+      "author": "",
+      "published_at": "2026-12-21T04:55:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dolphins Opening",
+        "The Los",
+        "Angeles Chargers",
+        "Miami Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "3c36d449-c773-4c41-b5d9-df8b4a077716",
+      "url": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-15-waiver-wire-saviors-make-an-impact-in-the-playoff-quarterfinals-031629166.html",
+      "title": "Fantasy Football Week 15: Waiver wire saviors make an impact in the playoff quarterfinals",
+      "body_text": "Fantasy football analyst Chris Allen shares some takeaways from Week 15's Sunday action.",
+      "author": "Chris Allen",
+      "published_at": "2026-12-21T03:16:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fantasy Football",
+        "Chris Allen"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "07f6269e-462c-381a-a0ec-f90ee529de63",
+      "url": "https://sports.yahoo.com/nfl/articles/blake-corum-runs-wild-week-044658315.html",
+      "title": "Blake Corum runs wild in Week 15 win",
+      "body_text": "Los Angeles Rams RB Blake Corum handles 27 carries in Week 15",
+      "author": "",
+      "published_at": "2026-12-21T04:46:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Blake Corum",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0039738"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "628a4420-8bd4-4faf-93a5-297afee83469",
+      "url": "https://sports.yahoo.com/article/fantasy-football-week-15-recap---we-win-you-win-044500809.html",
+      "title": "Fantasy football week 15 recap - we win. you win.",
+      "body_text": "Josh, Hayden and Matt Harmon break down ALL of the Sunday morning and afternoon action from Week 15 of the 2026 NFL season!",
+      "author": "Hayden Winks,Josh Norris,Matt Harmon",
+      "published_at": "2026-12-21T04:45:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matt Harmon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "4fef6791-1c6d-34ad-b186-5741dcc93df5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-north-standings-look-lot-044225773.html",
+      "title": "The NFC North standings look a lot different after Sunday night’s Lions vs. Vikings game",
+      "body_text": "The Lions and Vikings met in a huge NFC North showdown Sunday night. How did it shake up the NFC playoff picture?",
+      "author": "",
+      "published_at": "2026-12-21T04:42:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a972c79d-49cd-3379-99ca-c17c8075fb45",
+      "url": "https://sports.yahoo.com/nfl/articles/buccaneers-focus-supporting-bucky-irving-044036301.html",
+      "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
+      "body_text": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
+      "author": "",
+      "published_at": "2026-12-21T04:40:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "As Buccaneers",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "59d3068d-09e7-3cec-ad57-d57e3ad61b9c",
+      "url": "https://sports.yahoo.com/nfl/articles/raiders-veteran-personally-pissed-off-044000172.html",
+      "title": "Raiders veteran ‘personally pissed off’ after Bo Nix, Broncos rip their heart out",
+      "body_text": "The Las Vegas Raiders were mere minutes away from their best win of the season. They led the AFC West-leading Denver Broncos 30-24. They needed one stop, and the game...",
+      "author": "",
+      "published_at": "2026-12-21T04:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bo Nix",
+        "The Las",
+        "Vegas Raiders",
+        "Denver Broncos"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a7aeae3e-7091-39b7-a067-32881b515a91",
+      "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-tosses-two-tds-043833521.html",
+      "title": "Matthew Stafford tosses two TDs in Week 15",
+      "body_text": "Los Angeles Rams QB Matthew Stafford carved up Cowboys in Week 15",
+      "author": "",
+      "published_at": "2026-12-21T04:38:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "7812691b-8cf0-3e18-8810-482914b76381",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-elated-cade-klubnik-first-043813297.html",
+      "title": "Jets elated for Cade Klubnik’s first touchdown pass in brief cameo: ‘No fear in that guy’",
+      "body_text": "Klubnik did just fine.",
+      "author": "",
+      "published_at": "2026-12-21T04:38:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cade Klubnik"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    }
+  ]
+}

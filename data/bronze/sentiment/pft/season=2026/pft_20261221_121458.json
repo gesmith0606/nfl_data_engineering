@@ -1,0 +1,564 @@
+{
+  "fetch_run_id": "a282bd5a-a2ba-42ed-a945-6708dc1677c2",
+  "source": "pft",
+  "fetched_at": "2026-12-21T12:14:58.236395+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
+      "permalink": "",
+      "title": "Dan Quinn explains late timeout that set up Falcons' game-winning touchdown",
+      "body_text": "Quinn said he wanted to make sure he had the right personnel on the field: \"You're certainly not thinking the next play is going to be a 25-yard touchdown pass.\"",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-21T11:10:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dan Quinn"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-on-57-yard-td-there-was-no-one-there-my-grandma-couldve-run-through-that",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-on-57-yard-td-there-was-no-one-there-my-grandma-couldve-run-through-that",
+      "permalink": "",
+      "title": "Jahmyr Gibbs on 57-yard TD: There was no one there, my grandma could've run through that",
+      "body_text": "Lions running back Jahmyr Gibbs had another big game on Sunday night, but afterward he downplayed his own efforts and said it was mostly about the holes the Lions' offensive line was opening for him.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-21T09:41:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "permalink": "",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-21T05:31:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
+      "permalink": "",
+      "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
+      "body_text": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-21T04:56:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "With Cowboys",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/as-buccaneers-focus-on-supporting-bucky-irving-he-had-no-locker-at-sundays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/as-buccaneers-focus-on-supporting-bucky-irving-he-had-no-locker-at-sundays-game",
+      "permalink": "",
+      "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
+      "body_text": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-21T04:40:36+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "As Buccaneers",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
+      "permalink": "",
+      "title": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24",
+      "body_text": "Detroit sacked Cousins seven times and got a pick-six, moving to 11-3 on the season.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T04:34:28+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Sunday Night",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter",
+      "permalink": "",
+      "title": "Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter",
+      "body_text": "Minnesota QB Kirk Cousins has now thrown an interception in seven consecutive games, the longest streak of his career.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T03:44:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-scores-7-yard-touchdown-vikings-lions-tied-at-17-17",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-scores-7-yard-touchdown-vikings-lions-tied-at-17-17",
+      "permalink": "",
+      "title": "Justin Jefferson scores 7-yard touchdown, Vikings-Lions tied at 17-17",
+      "body_text": "Kirk Cousins tossed his second touchdown of the game midway through the third quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T03:32:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Justin Jefferson",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0036322",
+        "00-0029604"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-downgraded-to-out-with-ribs-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-downgraded-to-out-with-ribs-injury",
+      "permalink": "",
+      "title": "Amon-Ra St. Brown downgraded to out with ribs injury",
+      "body_text": "The Lions will have to play the rest of Sunday's game against the Vikings without their best receiver.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T03:24:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-zooms-for-57-yard-touchdown-lions-lead-17-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-zooms-for-57-yard-touchdown-lions-lead-17-10",
+      "permalink": "",
+      "title": "Jahmyr Gibbs zooms for 57-yard touchdown, Lions lead 17-10",
+      "body_text": "Gibbs went untouched for a go-ahead touchdown early in the third quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T03:09:29+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-vikings-tied-10-10-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-vikings-tied-10-10-at-halftime",
+      "permalink": "",
+      "title": "Sunday Night Football: Lions-Vikings tied 10-10 at halftime",
+      "body_text": "Detroit and Minnesota have been evenly matched through 30 minutes of Sunday night's matchup between NFC North foes.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T02:50:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-calls-the-texans-5-9-record-a-collective-effort-from-everybody",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-calls-the-texans-5-9-record-a-collective-effort-from-everybody",
+      "permalink": "",
+      "title": "DeMeco Ryans calls the Texans' 5-9 record \"a collective effort from everybody\"",
+      "body_text": "The Texans are not mathematically eliminated from the playoffs, but their season is finished.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T02:36:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-we-got-what-we-deserved",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-we-got-what-we-deserved",
+      "permalink": "",
+      "title": "Jayden Daniels: We got what we deserved",
+      "body_text": "Chances are good that the Commanders are going to end the season without a playoff berth and missed opportunities are going to be the story of why their season comes to an end in Week 18.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T02:25:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jonah-coleman-touchdown-gives-broncos-10-3-lead-early-in-second-quarter",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jonah-coleman-touchdown-gives-broncos-10-3-lead-early-in-second-quarter",
+      "permalink": "",
+      "title": "Jonah Coleman touchdown gives Broncos 10-3 lead early in second quarter",
+      "body_text": "The Broncos have scored the first touchdown of Sunday’s matchup with the Raiders.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T22:01:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jonah Coleman",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-dealing-with-rib-injury-returns-to-lions-vikings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-dealing-with-rib-injury-returns-to-lions-vikings",
+      "permalink": "",
+      "title": "Amon-Ra St. Brown dealing with rib injury, returns to Lions-Vikings",
+      "body_text": "One of Detroit's key offensive players has suffered an injury in the first half of Sunday's matchup with Minnesota.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T02:20:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Vikings One"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-bowers-51-yard-catch-sets-up-fernando-mendoza-td-raiders-broncos-tied-10-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-bowers-51-yard-catch-sets-up-fernando-mendoza-td-raiders-broncos-tied-10-10",
+      "permalink": "",
+      "title": "Brock Bowers 51-yard catch sets up Fernando Mendoza TD, Raiders-Broncos tied 10-10",
+      "body_text": "After going down 10-3, the Raiders put together a nice response drive — thanks in large part to a big play from tight end Brock Bowers.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T22:13:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brock Bowers",
+        "Fernando Mendoza"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ashton-jeanty-20-yard-td-gives-raiders-20-17-lead-over-broncos-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ashton-jeanty-20-yard-td-gives-raiders-20-17-lead-over-broncos-at-halftime",
+      "permalink": "",
+      "title": "Ashton Jeanty 20-yard TD gives Raiders 20-17 lead over Broncos at halftime",
+      "body_text": "The Raiders and Broncos are locked in an entertaining late-season battle, with Las Vegas holding a 20-17 lead at halftime.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T23:00:06+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ashton Jeanty",
+        "The Raiders",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0040122"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-scrambles-for-56-yard-touchdown-raiders-lead-27-24",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-scrambles-for-56-yard-touchdown-raiders-lead-27-24",
+      "permalink": "",
+      "title": "Fernando Mendoza scrambles for 56-yard touchdown, Raiders lead 27-24",
+      "body_text": "Fernando Mendoza has put the Raiders back on top in Las Vegas.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T23:27:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Fernando Mendoza",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-questionable-to-return-with-shoulder-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-questionable-to-return-with-shoulder-injury",
+      "permalink": "",
+      "title": "Maxx Crosby questionable to return with shoulder injury",
+      "body_text": "The Raiders are locked in a close battle with a division rival, but may be missing one of their key defensive players the rest of the way.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-20T23:44:36+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Maxx Crosby",
+        "The Raiders"
+      ],
+      "resolved_player_ids": [
+        "00-0034973"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30",
+      "permalink": "",
+      "title": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30",
+      "body_text": "Nix threw a go-ahead touchdown pass with 40 seconds left on the clock to give Denver its 11th win of the season.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T00:38:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-6-0-lead-on-rams",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-6-0-lead-on-rams",
+      "permalink": "",
+      "title": "Cowboys take 6-0 lead on Rams",
+      "body_text": "The Rams' first drive went 96 yards in 17 plays and used 10:09 off the clock.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T22:13:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rams The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-lead-cowboys-7-6",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-lead-cowboys-7-6",
+      "permalink": "",
+      "title": "Rams lead Cowboys 7-6",
+      "body_text": "The Rams’ first drive went 96 yards in 17 plays and used 10:09 off the clock.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T22:24:58+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescotts-two-rushing-tds-have-cowboys-up-13-7-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescotts-two-rushing-tds-have-cowboys-up-13-7-at-halftime",
+      "permalink": "",
+      "title": "Dak Prescott's two rushing TDs have Cowboys up 13-7 at halftime",
+      "body_text": "Dak Prescott has two rushing touchdowns, and the Cowboys lead the Rams 13-7 at halftime.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T22:48:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garretts-strip-sack-leads-to-rams-go-ahead-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garretts-strip-sack-leads-to-rams-go-ahead-td",
+      "permalink": "",
+      "title": "Myles Garrett's strip-sack leads to Rams' go-ahead TD",
+      "body_text": "Myles Garrett hasn't played many games or made many plays this season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T23:29:15+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-extend-lead-to-23-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-extend-lead-to-23-13",
+      "permalink": "",
+      "title": "Rams extend lead to 23-13",
+      "body_text": "The Cowboys are a fourth quarter away from elimination from postseason contention.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T23:44:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-scores-third-rushing-td-to-pull-cowboys-within-23-20",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-scores-third-rushing-td-to-pull-cowboys-within-23-20",
+      "permalink": "",
+      "title": "Dak Prescott scores third rushing TD to pull Cowboys within 23-20",
+      "body_text": "Dak Prescott has tied a career best with his third rushing touchdown against the Rams.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-20T23:53:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-move-to-8-6-and-eliminate-cowboys-with-30-23-win",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-move-to-8-6-and-eliminate-cowboys-with-30-23-win",
+      "permalink": "",
+      "title": "Rams move to 8-6 and eliminate Cowboys with 30-23 win",
+      "body_text": "The Cowboys will miss the playoffs for a third consecutive season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T00:31:33+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-take-7-0-lead-in-arizona",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-take-7-0-lead-in-arizona",
+      "permalink": "",
+      "title": "Jets take 7-0 lead in Arizona",
+      "body_text": "The Jets made the first turnover of Sunday's game in Arizona, but it didn't wind up costing them on the scoreboard.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-20T21:35:28+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Arizona The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-block-field-goal-at-end-of-half-lead-cardinals-17-0",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-block-field-goal-at-end-of-half-lead-cardinals-17-0",
+      "permalink": "",
+      "title": "Jets block field goal at end of half, lead Cardinals 17-0",
+      "body_text": "The Jets turned the ball over three times in the first half of Sunday's game in Arizona, but it didn't stop them from heading into the break with a sizable lead.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-20T22:37:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Jets"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-heads-to-locker-room-carson-beck-in-at-qb-for-cardinals",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-heads-to-locker-room-carson-beck-in-at-qb-for-cardinals",
+      "permalink": "",
+      "title": "Kedon Slovis heads to locker room, Carson Beck in at QB for Cardinals",
+      "body_text": "Quarterback Carson Beck is back in the saddle for the Cardinals.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-20T23:02:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kedon Slovis",
+        "Carson Beck",
+        "Cardinals Quarterback"
+      ],
+      "resolved_player_ids": [
+        "00-0039577"
+      ],
+      "team_hint": "ARI"
+    }
+  ]
+}
