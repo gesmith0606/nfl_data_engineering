@@ -74,7 +74,7 @@ describe('Live2026Table', () => {
     expect(head).toContain('not a full season');
     const list = screen.getByTestId('live-not-graded').textContent ?? '';
     expect(list).toContain('Week 3 not graded: no projections were published');
-    expect(list).toContain('Week 5 not graded: games still to play');
+    expect(list).toContain('Week 5 not graded: some teams have no statistics yet');
     expect(list).toContain('4 of 28 scheduled teams');
   });
 

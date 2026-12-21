@@ -32,13 +32,16 @@ export interface LiveCoverageSource {
 export const NOT_GRADED_LABEL: Record<string, string> = {
   no_board: 'no projections were published for this week, so there is no live forecast to grade',
   awaiting_results: 'results are not in yet',
-  partial_results: 'games still to play; graded once every team has played',
+  partial_results: 'some teams have no statistics yet (games still being played, or a delayed feed); graded once every team has them',
   no_eligible: 'no gradable player-weeks',
   unknown: 'reason unknown'
 };
 
 export function notGradedLabel(status: string): string {
-  return NOT_GRADED_LABEL[status] ?? NOT_GRADED_LABEL.unknown;
+  // Own-property check: a status like "constructor" must not hit the prototype.
+  return Object.prototype.hasOwnProperty.call(NOT_GRADED_LABEL, status)
+    ? NOT_GRADED_LABEL[status]
+    : 'not graded';
 }
 
 export function liveCoverage(live: LiveCoverageSource): LiveCoverage {

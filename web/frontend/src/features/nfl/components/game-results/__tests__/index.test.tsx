@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { NuqsTestingAdapter } from 'nuqs/adapters/testing';
 import { GameResultsGrid } from '../index';
@@ -110,11 +110,114 @@ describe('GameResultsGrid (P1 dashboard/games regression, 2026-08-01)', () => {
     ).toEqual(GAMES.games.map((g) => g.game_id).sort());
   });
 
-  it('opens on the current week from the API, not a hard-coded one', async () => {
-    vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
-    renderGrid();
-    await screen.findByText('BAL');
-    expect(fetchGames).toHaveBeenCalledWith(2026, 15);
+  describe('default slate (what is actually displayed)', () => {
+    const slate = (season: number, week: number, scored: boolean) => ({
+      season,
+      week,
+      count: 1,
+      games: [
+        {
+          ...buildGame('BAL', 'KC', 27, 20),
+          game_id: `${season}_W${week}`,
+          season,
+          week,
+          home_score: scored ? 20 : null,
+          away_score: scored ? 27 : null,
+          winner: scored ? 'BAL' : null,
+          total_points: scored ? 47 : null
+        }
+      ]
+    });
+    /** Weeks listed in `scored` have results, every other week is unplayed. */
+    const serve = (scored: number[], fail: number[] = []) =>
+      vi.mocked(fetchGames).mockImplementation(async (s: number, w: number) => {
+        if (fail.includes(w)) throw new Error('boom');
+        return slate(s, w, scored.includes(w));
+      });
+    const shown = () =>
+      Array.from(document.querySelectorAll('[data-game-id]')).map((c) =>
+        c.getAttribute('data-game-id')
+      );
+
+    it('current week has scores: shows it', async () => {
+      vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
+      serve([15, 14]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W15']);
+    });
+
+    it('current week has none yet: steps back one week', async () => {
+      vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
+      serve([14]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W14']);
+    });
+
+    it('opening day stays on week 1', async () => {
+      vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 1, source: 'schedule' });
+      serve([]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W1']);
+    });
+
+    it('January rollover: week 18 of the NFL season, not the calendar year', async () => {
+      vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 18, source: 'schedule' });
+      serve([18]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W18']);
+    });
+
+    it('current-week endpoint down: walks back from week 18 to the latest scored week', async () => {
+      vi.mocked(fetchCurrentWeek).mockRejectedValue(new Error('down'));
+      serve([15, 14, 13]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W15']);
+      // 18, 17, 16 empty, 15 scored: four probes, no more.
+      expect(vi.mocked(fetchGames).mock.calls.map((c) => c[1])).toEqual([18, 17, 16, 15]);
+    });
+
+    it('current-week endpoint down and nothing scored: bounded probes, then still leaves loading', async () => {
+      vi.mocked(fetchCurrentWeek).mockRejectedValue(new Error('down'));
+      serve([]);
+      renderGrid();
+      await screen.findByText('BAL');
+      expect(vi.mocked(fetchGames).mock.calls.length).toBeLessThanOrEqual(9);
+    });
+
+    it('current-week endpoint down and no season list: unavailable with retry, not a skeleton', async () => {
+      vi.mocked(fetchCurrentWeek).mockRejectedValue(new Error('down'));
+      vi.mocked(fetchGameSeasons).mockResolvedValue({ seasons: [] });
+      renderGrid();
+      expect(await screen.findByText('Unable to load scores')).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'Retry' })).toBeInTheDocument();
+      expect(fetchGames).not.toHaveBeenCalled();
+    });
+
+    it('current-week endpoint and season list both fail: unavailable with retry', async () => {
+      vi.mocked(fetchCurrentWeek).mockRejectedValue(new Error('down'));
+      vi.mocked(fetchGameSeasons).mockRejectedValue(new Error('down'));
+      renderGrid();
+      expect(await screen.findByText('Unable to load scores')).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'Retry' })).toBeInTheDocument();
+    });
+
+    it('failed score probe is an error with retry, not a silent step back', async () => {
+      vi.mocked(fetchCurrentWeek).mockResolvedValue({ season: 2026, week: 15, source: 'schedule' });
+      serve([14], [15]);
+      renderGrid();
+      expect(await screen.findByText('Unable to load scores')).toBeInTheDocument();
+      expect(shown()).toEqual([]);
+      // Retry succeeds once the feed is back.
+      serve([15]);
+      fireEvent.click(screen.getByRole('button', { name: 'Retry' }));
+      await screen.findByText('BAL');
+      expect(shown()).toEqual(['2026_W15']);
+    });
   });
 
   it('keeps an explicit URL selection over the default', async () => {

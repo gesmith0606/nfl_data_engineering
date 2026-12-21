@@ -40,6 +40,32 @@ export function defaultSlate(candidate: Slate, candidateHasScores: boolean): Sla
   return { season: candidate.season, week: candidate.week - 1 };
 }
 
+/** Most week probes issued when the current-week endpoint is down. */
+export const MAX_OUTAGE_PROBES = 8;
+
+/**
+ * Walk back from `candidate.week` (at most `maxProbes` weeks, never below
+ * week 1) to the first week with scores. `fetchWeek` resolves to the games of
+ * a week, or undefined when the week does not exist (404); any other failure
+ * must reject — a failed probe is an error, never "no scores". When every
+ * probed week is empty, step back once past the last probe (opening day
+ * stays on week 1).
+ */
+export async function findScoredSlate(
+  candidate: Slate,
+  maxProbes: number,
+  fetchWeek: (season: number, week: number) => Promise<readonly GameResult[] | undefined>
+): Promise<Slate> {
+  const probes = Math.max(1, Math.min(maxProbes, candidate.week));
+  for (let i = 0; i < probes; i++) {
+    const week = candidate.week - i;
+    if (slateHasScores(await fetchWeek(candidate.season, week))) {
+      return { season: candidate.season, week };
+    }
+  }
+  return { season: candidate.season, week: Math.max(1, candidate.week - probes) };
+}
+
 export function clampWeek(week: number): number {
   return Math.min(Math.max(week, 1), TOTAL_WEEKS);
 }
