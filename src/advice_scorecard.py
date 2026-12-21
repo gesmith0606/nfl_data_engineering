@@ -24,6 +24,8 @@ from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
 import pandas as pd
 
+from src.waiver_decisions import GRADEABLE_MODEL_SOURCES
+
 UNLABELLED = "unlabelled (replay outputs record no advice version)"
 
 
@@ -105,6 +107,9 @@ def overrides(decisions: pd.DataFrame, version: str = UNLABELLED) -> Metric:
         return m
     d = decisions
     agreed, model = _num(d.get("agreed_bid")), _num(d.get("model_bid"))
+    # only advice that existed before the waiver run counts as advice seen; a
+    # reconstruction (rebuilt later) or an absent source is unknown
+    model = model.where(_text(d, "model_bid_source").isin(GRADEABLE_MODEL_SOURCES))
     notes = _text(d, "edit_notes").str.strip() != ""
     human = agreed.notna() | notes
     d = d[human]
@@ -179,7 +184,8 @@ def worthwhile_lost_bids(
     """Lost claims whose player turned out to matter (in the misses table).
 
     Worthwhile = the player appears in the misses table (hindsight gain at the
-    replay's own bar). A lost claim with no actuals for the player is unknown.
+    replay's own bar) in the claim's own week. Unknown: no misses table, a
+    miss recorded only for another week, or no actuals for the player.
     """
     m = Metric("worthwhile lost bids", version)
     if decisions is None or len(decisions) == 0:
@@ -188,13 +194,30 @@ def worthwhile_lost_bids(
     lost = decisions[res.str.startswith("lost")]
     if len(lost) == 0:
         return m
-    hit = set()
-    if misses is not None and len(misses):
-        hit = set(zip(misses["league"].astype(str), _text(misses, "player")))
+    # misses.csv keeps one row per player and league: the highest-gain week.
+    # It speaks for a claim only when that week is the claim's week.
+    miss_weeks: Dict[Tuple[str, str], set] = {}
+    have_table = misses is not None
+    if have_table and len(misses):
+        for lg, pl, wk in zip(
+            misses["league"].astype(str), _text(misses, "player"), _num(misses["week"])
+        ):
+            miss_weeks.setdefault((lg, pl), set()).add(wk)
     key = list(zip(lost["league"].astype(str), _text(lost, "add")))
+    weeks = _num(lost["week"]).tolist()
     has_actuals = _num(lost.get("p4")).notna().tolist()
-    worthwhile = [k in hit for k in key]
-    known = [w or a for w, a in zip(worthwhile, has_actuals)]
+    worthwhile, known = [], []
+    for k, wk, a in zip(key, weeks, has_actuals):
+        seen = miss_weeks.get(k)
+        if seen and wk in seen:
+            worthwhile.append(True)
+            known.append(True)
+        elif seen:  # miss recorded for another week: claim week uncovered
+            worthwhile.append(False)
+            known.append(False)
+        else:  # no miss row: a negative only against a table and real actuals
+            worthwhile.append(False)
+            known.append(have_table and a)
     m.n, m.missing = sum(known), len(known) - sum(known)
     m.scope = _scope(lost[pd.Series(known, index=lost.index)])
     if m.n:
@@ -202,7 +225,8 @@ def worthwhile_lost_bids(
         m.detail = dict(worthwhile=w, not_worthwhile=m.n - w)
         m.summary = f"{w}/{m.n} lost claims were for a player who mattered"
     m.note = (
-        "bar = the replay's own hindsight gain; unknown = no actuals for the player."
+        "bar = the replay's own hindsight gain at the claim week; unknown = no "
+        "misses table, a miss for another week only, or no actuals."
     )
     return m
 

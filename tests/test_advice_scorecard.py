@@ -10,7 +10,7 @@ from src import advice_scorecard as sc
 def dec(**kw):
     base = dict(league="L", week="1", add="A", result="won", agreed_bid="5",
                 model_bid="5", edit_notes="", edit_reason="", p4="10",
-                submitted_bid_grade="")  # fmt: skip
+                submitted_bid_grade="", model_bid_source="record (archived)")  # fmt: skip
     base.update(kw)
     return base
 
@@ -25,10 +25,26 @@ def test_lost_bid_counted_and_worthwhile_via_misses():
     d = pd.DataFrame([dec(result="lost to higher bid", add="Star"),
                       dec(result="lost to higher bid", add="Dud", p4="2"),
                       dec(result="lost to higher bid", add="Ghost", p4="")])  # fmt: skip
-    misses = pd.DataFrame([dict(league="L", player="Star")])
+    misses = pd.DataFrame([dict(league="L", player="Star", week="1")])
     m = sc.worthwhile_lost_bids(d, misses)
     assert (m.n, m.missing) == (2, 1)
     assert m.detail["worthwhile"] == 1
+
+
+def test_lost_bid_miss_for_other_week_is_missing_evidence():
+    # the misses table keeps one (best) week per player: a claim in week 1
+    # is not covered by a miss recorded for week 5
+    d = pd.DataFrame([dec(result="lost to higher bid", add="Star", week="1")])
+    misses = pd.DataFrame([dict(league="L", player="Star", week="5")])
+    m = sc.worthwhile_lost_bids(d, misses)
+    assert (m.n, m.missing) == (0, 1)
+
+
+def test_lost_bid_without_misses_table_is_missing_not_negative():
+    d = pd.DataFrame([dec(result="lost to higher bid", add="Dud", p4="2")])
+    for misses in (None,):
+        m = sc.worthwhile_lost_bids(d, misses)
+        assert (m.n, m.missing) == (0, 1)
 
 
 def test_unknown_outcome_excluded_not_a_success():
@@ -51,6 +67,18 @@ def test_override_with_and_without_reason():
     assert m.detail == dict(overrides=3, reason_field=1, reason_prose_only=1,
                             reason_missing=1)  # fmt: skip
     assert "lower override rate alone" in m.note
+
+
+def test_reconstructed_or_absent_advice_is_not_an_override():
+    d = pd.DataFrame([
+        dec(model_bid="1", agreed_bid="9", model_bid_source="record (reconstruction)"),
+        dec(model_bid="1", agreed_bid="9", model_bid_source=""),
+        dec(model_bid="1", agreed_bid="9", model_bid_source="record (archived)"),
+        dec(model_bid="1", agreed_bid="9", model_bid_source="claims YAML"),
+    ])  # fmt: skip
+    m = sc.overrides(d)
+    assert (m.n, m.missing) == (2, 2)
+    assert m.detail["overrides"] == 2
 
 
 def lineups(rows):
