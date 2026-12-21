@@ -87,9 +87,9 @@ def test_run_step_sets_extractor_mode_env(workflow_doc: dict) -> None:
     """
     run_step = _step_named(workflow_doc, "Run daily sentiment pipeline")
     env = run_step.get("env", {})
-    assert "EXTRACTOR_MODE" in env, (
-        f"EXTRACTOR_MODE missing from run-step env block; got keys: {list(env.keys())}"
-    )
+    assert (
+        "EXTRACTOR_MODE" in env
+    ), f"EXTRACTOR_MODE missing from run-step env block; got keys: {list(env.keys())}"
     expr = str(env["EXTRACTOR_MODE"])
     # Both the destination mode AND the gate variable must be in the expr,
     # so reading the YAML reveals the routing logic without checking the run script.
@@ -119,7 +119,11 @@ def test_claude_cli_installed_only_when_enrichment_on(workflow_doc: dict) -> Non
     steps = workflow_doc["jobs"]["sentiment"]["steps"]
     names = [s.get("name") for s in steps]
     install = _step_named(workflow_doc, "Install Claude Code CLI")
-    assert install["if"] == "vars.ENABLE_LLM_ENRICHMENT == 'true'"
+    assert install["if"] == (
+        "vars.ENABLE_LLM_ENRICHMENT == 'true' "
+        "&& env.HAS_CLAUDE_CODE_OAUTH_TOKEN == 'true'"
+    )
+    assert install["continue-on-error"] is True
     assert "@anthropic-ai/claude-code@2.1.170" in install["run"]
     assert names.index("Install Claude Code CLI") < names.index(
         "Run daily sentiment pipeline"
@@ -137,13 +141,13 @@ def test_health_step_logs_extractor_mode(
     """
     health_step = _step_named(workflow_doc, "Log pipeline health summary")
     env = health_step.get("env", {})
-    assert "EXTRACTOR_MODE" in env, (
-        f"EXTRACTOR_MODE missing from health-step env; got: {list(env.keys())}"
-    )
+    assert (
+        "EXTRACTOR_MODE" in env
+    ), f"EXTRACTOR_MODE missing from health-step env; got: {list(env.keys())}"
     # The annotation message must include the literal string operators grep for.
-    assert "Extractor mode:" in workflow_text, (
-        "Health step must echo 'Extractor mode:' so operators can spot it"
-    )
+    assert (
+        "Extractor mode:" in workflow_text
+    ), "Health step must echo 'Extractor mode:' so operators can spot it"
 
 
 def test_no_anthropic_api_key_in_plain_text(workflow_text: str) -> None:
@@ -153,9 +157,9 @@ def test_no_anthropic_api_key_in_plain_text(workflow_text: str) -> None:
     expression — never the literal value.
     """
     assert "secrets.ANTHROPIC_API_KEY" in workflow_text
-    assert not re.search(r"sk-ant-[A-Za-z0-9_-]{20,}", workflow_text), (
-        "Literal sk-ant-... key pattern detected — regression"
-    )
+    assert not re.search(
+        r"sk-ant-[A-Za-z0-9_-]{20,}", workflow_text
+    ), "Literal sk-ant-... key pattern detected — regression"
 
 
 def test_notify_failure_job_preserved(workflow_doc: dict) -> None:

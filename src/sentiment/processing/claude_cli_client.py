@@ -209,7 +209,8 @@ class ClaudeCliClient:
             with os.fdopen(fd, "w", encoding="utf-8") as fh:
                 fh.write(system_text)
             argv = [
-                CLAUDE_BINARY,
+                # Resolved path so a Windows npm ``claude.cmd`` shim launches.
+                shutil.which(CLAUDE_BINARY) or CLAUDE_BINARY,
                 "-p",
                 "--model",
                 model,
@@ -237,7 +238,8 @@ class ClaudeCliClient:
                     argv,
                     input=user_text,
                     capture_output=True,
-                    text=True,
+                    encoding="utf-8",
+                    errors="replace",
                     cwd=workdir,
                     env=env,
                     timeout=self.timeout,
@@ -248,6 +250,10 @@ class ClaudeCliClient:
                 ) from exc
             except FileNotFoundError as exc:
                 raise ClaudeCliError("claude binary not found on PATH") from exc
+            except OSError as exc:
+                raise ClaudeCliError(
+                    f"claude binary could not be launched: {exc}"
+                ) from exc
         finally:
             shutil.rmtree(workdir, ignore_errors=True)
             try:

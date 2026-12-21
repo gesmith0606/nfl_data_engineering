@@ -46,6 +46,9 @@ jobs:
   sentiment:
     name: Run Daily Sentiment Pipeline
     runs-on: ubuntu-latest
+    env:
+      # `secrets.*` is not usable in a step `if:`; expose "is it set" instead.
+      HAS_CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
 
     steps:
       # ----------------------------------------------------------------
@@ -94,13 +97,17 @@ jobs:
       #     see src/sentiment/processing/claude_cli_client.py) stays valid.
       # ----------------------------------------------------------------
       - name: Set up Node.js (Claude Code CLI)
-        if: vars.ENABLE_LLM_ENRICHMENT == 'true'
+        if: vars.ENABLE_LLM_ENRICHMENT == 'true' && env.HAS_CLAUDE_CODE_OAUTH_TOKEN == 'true'
+        continue-on-error: true
         uses: actions/setup-node@v7
         with:
           node-version: 20
 
+      # Non-fatal: if the install fails, the extractor sees no `claude` binary
+      # and falls back to ANTHROPIC_API_KEY, else rule extraction.
       - name: Install Claude Code CLI
-        if: vars.ENABLE_LLM_ENRICHMENT == 'true'
+        if: vars.ENABLE_LLM_ENRICHMENT == 'true' && env.HAS_CLAUDE_CODE_OAUTH_TOKEN == 'true'
+        continue-on-error: true
         run: npm install -g @anthropic-ai/claude-code@2.1.170
 
       # ----------------------------------------------------------------

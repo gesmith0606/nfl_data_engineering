@@ -213,6 +213,32 @@ def test_missing_binary_raises() -> None:
         client.messages.create(model="m", max_tokens=10, messages=_user())
 
 
+def test_launches_resolved_path_not_bare_name(monkeypatch: pytest.MonkeyPatch) -> None:
+    shim = r"C:\\npm\\claude.cmd"
+    monkeypatch.setattr(cli_mod.shutil, "which", lambda name: shim)
+    runner = _Recorder(stdout=_ok_stdout())
+    ClaudeCliClient(runner=runner).messages.create(
+        model="m", max_tokens=10, messages=_user()
+    )
+    assert runner.calls[0]["argv"][0] == shim
+
+
+def test_os_error_on_launch_raises_cli_error() -> None:
+    client = ClaudeCliClient(runner=_Recorder(exc=PermissionError("denied")))
+    with pytest.raises(ClaudeCliError):
+        client.messages.create(model="m", max_tokens=10, messages=_user())
+
+
+def test_subprocess_uses_explicit_utf8_decoding() -> None:
+    runner = _Recorder(stdout=_ok_stdout())
+    ClaudeCliClient(runner=runner).messages.create(
+        model="m", max_tokens=10, messages=_user()
+    )
+    call = runner.calls[0]
+    assert call["encoding"] == "utf-8"
+    assert call["errors"] == "replace"
+
+
 def test_bad_json_raises() -> None:
     client = ClaudeCliClient(runner=_Recorder(stdout="not json at all"))
     with pytest.raises(ClaudeCliError):
