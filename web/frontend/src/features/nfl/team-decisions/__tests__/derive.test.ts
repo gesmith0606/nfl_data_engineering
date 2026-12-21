@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import type { GameResult, NewsItem } from '@/lib/nfl/types';
 import { newsForRoster, nextLock, summarizeLeague } from '../derive';
-import { busyWeek, quietWeek } from './fixtures';
+import { busyWeek, player, quietWeek, target } from './fixtures';
 
 describe('summarizeLeague', () => {
   it('orders needs-attention by urgency: inactive, status, close call, waiver', () => {
@@ -33,10 +33,28 @@ describe('summarizeLeague', () => {
     expect(lineup.alternatives[0]).toMatch(/Hold the current lineup \(60\.0 pts\)/);
     expect(waiver.hold).toBe(false);
     expect(waiver.projectedChange).toBe(2);
-    expect(waiver.action).toMatch(/^Add Jauan Jennings .* over Garrett Wilson at FLEX$/);
+    expect(waiver.action).toMatch(/^Add Jauan Jennings .* would start at FLEX, pushing Garrett Wilson out of the lineup$/);
     expect(waiver.uncertainty).toContain('10.0–21.0');
     expect(waiver.alternatives.at(-1)).toMatch(/^Hold/);
     expect(waiver.evidence.join(' ')).toMatch(/bid.*not in this data/i);
+  });
+
+  it('recommends a free agent who fills an empty starting slot', () => {
+    const week = quietWeek({
+      waiver_targets: [target(player('f3', 'Jordan Love', 'QB', 'GB', 22), null, 'QB')]
+    });
+    const waiver = summarizeLeague(week).moves.find((m) => m.kind === 'waiver')!;
+    expect(waiver.hold).toBe(false);
+    expect(waiver.projectedChange).toBe(22);
+    expect(waiver.action).toMatch(/^Add Jordan Love .* would fill your empty QB slot$/);
+  });
+
+  it('names the slot the free agent starts in, not the pushed-out starter\'s', () => {
+    const week = busyWeek();
+    week.waiver_targets[0] = { ...week.waiver_targets[0], upgrade_slot: 'WR' };
+    const waiver = summarizeLeague(week).moves.find((m) => m.kind === 'waiver')!;
+    expect(waiver.action).toMatch(/would start at WR, pushing Garrett Wilson out of the lineup$/);
+    expect(waiver.projectedChange).toBe(2);
   });
 
   it('says hold explicitly when nothing should change (no-action state)', () => {

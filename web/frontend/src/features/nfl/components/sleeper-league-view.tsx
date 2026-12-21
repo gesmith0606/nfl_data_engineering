@@ -1130,7 +1130,11 @@ function MyWeekView({
                   t.upgrades_over ? (
                     <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${SUCCESS_TEXT}`}>
                       Upgrades over {t.upgrades_over}
-                      {t.upgrade_slot ? ` (${t.upgrade_slot})` : ''}
+                      {t.upgrade_slot ? ` (starts at ${t.upgrade_slot})` : ''}
+                    </span>
+                  ) : t.upgrade_slot ? (
+                    <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${SUCCESS_TEXT}`}>
+                      Fills your empty {t.upgrade_slot} slot
                     </span>
                   ) : null
                 )}
@@ -1301,6 +1305,10 @@ function buildWaiverColumns(horizon: WaiverHorizon, week: number | null): Broadc
         t.upgrades_over ? (
           <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
             upgrades over {t.upgrades_over}
+          </span>
+        ) : t.upgrade_slot ? (
+          <span className={`text-[length:var(--fs-micro)] leading-[var(--lh-micro)] ${WARN_TEXT}`}>
+            fills empty {t.upgrade_slot} slot
           </span>
         ) : (
           <span className='text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>depth</span>

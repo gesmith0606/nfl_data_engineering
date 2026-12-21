@@ -15,6 +15,7 @@ import type {
   MyWeekPlayer,
   MyWeekResponse,
   MyWeekSlot,
+  MyWeekWaiverTarget,
   NewsItem
 } from '@/lib/nfl/types';
 
@@ -156,14 +157,30 @@ function starterFor(w: MyWeekResponse, name: string | null, slot: string | null)
   return w.optimal_starters.find((s) => s.player_name === name && (!slot || s.slot === slot));
 }
 
+/**
+ * Free agents who would start. `starter` is the player pushed out of the best
+ * lineup, or null when the free agent fills a starting slot the roster leaves
+ * empty. `upgrade_slot` is the slot the free agent himself would start in.
+ */
 function waiverUpgrades(w: MyWeekResponse) {
   return w.waiver_targets
     .map((t) => {
-      const starter = starterFor(w, t.upgrades_over, t.upgrade_slot);
-      return t.upgrades_over && starter ? { t, starter, gain: pts(t) - pts(starter) } : null;
+      if (!t.upgrades_over) {
+        return t.upgrade_slot ? { t, starter: null, gain: pts(t) } : null;
+      }
+      const starter = starterFor(w, t.upgrades_over, null);
+      return starter ? { t, starter, gain: pts(t) - pts(starter) } : null;
     })
     .filter((x): x is NonNullable<typeof x> => x !== null && x.gain > 0)
     .sort((a, b) => b.gain - a.gain);
+}
+
+/** "would start at RB, pushing X out of the lineup" / "would fill your empty QB slot". */
+function startsText(t: MyWeekWaiverTarget, starter: MyWeekSlot | null): string {
+  const slot = t.upgrade_slot ?? starter?.slot ?? 'a starting slot';
+  return starter
+    ? `would start at ${slot}, pushing ${starter.player_name} out of the lineup`
+    : `would fill your empty ${slot} slot`;
 }
 
 /** Schedule context for lock checks; omit it and nothing is treated as locked. */
@@ -257,7 +274,7 @@ function waiverMove(w: MyWeekResponse): RecommendedMove {
       actionable: true,
       // Only the ranked candidates in the payload were checked, not the pool.
       action: n
-        ? `Hold — none of the ${n} free agent${n > 1 ? 's' : ''} checked out-projects a starter this week`
+        ? `Hold — none of the ${n} free agent${n > 1 ? 's' : ''} checked would start for you this week`
         : 'Hold — no ranked free agents to check this week',
       projectedChange: 0,
       uncertainty: 'No change proposed.',
@@ -276,18 +293,28 @@ function waiverMove(w: MyWeekResponse): RecommendedMove {
     kind: 'waiver',
     hold: false,
     actionable: true,
-    action: `Add ${t.player_name} (${t.position}, ${t.team ?? 'FA'}) — would start over ${starter.player_name} at ${starter.slot}`,
+    action: `Add ${t.player_name} (${t.position}, ${t.team ?? 'FA'}) — ${startsText(t, starter)}`,
     projectedChange: gain,
-    uncertainty: `${t.player_name} ${rangeText(t)} · ${starter.player_name} ${rangeText(starter)}`,
+    uncertainty: starter
+      ? `${t.player_name} ${rangeText(t)} · ${starter.player_name} ${rangeText(starter)}`
+      : `${t.player_name} ${rangeText(t)}`,
     evidence: [
-      `${fmt(pts(t))} vs ${fmt(pts(starter))} pts, week ${w.week} projection under ${w.scoring_format_label}.`,
+      starter
+        ? `${fmt(pts(t))} vs ${fmt(pts(starter))} pts, week ${w.week} projection under ${w.scoring_format_label}.`
+        : `${fmt(pts(t))} pts in a slot that is empty now, week ${w.week} projection under ${w.scoring_format_label}.`,
       'One-week view only: bid, drop cost and rest-of-season value are not in this data.'
     ],
     alternatives: [
-      ...rest.slice(0, 2).map((u) => `Add ${u.t.player_name} (+${fmt(u.gain)} over ${u.starter.player_name}).`),
+      ...rest
+        .slice(0, 2)
+        .map((u) =>
+          u.starter
+            ? `Add ${u.t.player_name} (+${fmt(u.gain)} over ${u.starter.player_name}).`
+            : `Add ${u.t.player_name} (+${fmt(u.gain)} in an empty slot).`
+        ),
       'Hold — keep the roster as is.'
     ],
-    players: [ref(t), ref(starter)]
+    players: starter ? [ref(t), ref(starter)] : [ref(t)]
   };
 }
 
@@ -343,9 +370,11 @@ export function summarizeLeague(w: MyWeekResponse, lock?: LockContext): LeagueSu
         id: `waiver-${t.sleeper_player_id}`,
         kind: 'waiver' as const,
         urgency: 100 + gain,
-        title: `${t.player_name} would start over ${starter.player_name}`,
-        detail: `Free agent, +${fmt(gain)} projected at ${starter.slot} this week.`,
-        players: [ref(t), ref(starter)],
+        title: starter
+          ? `${t.player_name} would start over ${starter.player_name}`
+          : `${t.player_name} would fill an empty starting slot`,
+        detail: `Free agent, +${fmt(gain)} projected at ${t.upgrade_slot ?? starter?.slot ?? 'a starting slot'} this week.`,
+        players: starter ? [ref(t), ref(starter)] : [ref(t)],
         href: `/dashboard/waivers?league=${encodeURIComponent(w.league_id)}`
       }))
   ].sort((a, b) => b.urgency - a.urgency);

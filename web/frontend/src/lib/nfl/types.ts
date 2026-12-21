@@ -415,7 +415,9 @@ export interface MyWeekSlot extends MyWeekPlayer {
 
 /** A free agent ranked by league-scored weekly projection. */
 export interface MyWeekWaiverTarget extends MyWeekPlayer {
+  /** Starter pushed out of the best lineup; null for depth or an empty-slot fill. */
   upgrades_over: string | null
+  /** Slot the free agent would start in; null when he would not start. */
   upgrade_slot: string | null
 }
 

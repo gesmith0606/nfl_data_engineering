@@ -1458,6 +1458,10 @@ class _WeeklyRosterView(NamedTuple):
     raw_registry: Dict[str, Any]
     by_gsis: Dict[str, Dict[str, Any]]
     by_abbrev: Dict[Tuple[str, str], Dict[str, Any]]
+    # The lineup shape ``lineup`` was built with, so a free agent can be
+    # tested against the same slots.
+    roster_format: str = "standard"
+    roster_positions: Optional[List[str]] = None
 
 
 def _weekly_roster_view(
@@ -1515,6 +1519,8 @@ def _weekly_roster_view(
         raw_registry=raw_registry,
         by_gsis=by_gsis,
         by_abbrev=by_abbrev,
+        roster_format=ctx.roster_format,
+        roster_positions=ctx.roster_positions or None,
     )
 
 
@@ -1529,7 +1535,8 @@ def _rank_weekly_free_agents(
     ``/waivers?horizon=week``: every player rostered anywhere in the league is
     excluded, the market-relevance filter applies, the optional ``position``
     filter runs BEFORE truncation to ``limit``, and each target is annotated
-    with the weakest optimal weekly starter at its position it out-projects.
+    with the slot it would start in and the starter it would push out of the
+    best weekly lineup (none when it fills an empty starting slot).
     """
     all_rostered_ids: set = set()
     for r in view.rosters:
@@ -1572,26 +1579,46 @@ def _rank_weekly_free_agents(
     if limit is not None:
         fa_rows = fa_rows[:limit]
 
-    # Weakest optimal starter per position for upgrade annotations.
-    weakest_starter: Dict[str, Tuple[float, str, str]] = {}
-    for slot, players in view.lineup["starters"].items():
-        for p in players:
-            pos = str(p.get("position") or "").upper()
-            pts = _weekly_points(p)
-            if pos not in weakest_starter or pts < weakest_starter[pos][0]:
-                weakest_starter[pos] = (pts, str(p.get("player_name") or ""), slot)
-
+    # Upgrade annotation: the starter the free agent pushes out of the best
+    # lineup when added to the roster. Re-optimising (instead of comparing
+    # with the weakest starter at the same position) also finds the upgrade
+    # that lands in a FLEX slot through a reshuffle, which is the gain the
+    # waiver review reports for the same add.
+    pool = [p for p in view.matched if not p["roster_slot"]]
+    base_starters: Dict[int, Tuple[Dict[str, Any], str]] = {
+        id(p): (p, slot)
+        for slot, players in view.lineup["starters"].items()
+        for p in players
+    }
     targets: List[MyWeekWaiverTarget] = []
     for row in fa_rows:
-        pos = str(row.get("position") or "").upper()
         pts = _weekly_points(row)
         upgrades_over: Optional[str] = None
         upgrade_slot: Optional[str] = None
-        if pos in weakest_starter:
-            starter_pts, starter_name, slot = weakest_starter[pos]
-            if pts > starter_pts:
-                upgrades_over = starter_name
-                upgrade_slot = slot
+        if pool:
+            with_add = optimal_lineup(
+                pool + [row],
+                view.roster_format,
+                roster_positions=view.roster_positions,
+            )
+            new_slot = {
+                id(p): slot
+                for slot, group in with_add["starters"].items()
+                for p in group
+            }
+            pushed_out = [
+                p for key, (p, _) in base_starters.items() if key not in new_slot
+            ]
+            if id(row) in new_slot and not pushed_out and pts > 0:
+                # Fills a starting slot nobody on the roster could fill.
+                upgrade_slot = new_slot[id(row)]
+            elif id(row) in new_slot and len(pushed_out) == 1:
+                if pts > _weekly_points(pushed_out[0]):
+                    upgrades_over = str(pushed_out[0].get("player_name") or "")
+                    # The slot the free agent himself lands in. After a
+                    # reshuffle the pushed-out starter's old slot can be one
+                    # the free agent is not eligible for.
+                    upgrade_slot = new_slot[id(row)]
         targets.append(
             MyWeekWaiverTarget(
                 upgrades_over=upgrades_over,

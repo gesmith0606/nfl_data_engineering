@@ -414,14 +414,61 @@ class TestMyWeekWaivers:
         assert data["waiver_targets"][0]["player_name"] == "Jordan Love"
 
     def test_upgrade_annotation(self):
-        """Rachaad White (16.0) out-projects the weakest RB starter — Tyjae
-        Spears (8.0) in the FLEX; Jordan Love (22.0) does not beat Josh
-        Allen (24.0)."""
+        """Rachaad White (16.0) takes an RB slot, Breece Hall (14.0) moves to
+        the FLEX and Tyjae Spears (8.0) is pushed out; Jordan Love (22.0)
+        does not beat Josh Allen (24.0)."""
         data = _get_my_week().json()
         by_name = {t["player_name"]: t for t in data["waiver_targets"]}
         assert by_name["Rachaad White"]["upgrades_over"] == "Tyjae Spears"
-        assert by_name["Rachaad White"]["upgrade_slot"] == "FLEX"
+        # The slot White himself starts in, not the one Spears vacated.
+        assert by_name["Rachaad White"]["upgrade_slot"] == "RB"
         assert by_name["Jordan Love"]["upgrades_over"] is None
+        assert by_name["Jordan Love"]["upgrade_slot"] is None
+
+    def test_upgrade_fills_an_empty_starting_slot(self):
+        """Two QB slots and one startable QB pair: with Josh Allen and Jalen
+        Hurts both starting, a third QB slot stays empty, so Jordan Love
+        starts without pushing anyone out."""
+        league = dict(_LEAGUE)
+        league["roster_positions"] = ["QB", "QB", "QB"] + [
+            p for p in _LEAGUE["roster_positions"] if p != "QB"
+        ]
+        data = _get_my_week(league=league).json()
+        love = {t["player_name"]: t for t in data["waiver_targets"]}["Jordan Love"]
+        assert love["upgrades_over"] is None
+        assert love["upgrade_slot"] == "QB"
+
+    def test_upgrade_slot_is_legal_for_the_added_player(self):
+        """WRRB_FLEX + REC_FLEX: adding an RB moves a WR into the REC_FLEX
+        and benches a TE. The reported slot must be one the RB can fill."""
+        league = dict(_LEAGUE)
+        league["roster_positions"] = ["QB", "WRRB_FLEX", "REC_FLEX", "BN", "BN"]
+        # Jefferson (WR, 15) and LaPorta (TE, 12) start; every other
+        # rostered RB/WR projects 1.0; White (RB, 16) is the free agent.
+        keep = {"J.Jefferson": 15.0, "S.LaPorta": 12.0}
+        rows = []
+        for r in _WEEKLY_ROWS:
+            row = dict(r)
+            if row["position"] in ("RB", "WR", "TE") and row["team"] != "TB":
+                row["projected_points"] = keep.get(row["player_name"], 1.0)
+            rows.append(row)
+        data = _get_my_week(league=league, weekly_df=pd.DataFrame(rows)).json()
+        white = {t["player_name"]: t for t in data["waiver_targets"]}["Rachaad White"]
+        assert white["upgrades_over"] == "Sam LaPorta"
+        assert white["upgrade_slot"] == "WRRB_FLEX"
+
+    def test_upgrade_found_across_positions_through_flex(self):
+        """A free-agent TE (10.0) does not beat the TE starter (LaPorta,
+        12.0) but takes the FLEX from Tyjae Spears (8.0). The waiver review
+        reports that add as a lineup gain, so My Week must flag it too."""
+        registry = dict(_REGISTRY)
+        registry["F4"] = _reg("Free Tight", "TE", "ATL", "00-0104")
+        rows = [dict(r) for r in _WEEKLY_ROWS]
+        rows.append(_wk("00-0104", "F.Tight", "TE", "ATL", 10.0))
+        data = _get_my_week(registry=registry, weekly_df=pd.DataFrame(rows)).json()
+        target = {t["player_name"]: t for t in data["waiver_targets"]}["Free Tight"]
+        assert target["upgrades_over"] == "Tyjae Spears"
+        assert target["upgrade_slot"] == "FLEX"
 
     def test_targets_capped_at_ten(self):
         data = _get_my_week().json()

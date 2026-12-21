@@ -1880,12 +1880,19 @@ class MyWeekWaiverTarget(MyWeekPlayer):
     upgrades_over: Optional[str] = Field(
         None,
         description=(
-            "Name of the weakest optimal starter this player out-projects at "
-            "their position this week, or None when they add depth only"
+            "Name of the starter this player would push out of the best "
+            "weekly lineup, or None when nobody is pushed out (depth only, "
+            "or he fills an empty starting slot: see upgrade_slot)"
         ),
     )
     upgrade_slot: Optional[str] = Field(
-        None, description="Starting slot the upgrade applies to"
+        None,
+        description=(
+            "Slot this player would start in after the lineup is "
+            "re-optimised. Set with upgrades_over=None when he fills a "
+            "starting slot the roster leaves empty; None when he would "
+            "not start"
+        ),
     )
 
 

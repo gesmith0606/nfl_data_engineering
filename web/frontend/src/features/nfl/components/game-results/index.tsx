@@ -307,7 +307,7 @@ export function GameResultsGrid() {
         <Select value={String(week)} onValueChange={(v) => setWeek(Number(v))}>
           <SelectTrigger
             aria-label='Week'
-            className='h-[var(--tap-min)] w-full sm:h-9 sm:w-24'
+            className='h-[var(--tap-min)] w-full sm:h-9 sm:w-28'
           >
             <SelectValue placeholder='Week' />
           </SelectTrigger>
