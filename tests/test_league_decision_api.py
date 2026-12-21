@@ -210,11 +210,144 @@ class TestPlayerVerdict:
     def test_unknown_player(self):
         assert self._verdict("Nobody Atall")["status"] == "not_found"
 
+    def test_free_agent_who_would_start_at_flex(self):
+        # Doubs 9.0 trails both starting WRs (17, 15) but beats Spears (8.0)
+        # in the FLEX: the lineup with him added starts him there.
+        v = self._verdict("Romeo Doubs")
+        assert v["status"] == "free_agent"
+        assert "would start" in v["explanation"]
+        assert "would not start" not in v["explanation"]
+        assert v["slot"] == "FLEX"
+        assert v["compared_to"] == "Tyjae Spears"
+        assert v["compared_points"] == pytest.approx(8.0)
+
+    def test_free_agent_verdict_names_slot_and_displaced_player(self):
+        v = self._verdict("Rachaad White")  # 16.0 -> RB2, Hall to FLEX, Spears out
+        assert v["slot"] in {"RB", "FLEX"}
+        assert v["compared_to"] == "Tyjae Spears"
+
+    @pytest.mark.parametrize("cols", [{"injury_status": "Out"}, {"is_bye_week": True}])
+    def test_inactive_free_agent_never_would_start(self, cols):
+        df = _make_weekly_df()
+        for k, v in cols.items():
+            df.loc[df["player_name"] == "R.White", k] = v
+        v = _get("/decision", {"player": "Rachaad White"}, weekly_df=df).json()[
+            "player"
+        ]
+        assert v["status"] == "free_agent"
+        assert "would start" not in v["explanation"]
+        assert v["slot"] is None
+
+    @pytest.mark.parametrize("status", ["Out", "IR", "Doubtful", "Sus"])
+    def test_inactive_only_option_is_not_a_start_verdict(self, status):
+        # LaPorta is the only TE: he fills TE in the optimal lineup, but he
+        # cannot play, so the verdict must not tell the manager to start him.
+        df = _make_weekly_df()
+        df.loc[df["player_name"] == "S.LaPorta", "injury_status"] = status
+        v = _get("/decision", {"player": "Sam LaPorta"}, weekly_df=df).json()["player"]
+        assert v["status"] == "slot_unfilled"
+        assert v["slot"] == "TE"
+        assert "start him" not in v["explanation"]
+        assert "no healthy" in v["explanation"]
+
+    def test_bye_only_option_is_not_a_start_verdict(self):
+        df = _make_weekly_df()
+        df.loc[df["player_name"] == "S.LaPorta", "is_bye_week"] = True
+        v = _get("/decision", {"player": "Sam LaPorta"}, weekly_df=df).json()["player"]
+        assert v["status"] == "slot_unfilled"
+        assert "bye" in v["explanation"]
+
+    def test_questionable_starter_is_still_a_starter(self):
+        df = _make_weekly_df()
+        df.loc[df["player_name"] == "S.LaPorta", "injury_status"] = "Questionable"
+        v = _get("/decision", {"player": "Sam LaPorta"}, weekly_df=df).json()["player"]
+        assert v["status"] == "starter"
+
     def test_bid_is_never_invented(self):
         dc = _get("/decision", {"player": "Rachaad White"}).json()
         assert dc["bid"]["available"] is False
         assert dc["bid"]["amount"] is None
         assert "unknown" in dc["bid"]["reason"]
+
+    def test_bid_reason_does_not_deny_what_the_waivers_page_reads(self):
+        reason = _get("/decision").json()["bid"]["reason"]
+        assert "does not load" not in reason
+        assert "FAAB" in reason and "winning bids" in reason
+
+
+# ---------------------------------------------------------------------------
+# Taxi and reserve players are roster members, never startable
+# ---------------------------------------------------------------------------
+
+
+def _taxi_rosters():
+    rosters = [dict(r) for r in _ROSTERS]
+    rosters[0]["taxi"] = ["S6"]  # Amon-Ra St. Brown (15.0)
+    rosters[0]["reserve"] = ["S1"]  # Josh Allen (24.0)
+    return rosters
+
+
+class TestTaxiAndReserve:
+    def test_my_week_never_starts_taxi_or_reserve(self):
+        mw = _get("/my-week", rosters=_taxi_rosters()).json()
+        starters = {s["player_name"] for s in mw["optimal_starters"]}
+        assert "Josh Allen" not in starters
+        assert "Amon-Ra St. Brown" not in starters
+        assert "Jalen Hurts" in starters
+        to_start = {p["player_name"] for p in mw["changes"]["to_start"]}
+        assert to_start.isdisjoint({"Josh Allen", "Amon-Ra St. Brown"})
+        # Still listed as roster members, labelled.
+        bench = {b["player_name"]: b for b in mw["bench"]}
+        assert bench["Josh Allen"]["roster_slot"] == "reserve"
+        assert bench["Amon-Ra St. Brown"]["roster_slot"] == "taxi"
+        assert bench["Nick Chubb"]["roster_slot"] is None
+
+    def test_decision_verdict_for_taxi_player(self):
+        v = _get("/decision", {"player": "Josh Allen"}, rosters=_taxi_rosters()).json()[
+            "player"
+        ]
+        assert v["status"] == "bench"
+        assert "start him" not in v["explanation"]
+        assert "reserve" in v["explanation"]
+
+    def test_waiver_targets_use_the_active_lineup(self):
+        # With Allen on reserve, Hurts (18) is the QB starter, so Jordan Love
+        # (22) now out-projects him.
+        mw = _get("/my-week", rosters=_taxi_rosters()).json()
+        love = next(
+            t for t in mw["waiver_targets"] if t["player_name"] == "Jordan Love"
+        )
+        assert love["upgrades_over"] == "Jalen Hurts"
+
+
+# ---------------------------------------------------------------------------
+# Free-agent ranking cache stays bounded
+# ---------------------------------------------------------------------------
+
+
+class TestDecisionCacheBound:
+    def test_one_ranking_per_league_user_week(self):
+        import web.api.routers.sleeper_user as mod
+
+        _get("/my-week")
+        moved = [dict(r) for r in _ROSTERS]
+        moved[1] = dict(moved[1], players=["S20", "F1"])
+        # Expire only the Sleeper roster read, keep everything else.
+        mod._CACHE.pop(f"rosters:{LEAGUE_ID}")
+        _get("/my-week", rosters=moved)
+        fa_keys = [k for k in mod._CACHE if k.startswith("decision_fa:")]
+        assert len(fa_keys) == 1
+
+    def test_changed_basis_is_not_served_the_old_ranking(self):
+        import web.api.routers.sleeper_user as mod
+
+        before = _get("/my-week").json()
+        moved = [dict(r) for r in _ROSTERS]
+        moved[1] = dict(moved[1], players=["S20", "F1"])  # rival adds Love
+        mod._CACHE.pop(f"rosters:{LEAGUE_ID}")
+        after = _get("/my-week", rosters=moved).json()
+        assert "Jordan Love" in {t["player_name"] for t in before["waiver_targets"]}
+        assert "Jordan Love" not in {t["player_name"] for t in after["waiver_targets"]}
 
     def test_non_member_is_404(self):
         assert _get("/decision", {"user_id": "NOPE"}).status_code == 404
@@ -243,7 +376,10 @@ class TestCapabilities:
                 assert f["status"] in {"supported", "partial", "unsupported", "unknown"}
         assert caps["sleeper"]["roster_import"]["status"] == "supported"
         assert caps["sleeper"]["free_agent_pool"]["status"] == "partial"
-        assert caps["sleeper"]["transaction_history"]["status"] == "unsupported"
+        # The waivers page reads both (finding 6): not "unsupported".
+        assert caps["sleeper"]["transaction_history"]["status"] == "partial"
+        assert caps["sleeper"]["faab_budgets"]["status"] == "supported"
+        assert "not load" not in caps["sleeper"]["transaction_history"]["detail"]
         assert caps["espn"]["free_agent_pool"]["status"] == "unsupported"
         assert caps["yahoo"]["roster_import"]["status"] == "partial"
 

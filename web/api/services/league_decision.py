@@ -22,6 +22,7 @@ import json
 import re
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
+from src.roster_optimizer import optimal_lineup
 from src.sleeper_player_map import normalize_name
 
 from ..models.league_decision import (
@@ -36,10 +37,20 @@ from ..models.league_decision import (
 #: (``src/lineup_setter.py`` blends Sleeper's projection and swaps by
 #: P(bench outscores starter)); the web has always used this one.
 WEEKLY_DECISION_RULE = (
-    "Optimal lineup by league-scored GIQ weekly projection; free agents "
-    "ranked by the same projection, compared with the weakest optimal "
-    "starter at their position."
+    "Optimal lineup by league-scored GIQ weekly projection over the active "
+    "roster (taxi and reserve excluded); free agents ranked by the same "
+    "projection. A free agent would start when the optimal lineup with him "
+    "added (FLEX and SUPER_FLEX included) uses him."
 )
+
+#: Injury designations that mean the player cannot play this week (Sleeper
+#: writes suspensions as ``Sus``). Shared with the My Week ``is_out`` flag.
+OUT_STATUSES = frozenset({"OUT", "IR", "PUP", "NFI", "SUS", "SUSPENDED"})
+#: A start verdict also needs more than Doubtful odds (6.5% play, per
+#: ``src/lineup_setter.P_PLAYS_DOUBTFUL``).
+CANNOT_START_STATUSES = OUT_STATUSES | {"DOUBTFUL"}
+
+_ROSTER_SLOT_LABELS = {"taxi": "taxi squad", "reserve": "reserve (IR) list"}
 
 _BOARD_TS_RE = re.compile(r"_(\d{8})_(\d{6})\.parquet$")
 
@@ -132,8 +143,8 @@ def build_basis(
 # ---------------------------------------------------------------------------
 
 _UNKNOWN_DEMAND = (
-    "Rival demand (who else claims, what they bid) is not loaded, so it is "
-    "unknown — never read as zero competition."
+    "Rival demand for a given player (who else claims him, what they bid) is "
+    "not modelled, so it is unknown — never read as zero competition."
 )
 _NO_WRITES = "Read-only: the site never sets lineups or files claims."
 
@@ -159,13 +170,17 @@ PLATFORM_CAPABILITIES: Dict[str, List[PlatformCapability]] = {
         ),
         PlatformCapability(
             feature="transaction_history",
-            status="unsupported",
-            detail="Sleeper publishes transactions, but this site does not load them yet.",
+            status="partial",
+            detail=(
+                "The waivers page reads this season's Sleeper transactions to "
+                "show the room's winning bids. The read is time-limited, so it "
+                "can be missing; rival claims on one player are not modelled."
+            ),
         ),
         PlatformCapability(
             feature="faab_budgets",
-            status="unsupported",
-            detail="Remaining FAAB per team is not loaded.",
+            status="supported",
+            detail="Remaining FAAB per team, from Sleeper's roster settings.",
         ),
         PlatformCapability(
             feature="competition_demand", status="unknown", detail=_UNKNOWN_DEMAND
@@ -261,10 +276,11 @@ def bid_guidance() -> BidGuidance:
         available=False,
         amount=None,
         reason=(
-            "No calibrated FAAB bid is available. The site does not load rival "
-            "budgets or past winning bids, so competition is unknown — not "
-            "zero. Use the player's projected lineup gain and your remaining "
-            "budget; no amount is recommended."
+            "No calibrated FAAB bid is available, so no amount is recommended. "
+            "The waivers page shows every team's remaining FAAB and the room's "
+            "past winning bids, but who else wants this player is not "
+            "modelled: competition is unknown — not zero. Weigh his projected "
+            "lineup gain against your remaining budget."
         ),
     )
 
@@ -301,6 +317,26 @@ def _status(row: Mapping[str, Any]) -> Optional[str]:
     return str(s)
 
 
+def cannot_play(row: Mapping[str, Any]) -> Optional[str]:
+    """Why ``row`` cannot be started this week ("on bye", "Out", ...), or None."""
+    if bool(row.get("is_bye_week") or False):
+        return "on bye"
+    status = _status(row)
+    if status and status.strip().upper() in CANNOT_START_STATUSES:
+        return status.strip()
+    return None
+
+
+def _pid(row: Mapping[str, Any]) -> str:
+    return str(row.get("sleeper_player_id") or "")
+
+
+def _starters(lineup: Mapping[str, Any]) -> List[Tuple[str, Mapping[str, Any]]]:
+    return [
+        (slot, p) for slot, ps in (lineup.get("starters") or {}).items() for p in ps
+    ]
+
+
 def _matches(query: str, name: str) -> bool:
     q, n = normalize_name(query), normalize_name(name)
     if not q or not n:
@@ -320,20 +356,37 @@ def player_verdict(
     free_agents: Sequence[Mapping[str, Any]],
     rostered_elsewhere: Mapping[str, Mapping[str, Any]],
     own_unprojected: Optional[Mapping[str, Mapping[str, Any]]] = None,
+    roster_format: str = "standard",
+    roster_positions: Optional[Sequence[str]] = None,
 ) -> PlayerVerdict:
     """Answer "would he start for me?" from one weekly decision result.
+
+    Never returns an actionable start for a player who is on bye or
+    Out/IR/PUP/NFI/Suspended/Doubtful: when such a player is in the optimal
+    lineup only because the healthy roster cannot fill every slot, the status
+    is ``slot_unfilled``.
 
     Args:
         query: Player name as asked.
         matched: The user's roster rows joined to the weekly board (each has
             ``sleeper_player_id``, ``player_name``, ``position``, points).
-        lineup: ``optimal_lineup`` output for those rows.
+            Rows with a ``roster_slot`` (taxi / reserve) are not startable.
+        lineup: ``optimal_lineup`` output for the startable rows.
         current_starter_ids: Sleeper ids in the lineup the user has set.
         free_agents: Full weekly free-agent ranking (dicts), best first.
         rostered_elsewhere: ``sleeper_id -> {full_name, position}`` for players
             on other teams in the league.
         own_unprojected: Same shape, for the user's players with no weekly row.
+        roster_format: ``ROSTER_CONFIGS`` key when ``roster_positions`` absent.
+        roster_positions: The league's Sleeper ``roster_positions``; used to
+            re-solve the lineup with a free agent added.
     """
+    positions = list(roster_positions) if roster_positions else None
+
+    def _solve(rows: List[Mapping[str, Any]]) -> Dict[str, Any]:
+        return optimal_lineup(rows, roster_format, roster_positions=positions)
+
+    startable = [r for r in matched if not r.get("roster_slot")]
     slot_by_id: Dict[str, str] = {}
     weakest: Dict[str, Tuple[float, str]] = {}
     for slot, players in (lineup.get("starters") or {}).items():
@@ -423,9 +476,51 @@ def player_verdict(
         is_bye_week=bool(row.get("is_bye_week") or False),
     )
     w_pts, w_name = weakest.get(pos or "", (None, None))  # type: ignore[assignment]
+    why_not = cannot_play(row)
+    started = pid in set(current_starter_ids)
+
+    if kind == "own" and row.get("roster_slot"):
+        label = _ROSTER_SLOT_LABELS.get(str(row["roster_slot"]), "inactive list")
+        return PlayerVerdict(
+            status="bench",
+            currently_started=started,
+            explanation=(
+                f"No: {name} is on your {label}, so he cannot start until he "
+                f"is moved to your active roster. He projects {pts:.1f}."
+            ),
+            **base,
+            **stats,
+        )
+
+    if kind == "own" and pid in slot_by_id and why_not:
+        # In the lineup only by points; check what the healthy roster fills.
+        healthy = _solve([r for r in startable if not cannot_play(r)])
+        if len(_starters(healthy)) < len(_starters(lineup)):
+            return PlayerVerdict(
+                status="slot_unfilled",
+                slot=slot_by_id[pid],
+                currently_started=started,
+                explanation=(
+                    f"{name} is {why_not} and will not score. He is in your "
+                    f"optimal lineup at {slot_by_id[pid]} only because no healthy "
+                    "player on your roster can fill every starting slot. Fill "
+                    "that slot from waivers or a trade."
+                ),
+                **base,
+                **stats,
+            )
+        return PlayerVerdict(
+            status="bench",
+            currently_started=started,
+            explanation=(
+                f"No: {name} is {why_not}. Your healthy players fill every "
+                "starting slot without him."
+            ),
+            **base,
+            **stats,
+        )
 
     if kind == "own" and pid in slot_by_id:
-        started = pid in set(current_starter_ids)
         note = "" if started else " Your set lineup has him on the bench — start him."
         return PlayerVerdict(
             status="starter",
@@ -447,26 +542,59 @@ def player_verdict(
     if kind == "own":
         return PlayerVerdict(
             status="bench",
-            currently_started=pid in set(current_starter_ids),
+            currently_started=started,
             compared_to=w_name,
             compared_points=w_pts,
             explanation=f"No: {name} projects {pts:.1f} and sits on your bench.{compare}",
             **base,
             **stats,
         )
-    beats = w_pts is not None and pts > w_pts
+    if why_not:
+        return PlayerVerdict(
+            status="free_agent",
+            compared_to=w_name,
+            compared_points=w_pts,
+            explanation=(
+                f"{name} is a free agent projecting {pts:.1f}, but he is "
+                f"{why_not}, so he would not help your lineup this week."
+            ),
+            **base,
+            **stats,
+        )
+    # Re-solve the whole lineup with him added, so FLEX / SUPER_FLEX count.
+    candidate = dict(row, _verdict_candidate=True)
+    with_him = _solve(startable + [candidate])
+    new_slot = next(
+        (s for s, p in _starters(with_him) if p.get("_verdict_candidate")), None
+    )
+    if new_slot is None:
+        return PlayerVerdict(
+            status="free_agent",
+            compared_to=w_name,
+            compared_points=w_pts,
+            explanation=(
+                f"{name} is a free agent projecting {pts:.1f}. He would not "
+                f"start for you this week.{compare}"
+            ),
+            **base,
+            **stats,
+        )
+    kept = {_pid(p) for _, p in _starters(with_him) if not p.get("_verdict_candidate")}
+    displaced = [p for _, p in _starters(lineup) if _pid(p) not in kept]
+    if displaced:
+        d_name = str(displaced[0].get("player_name") or "") or None
+        d_pts: Optional[float] = _pts(displaced[0])
+        instead = f", in place of {d_name} ({d_pts:.1f})"
+    else:
+        d_name, d_pts, instead = None, None, ", filling an open starting slot"
     return PlayerVerdict(
         status="free_agent",
-        compared_to=w_name,
-        compared_points=w_pts,
+        slot=new_slot,
+        compared_to=d_name,
+        compared_points=d_pts,
         explanation=(
-            f"{name} is a free agent projecting {pts:.1f}. "
-            + (
-                "He would start for you if added."
-                if beats
-                else "He would not start for you this week."
-            )
-            + compare
+            f"{name} is a free agent projecting {pts:.1f}. He would start for "
+            f"you if added: at {new_slot}{instead}."
         ),
         **base,
         **stats,

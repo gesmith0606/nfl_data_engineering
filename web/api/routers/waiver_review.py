@@ -29,6 +29,7 @@ import csv
 import datetime as dt
 import logging
 import os
+import time
 from pathlib import Path
 from typing import Any, Dict, List, Literal, Optional, Tuple
 
@@ -71,6 +72,14 @@ _NO_DURATION = (
 _NO_RIVAL_NEEDS = "Rival roster needs are not modelled."
 _UNUSABLE_SLOTS = frozenset({"IR", "TAXI"})
 _ALTERNATIVES = 2
+#: Total seconds the claim table may spend reading Sleeper's transaction log
+#: (one request per week). Room bids are optional context, so the table
+#: returns without them once this runs out. Each request's timeout is the
+#: smaller of what is left and the Sleeper default.
+_TX_BUDGET_S = 8.0
+_TX_REQUEST_TIMEOUT_S = 15.0
+#: Clock for the budget (patched in tests).
+_clock = time.monotonic
 
 
 # ---------------------------------------------------------------------------
@@ -302,11 +311,19 @@ def budget_from(league: Dict[str, Any], roster: Dict[str, Any]) -> Budget:
     )
 
 
-def classify_outcome(result: str, rival_bids: str) -> str:
-    """Map a replay ``result`` to one display bucket; unknowns stay separate."""
+def classify_outcome(result: str, rival_bids: str, observed: bool = False) -> str:
+    """Map a replay ``result`` to one display bucket; unknowns stay separate.
+
+    A win with no rival bids is ``won_uncontested`` only when ``observed``:
+    the platform's own bid history for that claim was read. A win known only
+    from our filing ledger is ``won_competition_unknown`` — an unobserved
+    contest is not evidence of zero rivals.
+    """
     r = (result or "").strip()
     if r == "won":
-        return "won_contested" if rival_bids.strip() else "won_uncontested"
+        if rival_bids.strip():
+            return "won_contested"
+        return "won_uncontested" if observed else "won_competition_unknown"
     if r == "won (free agent)":
         return "won_free_agent"
     if r in ("lost to higher bid", "lost on tie"):
@@ -327,6 +344,18 @@ def _int(v: Any) -> Optional[int]:
         return int(float(v)) if str(v).strip() != "" else None
     except (TypeError, ValueError):
         return None
+
+
+def _platform_observed(raw: Dict[str, str]) -> bool:
+    """True when the row's outcome came from the platform's transaction log.
+
+    ``src.waiver_decisions.link_decisions`` sets ``platform_bid`` and a
+    ``result_detail`` starting ``platform:`` only from the site's own claim
+    records, which list every team's bids on the player in that run; a
+    ledger-only row (``result_detail == "ledger"``) has neither.
+    """
+    detail = (raw.get("result_detail") or "").strip()
+    return detail.startswith("platform:") or _int(raw.get("platform_bid")) is not None
 
 
 def history_row(raw: Dict[str, str]) -> HistoryRow:
@@ -377,7 +406,9 @@ def history_row(raw: Dict[str, str]) -> HistoryRow:
         manager_edit=edit,
         submitted=submitted,
         outcome_kind=classify_outcome(
-            raw.get("result") or "", raw.get("rival_bids") or ""
+            raw.get("result") or "",
+            raw.get("rival_bids") or "",
+            observed=_platform_observed(raw),
         ),
         result=raw.get("result") or "UNKNOWN",
         result_detail=raw.get("result_detail") or None,
@@ -503,23 +534,34 @@ def _dynasty_drop(
     return min(bench, key=key) if bench else None
 
 
-def _transactions_by_week(league_id: str, week: int) -> Dict[int, List[Any]]:
-    """Sleeper transactions for weeks 1..week; a week that fails to load is absent."""
+def _transactions_by_week(
+    league_id: str, week: int
+) -> Tuple[Dict[int, List[Any]], bool]:
+    """Sleeper transactions for weeks 1..week, within :data:`_TX_BUDGET_S`.
+
+    Returns ``(by_week, timed_out)``. A week that fails to load is absent.
+    When the budget runs out the remaining weeks are not requested,
+    ``timed_out`` is True and the partial read is not cached.
+    """
     key = f"waiver_review_tx:{league_id}:{week}"
     cached = su._cache_get(key)
-    if cached is None:
-        by_week: Dict[int, List[Any]] = {}
-        for wk in range(1, week + 1):
-            got = fetch_sleeper_json(
-                f"https://api.sleeper.app/v1/league/{league_id}/transactions/{wk}"
-            )
-            if isinstance(got, list):
-                by_week[wk] = got
-        if not by_week:
-            return by_week  # a failed read is not cached
-        cached = by_week
-        su._cache_set(key, cached)
-    return cached
+    if cached is not None:
+        return cached, False
+    by_week: Dict[int, List[Any]] = {}
+    start = _clock()
+    for wk in range(1, week + 1):
+        left = _TX_BUDGET_S - (_clock() - start)
+        if left <= 0:
+            return by_week, True  # partial: never cached as complete
+        got = fetch_sleeper_json(
+            f"https://api.sleeper.app/v1/league/{league_id}/transactions/{wk}",
+            timeout=min(left, _TX_REQUEST_TIMEOUT_S),
+        )
+        if isinstance(got, list):
+            by_week[wk] = got
+    if by_week:  # a failed read is not cached
+        su._cache_set(key, by_week)
+    return by_week, False
 
 
 def build_review(
@@ -747,31 +789,41 @@ def build_review(
     room = RoomBids(available=False, reason="Room bids apply to FAAB leagues only.")
     teams: List[TeamBudget] = []
     if budget.waiver_type == "faab":
-        by_week = _transactions_by_week(league_id, week)
-        if not by_week:
+        by_week, timed_out = _transactions_by_week(league_id, week)
+        # FAAB left comes from roster settings, so it is shown even when the
+        # transaction log is missing or partial; room bids are not.
+        team_df, tx = sleeper_context(
+            ctx.league,
+            _league_users(league_id),
+            view.rosters,
+            by_week if by_week and not timed_out else {},
+            {},
+            _display_name(league_id, user_id) or "",
+        )
+        if timed_out:
+            room = RoomBids(
+                available=False,
+                reason=(
+                    "Sleeper's transaction log did not load in time, so the "
+                    "room's winning bids are not shown. Try again shortly."
+                ),
+            )
+        elif not by_week:
             room = RoomBids(
                 available=False,
                 reason="Sleeper's transaction log could not be read right now.",
             )
         else:
-            team_df, tx = sleeper_context(
-                ctx.league,
-                _league_users(league_id),
-                view.rosters,
-                by_week,
-                {},
-                _display_name(league_id, user_id) or "",
-            )
             s = bid_summary(tx)
             room = RoomBids(available=True, weeks_observed=sorted(by_week), **s)
-            teams = [
-                TeamBudget(
-                    team=str(r.team),
-                    is_me=bool(r.is_me),
-                    faab_left=_int(r.faab_left),
-                )
-                for r in team_df.itertuples()
-            ]
+        teams = [
+            TeamBudget(
+                team=str(r.team),
+                is_me=bool(r.is_me),
+                faab_left=_int(r.faab_left),
+            )
+            for r in team_df.itertuples()
+        ]
 
     return WaiverReviewResponse(
         league_id=league_id,

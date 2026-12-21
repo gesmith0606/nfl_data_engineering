@@ -108,7 +108,7 @@ def _get(
         st.enter_context(
             patch(
                 f"{MOD}.fetch_sleeper_json",
-                side_effect=lambda url: [] if tx is None else tx,
+                side_effect=lambda url, timeout=None: [] if tx is None else tx,
             )
         )
         return client.get(f"/api/league/{LEAGUE_ID}/waiver-review{path}", params=merged)
@@ -176,6 +176,55 @@ class TestClaimTable:
         data = _get(league=_faab_league(), rosters=_faab_rosters(), tx={}).json()
         assert data["room_bids"]["available"] is False
         assert data["room_bids"]["n"] == 0
+
+    def test_transaction_history_has_a_total_time_budget(self):
+        clock = {"t": 0.0}
+        calls: List[Any] = []
+
+        def slow(url: str, timeout: Any = None):
+            calls.append(timeout)
+            clock["t"] += 4.0  # each week's read takes 4 s
+            return _TX
+
+        with ExitStack() as st:
+            st.enter_context(patch(f"{MOD}._clock", lambda: clock["t"]))
+            st.enter_context(patch(f"{MOD}._TX_BUDGET_S", 10.0))
+            for cm in _patch_all(league=_faab_league()):
+                st.enter_context(cm)
+            st.enter_context(
+                patch(
+                    "web.api.routers.sleeper_user.get_league_rosters",
+                    return_value=_faab_rosters(),
+                )
+            )
+            st.enter_context(
+                patch(
+                    "web.api.routers.sleeper_user.get_league_users",
+                    return_value=_USERS,
+                )
+            )
+            st.enter_context(patch(f"{MOD}.fetch_sleeper_json", side_effect=slow))
+            data = client.get(
+                f"/api/league/{LEAGUE_ID}/waiver-review",
+                params={"user_id": USER_ID, "season": SEASON, "week": WEEK},
+            ).json()
+        # Stops once the budget is spent; never more than 10 weeks requested.
+        assert len(calls) == 3
+        # Each request's timeout fits inside what is left of the budget.
+        assert all(t is not None and t <= 10.0 for t in calls)
+        assert calls[-1] <= 2.0 + 1e-9
+        assert data["claims"]  # the claim table still returns
+        room = data["room_bids"]
+        assert room["available"] is False and room["n"] == 0
+        assert "time" in room["reason"]
+        # FAAB left comes from roster settings, so it is still shown.
+        me = next(t for t in data["teams"] if t["is_me"])
+        assert me["faab_left"] == 70
+        # The partial read is not cached as complete: a later, fast read
+        # gets the full log.
+        full = _get(league=_faab_league(), rosters=_faab_rosters(), tx=_TX).json()
+        assert full["room_bids"]["available"] is True
+        assert full["room_bids"]["n"] == 20
 
     def test_missing_board_is_unavailable(self):
         data = _get(weekly_df=None).json()
@@ -388,6 +437,23 @@ class TestHistory:
 
         assert by["Fallback Guy"]["outcome_kind"] == "invalidated_fallback"
 
+    def test_ledger_only_win_has_unknown_competition(self, tmp_path):
+        # A win known only from our own filing ledger: no platform record,
+        # so empty rival_bids is not evidence of zero rivals.
+        row = _hist_row(
+            priority=5,
+            add="Ledger Guy",
+            ledger_bid=4,
+            result="won",
+            result_detail="ledger",
+        )
+        _write_history(tmp_path, _ROWS + [row])
+        assert wr.history_row(row).outcome_kind == "won_competition_unknown"
+        platform = _hist_row(
+            add="Seen Guy", result="won", result_detail="platform: processed"
+        )
+        assert wr.history_row(platform).outcome_kind == "won_uncontested"
+
     def test_disabled_server_serves_nothing(self, tmp_path):
         data = _history(tmp_path, enabled=False).json()
         assert data["available"] is False and data["decisions"] == []
@@ -402,7 +468,9 @@ class TestHistory:
 
 
 def test_classify_outcome_buckets():
-    assert wr.classify_outcome("won", "") == "won_uncontested"
+    # Uncontested only when the platform's bid history was observed.
+    assert wr.classify_outcome("won", "", observed=True) == "won_uncontested"
+    assert wr.classify_outcome("won", "") == "won_competition_unknown"
     assert wr.classify_outcome("won", "3") == "won_contested"
     assert wr.classify_outcome("lost on tie", "5") == "lost_bid"
     assert wr.classify_outcome("not observed", "") == "unknown"
