@@ -58,6 +58,7 @@ from graph_game_script import (
 from graph_route_participation import compute_route_participation
 from graph_red_zone import (
     RED_ZONE_FEATURE_COLUMNS,
+    compute_red_zone_defense_history,
     compute_red_zone_features,
     compute_red_zone_usage,
 )
@@ -348,6 +349,15 @@ def compute_season_features(
     results["red_zone"] = rz_df
     logger.info("Red zone: %d rows", len(results["red_zone"]))
 
+    # Defense team-week red zone TD rate allowed (team-keyed, read by
+    # player_feature_engineering for opp_def_rz_td_rate_allowed_roll3; kept
+    # out of the combined player-week file).
+    rz_def = compute_red_zone_defense_history(pbp_multi)
+    if not rz_def.empty:
+        rz_def = rz_def[rz_def["season"] == season].copy()
+    results["rz_defense"] = rz_def
+    logger.info("Red zone defense: %d team-weeks", len(rz_def))
+
     # --- 8. Game script role shift features ---
     logger.info("Computing game script features...")
     gs_df = pd.DataFrame()
@@ -511,6 +521,9 @@ def save_features(
         "injury_cascade": f"graph_injury_cascade_{ts}.parquet",
         "qb_wr_chemistry": f"graph_qb_wr_chemistry_{ts}.parquet",
         "red_zone": f"graph_red_zone_{ts}.parquet",
+        # Team-level (no player_id) — not in the combined file. The prefix
+        # must not start with "graph_red_zone_", whose glob it would match.
+        "rz_defense": f"graph_rz_defense_{ts}.parquet",
         "game_script": f"graph_game_script_{ts}.parquet",
         "rb_matchup": f"graph_rb_matchup_{ts}.parquet",
         "wr_advanced": f"graph_wr_advanced_{ts}.parquet",

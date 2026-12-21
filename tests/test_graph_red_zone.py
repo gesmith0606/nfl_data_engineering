@@ -23,6 +23,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 from graph_red_zone import (
     RED_ZONE_DEFENSE_FEATURE_COLUMNS,
     RED_ZONE_FEATURE_COLUMNS,
+    attach_opp_def_rz_td_rate_allowed,
+    compute_red_zone_defense_history,
     compute_red_zone_features,
     compute_red_zone_usage,
 )
@@ -584,6 +586,8 @@ class TestComputeRedZoneFeatures:
 # Tests: defense-allowed red zone TD rate (opp_def_rz_td_rate_allowed_roll3)
 # ---------------------------------------------------------------------------
 
+DEF_COL = "opp_def_rz_td_rate_allowed_roll3"
+
 
 def _drive_plays(week, posteam, defteam, receiver, td_flags, start_play):
     """One red zone pass play per drive; ``td_flags`` gives each drive's TD."""
@@ -600,6 +604,8 @@ def _drive_plays(week, posteam, defteam, receiver, td_flags, start_play):
             "receiver_player_id": receiver,
             "rusher_player_id": None,
             "touchdown": td,
+            "pass_touchdown": td,
+            "rush_touchdown": 0,
             "drive": i + 1,
         }
         for i, td in enumerate(td_flags)
@@ -665,33 +671,40 @@ def _features(pbp, weekly):
     return compute_red_zone_features(usage, weekly).set_index(["player_id", "week"])
 
 
+def _def_features(pbp, weekly):
+    """New column for every player-week in ``weekly`` (no RZ usage needed)."""
+    hist = compute_red_zone_defense_history(pbp)
+    out = weekly.copy()
+    out[DEF_COL] = attach_opp_def_rz_td_rate_allowed(out, hist)
+    return out.set_index(["player_id", "week"])
+
+
 class TestDefenseAllowedRedZone:
     def test_constant_is_separate_from_shipped_columns(self):
-        assert RED_ZONE_DEFENSE_FEATURE_COLUMNS == ["opp_def_rz_td_rate_allowed_roll3"]
+        assert RED_ZONE_DEFENSE_FEATURE_COLUMNS == [DEF_COL]
         assert not set(RED_ZONE_DEFENSE_FEATURE_COLUMNS) & set(RED_ZONE_FEATURE_COLUMNS)
 
     def test_reflects_defense_allowed_not_offense(self, def_allowed_weekly):
-        res = _features(_def_allowed_pbp(), def_allowed_weekly)
+        res = _def_features(_def_allowed_pbp(), def_allowed_weekly)
+        legacy = _features(_def_allowed_pbp(), def_allowed_weekly)
         # pb faces A in week 2: A's defense allowed 2/3, A's offense scored 1.0.
-        assert res.loc[("pb", 2), "opp_def_rz_td_rate_allowed_roll3"] == pytest.approx(
-            2 / 3
+        assert res.loc[("pb", 2), DEF_COL] == pytest.approx(2 / 3)
+        assert legacy.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(
+            1.0
         )
-        assert res.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(1.0)
         # pa faces B: B's defense allowed 0, B's offense scored 1/3.
-        assert res.loc[("pa", 2), "opp_def_rz_td_rate_allowed_roll3"] == pytest.approx(
-            0.0
-        )
-        assert res.loc[("pa", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(
+        assert res.loc[("pa", 2), DEF_COL] == pytest.approx(0.0)
+        assert legacy.loc[("pa", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(
             1 / 3
         )
 
     def test_week1_nan_and_no_same_week_leakage(self, def_allowed_weekly):
-        base = _features(_def_allowed_pbp(0), def_allowed_weekly)
-        alt = _features(_def_allowed_pbp(1), def_allowed_weekly)
-        col = "opp_def_rz_td_rate_allowed_roll3"
-        assert base.loc[("pb", 1), col] != base.loc[("pb", 1), col]  # NaN
-        assert base.loc[("pb", 2), col] == alt.loc[("pb", 2), col]
-        assert base.loc[("pa", 2), col] == alt.loc[("pa", 2), col]
+        base = _def_features(_def_allowed_pbp(0), def_allowed_weekly)
+        alt = _def_features(_def_allowed_pbp(1), def_allowed_weekly)
+        assert base[DEF_COL].xs(1, level="week").isna().all()
+        # Week-2 plays changed (0 -> all TDs); week-2 values must not move.
+        assert base.loc[("pb", 2), DEF_COL] == alt.loc[("pb", 2), DEF_COL]
+        assert base.loc[("pa", 2), DEF_COL] == alt.loc[("pa", 2), DEF_COL]
 
     def test_legacy_column_values_unchanged(self, def_allowed_weekly):
         """Values pinned from origin/main's implementation on this fixture."""
@@ -701,8 +714,95 @@ class TestDefenseAllowedRedZone:
         assert old.loc[("pa", 2)] == pytest.approx(1 / 3)
         assert old.loc[[("pa", 1), ("pb", 1), ("pc", 1), ("pd", 1)]].isna().all()
 
+    def test_player_rows_no_longer_carry_defense_column(self, def_allowed_weekly):
+        # The defense column is attached per opponent team-week, never from the
+        # RZ-usage player rows (whose existence depends on week-W usage).
+        res = _features(_def_allowed_pbp(), def_allowed_weekly)
+        assert DEF_COL not in res.columns
+
     def test_missing_defteam_gives_nan(self, def_allowed_weekly):
         pbp = _def_allowed_pbp().drop(columns=["defteam"])
-        res = _features(pbp, def_allowed_weekly)
-        assert res["opp_def_rz_td_rate_allowed_roll3"].isna().all()
-        assert res.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(1.0)
+        assert compute_red_zone_defense_history(pbp).empty
+        res = _def_features(pbp, def_allowed_weekly)
+        assert res[DEF_COL].isna().all()
+        legacy = _features(pbp, def_allowed_weekly)
+        assert legacy.loc[("pb", 2), "opp_rz_td_rate_allowed_roll3"] == pytest.approx(
+            1.0
+        )
+
+    def test_defense_week_kept_when_own_offense_had_no_rz_play(self):
+        """ATL 2025 wk3 shape: Y's offense never reached the RZ in week 1."""
+        plays = []
+        plays += _drive_plays(1, "X", "Y", "px", [1, 0], 100)  # Y allows 1/2
+        plays += _drive_plays(2, "Z", "Y", "pz", [1, 1], 200)  # Y allows 2/2
+        plays += _drive_plays(2, "Y", "Z", "py", [0], 300)
+        pbp = pd.DataFrame(plays)
+        hist = compute_red_zone_defense_history(pbp).set_index(["team", "week"])
+        assert hist.loc[("Y", 1), "def_rz_td_rate_allowed"] == pytest.approx(0.5)
+        weekly = pd.DataFrame(
+            {
+                "player_id": ["pq"],
+                "season": [2024],
+                "week": [3],
+                "opponent_team": ["Y"],
+            }
+        )
+        val = attach_opp_def_rz_td_rate_allowed(
+            weekly, compute_red_zone_defense_history(pbp)
+        )
+        assert val.iloc[0] == pytest.approx(0.75)  # mean(0.5, 1.0), not 1.0
+
+    def test_defensive_return_td_not_counted_as_allowed(self):
+        plays = _drive_plays(1, "X", "Y", "px", [1, 0], 100)
+        # Drive 2 ends in a red-zone pick-six by Y: touchdown=1, no offense TD.
+        plays[1].update(touchdown=1, pass_touchdown=0, rush_touchdown=0)
+        hist = compute_red_zone_defense_history(pd.DataFrame(plays))
+        row = hist[(hist["team"] == "Y") & (hist["week"] == 1)].iloc[0]
+        assert row["def_rz_tds"] == 1
+        assert row["def_rz_td_rate_allowed"] == pytest.approx(0.5)
+
+    def test_return_td_excluded_via_td_team_when_no_pass_rush_flags(self):
+        plays = _drive_plays(1, "X", "Y", "px", [1, 1], 100)
+        for p in plays:
+            del p["pass_touchdown"], p["rush_touchdown"]
+        plays[0]["td_team"] = "X"
+        plays[1]["td_team"] = "Y"  # defensive return
+        hist = compute_red_zone_defense_history(pd.DataFrame(plays))
+        assert hist.iloc[0]["def_rz_tds"] == 1
+
+    def test_uses_last_three_defense_weeks_before_w(self):
+        plays = []
+        for wk, tds in [(1, [1, 1]), (2, [0, 0]), (3, [1, 0]), (4, [1, 1])]:
+            plays += _drive_plays(wk, "X", "Y", "px", tds, wk * 100)
+        weekly = pd.DataFrame(
+            {
+                "player_id": ["pq", "pq"],
+                "season": [2024, 2024],
+                "week": [5, 7],  # week 7: Y idle in 5-6, still last 3 before 7
+                "opponent_team": ["Y", "Y"],
+            }
+        )
+        val = attach_opp_def_rz_td_rate_allowed(
+            weekly, compute_red_zone_defense_history(pd.DataFrame(plays))
+        )
+        expected = (0.0 + 0.5 + 1.0) / 3
+        assert val.tolist() == pytest.approx([expected, expected])
+
+    def test_no_rz_touch_player_gets_value_and_index_preserved(
+        self, def_allowed_weekly
+    ):
+        weekly = def_allowed_weekly.copy()
+        extra = pd.DataFrame(
+            {
+                "player_id": ["no_rz"],
+                "season": [2024],
+                "week": [2],
+                "opponent_team": ["A"],
+            },
+            index=[99],
+        )
+        weekly = pd.concat([weekly, extra])
+        hist = compute_red_zone_defense_history(_def_allowed_pbp())
+        val = attach_opp_def_rz_td_rate_allowed(weekly, hist)
+        assert list(val.index) == list(weekly.index)
+        assert val.loc[99] == pytest.approx(2 / 3)

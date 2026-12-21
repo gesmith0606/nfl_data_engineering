@@ -15,7 +15,7 @@ Exports:
 import glob
 import logging
 import os
-from typing import List, Optional, Tuple
+from typing import Iterable, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
@@ -57,6 +57,13 @@ _PLAYER_IDENTIFIER_COLS = {
 
 # Target labels (same-week actuals, NOT features)
 _PLAYER_LABEL_COLS = set(PLAYER_LABEL_COLUMNS)
+
+# Candidate features kept out of the default training feature set: residual
+# and quantile training consume get_player_feature_columns, so a column joined
+# here would otherwise enter the next retrain without a gate. Callers opt in
+# by name via get_player_feature_columns(df, include_opt_in=[...]).
+# opp_def_rz_td_rate_allowed_roll3: ungated defense-allowed red zone TD rate.
+_OPT_IN_FEATURE_COLS = frozenset({"opp_def_rz_td_rate_allowed_roll3"})
 
 # Same-week raw stats that are NOT lagged — using these as features is leakage.
 # Only _roll3, _roll6, _std columns (which have shift(1) applied) are valid features.
@@ -1301,12 +1308,15 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
 
     Returns:
         DataFrame with RED_ZONE_FEATURE_COLUMNS and the separate
-        RED_ZONE_DEFENSE_FEATURE_COLUMNS joined (the latter is not in any
-        shipped model's feature list).
+        RED_ZONE_DEFENSE_FEATURE_COLUMNS joined. The latter comes from the
+        defense team-week table (graph_rz_defense cache, or Bronze PBP when
+        the red-zone cache is absent), keyed on df's opponent column, and is
+        opt-in only in get_player_feature_columns.
     """
     from graph_red_zone import (
         RED_ZONE_DEFENSE_FEATURE_COLUMNS,
         RED_ZONE_FEATURE_COLUMNS,
+        attach_opp_def_rz_td_rate_allowed,
     )
 
     rz_all_cols = RED_ZONE_FEATURE_COLUMNS + RED_ZONE_DEFENSE_FEATURE_COLUMNS
@@ -1323,10 +1333,21 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
         except Exception as exc:
             logger.warning("Failed to read cached red zone features: %s", exc)
 
+    # Defense team-week table for the defense-allowed column (separate cache,
+    # written by compute_graph_features.py; computed below on the Bronze path).
+    def_hist = pd.DataFrame()
+    def_files = sorted(glob.glob(os.path.join(rz_dir, "graph_rz_defense_*.parquet")))
+    if def_files:
+        try:
+            def_hist = pd.read_parquet(def_files[-1])
+        except Exception as exc:
+            logger.warning("Failed to read cached red zone defense table: %s", exc)
+
     # Fallback: compute from Bronze data
     if rz_df.empty:
         try:
             from graph_red_zone import (
+                compute_red_zone_defense_history,
                 compute_red_zone_features,
                 compute_red_zone_usage,
             )
@@ -1383,6 +1404,8 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
                     else pd.DataFrame()
                 )
 
+                if def_hist.empty:
+                    def_hist = compute_red_zone_defense_history(pbp_all)
                 rz_usage = compute_red_zone_usage(pbp_all, rosters_all)
                 if not rz_usage.empty:
                     rz_df = compute_red_zone_features(rz_usage, pw_all)
@@ -1398,7 +1421,9 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
     if not rz_df.empty:
         avail = [c for c in join_cols if c in rz_df.columns and c in df.columns]
         if len(avail) >= 3:
-            feat_cols = [c for c in rz_all_cols if c in rz_df.columns]
+            # Legacy columns only: the defense column is never taken from
+            # RZ-usage player rows (they exist only for week-W RZ touches).
+            feat_cols = [c for c in RED_ZONE_FEATURE_COLUMNS if c in rz_df.columns]
             df = df.merge(
                 rz_df[avail + feat_cols],
                 on=avail,
@@ -1415,6 +1440,30 @@ def _join_red_zone_features(df: pd.DataFrame, season: int) -> pd.DataFrame:
                 # fill in where the graph join has no match.
                 df[base_col] = df[rz_col].combine_first(df[base_col])
             df = df.drop(columns=dup, errors="ignore")
+
+    # Defense-allowed column: every player-week gets its opponent defense's
+    # value from weeks before W, regardless of its own red zone usage.
+    def_col = RED_ZONE_DEFENSE_FEATURE_COLUMNS[0]
+    opp_col = next((c for c in ("opponent_team", "opponent") if c in df.columns), None)
+    df = df.drop(columns=[def_col], errors="ignore")
+    if not def_hist.empty and opp_col is not None:
+        df[def_col] = attach_opp_def_rz_td_rate_allowed(df, def_hist, opp_col)
+    elif def_hist.empty:
+        if rz_files:
+            reason = (
+                f"red-zone cache {rz_files[-1]} has no companion "
+                f"graph_rz_defense_*.parquet; not recomputed from Bronze, rebuild "
+                f"with scripts/compute_graph_features.py to populate"
+            )
+        else:
+            reason = "no red-zone cache and no defense table from Bronze PBP"
+        logger.warning(
+            "%s left all-NaN for season %d (%s). It is opt-in only and an "
+            "all-NaN column is not valid coverage.",
+            def_col,
+            season,
+            reason,
+        )
 
     # Fill missing columns with NaN for schema consistency
     for col in rz_all_cols:
@@ -2096,18 +2145,34 @@ def assemble_player_features(season: int) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 
 
-def get_player_feature_columns(df: pd.DataFrame) -> List[str]:
+def get_player_feature_columns(
+    df: pd.DataFrame, include_opt_in: Iterable[str] = ()
+) -> List[str]:
     """Return sorted list of valid player feature column names.
 
-    Excludes identifier columns, label columns, and non-numeric columns.
+    Excludes identifier columns, label columns, non-numeric columns, and the
+    candidate columns in _OPT_IN_FEATURE_COLS unless named in include_opt_in.
+    An opted-in column that is entirely NaN is dropped with a warning, so an
+    unpopulated cache never counts as coverage.
 
     Args:
         df: Player-week DataFrame.
+        include_opt_in: Opt-in candidate columns to allow (default none).
 
     Returns:
         Sorted list of numeric feature column names.
     """
-    exclude = _PLAYER_IDENTIFIER_COLS | _PLAYER_LABEL_COLS | _SAME_WEEK_RAW_STATS
+    opted = set(include_opt_in) & _OPT_IN_FEATURE_COLS
+    for col in sorted(opted):
+        if col in df.columns and df[col].isna().all():
+            logger.warning("Opt-in feature %s is all NaN; not selected", col)
+            opted.discard(col)
+    exclude = (
+        _PLAYER_IDENTIFIER_COLS
+        | _PLAYER_LABEL_COLS
+        | _SAME_WEEK_RAW_STATS
+        | (_OPT_IN_FEATURE_COLS - opted)
+    )
     numeric_dtypes = {"float64", "int64", "float32", "int32", "bool"}
     return sorted(
         [
