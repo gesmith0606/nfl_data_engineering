@@ -82,7 +82,11 @@ export function rosteredLeagues(
     .map((h) => ({ leagueId: h.leagueId, leagueName: h.leagueName }));
 }
 
-export type Availability = "rostered" | "free_agent" | "unknown";
+/**
+ * `unknown` = not on the user's roster and not among the free agents we can
+ * see; `not_checked` = we could not confidently identify the player at all.
+ */
+export type Availability = "rostered" | "free_agent" | "unknown" | "not_checked";
 
 export interface LeagueAvailability {
   leagueId: string;
@@ -111,6 +115,77 @@ export function availabilityByLeague(
       : name && freeAgentNames[l.league_id]?.has(name)
         ? "free_agent"
         : "unknown",
+  }));
+}
+
+const TEAM_ALIASES: Record<string, string> = { LAR: "LA", JAC: "JAX", WSH: "WAS" };
+const SUFFIXES = new Set(["jr", "sr", "ii", "iii", "iv", "v"]);
+
+/**
+ * Identity key shared by Gold's abbreviated names ("R.White") and Sleeper's
+ * full names ("Rachaad White"): first initial + final name word + team +
+ * position. '' when any part is missing, so a partial identity never matches.
+ */
+export function shortNameKey(
+  name: string | null | undefined,
+  team: string | null | undefined,
+  position: string | null | undefined,
+): string {
+  const words = (name ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['’-]/g, "")
+    .split(/[\s.]+/)
+    .filter((w) => w && !SUFFIXES.has(w));
+  const t = (team ?? "").toUpperCase();
+  const pos = (position ?? "").toUpperCase();
+  if (words.length < 2 || !t || !pos) return "";
+  return `${words[0][0]}|${words[words.length - 1]}|${TEAM_ALIASES[t] ?? t}|${pos}`;
+}
+
+export interface BeneficiaryRef {
+  player_id?: string | null;
+  player_name: string | null;
+  team: string | null;
+  position: string | null;
+}
+
+/**
+ * Per connected league for the impact beneficiary. Its id is a GSIS id and its
+ * name is Gold's abbreviation, so neither joins to Sleeper rosters directly:
+ * match on the exact normalised name or on `shortNameKey`. Without a match the
+ * status is `not_checked`, never "not on your roster".
+ */
+export function beneficiaryAvailability(
+  ben: BeneficiaryRef,
+  leagues: { league_id: string; league_name: string }[],
+  index: RosterIndex,
+  freeAgentNames: Record<string, Set<string>>,
+  freeAgentKeys: Record<string, Set<string>>,
+): LeagueAvailability[] {
+  const name = normalizePlayerName(ben.player_name);
+  const key = shortNameKey(ben.player_name, ben.team, ben.position);
+  const rostered = new Set<string>();
+  for (const entries of index.byName.values()) {
+    for (const e of entries) {
+      if (
+        (name && normalizePlayerName(e.playerName) === name) ||
+        (key && shortNameKey(e.playerName, e.team, e.position) === key)
+      ) {
+        rostered.add(e.leagueId);
+      }
+    }
+  }
+  return leagues.map((l) => ({
+    leagueId: l.league_id,
+    leagueName: l.league_name,
+    status: rostered.has(l.league_id)
+      ? "rostered"
+      : (name && freeAgentNames[l.league_id]?.has(name)) ||
+          (key && freeAgentKeys[l.league_id]?.has(key))
+        ? "free_agent"
+        : "not_checked",
   }));
 }
 

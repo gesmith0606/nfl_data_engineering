@@ -36,8 +36,21 @@ export interface AlertsBundle {
   badges: Record<string, string[]>;
 }
 
+export interface RosterEntriesReport {
+  entries: RosterEntry[];
+  /** Leagues whose roster request was rejected (skipped, fail-open). */
+  failedLeagues: number;
+}
+
 /** Flatten each connected league's user roster into match entries. */
 export async function fetchRosterEntries(leagues: ConnectedLeague[]): Promise<RosterEntry[]> {
+  return (await fetchRosterEntriesReport(leagues)).entries;
+}
+
+/** As `fetchRosterEntries`, also counting the leagues that failed to load. */
+export async function fetchRosterEntriesReport(
+  leagues: ConnectedLeague[]
+): Promise<RosterEntriesReport> {
   const results = await Promise.allSettled(
     // Older stored leagues may predate user_id; pass undefined so the
     // overview call fails-open for that league instead of sending ''.
@@ -46,8 +59,12 @@ export async function fetchRosterEntries(leagues: ConnectedLeague[]): Promise<Ro
     )
   );
   const entries: RosterEntry[] = [];
+  let failedLeagues = 0;
   results.forEach((result, i) => {
-    if (result.status !== 'fulfilled') return; // fail-open: skip broken league
+    if (result.status !== 'fulfilled') {
+      failedLeagues += 1;
+      return; // fail-open: skip broken league
+    }
     const league = leagues[i];
     for (const player of result.value.user_roster) {
       entries.push({
@@ -60,7 +77,7 @@ export async function fetchRosterEntries(leagues: ConnectedLeague[]): Promise<Ro
       });
     }
   });
-  return entries;
+  return { entries, failedLeagues };
 }
 
 /** Enrich matched roster alerts with deduplicated event badges (bounded fan-out). */

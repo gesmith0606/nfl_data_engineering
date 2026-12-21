@@ -4,11 +4,13 @@ import type { MyWeekPlayer, MyWeekResponse } from '@/lib/nfl/types';
 import {
   advisorHref,
   availabilityByLeague,
+  beneficiaryAvailability,
   eventKind,
   findCloseCalls,
   isOpportunity,
   parsePlayerIds,
   rosteredLeagues,
+  shortNameKey,
   startSitHref
 } from '../player-changes';
 
@@ -74,6 +76,31 @@ const week = (starters: MyWeekPlayer[], bench: MyWeekPlayer[]): MyWeekResponse =
     optimal_starters: starters.map((s) => ({ ...s, slot: 'FLEX' })),
     bench
   }) as unknown as MyWeekResponse;
+
+describe('beneficiary identity (Gold abbreviated name vs Sleeper full name)', () => {
+  it('keys Gold and Sleeper names alike on initial + last name + team + position', () => {
+    expect(shortNameKey('R.White', 'TB', 'RB')).toBe(shortNameKey('Rachaad White', 'TB', 'RB'));
+    expect(shortNameKey('A.St. Brown', 'DET', 'WR')).toBe(shortNameKey('Amon-Ra St. Brown', 'DET', 'WR'));
+    expect(shortNameKey('D.Moore', 'CHI', 'WR')).toBe(shortNameKey('D.J. Moore', 'CHI', 'WR'));
+    expect(shortNameKey('K.Walker', 'SEA', 'RB')).toBe(shortNameKey('Kenneth Walker III', 'SEA', 'RB'));
+    expect(shortNameKey('P.Nacua', 'LA', 'WR')).toBe(shortNameKey('Puka Nacua', 'LAR', 'WR'));
+    expect(shortNameKey('R.White', 'TB', 'RB')).not.toBe(shortNameKey('Rachaad White', 'NO', 'RB'));
+    expect(shortNameKey('R.White', null, 'RB')).toBe('');
+  });
+
+  it('finds an abbreviated beneficiary on the roster, and never claims "not rostered" without a match', () => {
+    const index = buildRosterIndex([
+      { playerId: 'sl-9', playerName: 'Rachaad White', position: 'RB', team: 'TB', leagueId: 'A', leagueName: 'League A' }
+    ]);
+    const ben = { player_id: '00-0038', player_name: 'R.White', team: 'TB', position: 'RB' };
+    expect(beneficiaryAvailability(ben, LEAGUES, index, {}, {}).map((r) => r.status)).toEqual([
+      'rostered',
+      'not_checked'
+    ]);
+    const fa = { B: new Set([shortNameKey('Rachaad White', 'TB', 'RB')]) };
+    expect(beneficiaryAvailability(ben, LEAGUES, index, {}, fa)[1].status).toBe('free_agent');
+  });
+});
 
 describe('findCloseCalls', () => {
   it('flags a bench player within the gap, ignores Out/missing projections', () => {
