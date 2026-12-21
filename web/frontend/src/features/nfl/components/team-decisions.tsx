@@ -2,12 +2,13 @@
 
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import { Icons } from '@/components/icons';
 import { BroadcastPanel } from '@/components/nfl/broadcast-panel';
 import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
+import { updateAdvisorFocus, viewedBasis } from '@/lib/nfl/advisor-focus';
 import { searchPlayers } from '@/lib/nfl/api';
 import { formatEastern, getDecisionFocus, type DecisionFocus } from '@/lib/nfl/decision-focus';
 import { nflSeasonYear } from '@/lib/nfl/season';
@@ -272,7 +273,7 @@ function NeedsAttention({ items }: { items: AttentionItem[] }) {
 function MoveCard({ move }: { move: RecommendedMove }) {
   return (
     <BroadcastPanel
-      railColor={move.hold ? '#9aa3b8' : MINT}
+      railColor={move.hold || !move.actionable ? '#9aa3b8' : MINT}
       className='min-w-0 space-y-[var(--space-2)] py-[var(--space-3)] pr-[var(--space-3)] pl-[var(--space-4)]'
       data-testid={`move-${move.id}`}
     >
@@ -283,9 +284,13 @@ function MoveCard({ move }: { move: RecommendedMove }) {
         </span>
         <span
           className='wc-display text-[length:var(--fs-sm)] tabular-nums'
-          style={{ color: move.hold ? '#9aa3b8' : MINT }}
+          style={{ color: move.hold || !move.actionable ? '#9aa3b8' : MINT }}
         >
-          {move.hold ? '±0.0' : `+${move.projectedChange.toFixed(1)}`} proj
+          {move.hold
+            ? '±0.0 proj'
+            : move.actionable
+              ? `+${move.projectedChange.toFixed(1)} proj`
+              : 'gain n/a'}
         </span>
       </div>
       <p className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] break-words text-white'>
@@ -458,17 +463,41 @@ function ConnectedDecisions({ now, leagues }: { now: Date; leagues: ConnectedLea
   const states = useLeagueWeeks(leagues);
   const [selectedId, setSelectedId] = useState(leagues[0].league_id);
   const selected = states.find((s) => s.league.league_id === selectedId) ?? states[0];
-  const summaries = states.map((s) => (s.data ? summarizeLeague(s.data) : null));
-  const selSummary = summaries[states.indexOf(selected)];
 
   const games = useWeekGames(selected.data?.season ?? null, selected.data?.week ?? null);
+  // The schedule only describes the selected league's season and week.
+  const gamesFor = (d: LeagueWeekState['data']) =>
+    d && games.data && d.week === selected.data?.week && d.season === selected.data?.season
+      ? games.data.games
+      : null;
+  const summaries = states.map((s) => {
+    if (!s.data) return null;
+    const g = gamesFor(s.data);
+    return summarizeLeague(s.data, g ? { games: g, now } : undefined);
+  });
+  const selSummary = summaries[states.indexOf(selected)];
   const lockFor = (i: number) => {
-    const d = states[i].data;
+    const g = gamesFor(states[i].data);
     const s = summaries[i];
-    if (!d || !s || !games.data || d.week !== selected.data?.week || d.season !== selected.data?.season)
-      return null;
-    return nextLock(games.data.games, s.starterTeams, now);
+    return g && s ? nextLock(g, s.starterTeams, now) : null;
   };
+
+  // GX-01 answers about the league selected here, with the week on screen.
+  // React Query keeps `data` referentially stable until it changes.
+  const selData = selected.data;
+  const selLeagueId = selected.league.league_id;
+  useEffect(() => {
+    if (!selData) {
+      updateAdvisorFocus({ league_id: selLeagueId });
+      return;
+    }
+    const weekly = selData.mode === 'weekly';
+    updateAdvisorFocus({
+      league_id: selLeagueId,
+      week: weekly ? (selData.week ?? undefined) : undefined,
+      basis: weekly ? viewedBasis(selData.basis) : undefined
+    });
+  }, [selLeagueId, selData]);
   const focus = getDecisionFocus(now, { nextLock: lockFor(states.indexOf(selected)) });
 
   return (
@@ -504,9 +533,23 @@ function ConnectedDecisions({ now, leagues }: { now: Date; leagues: ConnectedLea
  * Anonymous visitors get the weekday focus and a connect prompt only —
  * nothing personal renders without a connected league.
  */
+/** How often the production clock advances (locks, staleness). */
+const CLOCK_TICK_MS = 60 * 1000;
+
+/** The current time, advanced every minute; an injected clock stays fixed (tests). */
+export function useNow(fixed?: Date): Date {
+  const [now, setNow] = useState(() => fixed ?? new Date());
+  useEffect(() => {
+    if (fixed) return;
+    const id = setInterval(() => setNow(new Date()), CLOCK_TICK_MS);
+    return () => clearInterval(id);
+  }, [fixed]);
+  return fixed ?? now;
+}
+
 export function TeamDecisions({ now: nowProp }: { now?: Date }) {
   const leagues = useConnectedLeagues();
-  const [now] = useState(() => nowProp ?? new Date());
+  const now = useNow(nowProp);
 
   if (leagues === null) {
     return <Skeleton className='h-[calc(var(--space-8)*2)] w-full' aria-hidden />;

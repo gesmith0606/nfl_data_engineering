@@ -9,7 +9,7 @@
  * functions take plain data and stay testable without React.
  */
 
-import { easternKickoff } from '@/lib/nfl/decision-focus';
+import { easternKickoff, formatEastern } from '@/lib/nfl/decision-focus';
 import type {
   GameResult,
   MyWeekPlayer,
@@ -84,8 +84,13 @@ export interface RecommendedMove {
   kind: 'lineup' | 'waiver';
   hold: boolean;
   action: string;
-  /** Projected weekly points change; 0 for a hold. */
+  /** Projected weekly points change; 0 for a hold or a non-actionable move. */
   projectedChange: number;
+  /**
+   * False when the move cannot be made any more (a player in it is already
+   * locked); its gain is then not shown as achievable.
+   */
+  actionable: boolean;
   uncertainty: string;
   evidence: string[];
   alternatives: string[];
@@ -161,7 +166,26 @@ function waiverUpgrades(w: MyWeekResponse) {
     .sort((a, b) => b.gain - a.gain);
 }
 
-function lineupMove(w: MyWeekResponse): RecommendedMove | null {
+/** Schedule context for lock checks; omit it and nothing is treated as locked. */
+export interface LockContext {
+  /** The games of the payload's own season and week. */
+  games: GameResult[];
+  now: Date;
+}
+
+/** Kickoff of the player's game when it is at or before `now`, else null. */
+function kickedOff(p: MyWeekPlayer, lock: LockContext | undefined): Date | null {
+  if (!lock || !p.team) return null;
+  const team = canonTeam(p.team);
+  for (const g of lock.games) {
+    if (canonTeam(g.home_team) !== team && canonTeam(g.away_team) !== team) continue;
+    const at = easternKickoff(g.game_date, g.game_time);
+    if (at && at <= lock.now) return at;
+  }
+  return null;
+}
+
+function lineupMove(w: MyWeekResponse, lock?: LockContext): RecommendedMove | null {
   const c = w.changes;
   if (!c) return null;
   if (c.net_gain <= 0) {
@@ -169,6 +193,7 @@ function lineupMove(w: MyWeekResponse): RecommendedMove | null {
       id: 'lineup-hold',
       kind: 'lineup',
       hold: true,
+      actionable: true,
       action: 'Hold your lineup',
       projectedChange: 0,
       uncertainty: 'No change proposed.',
@@ -182,10 +207,33 @@ function lineupMove(w: MyWeekResponse): RecommendedMove | null {
   const start = c.to_start.map((p: MyWeekSlot) => `${p.player_name} (${p.slot})`).join(', ');
   const bench = c.to_bench.map((p) => p.player_name).join(', ');
   const involved = [...c.to_start, ...c.to_bench];
+  // My Week does not pair the starts with the benchings, so the gain of the
+  // swaps still open cannot be recomputed here: report the whole change as
+  // not actionable rather than show a gain that includes a locked player.
+  const locked = involved.filter((p) => kickedOff(p, lock));
+  if (locked.length > 0) {
+    const n = locked.length;
+    return {
+      id: 'lineup-change',
+      kind: 'lineup',
+      hold: false,
+      actionable: false,
+      action: `Not actionable: ${n} player${n > 1 ? 's' : ''} already locked — re-check your lineup on your league site.`,
+      projectedChange: 0,
+      uncertainty: involved.map((p) => `${p.player_name} ${rangeText(p)}`).join(' · '),
+      evidence: [
+        ...locked.map((p) => `${p.player_name}'s game kicked off ${formatEastern(kickedOff(p, lock)!)}.`),
+        `The unconstrained optimal lineup (${fmt(c.optimal_points)} vs set ${fmt(c.current_points)} pts) includes locked players, so its gain is not achievable.`
+      ],
+      alternatives: [],
+      players: involved.map(ref)
+    };
+  }
   return {
     id: 'lineup-change',
     kind: 'lineup',
     hold: false,
+    actionable: true,
     action: bench ? `Start ${start}; bench ${bench}` : `Start ${start}`,
     projectedChange: c.net_gain,
     uncertainty: involved.map((p) => `${p.player_name} ${rangeText(p)}`).join(' · '),
@@ -201,11 +249,16 @@ function lineupMove(w: MyWeekResponse): RecommendedMove | null {
 function waiverMove(w: MyWeekResponse): RecommendedMove {
   const ups = waiverUpgrades(w);
   if (ups.length === 0) {
+    const n = w.waiver_targets.length;
     return {
       id: 'waiver-hold',
       kind: 'waiver',
       hold: true,
-      action: 'Hold — no free agent out-projects a starter this week',
+      actionable: true,
+      // Only the ranked candidates in the payload were checked, not the pool.
+      action: n
+        ? `Hold — none of the ${n} free agent${n > 1 ? 's' : ''} checked out-projects a starter this week`
+        : 'Hold — no ranked free agents to check this week',
       projectedChange: 0,
       uncertainty: 'No change proposed.',
       evidence: [
@@ -222,6 +275,7 @@ function waiverMove(w: MyWeekResponse): RecommendedMove {
     id: `waiver-${t.sleeper_player_id}`,
     kind: 'waiver',
     hold: false,
+    actionable: true,
     action: `Add ${t.player_name} (${t.position}, ${t.team ?? 'FA'}) — would start over ${starter.player_name} at ${starter.slot}`,
     projectedChange: gain,
     uncertainty: `${t.player_name} ${rangeText(t)} · ${starter.player_name} ${rangeText(starter)}`,
@@ -237,7 +291,11 @@ function waiverMove(w: MyWeekResponse): RecommendedMove {
   };
 }
 
-export function summarizeLeague(w: MyWeekResponse): LeagueSummary {
+/**
+ * `lock` = the week's games and the current time; pass it only when the games
+ * belong to the payload's season and week.
+ */
+export function summarizeLeague(w: MyWeekResponse, lock?: LockContext): LeagueSummary {
   const roster = [...w.optimal_starters, ...w.bench].map(ref);
   if (w.mode !== 'weekly') {
     return {
@@ -261,9 +319,11 @@ export function summarizeLeague(w: MyWeekResponse): LeagueSummary {
       kind: 'inactive' as const,
       urgency: 400 + pts(p),
       title: `${p.player_name} is ${whyInactive(p)}`,
-      detail: w.changes?.to_bench.some((b) => b.sleeper_player_id === p.sleeper_player_id)
-        ? 'Still in your set lineup — swap before lock.'
-        : 'No healthy alternative on your roster for this slot.',
+      detail: !w.changes?.to_bench.some((b) => b.sleeper_player_id === p.sleeper_player_id)
+        ? 'No healthy alternative on your roster for this slot.'
+        : kickedOff(p, lock)
+          ? 'Still in your set lineup, and his game has kicked off — locked.'
+          : 'Still in your set lineup — swap before lock.',
       players: [ref(p)],
       href: null
     })),
@@ -290,12 +350,15 @@ export function summarizeLeague(w: MyWeekResponse): LeagueSummary {
       }))
   ].sort((a, b) => b.urgency - a.urgency);
 
+  const lineup = lineupMove(w, lock);
   const gain = w.changes?.net_gain ?? 0;
   const lineupTone: LineupTone = out.length ? 'alert' : gain > 0 ? 'warn' : 'ok';
   const lineupStatus = out.length
     ? `${out.length} inactive starter${out.length > 1 ? 's' : ''}`
     : gain > 0
-      ? `Changes suggested (+${fmt(gain)})`
+      ? lineup?.actionable === false
+        ? 'Changes blocked — players locked'
+        : `Changes suggested (+${fmt(gain)})`
       : 'Lineup optimal';
 
   const lineupPlayers = [...w.optimal_starters, ...(w.changes?.to_bench ?? [])];
@@ -304,7 +367,7 @@ export function summarizeLeague(w: MyWeekResponse): LeagueSummary {
     lineupTone,
     lineupStatus,
     attention,
-    moves: [lineupMove(w), waiverMove(w)].filter((m): m is RecommendedMove => m !== null),
+    moves: [lineup, waiverMove(w)].filter((m): m is RecommendedMove => m !== null),
     starterTeams: [...new Set(lineupPlayers.map((p) => canonTeam(p.team)).filter(Boolean))],
     roster
   };

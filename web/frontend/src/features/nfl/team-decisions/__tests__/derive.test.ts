@@ -59,6 +59,48 @@ describe('summarizeLeague', () => {
     expect(s.attention).toEqual([]);
   });
 
+  it('never presents a swap involving a player whose game has started as actionable', () => {
+    const game = (home: string, away: string, day: string, time: string): GameResult => ({
+      game_id: `${away}_${home}`,
+      season: 2026,
+      week: 16,
+      home_team: home,
+      away_team: away,
+      home_score: null,
+      away_score: null,
+      winner: null,
+      point_spread_result: null,
+      total_points: null,
+      game_date: day,
+      game_time: time
+    });
+    // Higgins (CIN, to bench) played Thursday; Wilson (NYJ) plays Sunday.
+    const games = [game('CIN', 'PIT', '2026-12-17', '20:15'), game('NYJ', 'MIA', '2026-12-20', '13:00')];
+    const now = new Date('2026-12-20T14:00:00Z');
+    const s = summarizeLeague(busyWeek(), { games, now });
+    const lineup = s.moves[0];
+    expect(lineup.id).toBe('lineup-change');
+    expect(lineup.hold).toBe(false);
+    expect(lineup.actionable).toBe(false);
+    expect(lineup.projectedChange).toBe(0);
+    expect(lineup.action).toMatch(/^Not actionable: 1 player already locked/);
+    expect(lineup.action).not.toMatch(/^Start/);
+    expect(lineup.evidence.join(' ')).toMatch(/Tee Higgins.*kicked off/);
+    expect(s.lineupStatus).not.toMatch(/\+13/);
+    expect(s.attention[0].detail).not.toMatch(/swap before lock/i);
+
+    // Before any kickoff the same change is a plain instruction.
+    const early = summarizeLeague(busyWeek(), { games, now: new Date('2026-12-17T12:00:00Z') });
+    expect(early.moves[0].actionable).toBe(true);
+    expect(early.moves[0].projectedChange).toBe(13);
+  });
+
+  it('words the waiver hold as a statement about the candidates checked', () => {
+    const hold = summarizeLeague(quietWeek()).moves[1];
+    expect(hold.action).toMatch(/none of the 1 free agent checked/i);
+    expect(hold.action).not.toMatch(/no free agent out-projects/i);
+  });
+
   it('reports a missing range as not available, not zero', () => {
     const w = busyWeek();
     w.waiver_targets[0] = { ...w.waiver_targets[0], floor: null, ceiling: null };
