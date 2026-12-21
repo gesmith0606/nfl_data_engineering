@@ -95,14 +95,23 @@ class PlayerVerdict(BaseModel):
     status: str = Field(
         ...,
         description=(
-            "'starter', 'bench', 'free_agent', 'rostered_elsewhere', "
+            "'starter', 'slot_unfilled' (in the optimal lineup only because "
+            "no healthy player can fill every slot; he is on bye or "
+            "Out/IR/PUP/NFI/Suspended/Doubtful — never a start "
+            "recommendation), 'bench', 'free_agent', 'rostered_elsewhere', "
             "'not_found', 'ambiguous' or 'unavailable'"
         ),
     )
     player_name: Optional[str] = None
     sleeper_player_id: Optional[str] = None
     position: Optional[str] = None
-    slot: Optional[str] = Field(None, description="Optimal slot when a starter")
+    slot: Optional[str] = Field(
+        None,
+        description=(
+            "Optimal slot when a starter or slot_unfilled; for a free agent, "
+            "the slot he would take in the lineup re-solved with him added"
+        ),
+    )
     currently_started: Optional[bool] = Field(
         None, description="Whether the set Sleeper lineup starts him (own roster)"
     )
@@ -112,7 +121,11 @@ class PlayerVerdict(BaseModel):
     injury_status: Optional[str] = None
     is_bye_week: bool = False
     compared_to: Optional[str] = Field(
-        None, description="Weakest optimal starter at his position"
+        None,
+        description=(
+            "Free agent who would start: the starter he displaces. Otherwise "
+            "the weakest optimal starter at his position"
+        ),
     )
     compared_points: Optional[float] = None
     explanation: str = ""

@@ -1215,7 +1215,7 @@ _WEEKLY_STAT_RENAMES: Dict[str, str] = {
 }
 
 #: Injury designations that mean the player cannot play this week.
-_OUT_STATUSES = frozenset({"OUT", "IR", "PUP", "NFI", "SUSPENDED"})
+_OUT_STATUSES = decision_svc.OUT_STATUSES
 
 
 #: ``projections_<format>_<timestamp>.parquet`` -> the format the board was published in.
@@ -1397,6 +1397,7 @@ def _to_my_week_player(row: Dict[str, Any]) -> MyWeekPlayer:
         injury_status=status_str,
         is_bye_week=is_bye,
         is_out=bool(status_str and status_str.upper() in _OUT_STATUSES),
+        roster_slot=row.get("roster_slot") or None,
     )
 
 
@@ -1464,11 +1465,18 @@ def _weekly_roster_view(
 ) -> _WeeklyRosterView:
     """Join the user's roster to a weekly board and build the optimal lineup.
 
+    Taxi and reserve players stay in ``matched`` (tagged ``roster_slot``) and
+    are listed at the end of the lineup's bench, but never enter the lineup
+    pool: they need a roster move before they can start. Same baseline as
+    ``waiver_review.build_review``.
+
     Raises:
         HTTPException 404: the user has no roster in the league.
     """
     rosters = _cached_rosters(league_id)
     roster, player_ids = _require_user_roster(rosters, user_id, league_id)
+    roster_slot = {str(p): "taxi" for p in (roster.get("taxi") or []) if p}
+    roster_slot.update({str(p): "reserve" for p in (roster.get("reserve") or []) if p})
 
     player_index = _cached_player_index()
     raw_registry = _cached_raw_registry()
@@ -1488,11 +1496,15 @@ def _weekly_roster_view(
         # registry full name instead.
         if meta.get("full_name"):
             enriched["player_name"] = meta["full_name"]
+        enriched["roster_slot"] = roster_slot.get(pid)
         matched.append(enriched)
 
     lineup = optimal_lineup(
-        matched, ctx.roster_format, roster_positions=ctx.roster_positions or None
+        [p for p in matched if not p["roster_slot"]],
+        ctx.roster_format,
+        roster_positions=ctx.roster_positions or None,
     )
+    lineup["bench"] = lineup["bench"] + [p for p in matched if p["roster_slot"]]
     return _WeeklyRosterView(
         rosters=rosters,
         roster=roster,
@@ -1723,11 +1735,16 @@ def _weekly_decision(
         [f"projection:{pid}" for pid in view.unmatched_ids],
         fallback,
     )
-    cache_key = f"decision_fa:{basis.key}"
-    free_agents = _cache_get(cache_key)
-    if free_agents is None:
+    # One entry per league/user/season/week, tagged with the basis key: a new
+    # basis (board, roster snapshot, scoring) replaces the old ranking instead
+    # of adding another entry that would live as long as the process.
+    cache_key = f"decision_fa:{league_id}:{user_id}:{ctx.use_season}:{week}"
+    cached = _cache_get(cache_key)
+    if cached is not None and cached[0] == basis.key:
+        free_agents = cached[1]
+    else:
         free_agents = _rank_weekly_free_agents(view)
-        _cache_set(cache_key, free_agents)
+        _cache_set(cache_key, (basis.key, free_agents))
     return _WeeklyDecision(basis, view, free_agents, None, None, False)
 
 
@@ -1979,6 +1996,8 @@ def league_decision(
             free_agents=[t.model_dump() for t in decision.free_agents],
             rostered_elsewhere=elsewhere,
             own_unprojected=unprojected,
+            roster_format=ctx.roster_format,
+            roster_positions=ctx.roster_positions or None,
         )
 
     return LeagueDecisionResponse(
