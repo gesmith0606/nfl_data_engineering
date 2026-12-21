@@ -1332,7 +1332,15 @@ function WaiversView({ league }: { league: ConnectedLeague }) {
       .then((d) => {
         if (cancelled) return;
         setData(d);
-        if (d.basis) updateAdvisorFocus({ league_id: league.league_id, basis: viewedBasis(d.basis) });
+        // The focus follows the answer on screen: a weekly answer carries its
+        // own week with its basis (never a historical week My Week left
+        // behind); a season-long answer clears the weekly focus.
+        const weekly = d.horizon === 'week';
+        updateAdvisorFocus({
+          league_id: league.league_id,
+          week: weekly ? (d.week ?? undefined) : undefined,
+          basis: weekly ? viewedBasis(d.basis) : undefined
+        });
       })
       .catch((err: unknown) => {
         if (!cancelled) {
