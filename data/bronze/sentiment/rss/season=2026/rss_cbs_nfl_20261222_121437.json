@@ -1,0 +1,567 @@
+{
+  "fetch_run_id": "75bbe4cc-f9b2-4e30-b257-577a33d31bb4",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-22T12:14:37.085092+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "9b31e4e9-3035-4ab5-bab0-faad419eb964",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
+      "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+      "body_text": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-22T12:02:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e85608c6-d092-48e4-a51c-a2667b3dcd80",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+      "body_text": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-22T09:00:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "4aa6dd34-c2da-4705-9913-95face683a60",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
+      "body_text": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "author": "John Breech",
+      "published_at": "2026-12-22T04:59:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "743a93f3-49bc-448d-996c-a590928515d2",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+      "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "body_text": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-22T04:55:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "6eaed687-1339-4393-8e96-67922ac60d98",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "title": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-22T04:30:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "868e1844-9839-489c-b7ae-391d11280063",
+      "url": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-22T00:55:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "14d675ff-97ce-4949-9629-9e58adb033c3",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Patriots vs. Chiefs prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Chiefs vs. Patriots on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-22T00:52:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "154a58d1-8cce-45b3-8e3d-2a2e112c1188",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-patriots-vs-chiefs-monday-night-football/",
+      "title": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Patriots vs. Chiefs, Monday Night Football",
+      "body_text": "Sign up with the latest FanDuel promo code and wager on Patriots-Chiefs NFL Week 15 MNF to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-22T00:46:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "04623403-cf89-449a-ad6b-c931795aa5dc",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-patriots-vs-chiefs-nfl-week-15-monday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Patriots vs. Chiefs NFL Week 15 Monday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Patriots vs. Chiefs MNF in NFL Week 15",
+      "author": "James Holliman",
+      "published_at": "2026-12-22T00:43:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b9295bda-33cf-46ef-9de4-d27febb2ff63",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-in-nfl-week-15/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Patriots vs. Chiefs Monday Night Football NFL Week 15",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-22T00:36:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Chiefs Monday",
+        "Night Football",
+        "New Kalshi",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "6a5edccc-9d46-4827-9422-77311ba2dc45",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-odds-picks-player-props-experts-nfl-week-15-best-bets-for-monday-night-football-battle/",
+      "title": "Patriots vs. Chiefs odds, picks, player props: Expert's NFL Week 15 best bets for Monday Night Football battle",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Chiefs host the Patriots",
+      "author": "Will Brinson",
+      "published_at": "2026-12-21T23:45:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "39de840d-0efc-4c34-90b0-ba430b8611ea",
+      "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-chiefs/",
+      "title": "Week 15 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Patriots-Chiefs",
+      "body_text": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-21T21:50:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chiefs Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "83730149-0d17-407f-b623-8e8e6598cdd2",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
+      "title": "Chiefs vs. Patriots prediction: Can Mahomes bounce back against Pats team looking for playoff spot??",
+      "body_text": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-21T21:18:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Mahomes"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ba533036-848d-428c-b8da-f44a54d6e45a",
+      "url": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+      "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
+      "body_text": "Howard's regular season debut will come nearly two full years into his NFL career",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-21T21:09:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Howard",
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0040203",
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "face2ba2-8107-4fa4-8bd9-f49df6037031",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Patriots vs. Chiefs on MNF, Kings vs. Magic and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-21T20:30:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "f69fafcc-3686-4660-b067-f6ad69ce8498",
+      "url": "https://www.cbssports.com/nfl/news/bucky-irving-doing-better-hinting-retirement-buccaneers-support-star-rb-personal-matter/",
+      "title": "Bucky Irving 'doing better' after hinting at retirement: Buccaneers support star RB through personal matter",
+      "body_text": "Irving reportedly has \"positive communication\" with the team amid a personal situation that has played out in public",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-21T19:16:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "2b2026b8-fbec-4386-9caf-1016213ed505",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency/",
+      "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
+      "body_text": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-21T23:08:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "George Pickens",
+        "Coach Brian"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "675544aa-3a18-49c9-9f78-ac290b97c6c5",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-chiefs-patriots-picks-monday-night-nfl-playoff-picture-week-15-grades/",
+      "title": "Pick Six: Chiefs-Patriots picks for Monday night, breaking down the NFL playoff picture, Week 15 grades",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 21",
+      "author": "John Breech",
+      "published_at": "2026-12-21T18:11:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "cbddef22-d696-4fcd-b157-968644975b0b",
+      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window/",
+      "title": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+      "body_text": "Adams has been sidelined with a hamstring injury since Week 6",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-21T17:42:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Davante Adams"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "ce58863f-9414-4d59-9133-37c15aa09ab7",
+      "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-jeremiah-smith-history-mahomes-playmaker-browns-shedeur-sanders/",
+      "title": "2027 NFL mock draft: Jeremiah Smith makes history, Mahomes gets a playmaker, Browns replace Shedeur Sanders",
+      "body_text": "Four different quarterbacks are selected in the first 32 picks, and Patrick Mahomes acquires a new playmaker",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-21T16:33:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Shedeur Sanders",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0040668",
+        "00-0033873"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "e7a54350-1c12-41a5-b526-e0bfbe006296",
+      "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
+      "title": "Lions' Jack Campbell out of hospital, continues to progress in recovery from neck injury",
+      "body_text": "Campbell is nearly two months removed from a frightening in-game incident",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-21T16:11:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jack Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039018"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "49a65b66-fe72-41fd-93aa-c18993b39f22",
+      "url": "https://www.cbssports.com/nfl/news/will-tommy-devito-play-vs-chiefs-patriots-monday-night-football/",
+      "title": "Will Tommy DeVito play vs. the Chiefs? Patriots QB listed as questionable ahead of 'MNF' matchup",
+      "body_text": "DeVito sustained the injury during New England's Week 14 loss to the Vikings",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-21T15:49:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Tommy",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "9069b668-f41a-4c20-a223-c23c3ec6daaa",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "body_text": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-21T23:21:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "c4b6b9ea-8f2b-48a9-9329-5ed031b38d58",
+      "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+      "title": "Titans' Carnell Tate considered week-to-week after injury vs. Indianapolis, per report",
+      "body_text": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards in Week 15, leaving Tennessee without the NFL's rookie receiving leader",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-21T15:38:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Carnell Tate",
+        "The Offensive"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "2f70582e-a8b8-4659-a845-9374b4c4bba3",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-coaching-michael-irvin-offers-to-pitch-in-personal-money-bill-belichick/",
+      "title": "Cowboys legend Michael Irvin offers to pitch in 'personal money' to hire away Bill Belichick",
+      "body_text": "The Pro Football Hall of Famer wants to bring UNC's coach to Dallas",
+      "author": "Brad Crawford",
+      "published_at": "2026-12-21T15:34:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Michael Irvin",
+        "Bill Belichick",
+        "The Pro",
+        "Football Hall"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d3f16691-9cb0-4c69-bd8a-b7513c6b6db6",
+      "url": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
+      "title": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
+      "body_text": "McCarthy didn't listen to Rodgers a month ago, but he needs to heed his advice now if the Steelers are going to turn things around",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-21T17:41:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "8786f57b-4c4b-4603-b5e0-1f9e93643138",
+      "url": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
+      "title": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
+      "body_text": "David Corenswet and Michael Shannon star in the true story of how the final pick of the 1983 draft earned Bill Parcells' trust and inspired the New York Giants",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-21T14:59:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "John Tuggle",
+        "David Corenswet",
+        "Michael Shannon",
+        "Bill Parcells",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "e41e7831-69bd-4ffc-abf3-388c99b92246",
+      "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-steelers-nfl-week-15-cfp-college-football-playoff-quarterfinal-picks/",
+      "title": "Aaron Rodgers may have been right about Steelers; CFP coaching blunders and quarterfinal picks",
+      "body_text": "Plus Adam Finkelstein's latest 2027 NBA Mock Draft",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-21T13:42:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Plus Adam",
+        "Mock Draft"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "5fe001dc-0305-412e-8171-15e9e765dadb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-buy-stock-in-cam-ward-plus-game-balls-biggest-gaffes-week-15/",
+      "title": "Cover 32: Buy all the stock in this young QB, plus game balls, biggest gaffes from Week 15",
+      "body_text": "Tyler Sullivan dives into all of the biggest items from Week 15 in the NFL, including Tetairoa McMillan's monster day and more late-game heroics from Bo Nix",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-21T13:10:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyler Sullivan",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "d3a108fe-55f5-4b46-aec8-6ec139ccf019",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-betting-lines-for-every-game-2026/",
+      "title": "NFL Week 16 early odds: Bills favored over Broncos in Christmas showdown, betting lines for every game",
+      "body_text": "The NFL's holiday slate features three Christmas Day showdowns, including a pivotal AFC matchup between the Bills and Broncos",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-21T12:34:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "cafaea81-669f-438f-9c47-e1bb12fc7216",
+      "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-25-bonus-on-snf/",
+      "title": "Lions vs. Vikings odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $25 bonus on SNF",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Lions vs. Vikings in NFL Week 15",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-21T00:46:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "917b707a-6c25-41bb-bb1b-b1572c9f12a8",
+      "url": "https://www.cbssports.com/betting/news/lions-vikings-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+      "title": "Lions vs. Vikings odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Vikings vs. Lions on Sunday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-21T00:43:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "3790d2e4-3dae-4b12-9c6f-a049a9190271",
+      "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-55-bonus/",
+      "title": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "Here are the prediction markets available at Kalshi for Lions-Vikings SNF in NFL Week 15",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-21T00:42:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "150c7424-ee5b-41d6-8cfa-5246a8eb48a3",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-for-vikings-lions-sunday-night-football-nfl-betting/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Sunday Night Football, NFL betting",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-21T00:37:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "b5f14f3d-c568-4d19-9f47-88e3d60c1707",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-for-lions-vikings-sunday-night-football-nfl-betting/",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Lions-Vikings, Sunday Night Football, NFL betting",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-21T00:26:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a5dc8ed5-b267-4340-adce-2882cc7d774c",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-vikings-lions-sunday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for NFL Week 15, Lions vs. Vikings Sunday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Lions vs. Vikings showdown on Sunday Night Football in NFL Week 15",
+      "author": "James Holliman",
+      "published_at": "2026-12-21T00:20:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Vikings Sunday",
+        "Night Football",
+        "New Kalshi",
+        "North Lions",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    }
+  ]
+}

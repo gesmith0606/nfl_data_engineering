@@ -1,0 +1,86 @@
+{
+  "fetch_run_id": "75bbe4cc-f9b2-4e30-b257-577a33d31bb4",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-22T12:14:37.242030+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654663",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "title": "Tommy DeVito: Leads momentous comeback win",
+      "body_text": "DeVito completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions while rushing twice for two yards in the Patriots' 23-20 win over the Chiefs on Monday night. He also lost a fumble.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-21T09:31:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654661",
+      "url": "https://www.rotowire.com//football/player/rashee-rice-16963",
+      "title": "Rashee Rice: Minimal yardage on two catches",
+      "body_text": "Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-21T09:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Rashee Rice"
+      ],
+      "resolved_player_ids": [
+        "00-0039067"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654659",
+      "url": "https://www.rotowire.com//football/player/patrick-mahomes-11839",
+      "title": "Patrick Mahomes: Stymied by Patriots in loss",
+      "body_text": "Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-21T09:16:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654658",
+      "url": "https://www.rotowire.com//football/player/josh-downs-16689",
+      "title": "Josh Downs: Mostly quiet in Week 15",
+      "body_text": "Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-21T09:11:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Josh Downs"
+      ],
+      "resolved_player_ids": [
+        "00-0038997"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654656",
+      "url": "https://www.rotowire.com//football/player/travis-kelce-8783",
+      "title": "Travis Kelce: Paces pass catchers in loss",
+      "body_text": "Kelce secured five of eight targets for 62 yards in the Chiefs' 23-20 loss to the Patriots on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-21T09:04:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Travis Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    }
+  ]
+}

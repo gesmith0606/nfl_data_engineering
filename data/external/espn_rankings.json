@@ -1,6 +1,6 @@
 {
   "source": "espn",
-  "fetched_at": "2026-12-21T12:15:08.299877+00:00",
+  "fetched_at": "2026-12-22T12:15:07.816683+00:00",
   "players": [
     {
       "rank": 1,
@@ -10,46 +10,46 @@
       "external_rank": 1
     },
     {
-      "rank": 5,
+      "rank": 3,
       "player_name": "Christian McCaffrey",
       "position": "RB",
       "team": "25",
+      "external_rank": 3
+    },
+    {
+      "rank": 5,
+      "player_name": "Kenneth Walker III",
+      "position": "RB",
+      "team": "12",
       "external_rank": 5
     },
     {
       "rank": 8,
-      "player_name": "James Cook III",
-      "position": "RB",
-      "team": "2",
+      "player_name": "Trey McBride",
+      "position": "WR",
+      "team": "22",
       "external_rank": 8
     },
     {
       "rank": 9,
-      "player_name": "Bijan Robinson",
-      "position": "RB",
-      "team": "1",
+      "player_name": "Brock Bowers",
+      "position": "WR",
+      "team": "13",
       "external_rank": 9
     },
     {
       "rank": 10,
-      "player_name": "Kenneth Walker III",
+      "player_name": "Bijan Robinson",
       "position": "RB",
-      "team": "12",
+      "team": "1",
       "external_rank": 10
     },
     {
-      "rank": 12,
-      "player_name": "Trey McBride",
-      "position": "WR",
-      "team": "22",
-      "external_rank": 12
-    },
-    {
-      "rank": 13,
-      "player_name": "Brock Bowers",
-      "position": "WR",
-      "team": "13",
-      "external_rank": 13
+      "rank": 11,
+      "player_name": "James Cook III",
+      "position": "RB",
+      "team": "2",
+      "external_rank": 11
     },
     {
       "rank": 14,
@@ -66,11 +66,11 @@
       "external_rank": 16
     },
     {
-      "rank": 18,
+      "rank": 17,
       "player_name": "Chuba Hubbard",
       "position": "RB",
       "team": "29",
-      "external_rank": 18
+      "external_rank": 17
     },
     {
       "rank": 21,
@@ -129,17 +129,17 @@
       "external_rank": 38
     },
     {
-      "rank": 39,
-      "player_name": "Bucky Irving",
-      "position": "RB",
-      "team": "27",
-      "external_rank": 39
-    },
-    {
-      "rank": 41,
+      "rank": 40,
       "player_name": "Travis Kelce",
       "position": "WR",
       "team": "12",
+      "external_rank": 40
+    },
+    {
+      "rank": 41,
+      "player_name": "Bucky Irving",
+      "position": "RB",
+      "team": "27",
       "external_rank": 41
     },
     {
@@ -206,11 +206,11 @@
       "external_rank": 53
     },
     {
-      "rank": 57,
+      "rank": 58,
       "player_name": "Zach Charbonnet",
       "position": "RB",
       "team": "26",
-      "external_rank": 57
+      "external_rank": 58
     },
     {
       "rank": 60,
@@ -451,11 +451,11 @@
       "external_rank": 130
     },
     {
-      "rank": 132,
+      "rank": 131,
       "player_name": "Pat Freiermuth",
       "position": "WR",
       "team": "23",
-      "external_rank": 132
+      "external_rank": 131
     },
     {
       "rank": 135,
@@ -472,11 +472,11 @@
       "external_rank": 137
     },
     {
-      "rank": 138,
+      "rank": 139,
       "player_name": "TreVeyon Henderson",
       "position": "RB",
       "team": "17",
-      "external_rank": 138
+      "external_rank": 139
     },
     {
       "rank": 140,
@@ -535,11 +535,11 @@
       "external_rank": 160
     },
     {
-      "rank": 167,
+      "rank": 166,
       "player_name": "Samaje Perine",
       "position": "RB",
       "team": "4",
-      "external_rank": 167
+      "external_rank": 166
     },
     {
       "rank": 168,
@@ -662,16 +662,16 @@
     },
     {
       "rank": 206,
-      "player_name": "Kenyon Sadiq",
-      "position": "WR",
-      "team": "20",
+      "player_name": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "13",
       "external_rank": 206
     },
     {
       "rank": 207,
-      "player_name": "Mike Washington Jr.",
-      "position": "RB",
-      "team": "13",
+      "player_name": "Kenyon Sadiq",
+      "position": "WR",
+      "team": "20",
       "external_rank": 207
     },
     {
@@ -837,23 +837,23 @@
     },
     {
       "rank": 261,
-      "player_name": "Roschon Johnson",
-      "position": "RB",
-      "team": "3",
+      "player_name": "Evan Engram",
+      "position": "WR",
+      "team": "7",
       "external_rank": 261
     },
     {
       "rank": 262,
-      "player_name": "Ray Davis",
+      "player_name": "Roschon Johnson",
       "position": "RB",
-      "team": "2",
+      "team": "3",
       "external_rank": 262
     },
     {
       "rank": 263,
-      "player_name": "Evan Engram",
-      "position": "WR",
-      "team": "7",
+      "player_name": "Ray Davis",
+      "position": "RB",
+      "team": "2",
       "external_rank": 263
     },
     {
@@ -865,16 +865,16 @@
     },
     {
       "rank": 266,
-      "player_name": "Kaytron Allen",
-      "position": "RB",
-      "team": "15",
+      "player_name": "Gunnar Helm",
+      "position": "WR",
+      "team": "10",
       "external_rank": 266
     },
     {
       "rank": 267,
-      "player_name": "Gunnar Helm",
-      "position": "WR",
-      "team": "10",
+      "player_name": "Kaytron Allen",
+      "position": "RB",
+      "team": "15",
       "external_rank": 267
     },
     {

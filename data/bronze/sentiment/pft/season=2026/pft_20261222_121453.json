@@ -1,0 +1,584 @@
+{
+  "fetch_run_id": "b511505c-9704-4f9f-9ffe-7bbe03be1ec2",
+  "source": "pft",
+  "fetched_at": "2026-12-22T12:14:53.310950+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
+      "permalink": "",
+      "title": "Big hit on Patrick Mahomes gave Chiefs a last-ditch field-goal attampt",
+      "body_text": "After the Patriots took a late lead over the Chiefs on Monday night, Kansas City had a chance (but not much of one) to get the ball in range for a field goal that would have forced overtime.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-22T11:39:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Kansas City"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-monday-nights-biggest-moments-tommy-devito-made-plays-and-patrick-mahomes-did-not",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-monday-nights-biggest-moments-tommy-devito-made-plays-and-patrick-mahomes-did-not",
+      "permalink": "",
+      "title": "In Monday night's biggest moments, Tommy DeVito made plays and Patrick Mahomes did not",
+      "body_text": "Mahomes went 13-for-27 for 109 yards and no touchdowns. Devito went 23-for-36 for 255 yards, with two touchdowns.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-22T09:58:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "In Monday",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "permalink": "",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-22T05:31:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-tommy-devito-patriots-pull-out-dramatic-23-20-win-over-chiefs",
+      "permalink": "",
+      "title": "Monday Night Football: Tommy DeVito, Patriots pull out dramatic 23-20 win over Chiefs",
+      "body_text": "The quarterback threw a 9-yard touchdown pass to Hunter Henry with 8 seconds remaining for the game-winner.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T04:38:04+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday Night",
+        "Chiefs The",
+        "Hunter Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0033090"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-de-felix-anudike-uzomah-leaves-with-arm-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-de-felix-anudike-uzomah-leaves-with-arm-injury",
+      "permalink": "",
+      "title": "Chiefs DE Felix Anudike-Uzomah leaves with elbow injury",
+      "body_text": "Chiefs defensive end Felix Anudike-Uzomah left the game in the fourth quarter in obvious pain.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T04:03:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Felix Anudike"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-kenneth-walker-leads-chiefs-to-14-13-lead-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-kenneth-walker-leads-chiefs-to-14-13-lead-at-halftime",
+      "permalink": "",
+      "title": "Monday Night Football: Kenneth Walker has Chiefs leading 14-13 at halftime",
+      "body_text": "The Patriots outplayed the Chiefs in the first half, but had a late TD called back by offensive PI.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T02:49:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday Night",
+        "Kenneth Walker",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [
+        "00-0038134"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-take-their-first-lead-on-kenneth-walkers-second-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-take-their-first-lead-on-kenneth-walkers-second-td",
+      "permalink": "",
+      "title": "Chiefs take their first lead on Kenneth Walker's second TD",
+      "body_text": "Kenneth Walker scored his 10th rushing touchdown of the season, a career high.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T02:10:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kenneth Walker"
+      ],
+      "resolved_player_ids": [
+        "00-0038134"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-tops-1-000-yards-scores-tying-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kenneth-walker-tops-1-000-yards-scores-tying-td",
+      "permalink": "",
+      "title": "Kenneth Walker tops 1,000 yards, scores tying TD",
+      "body_text": "Walker is the team's first 1,000-yard rusher since Kareem Hunt in 2017, the year before Patrick Mahomes became the full-time starter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T01:50:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kenneth Walker",
+        "Kareem Hunt",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0038134",
+        "00-0033923",
+        "00-0033873"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+      "permalink": "",
+      "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+      "body_text": "The Steelers may be without quarterback Mason Rudolph for a while.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-22T01:39:25+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mason Rudolph",
+        "The Steelers"
+      ],
+      "resolved_player_ids": [
+        "00-0034771"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-early-7-0-lead-on-chiefs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-take-early-7-0-lead-on-chiefs",
+      "permalink": "",
+      "title": "Patriots take early 7-0 lead on Chiefs",
+      "body_text": "The game got off on the wrong foot for the Patriots as kicker Andy Borregales booted the opening kickoff out of bounds.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T01:32:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chiefs The",
+        "Andy Borregales"
+      ],
+      "resolved_player_ids": [
+        "00-0040200"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-estimate-cb-derek-stingley-de-will-anderson-jr-as-limited-practice-participants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-estimate-cb-derek-stingley-de-will-anderson-jr-as-limited-practice-participants",
+      "permalink": "",
+      "title": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
+      "body_text": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o and cornerback Derek Stingley Jr.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T01:17:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derek Stingley",
+        "Will Anderson Jr",
+        "The Texans",
+        "Derek Stingley Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0037237",
+        "00-0039108"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rb-saquon-barkley-dt-jalen-carter-estimated-as-non-participants-monday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rb-saquon-barkley-dt-jalen-carter-estimated-as-non-participants-monday",
+      "permalink": "",
+      "title": "Eagles RB Saquon Barkley, DT Jalen Carter estimated as non-participants Monday",
+      "body_text": "Eagles running back Saquon Barkley left Saturday's loss to the Seahawks with a stinger.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T00:24:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Saquon Barkley",
+        "Jalen Carter",
+        "Monday Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0034844",
+        "00-0038386"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs",
+      "permalink": "",
+      "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+      "body_text": "Tommy DeVito's chest injury had him questionable for Monday Night Football against the Chiefs.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T23:58:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday Night",
+        "Chiefs Tommy"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-at-qb-for-cardinals-if-carson-beck-remains-out",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-at-qb-for-cardinals-if-carson-beck-remains-out",
+      "permalink": "",
+      "title": "Kedon Slovis to start at QB for Cardinals if Carson Beck remains out",
+      "body_text": "The Cardinals could be on to their fifth starting quarterback of the season when they face the Eagles in Week 13.",
+      "author": "Josh Alper",
+      "published_at": "2026-11-30T21:47:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kedon Slovis",
+        "Carson Beck",
+        "The Cardinals"
+      ],
+      "resolved_player_ids": [
+        "00-0039577"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-on-calls-for-his-firing-it-comes-with-the-territory-and-i-get-it",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-on-calls-for-his-firing-it-comes-with-the-territory-and-i-get-it",
+      "permalink": "",
+      "title": "DeMeco Ryans on calls for his firing: It comes with the territory, and I get it",
+      "body_text": "The Texans will miss the playoffs for the first time in DeMeco Ryans' four seasons.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T23:27:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
+      "permalink": "",
+      "title": "Dave Canales: No thought to resting starters now, will look at whole scenario each week",
+      "body_text": "The Panthers are NFC South champions for the second straight season, but this year's divisional crown came a few weeks earlier than the first one.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T23:06:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dave Canales",
+        "The Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-wr-rashod-bateman-indicted-in-georgia-domestic-violence-case",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-wr-rashod-bateman-indicted-in-georgia-domestic-violence-case",
+      "permalink": "",
+      "title": "Ravens WR Rashod Bateman indicted in Georgia domestic violence case",
+      "body_text": "A Georgia grand jury indicted Ravens wide receiver Rashod Bateman in a domestic violence case last Friday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T22:12:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rashod Bateman"
+      ],
+      "resolved_player_ids": [
+        "00-0036550"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-designate-rookie-julian-neal-to-return-from-ir",
+      "permalink": "",
+      "title": "Seahawks designate rookie Julian Neal to return from IR",
+      "body_text": "The Seahawks designated rookie cornerback Julian Neal to return from injured reserve on Monday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T22:49:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Julian Neal",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-brandon-aubrey-unfortunately-this-is-not-a-perfect-business",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-brandon-aubrey-unfortunately-this-is-not-a-perfect-business",
+      "permalink": "",
+      "title": "Brian Schottenheimer on Brandon Aubrey: \"Unfortunately, this is not a perfect business\"",
+      "body_text": "Cowboys kicker Brandon Aubrey is struggling through the worst season of his career, and he missed another extra point on Sunday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-21T22:46:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Brandon Aubrey"
+      ],
+      "resolved_player_ids": [
+        "00-0037692"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-george-pickens-violation-of-team-rules-will-factor-into-offseason-decision",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-george-pickens-violation-of-team-rules-will-factor-into-offseason-decision",
+      "permalink": "",
+      "title": "Stephen Jones: George Pickens' violation of team rules will factor into offseason decision",
+      "body_text": "Cowboys wide receiver George Pickens didn't play the first series Sunday as punishment for not meeting team requirements last week.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T22:27:38+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Stephen Jones",
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037551",
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-s-ty-benefield-declares-for-the-nfl-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-s-ty-benefield-declares-for-the-nfl-draft",
+      "permalink": "",
+      "title": "LSU S Ty Benefield declares for the NFL Draft",
+      "body_text": "Safety Ty Benefield is leaving LSU for the NFL.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T22:26:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ty Benefield",
+        "Draft Safety"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-coach-kevin-oconnell-isnt-thinking-about-giving-up-play-calling",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-coach-kevin-oconnell-isnt-thinking-about-giving-up-play-calling",
+      "permalink": "",
+      "title": "Vikings coach Kevin O'Connell isn't thinking about giving up play-calling",
+      "body_text": "The ongoing struggles of the Vikings' offense have caused some to wonder whether coach Kevin O'Connell should consider relinquishing play-calling duties.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-21T22:23:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-will-stick-with-baker-mayfield-as-their-starter-for-now",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-will-stick-with-baker-mayfield-as-their-starter-for-now",
+      "permalink": "",
+      "title": "Buccaneers will \"stick with\" Baker Mayfield as their starter for now",
+      "body_text": "The Buccaneers were eliminated from playoff contention with their 32-20 loss to the Saints.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T22:09:45+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Baker Mayfield",
+        "The Buccaneers"
+      ],
+      "resolved_player_ids": [
+        "00-0034855"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-first-round-rookie-ot-caleb-lomu-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-first-round-rookie-ot-caleb-lomu-on-ir",
+      "permalink": "",
+      "title": "Patriots place first-round rookie OT Caleb Lomu on IR",
+      "body_text": "The Patriots placed rookie offensive tackle Caleb Lomu on injured reserve Monday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-21T21:57:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Caleb Lomu",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-doesnt-believe-there-was-a-lack-of-urgency-late-in-sundays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-doesnt-believe-there-was-a-lack-of-urgency-late-in-sundays-game",
+      "permalink": "",
+      "title": "Mike McCarthy doesn't believe there was a lack of urgency late in Sunday's game",
+      "body_text": "Many, including former Steelers coach Mike Tomlin, noticed a pronounced lack of urgency in the calling of plays late in Sunday's tie with the Ravens.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-21T21:53:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Tomlin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-k-drew-stevens-on-ir-claim-riley-patterson-off-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-k-drew-stevens-on-ir-claim-riley-patterson-off-waivers",
+      "permalink": "",
+      "title": "Commanders put K Drew Stevens on IR, claim Riley Patterson off waivers",
+      "body_text": "Commanders head coach Dan Quinn told reporters on Monday that kicker Drew Stevens would not play in Week 16 due to a hamstring injury and the team brought Stevens's season to an end a short time later.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T21:53:27+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Drew Stevens",
+        "Riley Patterson",
+        "Dan Quinn"
+      ],
+      "resolved_player_ids": [
+        "00-0036816"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-browns-rib-injury-will-not-keep-him-out-long-term",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-browns-rib-injury-will-not-keep-him-out-long-term",
+      "permalink": "",
+      "title": "Dan Campbell: Amon-Ra St. Brown's rib injury will not keep him out long-term",
+      "body_text": "There is some positive news on the injury front for Lions receiver Amon-Ra St.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T21:50:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad",
+      "permalink": "",
+      "title": "Bears sign C.J. Gardner-Johnson to practice squad",
+      "body_text": "C.J.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-21T21:42:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-activate-cb-ljarius-sneed-off-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-activate-cb-ljarius-sneed-off-injured-reserve",
+      "permalink": "",
+      "title": "Chiefs activate CB L'Jarius Sneed off injured reserve",
+      "body_text": "The Chiefs will have one of their veteran defenders back for Monday night's game against the Patriots.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-21T21:32:08+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jarius Sneed",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leaky-roof-lets-rain-on-fans-at-jaguars-texans-game-in-houston",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leaky-roof-lets-rain-on-fans-at-jaguars-texans-game-in-houston",
+      "permalink": "",
+      "title": "Leaky roof lets rain on fans at Jaguars-Texans game in Houston",
+      "body_text": "When it rains, it leaks.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-21T21:27:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Houston When"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    }
+  ]
+}
