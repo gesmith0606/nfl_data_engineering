@@ -2,6 +2,18 @@
 
 Published board vs Sleeper (consensus) vs trailing-3-game average, matched player-weeks (played, consensus >= 5, on our board). Gap = ours - Sleeper MAE (positive = we are worse).
 
+Week 8, 9, 10, 12, 14: no published board - excluded from every number below.
+
+- Week 8: no board file
+- Week 9: no board file
+- Week 10: no board file
+- Week 12: no board file
+- Week 14: no board file
+
+Week 16: not graded yet - excluded from every number below.
+
+- Week 16: no results yet
+
 Kickoff cutoff: each player is graded on the last board and the last Sleeper snapshot captured before his own kickoff (board = filename timestamp, UTC; Sleeper = `projected_at`; kickoffs = schedule ET -> UTC).
 
 Excluded player-weeks (not graded on a later file): 22 - no board before kickoff: 22. Listed in `scorecard_excluded*.csv`; capture times of every graded row in `scorecard_player_weeks*.csv`.
@@ -10,11 +22,11 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 
 | Pos | n elig | missing | fallback | n | MAE ours | MAE Sleeper | MAE t3 | gap | gap (no fallback) | gap (miss=0) | rho ours | rho Sleeper | rho t3 | band cov | SD ratio |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | 255 | 6 | 3 | 249 | 6.30 | 5.89 | 6.86 | +0.411 | +0.424 | +0.615 | 0.215 | 0.356 | 0.181 | 0.67 | 1.20 |
-| RB | 393 | 13 | 1 | 380 | 5.54 | 5.24 | 6.04 | +0.299 | +0.299 | +0.486 | 0.494 | 0.541 | 0.444 | 0.53 | 1.08 |
-| WR | 550 | 15 | 5 | 535 | 5.32 | 5.23 | 5.64 | +0.089 | +0.082 | +0.244 | 0.355 | 0.398 | 0.322 | 0.47 | 0.86 |
-| TE | 230 | 5 | 1 | 225 | 4.86 | 4.71 | 5.35 | +0.156 | +0.157 | +0.259 | 0.245 | 0.254 | 0.136 | 0.46 | 1.41 |
-| ALL | 1428 | 39 | 10 | 1389 | 5.48 | 5.27 | 5.92 | +0.215 | +0.215 | +0.379 | 0.327 | 0.387 | 0.271 | 0.52 | 1.02 |
+| QB | 287 | 7 | 4 | 280 | 6.39 | 5.94 | 6.82 | +0.446 | +0.461 | +0.595 | 0.212 | 0.357 | 0.203 | 0.66 | 1.17 |
+| RB | 442 | 14 | 2 | 428 | 5.51 | 5.15 | 5.95 | +0.364 | +0.367 | +0.526 | 0.484 | 0.543 | 0.440 | 0.57 | 1.07 |
+| WR | 621 | 15 | 6 | 606 | 5.34 | 5.25 | 5.73 | +0.088 | +0.080 | +0.225 | 0.345 | 0.388 | 0.302 | 0.50 | 0.86 |
+| TE | 258 | 5 | 1 | 253 | 4.77 | 4.60 | 5.19 | +0.167 | +0.168 | +0.259 | 0.254 | 0.261 | 0.160 | 0.50 | 1.36 |
+| ALL | 1608 | 41 | 13 | 1567 | 5.48 | 5.24 | 5.90 | +0.240 | +0.240 | +0.379 | 0.324 | 0.387 | 0.276 | 0.55 | 1.01 |
 
 ## By week (all positions)
 
@@ -29,6 +41,7 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 7 | 141 | 1 | 0 | 5.23 | 5.09 | 5.24 | +0.146 | +0.146 | +0.228 |
 | 11 | 148 | 4 | 4 | 4.72 | 4.52 | 5.48 | +0.199 | +0.181 | +0.361 |
 | 13 | 157 | 3 | 6 | 5.76 | 5.20 | 6.34 | +0.552 | +0.580 | +0.636 |
+| 15 | 180 | 2 | 3 | 5.49 | 5.06 | 5.74 | +0.435 | +0.442 | +0.379 |
 
 ## Week x position
 
@@ -70,6 +83,10 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 13 | RB | 41 | 2 | 5.21 | 3.80 | 6.59 | +0.72 | 0.367 | 0.600 |
 | 13 | WR | 61 | 1 | 5.68 | 5.86 | 5.93 | -0.18 | 0.379 | 0.391 |
 | 13 | TE | 24 | 0 | 4.92 | 4.17 | 3.64 | +0.88 | 0.257 | 0.564 |
+| 15 | QB | 31 | 1 | 7.11 | 6.39 | 6.46 | -0.89 | 0.185 | 0.366 |
+| 15 | RB | 48 | 1 | 5.29 | 4.41 | 5.29 | -0.54 | 0.392 | 0.563 |
+| 15 | WR | 71 | 0 | 5.51 | 5.43 | 6.44 | +0.08 | 0.255 | 0.291 |
+| 15 | TE | 28 | 0 | 4.00 | 3.74 | 3.93 | +1.37 | 0.336 | 0.319 |
 
 ## Graded rows by projection_source
 
@@ -84,5 +101,6 @@ Excluded player-weeks (not graded on a later file): 22 - no board before kickoff
 | 7 | 0 | 0 | 140 |
 | 11 | 4 | 0 | 140 |
 | 13 | 6 | 19 | 129 |
+| 15 | 3 | 24 | 151 |
 
 Definitions: MAE/bias pool matched rows. rho = mean of within (week, position) Spearman, groups of >= 10 (`src/consensus_metrics.py`). `gap (miss=0)` scores eligible players with no board row as 0. `consensus_fallback` rows carry Sleeper's own number, so `gap` flatters us by their share; `gap (no fallback)` drops them from both sides. band cov = share with floor <= actual <= ceiling. SD ratio = SD(ours)/SD(Sleeper) on matched rows. t3 columns skip players with no prior game (n_t3 in the CSV).

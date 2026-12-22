@@ -1,0 +1,337 @@
+{
+  "season": 2026,
+  "week": 15,
+  "scoring": "half_ppr",
+  "generated_at": "2026-12-22T09:18:35Z",
+  "kickoff_cutoff": {
+    "n_excluded": 0,
+    "by_reason": {},
+    "players": []
+  },
+  "fantasy": {
+    "status": "ok",
+    "reason": "",
+    "week_table": [
+      {
+        "pos": "QB",
+        "n": 31,
+        "our_mae": 7.109032258064517,
+        "con_mae": 6.386129032258066,
+        "mae_gap": 0.7229032258064514,
+        "our_spearman": 0.18548387096774197,
+        "con_spearman": 0.36596431277826813,
+        "spearman_gap": -0.18048044181052617,
+        "our_topn": 0.4166666666666667,
+        "con_topn": 0.5
+      },
+      {
+        "pos": "RB",
+        "n": 48,
+        "our_mae": 5.288749999999999,
+        "con_mae": 4.405625,
+        "mae_gap": 0.8831249999999997,
+        "our_spearman": 0.3915533492881764,
+        "con_spearman": 0.5630920410600657,
+        "spearman_gap": -0.1715386917718893,
+        "our_topn": 0.6666666666666666,
+        "con_topn": 0.7083333333333334
+      },
+      {
+        "pos": "WR",
+        "n": 71,
+        "our_mae": 5.509718309859154,
+        "con_mae": 5.432957746478873,
+        "mae_gap": 0.07676056338028037,
+        "our_spearman": 0.25464792427559163,
+        "con_spearman": 0.29095911152821996,
+        "spearman_gap": -0.03631118725262833,
+        "our_topn": 0.5,
+        "con_topn": 0.5416666666666666
+      },
+      {
+        "pos": "TE",
+        "n": 28,
+        "our_mae": 3.9996428571428573,
+        "con_mae": 3.741785714285714,
+        "mae_gap": 0.25785714285714345,
+        "our_spearman": 0.33588832356263704,
+        "con_spearman": 0.3194634666647086,
+        "spearman_gap": 0.01642485689792844,
+        "our_topn": 0.5833333333333334,
+        "con_topn": 0.6666666666666666
+      },
+      {
+        "pos": "OVERALL",
+        "n": 178,
+        "our_mae": 5.491123595505618,
+        "con_mae": 5.055898876404495,
+        "mae_gap": 0.43522471910112337,
+        "our_spearman": null,
+        "con_spearman": null,
+        "spearman_gap": null,
+        "our_topn": null,
+        "con_topn": null
+      }
+    ],
+    "n_matched": 308,
+    "n_after_filter": 178,
+    "match_rate": 0.9685534591194969,
+    "scoring": "half_ppr"
+  },
+  "cumulative": {
+    "status": "ok",
+    "reason": "",
+    "cumulative_table": [
+      {
+        "pos": "QB",
+        "n": 224,
+        "our_mae": 6.151919642857144,
+        "con_mae": 5.654196428571429,
+        "mae_gap": 0.4977232142857151,
+        "our_spearman": 0.21403729396640564,
+        "con_spearman": 0.37361502205960984,
+        "spearman_gap": -0.1595777280932042,
+        "our_topn": 0.46875,
+        "con_topn": 0.5833333333333333,
+        "weeks_completed": 8,
+        "aplus_gate_fantasy": false,
+        "season": 2026
+      },
+      {
+        "pos": "RB",
+        "n": 342,
+        "our_mae": 5.497836257309941,
+        "con_mae": 5.0928362573099415,
+        "mae_gap": 0.40499999999999936,
+        "our_spearman": 0.46689882593514,
+        "con_spearman": 0.5223000384717682,
+        "spearman_gap": -0.05540121253662822,
+        "our_topn": 0.71875,
+        "con_topn": 0.7135416666666667,
+        "weeks_completed": 8,
+        "aplus_gate_fantasy": false,
+        "season": 2026
+      },
+      {
+        "pos": "WR",
+        "n": 477,
+        "our_mae": 5.261320754716981,
+        "con_mae": 5.2000838574423485,
+        "mae_gap": 0.06123689727463244,
+        "our_spearman": 0.36575951996942635,
+        "con_spearman": 0.3876804846885904,
+        "spearman_gap": -0.02192096471916405,
+        "our_topn": 0.5989583333333333,
+        "con_topn": 0.5833333333333334,
+        "weeks_completed": 8,
+        "aplus_gate_fantasy": false,
+        "season": 2026
+      },
+      {
+        "pos": "TE",
+        "n": 206,
+        "our_mae": 4.605048543689319,
+        "con_mae": 4.430145631067962,
+        "mae_gap": 0.1749029126213575,
+        "our_spearman": 0.29681072510995693,
+        "con_spearman": 0.30946428366549084,
+        "spearman_gap": -0.012653558555533906,
+        "our_topn": 0.5833333333333334,
+        "con_topn": 0.5729166666666667,
+        "weeks_completed": 8,
+        "aplus_gate_fantasy": false,
+        "season": 2026
+      },
+      {
+        "pos": "OVERALL",
+        "n": 1249,
+        "our_mae": 5.3775660528422735,
+        "con_mae": 5.125172137710169,
+        "mae_gap": 0.25239391513210485,
+        "our_spearman": null,
+        "con_spearman": null,
+        "spearman_gap": null,
+        "our_topn": null,
+        "con_topn": null,
+        "weeks_completed": 8,
+        "aplus_gate_fantasy": false,
+        "season": 2026
+      }
+    ],
+    "weeks_loaded": 8,
+    "n_excluded": 0
+  },
+  "spread": {
+    "status": "ok",
+    "reason": "",
+    "n": 16,
+    "mean_capture": -0.53125,
+    "median_capture": 0.0,
+    "pct_captured": 0.4375,
+    "std_capture": 2.3271495439700476,
+    "tier_breakdown": [
+      {
+        "tier": "low",
+        "n": 11,
+        "mean_capture": -0.7272727272727273,
+        "pct_captured": 0.45454545454545453
+      },
+      {
+        "tier": "medium",
+        "n": 4,
+        "mean_capture": -0.125,
+        "pct_captured": 0.5
+      },
+      {
+        "tier": "high",
+        "n": 1,
+        "mean_capture": 0.0,
+        "pct_captured": 0.0
+      }
+    ],
+    "gate_status": "accumulating",
+    "aplus_gate": false,
+    "kill_criterion": false
+  },
+  "ordinal": {
+    "status": "ok",
+    "reason": "",
+    "week_table": [
+      {
+        "position": "QB",
+        "source": "ours",
+        "accuracy_gap": 9.033846153846154,
+        "n": 26
+      },
+      {
+        "position": "QB",
+        "source": "sleeper",
+        "accuracy_gap": 7.607200000000001,
+        "n": 25
+      },
+      {
+        "position": "RB",
+        "source": "ours",
+        "accuracy_gap": 5.199999999999999,
+        "n": 49
+      },
+      {
+        "position": "RB",
+        "source": "sleeper",
+        "accuracy_gap": 4.572916666666667,
+        "n": 48
+      },
+      {
+        "position": "TE",
+        "source": "ours",
+        "accuracy_gap": 6.322727272727272,
+        "n": 22
+      },
+      {
+        "position": "TE",
+        "source": "sleeper",
+        "accuracy_gap": 6.55,
+        "n": 22
+      },
+      {
+        "position": "WR",
+        "source": "ours",
+        "accuracy_gap": 7.517142857142858,
+        "n": 70
+      },
+      {
+        "position": "WR",
+        "source": "sleeper",
+        "accuracy_gap": 7.508823529411765,
+        "n": 68
+      }
+    ],
+    "sources_present": [
+      "ours",
+      "sleeper"
+    ],
+    "sources_missing": [
+      "espn",
+      "yahoo_proxy_fp"
+    ]
+  },
+  "cumulative_ordinal": {
+    "status": "ok",
+    "reason": "",
+    "cumulative_ordinal_table": [
+      {
+        "position": "QB",
+        "source": "ours",
+        "accuracy_gap": 7.747855958303719,
+        "n": 201
+      },
+      {
+        "position": "QB",
+        "source": "sleeper",
+        "accuracy_gap": 6.906120377084844,
+        "n": 197
+      },
+      {
+        "position": "QB",
+        "source": "yahoo_proxy_fp",
+        "accuracy_gap": 10.640581632653062,
+        "n": 245
+      },
+      {
+        "position": "RB",
+        "source": "ours",
+        "accuracy_gap": 6.196980179506357,
+        "n": 382
+      },
+      {
+        "position": "RB",
+        "source": "sleeper",
+        "accuracy_gap": 5.784701912260967,
+        "n": 381
+      },
+      {
+        "position": "RB",
+        "source": "yahoo_proxy_fp",
+        "accuracy_gap": 16.11373820754717,
+        "n": 636
+      },
+      {
+        "position": "TE",
+        "source": "ours",
+        "accuracy_gap": 7.140555555555555,
+        "n": 180
+      },
+      {
+        "position": "TE",
+        "source": "sleeper",
+        "accuracy_gap": 6.88540502793296,
+        "n": 179
+      },
+      {
+        "position": "TE",
+        "source": "yahoo_proxy_fp",
+        "accuracy_gap": 10.75719827586207,
+        "n": 580
+      },
+      {
+        "position": "WR",
+        "source": "ours",
+        "accuracy_gap": 6.792895502645503,
+        "n": 540
+      },
+      {
+        "position": "WR",
+        "source": "sleeper",
+        "accuracy_gap": 6.627429906542057,
+        "n": 535
+      },
+      {
+        "position": "WR",
+        "source": "yahoo_proxy_fp",
+        "accuracy_gap": 16.826036057692306,
+        "n": 1040
+      }
+    ],
+    "weeks_loaded": 8
+  }
+}

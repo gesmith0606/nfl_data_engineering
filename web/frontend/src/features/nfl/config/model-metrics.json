@@ -118,7 +118,7 @@
   },
   "live2026": {
     "source": "output/grading/season=2026/scorecard.csv",
-    "weeks": "1–7, 11, 13",
+    "weeks": "1–7, 11, 13, 15",
     "weeks_covered": [
       1,
       2,
@@ -128,73 +128,124 @@
       6,
       7,
       11,
-      13
+      13,
+      15
     ],
-    "ourMae": 5.474,
-    "sleeperMae": 5.2768,
-    "trailing3Mae": 5.9507,
-    "gap": 0.1972,
+    "ourMae": 5.4818,
+    "sleeperMae": 5.2417,
+    "trailing3Mae": 5.8993,
+    "gap": 0.2401,
     "overall": {
-      "n": 1411,
-      "ourMae": 5.474,
-      "sleeperMae": 5.2768,
-      "trailing3Mae": 5.9507,
-      "gap": 0.1972,
-      "rhoOurs": 0.327,
-      "rhoSleeper": 0.384,
-      "bandCoverage": 0.52
+      "n": 1567,
+      "ourMae": 5.4818,
+      "sleeperMae": 5.2417,
+      "trailing3Mae": 5.8993,
+      "gap": 0.2401,
+      "rhoOurs": 0.324,
+      "rhoSleeper": 0.387,
+      "bandCoverage": 0.55
     },
     "positions": [
       {
         "position": "QB",
-        "n": 252,
-        "ourMae": 6.3536,
-        "sleeperMae": 5.9677,
-        "trailing3Mae": 6.9543,
-        "gap": 0.3858,
-        "rhoOurs": 0.204,
-        "rhoSleeper": 0.34,
-        "bandCoverage": 0.667
+        "n": 280,
+        "ourMae": 6.3862,
+        "sleeperMae": 5.9406,
+        "trailing3Mae": 6.8177,
+        "gap": 0.4456,
+        "rhoOurs": 0.212,
+        "rhoSleeper": 0.357,
+        "bandCoverage": 0.664
       },
       {
         "position": "RB",
-        "n": 384,
-        "ourMae": 5.5002,
-        "sleeperMae": 5.2198,
-        "trailing3Mae": 6.0441,
-        "gap": 0.2804,
-        "rhoOurs": 0.499,
+        "n": 428,
+        "ourMae": 5.5131,
+        "sleeperMae": 5.149,
+        "trailing3Mae": 5.9519,
+        "gap": 0.3641,
+        "rhoOurs": 0.484,
         "rhoSleeper": 0.543,
-        "bandCoverage": 0.539
+        "bandCoverage": 0.568
       },
       {
         "position": "WR",
-        "n": 547,
-        "ourMae": 5.3012,
-        "sleeperMae": 5.2361,
-        "trailing3Mae": 5.6556,
-        "gap": 0.0651,
-        "rhoOurs": 0.362,
-        "rhoSleeper": 0.399,
-        "bandCoverage": 0.466
+        "n": 606,
+        "ourMae": 5.34,
+        "sleeperMae": 5.2521,
+        "trailing3Mae": 5.7344,
+        "gap": 0.088,
+        "rhoOurs": 0.345,
+        "rhoSleeper": 0.388,
+        "bandCoverage": 0.505
       },
       {
         "position": "TE",
-        "n": 228,
-        "ourMae": 4.8723,
-        "sleeperMae": 4.7071,
-        "trailing3Mae": 5.392,
-        "gap": 0.1652,
-        "rhoOurs": 0.245,
-        "rhoSleeper": 0.254,
-        "bandCoverage": 0.456
+        "n": 253,
+        "ourMae": 4.7671,
+        "sleeperMae": 4.5999,
+        "trailing3Mae": 5.1891,
+        "gap": 0.1672,
+        "rhoOurs": 0.254,
+        "rhoSleeper": 0.261,
+        "bandCoverage": 0.502
       }
     ],
+    "coverage": {
+      "latestGradedWeek": 15,
+      "gradedWeeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        13,
+        15
+      ],
+      "throughWeek": 16,
+      "notGraded": [
+        {
+          "week": 8,
+          "status": "no_board",
+          "reason": "no board file"
+        },
+        {
+          "week": 9,
+          "status": "no_board",
+          "reason": "no board file"
+        },
+        {
+          "week": 10,
+          "status": "no_board",
+          "reason": "no board file"
+        },
+        {
+          "week": 12,
+          "status": "no_board",
+          "reason": "no board file"
+        },
+        {
+          "week": 14,
+          "status": "no_board",
+          "reason": "no board file"
+        },
+        {
+          "week": 16,
+          "status": "awaiting_results",
+          "reason": "no results yet"
+        }
+      ],
+      "playerWeeks": 1567,
+      "statusSource": "output/grading/season=2026/scorecard_weeks.csv"
+    },
     "generated_from": {
       "path": "output/grading/season=2026/scorecard.csv",
-      "last_commit_date": "2026-12-15"
+      "last_commit_date": "2026-12-22"
     },
-    "updated": "2026-12-15",
+    "updated": "2026-12-22",
     "ats": {
       "value": 47.1,
       "record": "41-46-6",
