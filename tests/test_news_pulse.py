@@ -113,6 +113,82 @@ class TestTopStories:
         assert out["stories"][0]["url"] == "https://x.com/b"
 
 
+class TestTopStoryUrls:
+    """Silver records carry no url; UUID doc_ids resolve through Bronze."""
+
+    DOC_ID = "511e28c3-d321-4eb1-bc7b-6b2c418e7912"
+
+    def _url(self, monkeypatch, tmp_path, bronze_files, doc_id=DOC_ID):
+        import json as _json
+
+        for name, item in bronze_files.items():
+            # season=2025 while the story is recent: partitions straddle seasons
+            path = tmp_path / "rss" / "season=2025" / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(_json.dumps({"items": [item]}))
+        monkeypatch.setattr(news_service, "_BRONZE_SENTIMENT_DIR", tmp_path)
+        _patch_records(monkeypatch, [_rec("Uuid Guy", 0.5, 1, doc_id=doc_id)])
+        return news_service.get_top_stories("day")["stories"][0]["url"]
+
+    @staticmethod
+    def _name(days_ago=0):
+        stamp = datetime.now(timezone.utc) - timedelta(days=days_ago)
+        return f"rss_yahoo_nfl_{stamp:%Y%m%d_%H%M%S}.json"
+
+    def test_uuid_doc_id_resolves_newest_bronze_url(self, monkeypatch, tmp_path):
+        files = {
+            self._name(0.02): {"external_id": self.DOC_ID, "url": "https://y.com/new"},
+            self._name(0.03): {"external_id": self.DOC_ID, "url": "https://y.com/old"},
+        }
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/new"
+
+    def test_reused_doc_id_links_the_version_that_was_ranked(
+        self, monkeypatch, tmp_path
+    ):
+        """Yahoo keeps one id for its weekly "how to watch" page."""
+        ranked = {"title": "Uuid Guy headline", "url": "https://y.com/week-9"}
+        newer = {"title": "Another headline", "url": "https://y.com/week-10"}
+        files = {
+            self._name(0.02): {"external_id": self.DOC_ID, **newer},
+            self._name(0.03): {"external_id": self.DOC_ID, **ranked},
+        }
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/week-9"
+
+    def test_same_publish_time_beats_a_newer_version(self, monkeypatch, tmp_path):
+        rec = _rec("Uuid Guy", 0.5, 1, doc_id=self.DOC_ID)
+        monkeypatch.setitem(self._url.__globals__, "_rec", lambda *a, **k: rec)
+        files = {
+            self._name(0.02): {
+                "external_id": self.DOC_ID,
+                "url": "https://y.com/new",
+                "published_at": "2026-01-01T00:00:00+00:00",
+            },
+            self._name(0.03): {
+                "external_id": self.DOC_ID,
+                "url": "https://y.com/ranked",
+                "published_at": rec["published_at"],
+            },
+        }
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/ranked"
+
+    def test_permalink_fallback(self, monkeypatch, tmp_path):
+        item = {"external_id": self.DOC_ID, "permalink": "https://y.com/perma"}
+        files = {self._name(): item}
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/perma"
+
+    def test_no_bronze_match_is_null(self, monkeypatch, tmp_path):
+        files = {self._name(): {"external_id": "other", "url": "https://y.com/x"}}
+        assert self._url(monkeypatch, tmp_path, files) is None
+
+    def test_non_http_bronze_url_rejected(self, monkeypatch, tmp_path):
+        item = {"external_id": self.DOC_ID, "url": "javascript:alert(1)"}
+        assert self._url(monkeypatch, tmp_path, {self._name(): item}) is None
+
+    def test_files_older_than_the_story_are_not_read(self, monkeypatch, tmp_path):
+        item = {"external_id": self.DOC_ID, "url": "https://y.com/ancient"}
+        assert self._url(monkeypatch, tmp_path, {self._name(40): item}) is None
+
+
 class TestSentimentRankings:
     def test_risers_and_fallers_split(self, monkeypatch):
         _patch_records(

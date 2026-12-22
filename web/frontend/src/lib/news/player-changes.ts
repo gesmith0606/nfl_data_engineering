@@ -209,11 +209,8 @@ export function startSitHref(playerIds: string[]): string {
 
 export function parsePlayerIds(raw: string | string[] | undefined): string[] {
   const s = Array.isArray(raw) ? raw[0] : raw;
-  return (s ?? "")
-    .split(",")
-    .map((x) => x.trim())
-    .filter(Boolean)
-    .slice(0, 4);
+  const ids = (s ?? "").split(",").map((x) => x.trim());
+  return [...new Set(ids.filter(Boolean))].slice(0, 4);
 }
 
 export function advisorQuestion(

@@ -124,5 +124,6 @@ describe('links', () => {
     expect(startSitHref(['a', '', 'b'])).toBe('/dashboard/start-sit?players=a%2Cb');
     expect(startSitHref([''])).toBe('/dashboard/start-sit');
     expect(parsePlayerIds('a,b,,c,d,e')).toEqual(['a', 'b', 'c', 'd']);
+    expect(parsePlayerIds('a,b,a')).toEqual(['a', 'b']);
   });
 });

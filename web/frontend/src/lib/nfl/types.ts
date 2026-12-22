@@ -1472,6 +1472,8 @@ export interface ToolsCompareResponse {
   scoring_format: string;
   players: ToolsComparePlayer[];
   reason: string;
+  /** Requested ids with no projection. Optional: an older backend omits it. */
+  missing_player_ids?: string[];
 }
 
 export interface AuctionPlayer {

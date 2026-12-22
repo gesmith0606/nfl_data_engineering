@@ -17,42 +17,14 @@ import { BroadcastPanel } from '@/components/nfl/broadcast-panel';
 import { normalizePlayerName } from '@/lib/alerts/assemble';
 import { StartSitCloseCalls } from './start-sit-close-calls';
 
-/**
- * Confidence heuristic (market-gap redesign, 2026-08): how far the
- * recommended starter's projection leads the best of the rest, read as a
- * 50-95% band off `projected_points` only — the one number every compared
- * player already carries. A dead-even projection (gap = 0) reads as a 50%
- * toss-up; a gap worth 30%+ of the recommended player's own projection
- * saturates the read at 95% (never claim certainty). No hidden inputs, no
- * invented fields — just the existing projection gap turned into a percent.
- */
-function deriveConfidence(players: ToolsComparePlayer[], recommendedId: string) {
-  const rec = players.find((p) => p.player_id === recommendedId);
-  const others = players.filter((p) => p.player_id !== recommendedId);
-  if (!rec || others.length === 0) return null;
-  const runnerUp = others.reduce((best, p) =>
-    p.projected_points > best.projected_points ? p : best
-  );
-  const gap = rec.projected_points - runnerUp.projected_points;
-  const gapPct = rec.projected_points > 0 ? gap / rec.projected_points : 0;
-  const pct = Math.min(95, Math.max(50, 50 + gapPct * 150));
-  return { pct, rec, runnerUp, gap };
-}
-
 /** The 2-4 concrete "why" factors — every one sourced from fields the
  *  /api/tools/compare payload already returns, skipped when a side is
  *  missing the data rather than guessed at. */
 function buildWhyFactors(
   rec: ToolsComparePlayer,
-  runnerUp: ToolsComparePlayer,
-  gap: number
+  runnerUp: ToolsComparePlayer
 ): { label: string; value: string }[] {
-  const factors = [
-    {
-      label: 'Projection edge',
-      value: `+${gap.toFixed(1)} pts vs ${runnerUp.player_name}`
-    }
-  ];
+  const factors: { label: string; value: string }[] = [];
   if (rec.projected_floor != null && runnerUp.projected_floor != null) {
     factors.push({
       label: 'Floor (downside)',
@@ -184,14 +156,22 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
     if (!cmp) return null;
     const recommended = cmp.players.find((p) => p.recommended);
     if (!recommended) return null;
-    const confidence = deriveConfidence(cmp.players, recommended.player_id);
-    if (!confidence) return null;
+    const others = cmp.players.filter((p) => p.player_id !== recommended.player_id);
+    if (others.length === 0) return null;
+    const runnerUp = others.reduce((best, p) =>
+      p.projected_points > best.projected_points ? p : best
+    );
     return {
       recommended,
-      confidence: confidence.pct,
-      factors: buildWhyFactors(confidence.rec, confidence.runnerUp, confidence.gap)
+      runnerUp,
+      advantage: recommended.projected_points - runnerUp.projected_points,
+      factors: buildWhyFactors(recommended, runnerUp)
     };
   }, [cmp]);
+
+  const missingNames = picked
+    .filter((p) => cmp?.missing_player_ids?.includes(p.player_id))
+    .map((p) => p.player_name);
 
   const columns: BroadcastColumn<ToolsComparePlayer>[] = [
     {
@@ -253,7 +233,7 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
       key: 'status',
       header: 'Status',
       accessor: (p) =>
-        p.injury_status ? (
+        p.injury_status && p.injury_status !== 'Active' ? (
           <Badge variant='destructive'>{p.injury_status}</Badge>
         ) : (
           <span className='text-muted-foreground text-xs'>Healthy</span>
@@ -312,9 +292,16 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
 
           {noWeekly && (
             <p className='text-muted-foreground text-sm'>
-              Weekly projections for week {week} aren&apos;t published yet —
-              start/sit comparisons go live once the season starts. Rest-of-season
-              value is shown in the picker meanwhile.
+              Weekly projections for week {week} aren&apos;t published yet, so
+              there&apos;s nothing to compare. Rest-of-season value is shown in the
+              picker meanwhile.
+            </p>
+          )}
+          {!noWeekly && missingNames.length > 0 && (
+            <p role='status' className='text-muted-foreground text-sm'>
+              No week {week} projection for {missingNames.join(', ')}.
+              {/* With a verdict, the panel below already shows the reason. */}
+              {!verdict && ` ${cmp?.reason}`}
             </p>
           )}
         </CardContent>
@@ -342,27 +329,20 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
                     {cmp?.reason}
                   </p>
                 </div>
-                <div className='min-w-[140px] text-right'>
-                  <div
-                    className='wc-display text-[length:var(--fs-h1)] font-extrabold tabular-nums'
-                    style={{ color: 'var(--wc-mint,#91edd0)' }}
-                  >
-                    {verdict.confidence.toFixed(0)}%
+                {/* A player ruled out can project higher; then there's no lead to show. */}
+                {verdict.advantage >= 0 && (
+                  <div className='min-w-[140px] text-right'>
+                    <div
+                      className='wc-display text-[length:var(--fs-h1)] font-extrabold tabular-nums'
+                      style={{ color: 'var(--wc-mint,#91edd0)' }}
+                    >
+                      {`+${verdict.advantage.toFixed(1)} pts`}
+                    </div>
+                    <div className='text-[length:var(--fs-xs)] tracking-[0.1em] text-white/50 uppercase'>
+                      {`over ${verdict.runnerUp.player_name}`}
+                    </div>
                   </div>
-                  <div className='text-[length:var(--fs-xs)] tracking-[0.1em] text-white/50 uppercase'>
-                    confidence
-                  </div>
-                </div>
-              </div>
-
-              <div className='h-2 w-full overflow-hidden rounded-full bg-white/10'>
-                <div
-                  className='h-full rounded-full'
-                  style={{
-                    width: `${verdict.confidence}%`,
-                    background: 'var(--wc-mint,#91edd0)'
-                  }}
-                />
+                )}
               </div>
 
               <div className='grid gap-[var(--space-2)] sm:grid-cols-2'>
