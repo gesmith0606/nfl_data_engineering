@@ -308,9 +308,11 @@ week's points left on the bench.
    every league is re-read and each filed claim is marked CONFIRMED / NOT FOUND. Exit 0 only when
    everything filed is confirmed; exit 2 otherwise - run `check_pending_claims.py` before anything
    else.
-4. Mantis is printed as a checklist: enter it in the Sleeper app. Sleeper's public API is
-   read-only and hides pending claims, and its Terms (updated 2026-10-06, §11.1-11.3) ban
-   scripted access to the private API the app uses.
+4. Mantis is printed as a checklist; the script never submits it. After George's OK, file it by
+   clicking through sleeper.com's own UI in his logged-in Chrome (allowed since 2026-12-01; see
+   `.claude/skills/weekly-waivers/references/filing.md`). Scripted calls stay off limits: Sleeper's
+   public API is read-only and hides pending claims, and its Terms (updated 2026-10-06,
+   §11.1-11.3) ban scripted access to the private API the app uses.
 5. Any time, read-only: `python scripts/check_pending_claims.py --league all` - ESPN pending
    claims + this period's outcomes, Yahoo's team-page Transactions box (claims and pending
    trades), Mantis' processed claims.
@@ -374,4 +376,5 @@ the ESPN `kona_player_info` / `mRoster` and Yahoo Players-page fetches in a clau
 and write the pool files (`la_liga_2026_{roster,all_rostered}.txt`, Yahoo via
 `src.league_pools.yahoo_pool_files`). Filing: `scripts/tab_snippet.py` prints the SAME guarded
 snippets `submit_claims.py` runs and writes the ledger rows — the full procedure and the Yahoo
-multi-stage caveat are in the weekly-waivers skill, Step 6 "Chrome-tab route".
+caveats (the snippet filed nothing for claims with a drop on 2026-12-22: click through Yahoo's
+form instead) are in `.claude/skills/weekly-waivers/references/filing.md`.
