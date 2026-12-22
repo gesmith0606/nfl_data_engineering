@@ -40,6 +40,8 @@ describe('POST /api/chat premium gate', () => {
 
   beforeEach(() => {
     resetChatLimiter();
+    // POST looks up the current week; keep that off the network.
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ season: 2026, week: 16 })));
     vi.clearAllMocks();
     process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'test-key';
     mockStreamText.mockReturnValue({
@@ -48,6 +50,7 @@ describe('POST /api/chat premium gate', () => {
   });
 
   afterEach(() => {
+    vi.unstubAllGlobals();
     if (originalGoogleKey === undefined) delete process.env.GOOGLE_GENERATIVE_AI_API_KEY;
     else process.env.GOOGLE_GENERATIVE_AI_API_KEY = originalGoogleKey;
   });
@@ -105,6 +108,7 @@ describe('POST /api/chat abuse limits', () => {
   beforeEach(() => {
     vi.clearAllMocks();
     resetChatLimiter();
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ season: 2026, week: 16 })));
     process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'test-key';
     mockGetSubscriptionStatus.mockResolvedValue({
       billingEnabled: false,

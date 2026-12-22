@@ -221,12 +221,12 @@ async function resolvePlayers(
 async function buildWeekPrompt(): Promise<string> {
   const now = await fastapiGet<{ season: number; week: number }>('/api/teams/current-week', 3000);
   if (!now.ok) {
-    return '\n\nCurrent season: 2026\nCurrent week: unknown. If a tool needs a week, ask the user which one.';
+    return '\n\nCurrent season: 2026\nCurrent week: unknown. If a tool needs a week and none is on screen, ask.';
   }
   const { season, week } = now.data;
   return (
-    `\n\nCurrent season: ${season}\nCurrent week: ${week}. Use it for "this week" and whenever ` +
-    'no week is given. If it has no projections yet, say so instead of using another week.'
+    `\n\nCurrent season: ${season}\nCurrent week: ${week}. When a tool needs a week, use it unless the ` +
+    'user names a week or one is on screen (see CURRENT FOCUS). If it has no projections yet, say so.'
   );
 }
 

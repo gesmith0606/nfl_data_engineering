@@ -63,6 +63,8 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
 
   beforeEach(() => {
     resetChatLimiter();
+    // POST looks up the current week; keep that off the network.
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ season: 2026, week: 16 })));
     vi.clearAllMocks();
     process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'test-key';
     mockGetSubscriptionStatus.mockResolvedValue({
