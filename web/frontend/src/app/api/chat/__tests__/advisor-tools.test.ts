@@ -300,6 +300,10 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
   // definition level (schema present) plus one happy-path execute() per tool,
   // matching the minimal-mock style already used above.
   describe('manager tools', () => {
+    const PICKER_POOL = [
+      { player_id: 'p1', player_name: 'Player A' },
+      { player_id: 'p2', player_name: 'Player B' }
+    ];
     it('are all registered with an input schema', async () => {
       const tools = await getTools();
       for (const name of [
@@ -318,11 +322,8 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
       vi.stubGlobal(
         'fetch',
         vi.fn(async (url: string) => {
-          if (url.includes('/api/players/search')) {
-            return new Response(
-              JSON.stringify([{ player_id: 'p1', player_name: 'Mock Player' }]),
-              { status: 200 }
-            );
+          if (url.includes('/api/tools/ros')) {
+            return new Response(JSON.stringify({ players: PICKER_POOL }), { status: 200 });
           }
           return new Response(
             JSON.stringify({
@@ -352,7 +353,7 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
 
     it('evaluateTrade reports unresolved player names without calling the trade endpoint', async () => {
       const tools = await getTools();
-      const fetchSpy = vi.fn(async () => new Response(JSON.stringify([]), { status: 200 }));
+      const fetchSpy = vi.fn(async () => new Response(JSON.stringify({ players: [] }), { status: 200 }));
       vi.stubGlobal('fetch', fetchSpy);
 
       const result = await tools.evaluateTrade.execute({
@@ -414,11 +415,8 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
       vi.stubGlobal(
         'fetch',
         vi.fn(async (url: string) => {
-          if (url.includes('/api/players/search')) {
-            return new Response(
-              JSON.stringify([{ player_id: 'p1', player_name: 'Mock Player' }]),
-              { status: 200 }
-            );
+          if (url.includes('/api/tools/ros')) {
+            return new Response(JSON.stringify({ players: PICKER_POOL }), { status: 200 });
           }
           return new Response(
             JSON.stringify({
@@ -453,6 +451,43 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
 
       expect(result.found).toBe(true);
       expect(result.reason).toMatch(/start/i);
+    });
+
+    it('recommendStartSit names a current-season player who has no projection', async () => {
+      const tools = await getTools();
+      const fetchSpy = vi.fn(async (url: string) =>
+        url.includes('/api/tools/ros')
+          ? new Response(
+              JSON.stringify({
+                players: [
+                  { player_id: '00-1', player_name: 'A.J. Brown' },
+                  { player_id: '00-2', player_name: 'Lamar Jackson' }
+                ]
+              }),
+              { status: 200 }
+            )
+          : new Response(
+              JSON.stringify({
+                players: [{ player_id: '00-1', player_name: 'A.Brown', recommended: false }],
+                reason: 'No comparison',
+                missing_player_ids: ['00-2']
+              }),
+              { status: 200 }
+            )
+      );
+      vi.stubGlobal('fetch', fetchSpy);
+
+      const result = await tools.recommendStartSit.execute({
+        playerNames: ['AJ Brown', 'lamar jackson'],
+        season: 2026,
+        week: 16,
+        scoring: 'half_ppr'
+      } as never);
+
+      expect(result.players_without_projection).toEqual(['Lamar Jackson']);
+      const urls = fetchSpy.mock.calls.map(([u]) => String(u));
+      expect(urls.some((u) => u.includes('/api/tools/ros?season=2026'))).toBe(true);
+      expect(urls.some((u) => u.includes('ids=00-1%2C00-2'))).toBe(true);
     });
 
     it('getMatchupGrid returns the defense-vs-position grid sorted by rank', async () => {

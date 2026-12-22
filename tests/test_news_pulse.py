@@ -142,6 +142,35 @@ class TestTopStoryUrls:
         }
         assert self._url(monkeypatch, tmp_path, files) == "https://y.com/new"
 
+    def test_reused_doc_id_links_the_version_that_was_ranked(
+        self, monkeypatch, tmp_path
+    ):
+        """Yahoo keeps one id for its weekly "how to watch" page."""
+        ranked = {"title": "Uuid Guy headline", "url": "https://y.com/week-9"}
+        newer = {"title": "Another headline", "url": "https://y.com/week-10"}
+        files = {
+            self._name(0.02): {"external_id": self.DOC_ID, **newer},
+            self._name(0.03): {"external_id": self.DOC_ID, **ranked},
+        }
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/week-9"
+
+    def test_same_publish_time_beats_a_newer_version(self, monkeypatch, tmp_path):
+        rec = _rec("Uuid Guy", 0.5, 1, doc_id=self.DOC_ID)
+        monkeypatch.setitem(self._url.__globals__, "_rec", lambda *a, **k: rec)
+        files = {
+            self._name(0.02): {
+                "external_id": self.DOC_ID,
+                "url": "https://y.com/new",
+                "published_at": "2026-01-01T00:00:00+00:00",
+            },
+            self._name(0.03): {
+                "external_id": self.DOC_ID,
+                "url": "https://y.com/ranked",
+                "published_at": rec["published_at"],
+            },
+        }
+        assert self._url(monkeypatch, tmp_path, files) == "https://y.com/ranked"
+
     def test_permalink_fallback(self, monkeypatch, tmp_path):
         item = {"external_id": self.DOC_ID, "permalink": "https://y.com/perma"}
         files = {self._name(): item}

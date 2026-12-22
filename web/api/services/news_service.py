@@ -603,29 +603,40 @@ def _build_bronze_index(
 
 
 @lru_cache(maxsize=1024)
-def _bronze_file_urls(path_str: str) -> Dict[str, str]:
-    """external_id -> http(s) URL for one Bronze file.
+def _bronze_file_links(path_str: str) -> Dict[str, Tuple[str, Any, str]]:
+    """external_id -> (http(s) URL, published_at, title) for one Bronze file.
 
     Cached by path alone: ingestion writes a new timestamped file each run
     and never rewrites an old one.
     """
-    urls: Dict[str, str] = {}
+    links: Dict[str, Tuple[str, Any, str]] = {}
     for rec in _load_bronze_records([Path(path_str)]):
         for url in (rec.get("url"), rec.get("permalink")):
             if str(url).startswith(("http://", "https://")):
-                urls[str(rec.get("external_id"))] = url
+                links[str(rec.get("external_id"))] = (
+                    url,
+                    _parse_published_at(rec.get("published_at")),
+                    str(rec.get("title") or "").strip(),
+                )
                 break
-    return urls
+    return links
 
 
-def _resolve_bronze_urls(doc_ids: set, since: "datetime") -> Dict[str, str]:
-    """Find article URLs for *doc_ids* in Bronze files written after *since*.
+def _resolve_bronze_urls(records: List[Dict[str, Any]]) -> Dict[str, str]:
+    """Article URL per doc_id for Silver *records* that carry none.
 
-    A document is ingested after it is published, so older files cannot hold
-    it. Recency comes from the filename timestamp (mtimes are meaningless on
-    a fresh clone); all season directories are searched, newest file first.
+    Publishers reuse one id for successive versions of an article (a weekly
+    "how to watch" page), each with its own title and URL. The version whose
+    title opens the Silver excerpt wins, then the one with the same
+    published_at, then the newest.
+
+    A document is ingested after it is published, so files older than the
+    oldest story cannot hold it. Recency comes from the filename timestamp
+    (mtimes are meaningless on a fresh clone); all season directories are
+    searched, newest file first.
     """
-    floor = (since - timedelta(days=1)).strftime("%Y%m%d_%H%M%S")
+    oldest = min(rec["_published_dt"] for rec in records)
+    floor = (oldest - timedelta(days=1)).strftime("%Y%m%d_%H%M%S")
     stamped = sorted(
         (
             (path.stem[-15:], str(path))
@@ -634,18 +645,25 @@ def _resolve_bronze_urls(doc_ids: set, since: "datetime") -> Dict[str, str]:
         reverse=True,
     )
 
-    found: Dict[str, str] = {}
-    missing = set(doc_ids)
+    pending = {str(rec.get("doc_id")): rec for rec in records}
+    best: Dict[str, Tuple[int, str]] = {}
     for stamp, path_str in stamped:
-        if not missing:
+        if not pending or stamp < floor:
             break
-        if stamp < floor:
-            break
-        urls = _bronze_file_urls(path_str)
-        for doc_id in missing & urls.keys():
-            found[doc_id] = urls[doc_id]
-        missing -= found.keys()
-    return found
+        links = _bronze_file_links(path_str)
+        for doc_id in pending.keys() & links.keys():
+            url, published, title = links[doc_id]
+            rec = pending[doc_id]
+            excerpt = (rec.get("raw_excerpt") or "").strip()
+            if title and excerpt.startswith(title):
+                match = 2
+            else:
+                match = int(published == rec["_published_dt"])
+            if doc_id not in best or match > best[doc_id][0]:
+                best[doc_id] = (match, url)
+            if match == 2:
+                del pending[doc_id]
+    return {doc_id: url for doc_id, (_, url) in best.items()}
 
 
 # ---------------------------------------------------------------------------
@@ -2284,10 +2302,7 @@ def get_top_stories(window: str = "week", limit: int = 12) -> Dict[str, Any]:
         (item, rec) for item, (_, rec) in zip(stories, ranked) if not item.get("url")
     ]
     if unlinked:
-        urls = _resolve_bronze_urls(
-            {str(rec.get("doc_id")) for _, rec in unlinked},
-            min(rec["_published_dt"] for _, rec in unlinked),
-        )
+        urls = _resolve_bronze_urls([rec for _, rec in unlinked])
         for item, rec in unlinked:
             item["url"] = urls.get(str(rec.get("doc_id")))
 

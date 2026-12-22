@@ -20,6 +20,7 @@ import {
   parseAdvisorFocus
 } from './league-context';
 import { projectionToolStatus } from '@/lib/nfl/projection-status';
+import { normalizePlayerName } from '@/lib/alerts/assemble';
 
 export const maxDuration = 30;
 
@@ -188,23 +189,30 @@ async function fastapiPost<T>(path: string, body: unknown): Promise<FetchResult<
   }
 }
 
+type ResolvedPlayer = { player_id: string; player_name: string };
+
 /**
- * Resolve a player full name to a GSIS player_id via the search endpoint.
- * The trade and compare tools take ids, not names, so this bridges the
- * name-based inputs the model naturally produces.
+ * Resolve player names to the ids the trade and compare tools take, bridging
+ * the name-based inputs the model naturally produces.
+ *
+ * Uses the season board, as the Start/Sit picker does: it has full names and
+ * keeps injured players who are missing from the weekly board. Best value
+ * first, so a partial name goes to the most relevant player.
  */
-async function resolvePlayerId(
-  name: string
-): Promise<{ player_id: string; player_name: string } | null> {
-  type SearchPayload = Array<{ player_id: string; player_name: string }>;
-  const result = await fastapiGet<SearchPayload>(
-    `/api/players/search?q=${encodeURIComponent(name)}`
+async function resolvePlayers(
+  names: string[],
+  season: number
+): Promise<Array<ResolvedPlayer | null>> {
+  const result = await fastapiGet<{ players?: ResolvedPlayer[] }>(
+    `/api/tools/ros?season=${season}&limit=1000`
   );
-  if (!result.ok || !result.data.length) return null;
-  const lower = name.toLowerCase();
-  const exact = result.data.find((p) => p.player_name.toLowerCase() === lower);
-  const match = exact ?? result.data[0];
-  return { player_id: match.player_id, player_name: match.player_name };
+  const key = (n: string) => normalizePlayerName(n).replaceAll(' ', '');
+  const pool = ((result.ok && result.data.players) || []).map((p) => ({ p, k: key(p.player_name) }));
+  return names.map((name) => {
+    const k = key(name);
+    if (!k) return null;
+    return (pool.find((x) => x.k === k) ?? pool.find((x) => x.k.includes(k)))?.p ?? null;
+  });
 }
 
 type LeagueDecisionPayload = {
@@ -1628,8 +1636,8 @@ export async function POST(req: Request) {
             .describe('Fantasy scoring format')
         }),
         execute: async ({ give, receive, season, week, scoring }) => {
-          const giveMatches = await Promise.all(give.map(resolvePlayerId));
-          const receiveMatches = await Promise.all(receive.map(resolvePlayerId));
+          const giveMatches = await resolvePlayers(give, season);
+          const receiveMatches = await resolvePlayers(receive, season);
           const unresolved = [
             ...give.filter((_, i) => !giveMatches[i]),
             ...receive.filter((_, i) => !receiveMatches[i])
@@ -1794,7 +1802,7 @@ export async function POST(req: Request) {
             .describe('Fantasy scoring format')
         }),
         execute: async ({ playerNames, season, week, scoring }) => {
-          const matches = await Promise.all(playerNames.map(resolvePlayerId));
+          const matches = await resolvePlayers(playerNames, season);
           const unresolved = playerNames.filter((_, i) => !matches[i]);
           if (unresolved.length) {
             return {

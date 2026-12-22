@@ -21,7 +21,9 @@ from src.scoring_calculator import calculate_fantasy_points_df
 
 from ..config import DATA_DIR
 from ..services import projection_service
-from ..services.team_roster_service import get_current_week
+from ..services.league_decision import cannot_play
+from ..services.team_roster_service import canonical_team, get_current_week
+from .sleeper_user import _abbrev_name_key, _weekly_abbrev_key
 
 logger = logging.getLogger(__name__)
 
@@ -566,6 +568,40 @@ def _opp_rank_lookup(season: int, week: int) -> Dict[tuple, int]:
         return {}
 
 
+def _weekly_row(
+    weekly: pd.DataFrame, season_board: Optional[pd.DataFrame], pid: str
+) -> Optional[pd.Series]:
+    """The weekly row for a picker id, or None when he has no projection.
+
+    The season board the picker uses keys this year's rookies on placeholder
+    ids ("MEN516487"), the weekly board on GSIS ids ("00-0041562"). A
+    placeholder id is matched on name + team + position, and only when exactly
+    one weekly player fits.
+    """
+    hit = weekly[weekly["player_id"].astype(str) == pid]
+    if hit.empty and not pid.startswith("00-") and season_board is not None:
+        season_hit = season_board[season_board["player_id"].astype(str) == pid]
+        if not season_hit.empty:
+            who = season_hit.iloc[0]
+            hit = weekly[
+                (
+                    weekly["player_name"].map(_weekly_abbrev_key)
+                    == _abbrev_name_key(str(who.get("player_name") or ""))
+                )
+                & (weekly["position"] == who.get("position"))
+                & (
+                    weekly["team"].astype(str).map(canonical_team)
+                    == canonical_team(str(who.get("team") or ""))
+                )
+            ]
+            if len(hit) != 1:
+                return None
+    # A row with no number is unknown, never 0 points.
+    if hit.empty or pd.isna(hit.iloc[0].get("projected_points")):
+        return None
+    return hit.iloc[0]
+
+
 @router.get("/compare", response_model=CompareResponse)
 def compare_players(
     ids: str = Query(..., description="Comma-separated player_ids (2-4)"),
@@ -575,7 +611,7 @@ def compare_players(
 ) -> CompareResponse:
     """Who-should-I-start: head-to-head weekly comparison of 2-4 players."""
     _check_scoring(scoring)
-    id_list = [i.strip() for i in ids.split(",") if i.strip()]
+    id_list = list(dict.fromkeys(i.strip() for i in ids.split(",") if i.strip()))
     if not 2 <= len(id_list) <= 4:
         raise HTTPException(status_code=400, detail="Provide 2-4 player ids.")
     _require_weekly_parquet(season, week)
@@ -597,13 +633,18 @@ def compare_players(
 
     players: List[ComparePlayer] = []
     missing: List[str] = []
+    unavailable: set = set()
+    seen: set = set()
     for pid in id_list:
-        hit = df[df["player_id"].astype(str) == pid]
-        # No row, or a row with no number: unknown, never 0 points.
-        if hit.empty or pd.isna(hit.iloc[0].get("projected_points")):
+        row = _weekly_row(df, ros_df, pid)
+        if row is None:
             missing.append(pid)
             continue
-        row = hit.iloc[0]
+        if row["player_id"] in seen:
+            continue  # same player under both of his ids
+        seen.add(row["player_id"])
+        if cannot_play(row):
+            unavailable.add(pid)
         team = str(row.get("team") or "")
         pos = str(row.get("position") or "").upper()
         ros_pts: Optional[float] = None
@@ -635,22 +676,28 @@ def compare_players(
             )
         )
 
+    playable = [p for p in players if p.player_id not in unavailable]
     if len(players) < 2:
         reason = (
             "No comparison: at least one player has no projection for this "
             "week, so no starter is recommended."
         )
+    elif not playable:
+        reason = "None of these players can start this week."
     else:
-        # Recommendation: highest projection; floor breaks exact ties.
-        best = max(players, key=lambda p: (p.projected_points, p.projected_floor or 0))
+        # Recommendation: highest projection among players who can play;
+        # floor breaks exact ties.
+        best = max(playable, key=lambda p: (p.projected_points, p.projected_floor or 0))
         best.recommended = True
         near = [
             p
-            for p in players
+            for p in playable
             if abs(p.projected_points - best.projected_points) < 0.5 and p is not best
         ]
         floor = best.projected_floor
-        if (
+        if len(playable) == 1:
+            reason = f"Start {best.player_name} — the only one who can play this week."
+        elif (
             near
             and floor is not None
             and all(

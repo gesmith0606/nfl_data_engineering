@@ -424,7 +424,7 @@ def get_season_leaders(
         )
 
     pw = _load_player_weekly(season)
-    pw = pw[pw["season_type"] == "REG"]
+    pw = pw[pw["season_type"] == "REG"].sort_values("week", kind="stable")
     pw = _compute_fumbles_lost(pw)
     pw = _compute_two_pt(pw)
     pw = calculate_fantasy_points_df(pw, scoring_format, output_col="fantasy_points")

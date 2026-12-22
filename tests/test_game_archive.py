@@ -330,7 +330,8 @@ class TestGetSeasonLeaders:
         pw.loc[(pw["player_id"] == "00-0033873") & (pw["week"] == 2), "player_name"] = (
             "Pa.Mahomes"
         )
-        mock_pw.return_value = pw
+        # Newest first: "latest" must mean the week, not the row order.
+        mock_pw.return_value = pw.sort_values("week", ascending=False)
 
         result = get_season_leaders(2024)
 

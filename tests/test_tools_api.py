@@ -221,3 +221,75 @@ def test_compare_near_tie_claims_safer_floor_only_when_true(
     assert [p["player_id"] for p in body["players"] if p["recommended"]] == ["a"]
     assert ("safer" in body["reason"]) is safer
     assert "near-even" in body["reason"]
+
+
+def _frame(rows):
+    cols = ["player_id", "player_name", "team", "position", "projected_points"]
+    df = pd.DataFrame(rows, columns=cols + ["injury_status"])
+    return df.assign(projected_floor=None, projected_ceiling=None)
+
+
+def _stub_boards(monkeypatch, weekly, season_board=()):
+    """Weekly rows plus the season board that feeds the player picker."""
+    _stub_weekly(monkeypatch, [])
+    monkeypatch.setattr(
+        tools_mod.projection_service, "get_projections", lambda **kw: _frame(weekly)
+    )
+    board = pd.DataFrame(
+        season_board,
+        columns=["player_id", "player_name", "team", "position", "ros_points"],
+    )
+    monkeypatch.setattr(tools_mod, "_preseason_scored", lambda s, sc: board)
+    monkeypatch.setattr(tools_mod, "_with_ros", lambda df, w: df)
+
+
+VET = ("00-0033077", "D.Prescott", "DAL", "QB", 18.92, None)
+ROOKIE = ("00-0041562", "F.Mendoza", "LV", "QB", 18.95, None)
+PICKER_ROOKIE = ("MEN516487", "Fernando Mendoza", "LV", "QB", 42.9)
+
+
+def _started(body):
+    return [p["player_id"] for p in body["players"] if p["recommended"]]
+
+
+def test_compare_matches_rookie_placeholder_id(monkeypatch):
+    """The picker's rookie id differs from the weekly board's GSIS id."""
+    _stub_boards(monkeypatch, [VET, ROOKIE], [PICKER_ROOKIE])
+    body = _compare("00-0033077,MEN516487")
+    assert body["missing_player_ids"] == []
+    assert _started(body) == ["MEN516487"]  # the id the caller asked for
+
+
+def test_compare_ambiguous_placeholder_is_missing_not_guessed(monkeypatch):
+    twin = ("00-0099999", "F.Mendoza", "LV", "QB", 3.0, None)
+    _stub_boards(monkeypatch, [VET, ROOKIE, twin], [PICKER_ROOKIE])
+    assert _compare("00-0033077,MEN516487")["missing_player_ids"] == ["MEN516487"]
+
+
+def test_compare_absent_veteran_never_borrows_a_namesake(monkeypatch):
+    other = ("00-0000002", "J.Allen", "BUF", "QB", 9.0, None)
+    absent = ("00-0000001", "Josh Allen", "BUF", "QB", 60.0)
+    _stub_boards(monkeypatch, [VET, other], [absent])
+    assert _compare("00-0033077,00-0000001")["missing_player_ids"] == ["00-0000001"]
+
+
+def test_compare_never_starts_a_player_who_cannot_play(monkeypatch):
+    out = ("00-1", "O.Star", "SF", "QB", 25.0, "Out")
+    out2 = ("00-2", "D.Star", "SF", "QB", 20.0, "Doubtful")
+    _stub_boards(monkeypatch, [VET, out, out2])
+    body = _compare("00-1,00-0033077")
+    assert _started(body) == ["00-0033077"]
+    assert "only one who can play" in body["reason"]
+    body = _compare("00-1,00-2,gone")
+    assert _started(body) == []
+    assert "can start" in body["reason"]
+    assert len(body["players"]) == 2
+
+
+def test_compare_same_player_twice_is_not_a_comparison(monkeypatch):
+    _stub_boards(monkeypatch, [VET, ROOKIE], [PICKER_ROOKIE])
+    assert _started(_compare("00-0033077,gone,00-0033077")) == []
+    # Both ids of one rookie are still one player.
+    assert _started(_compare("MEN516487,00-0041562")) == []
+    resp = client.get("/api/tools/compare?ids=a,a&season=2025&week=3")
+    assert resp.status_code == 400
