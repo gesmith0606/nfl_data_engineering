@@ -344,6 +344,8 @@ python -m flake8 src/ tests/ scripts/
 
 ## Roadmap
 
+See the [GIQ product roadmap](docs/GIQ_PRODUCT_ROADMAP.md) for the proposed NFL Pulse homepage, league tools and research views.
+
 ### Current (July 2026): season readiness
 
 - **August dress rehearsal**: manually dispatch all six GitHub workflows once during preseason and verify end-to-end (weekly pipeline, odds capture, Sunday refresh, daily sentiment, deploy, external projections)

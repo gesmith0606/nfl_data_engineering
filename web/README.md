@@ -1,5 +1,7 @@
 # NFL Data Engineering -- Web Platform
 
+The [GIQ product roadmap](../docs/GIQ_PRODUCT_ROADMAP.md) describes NFL Pulse, its data sources and the proposed release checks.
+
 ## Architecture
 
 ```
