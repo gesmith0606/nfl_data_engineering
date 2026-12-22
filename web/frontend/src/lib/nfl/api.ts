@@ -25,6 +25,7 @@ import type {
   MockDraftStartRequest,
   MockDraftStartResponse,
   MockDraftUndoResponse,
+  MostAddedResponse,
   NewsItem,
   PlayerCorrelationsResponse,
   PlayerEventBadges,
@@ -36,6 +37,7 @@ import type {
   PredictionResponse,
   ProjectionResponse,
   ScoringFormat,
+  SeasonLeadersResponse,
   SentimentRankingsResponse,
   SentimentSummary,
   SentimentWindow,
@@ -353,6 +355,27 @@ export async function fetchTopStories(
 ): Promise<TopStoriesResponse> {
   const params = new URLSearchParams({ window, limit: String(limit) });
   return request<TopStoriesResponse>(`/api/news/top-stories?${params}`);
+}
+
+/** Sleeper's most-added players from the latest stored snapshot. */
+export async function fetchMostAdded(limit = 25): Promise<MostAddedResponse> {
+  return request<MostAddedResponse>(`/api/news/most-added?limit=${limit}`);
+}
+
+/** Regular-season fantasy point leaders. */
+export async function fetchSeasonLeaders(
+  season: number,
+  scoring: ScoringFormat,
+  position?: string,
+  limit = 25,
+): Promise<SeasonLeadersResponse> {
+  const params = new URLSearchParams({
+    season: String(season),
+    scoring,
+    limit: String(limit),
+  });
+  if (position) params.set('position', position);
+  return request<SeasonLeadersResponse>(`/api/games/leaders?${params}`);
 }
 
 /** Fetch live player sentiment rankings (risers/fallers) for a window. */

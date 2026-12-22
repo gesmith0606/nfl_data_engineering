@@ -31,6 +31,8 @@ import {
   fetchSleepers,
   fetchStackHints,
   fetchTopStories,
+  fetchMostAdded,
+  fetchSeasonLeaders,
   fetchTeamDefenseMetrics,
   fetchTeamEvents,
   fetchTeamMatchup,
@@ -73,6 +75,13 @@ export const nflKeys = {
     [...nflKeys.all, 'team-roster', { team, season, week, side }] as const,
   teamMatchup: (team: string, season: number, week: number) =>
     [...nflKeys.all, 'team-matchup', { team, season, week }] as const,
+  mostAdded: (limit: number) => [...nflKeys.all, 'most-added', limit] as const,
+  seasonLeaders: (
+    season: number,
+    scoring: ScoringFormat,
+    position: string | null,
+    limit: number
+  ) => [...nflKeys.all, 'season-leaders', { season, scoring, position, limit }] as const,
   topStories: (window: SentimentWindow, limit: number) =>
     [...nflKeys.all, 'top-stories', { window, limit }] as const,
   sentimentRankings: (window: SentimentWindow, limit: number) =>
@@ -373,6 +382,31 @@ export const topStoriesQueryOptions = (window: SentimentWindow, limit = 12) =>
     queryFn: () => fetchTopStories(window, limit),
     staleTime: 5 * 60 * 1000,
     refetchInterval: 5 * 60 * 1000
+  });
+
+/** Sleeper's most-added players. The snapshot changes once a day. */
+export const mostAddedQueryOptions = (limit = 25) =>
+  queryOptions({
+    queryKey: nflKeys.mostAdded(limit),
+    queryFn: () => fetchMostAdded(limit),
+    staleTime: 30 * 60 * 1000,
+    // So a tab left open picks up the next snapshot and its age stays true.
+    refetchInterval: 30 * 60 * 1000
+  });
+
+/** Season fantasy leaders; disabled until the season is known. */
+export const seasonLeadersQueryOptions = (
+  season: number | null,
+  scoring: ScoringFormat,
+  position: string | null,
+  limit = 25
+) =>
+  queryOptions({
+    queryKey: nflKeys.seasonLeaders(season ?? 0, scoring, position, limit),
+    queryFn: () =>
+      fetchSeasonLeaders(season as number, scoring, position ?? undefined, limit),
+    enabled: season !== null,
+    staleTime: 30 * 60 * 1000
   });
 
 /** Live player sentiment rankings for a window. Refetch every 5 min. */

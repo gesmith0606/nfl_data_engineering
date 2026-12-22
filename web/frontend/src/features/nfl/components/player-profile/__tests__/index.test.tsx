@@ -238,3 +238,21 @@ describe('PlayerProfile', () => {
     expect(screen.getByText(/doesn.t carry a per-week projected/)).toBeInTheDocument();
   });
 });
+
+describe('PlayerProfile scoring', () => {
+  it('loads the player and game log in the scoring it was opened with', async () => {
+    vi.mocked(fetchCurrentWeek).mockResolvedValue(CURRENT_WEEK);
+    vi.mocked(fetchPlayer).mockResolvedValue(PLAYER);
+    vi.mocked(fetchGameSeasons).mockResolvedValue({ seasons: [] });
+    const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+    render(
+      <QueryClientProvider client={client}>
+        <PlayerProfile playerId='P1' scoring='ppr' />
+      </QueryClientProvider>
+    );
+    await vi.waitFor(() => {
+      expect(fetchPlayer).toHaveBeenCalledWith('P1', 2025, 3, 'ppr');
+      expect(fetchPlayerGameLog).toHaveBeenCalledWith('P1', 2025, 'ppr');
+    });
+  });
+});

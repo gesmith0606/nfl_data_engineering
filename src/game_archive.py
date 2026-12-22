@@ -393,6 +393,37 @@ def get_game_detail(
     }
 
 
+# Relocated franchises: schedules keep the old code, player stats the new one.
+_RELOCATED_TEAMS = {"OAK": "LV", "SD": "LAC", "STL": "LA"}
+
+
+def _drop_unfinished_weeks(pw: pd.DataFrame, season: int) -> pd.DataFrame:
+    """Drop trailing weeks in which a scheduled team has no stats yet.
+
+    Args:
+        pw: Regular-season player weekly rows.
+        season: NFL season year.
+
+    Returns:
+        Rows up to the latest week every scheduled team has played. Unchanged
+        when there is no schedule to check against.
+    """
+    team_col = "recent_team" if "recent_team" in pw.columns else "team"
+    try:
+        schedule = _load_schedules(season)
+    except FileNotFoundError:
+        return pw
+    for week in sorted(pw["week"].unique(), reverse=True):
+        games = schedule[schedule["week"] == week]
+        due = set(games["home_team"]) | set(games["away_team"])
+        have = set(pw.loc[pw["week"] == week, team_col])
+        if {_RELOCATED_TEAMS.get(t, t) for t in due} <= {
+            _RELOCATED_TEAMS.get(t, t) for t in have
+        }:
+            return pw[pw["week"] <= week]
+    return pw.iloc[0:0]
+
+
 def get_season_leaders(
     season: int,
     scoring_format: str = "half_ppr",
@@ -401,8 +432,8 @@ def get_season_leaders(
 ) -> pd.DataFrame:
     """Get regular-season fantasy point leaders.
 
-    Aggregates weekly stats across regular-season weeks only; playoff rows
-    are excluded. One row per player_id, with the latest name, position and
+    Aggregates weekly stats across completed regular-season weeks only; playoff
+    rows and a week still in progress are excluded. One row per player_id, with the latest name, position and
     team.
 
     Args:
@@ -413,7 +444,8 @@ def get_season_leaders(
 
     Returns:
         DataFrame with columns: player_id, player_name, team, position,
-        total_fantasy_points, games_played, ppg, best_week, worst_week.
+        total_fantasy_points, games_played, ppg, best_week, worst_week,
+        through_week (latest completed week, which the totals run to).
 
     Raises:
         FileNotFoundError: If player stats are not available for the season.
@@ -425,6 +457,8 @@ def get_season_leaders(
 
     pw = _load_player_weekly(season)
     pw = pw[pw["season_type"] == "REG"].sort_values("week", kind="stable")
+    pw = _drop_unfinished_weeks(pw, season)
+    through_week = int(pw["week"].max()) if len(pw) else 0
     pw = _compute_fumbles_lost(pw)
     pw = _compute_two_pt(pw)
     pw = calculate_fantasy_points_df(pw, scoring_format, output_col="fantasy_points")
@@ -457,6 +491,7 @@ def get_season_leaders(
 
     agg = agg.sort_values("total_fantasy_points", ascending=False).head(limit)
     agg = agg.reset_index(drop=True)
+    agg["through_week"] = through_week
 
     return agg[
         [
@@ -469,6 +504,7 @@ def get_season_leaders(
             "ppg",
             "best_week",
             "worst_week",
+            "through_week",
         ]
     ]
 

@@ -33,6 +33,7 @@ export const metadata: Metadata = {
  */
 
 const NAV_ITEMS = [
+  { label: 'Pulse', href: '/dashboard' },
   { label: 'News', href: '/dashboard/news' },
   { label: 'Rankings', href: '/dashboard/rankings' },
   { label: 'Scores', href: '/dashboard/predictions' },

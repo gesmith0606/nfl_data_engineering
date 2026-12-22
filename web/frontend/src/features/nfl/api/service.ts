@@ -14,6 +14,8 @@ export {
   fetchSentimentRankings,
   fetchSentimentSummary,
   fetchTopStories,
+  fetchMostAdded,
+  fetchSeasonLeaders,
   fetchTeamDefenseMetrics,
   fetchTeamEvents,
   fetchTeamMatchup,

@@ -2320,6 +2320,49 @@ def get_top_stories(window: str = "week", limit: int = 12) -> Dict[str, Any]:
     }
 
 
+def get_most_added(limit: int = 25) -> Dict[str, Any]:
+    """Sleeper's most-added players from the newest readable Bronze snapshot.
+
+    Snapshots are ordered by the timestamp in the filename: file modification
+    times are meaningless in a freshly cloned deployment.
+    """
+    paths = sorted(
+        _BRONZE_SENTIMENT_DIR.glob("sleeper/season=*/sleeper_news_*.json"),
+        key=lambda p: p.name,
+        reverse=True,
+    )
+    result: Dict[str, Any] = {
+        "source": "sleeper",
+        "lookback_hours": 24,
+        "fetched_at": None,
+        "players": [],
+    }
+    for path in paths:
+        try:
+            envelope = json.loads(path.read_text(encoding="utf-8"))
+            players = [
+                {
+                    "player_id": item.get("resolved_player_id"),
+                    "player_name": item["player_name"],
+                    "team": item.get("team"),
+                    "position": item.get("position"),
+                    "adds": int(item["trending_count"]),
+                }
+                for item in envelope["items"]
+                if item.get("player_name") and int(item.get("trending_count") or 0) > 0
+            ]
+            fetched_at = envelope["fetched_at"]
+            # The page shows this as the data's age, so it must be a time.
+            datetime.fromisoformat(fetched_at)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+            logger.warning("Skipping unreadable Sleeper snapshot %s: %s", path, exc)
+            continue
+        players.sort(key=lambda p: p["adds"], reverse=True)
+        result.update(fetched_at=fetched_at, players=players[:limit])
+        break
+    return result
+
+
 def get_sentiment_rankings(window: str = "week", limit: int = 10) -> Dict[str, Any]:
     """Per-player aggregated sentiment over the trailing window.
 
