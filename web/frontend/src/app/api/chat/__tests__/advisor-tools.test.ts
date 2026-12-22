@@ -121,6 +121,30 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
       expect((await ask('Nobody Real')).message).toMatch(/"Nobody Real" not found/);
     });
 
+    it('uses the comparison row that has the external numbers', async () => {
+      const row = { player_id: '00-1', team: 'BUF', position: 'QB', ours: 25.4 };
+      const rows = [
+        { ...row, player_name: 'J.Allen', sleeper: null, delta_vs_ours: null },
+        { ...row, player_name: 'Joshua Allen', sleeper: 22.8, delta_vs_ours: -2.5 }
+      ];
+      const fetchSpy = vi.fn(async (url: string) =>
+        new Response(
+          JSON.stringify(
+            url.includes('/players/search') ? DIRECTORY['Josh Allen'] : { rows, source_labels: {} }
+          ),
+          { status: 200 }
+        )
+      );
+      vi.stubGlobal('fetch', fetchSpy);
+      const tools = await getTools();
+      const out = await tools.getProjectionComparison.execute({
+        ...base,
+        player_name: 'Josh Allen'
+      } as never);
+      expect(out).toMatchObject({ sleeper: 22.8, delta_vs_ours: -2.5 });
+      expect(String(fetchSpy.mock.calls[0][0])).toContain('limit=1000');
+    });
+
     it('compares by full name and explains the missing side', async () => {
       const tools = await getTools();
       const out = await tools.compareStartSit.execute({

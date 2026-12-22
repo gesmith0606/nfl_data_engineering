@@ -140,11 +140,10 @@ def search_players(
     week: Optional[int] = Query(None, ge=1, le=18),
 ) -> List[PlayerSearchResult]:
     """Search for players by full, partial or short ("J.Allen") name."""
-    if season is None or week is None:
-        current = get_current_week()
-        season = season or current.season
-        week = week or current.week
     try:
+        if season is None:
+            current = get_current_week()
+            season, week = current.season, week or current.week
         df = projection_service.search_players(query=q, season=season, week=week)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc))

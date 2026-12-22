@@ -722,7 +722,13 @@ def _get_projections_parquet(
     return df
 
 
+_SEARCH_COLUMNS = ["player_id", "player_name", "team", "position"]
 _SEARCH_POSITIONS = ("QB", "RB", "FB", "WR", "TE", "K")
+
+
+def _name_key(name: str) -> str:
+    """Letters and digits only, lower case: "J.Allen" -> "jallen"."""
+    return re.sub(r"[^a-z0-9]", "", str(name).lower())
 
 
 @lru_cache(maxsize=8)
@@ -736,6 +742,7 @@ def _read_player_names(paths: Tuple[str, ...]) -> pd.DataFrame:
         df = pd.read_parquet(path)
         if "player_display_name" in df.columns:  # weekly stats, one row per game
             df = df.assign(
+                short_name=df["player_name"],  # as the boards write it
                 player_name=df["player_display_name"],
                 team=df["recent_team"],
                 points=df.groupby("player_id")["fantasy_points_ppr"].transform("sum"),
@@ -744,16 +751,20 @@ def _read_player_names(paths: Tuple[str, ...]) -> pd.DataFrame:
                 "player_id", keep="last"
             )
         else:
-            df = df.assign(points=0.0)
-        frames.append(df[["player_id", "player_name", "team", "position", "points"]])
+            df = df.assign(short_name=None, points=0.0)
+        frames.append(df[[*_SEARCH_COLUMNS, "short_name", "points"]])
     names = pd.concat(frames, ignore_index=True)
     names = names[names["position"].isin(_SEARCH_POSITIONS)]
     names = names.dropna(subset=["player_id", "player_name"])
     names = names.drop_duplicates("player_id").reset_index(drop=True)
+    # Every spelling a player goes by, as "|joshallen|jallen|". Normalizing turns
+    # Tony into Anthony, so the name as written is kept too.
+    raw = names["player_name"].map(_name_key)
     tokens = names["player_name"].map(normalize_name).str.split()
-    names["full_key"] = tokens.str.join("")
-    # "Josh Allen" -> "jallen", so the boards' own "J.Allen" still matches.
-    names["short_key"] = tokens.map(lambda t: t[0][:1] + "".join(t[1:]) if t else "")
+    full = tokens.str.join("")
+    initials = raw.str[:1] + tokens.str[1:].str.join("")  # roster files have no short
+    short = names["short_name"].map(_name_key, na_action="ignore").fillna(initials)
+    names["keys"] = "|" + full + "|" + raw + "|" + short + "|"
     return names
 
 
@@ -776,15 +787,15 @@ def _player_names(season: int) -> Optional[pd.DataFrame]:
 
 def _search_player_names(names: pd.DataFrame, query: str) -> pd.DataFrame:
     """Players matching *query*: exact names first, then most points scored."""
-    key = normalize_name(query).replace(" ", "")
-    if not key:
-        return names.iloc[0:0][["player_id", "player_name", "team", "position"]]
-    exact = (names["full_key"] == key) | (names["short_key"] == key)
-    match = exact | names["full_key"].str.contains(key, regex=False)
+    keys = {_name_key(query), normalize_name(query).replace(" ", "")} - {""}
+    if not keys:
+        return names.iloc[0:0][_SEARCH_COLUMNS]
+    match = names["keys"].map(lambda known: any(k in known for k in keys))
+    exact = names["keys"].map(lambda known: any(f"|{k}|" in known for k in keys))
     hits = names.assign(exact=exact)[match].sort_values(
         ["exact", "points"], ascending=False, kind="stable"
     )
-    return hits[["player_id", "player_name", "team", "position"]].head(50)
+    return hits[_SEARCH_COLUMNS].head(50)
 
 
 def _search_players_parquet(
@@ -1152,7 +1163,7 @@ def get_comparison(
 def search_players(
     query: str,
     season: int,
-    week: int,
+    week: Optional[int],
 ) -> pd.DataFrame:
     """Search for players whose name matches *query* (case-insensitive).
 
@@ -1163,7 +1174,7 @@ def search_players(
     Args:
         query: Partial player name to search for.
         season: NFL season year.
-        week: Week number.
+        week: Week of the board to fall back to, if any.
 
     Returns:
         DataFrame of matching players (player_id, player_name, team, position).
@@ -1174,6 +1185,8 @@ def search_players(
     names = _player_names(season)
     if names is not None:
         return _search_player_names(names, query)
+    if week is None:
+        raise FileNotFoundError(f"No player names for season={season}")
     if is_db_enabled():
         try:
             return _search_players_db(query, season, week)
@@ -1354,7 +1367,20 @@ def get_player_projection_history(
 
     weeks_set = sorted(set(proj_weeks) | set(actuals_by_week))
 
+    known = _player_names(season)
+    if known is not None:
+        known = known[known["player_id"] == player_id]
+    identity = {} if known is None or known.empty else known.iloc[0].to_dict()
+
     if not weeks_set:
+        if identity:  # on a roster, but no games and never projected
+            return {
+                **{k: identity[k] for k in _SEARCH_COLUMNS},
+                "season": season,
+                "scoring_format": scoring_format,
+                "weeks": [],
+                "reason": f"No games or projections yet in {season}.",
+            }
         if season_has_proj_data or actuals_available:
             # The season has archived data (for someone) but nothing
             # matched this player_id on either side -- likely a bad/unknown
@@ -1382,16 +1408,10 @@ def get_player_projection_history(
         player_name = p.get("player_name") or player_name
         team = p.get("team") or team
         position = p.get("position") or position
-    if player_name is None:
-        # Played, but never projected: the actuals carry no name.
-        names = _player_names(season)
-        if names is not None:
-            for _, row in names[names["player_id"] == player_id].iterrows():
-                player_name, team, position = (
-                    row["player_name"],
-                    row["team"],
-                    row["position"],
-                )
+    # Played, but never projected: the actuals carry no name.
+    player_name = player_name or identity.get("player_name")
+    team = team or identity.get("team")
+    position = position or identity.get("position")
 
     weeks = [
         {

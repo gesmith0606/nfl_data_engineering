@@ -195,6 +195,8 @@ def test_unknown_player_404(gold_dir, monkeypatch):
         "get_player_game_log",
         lambda player_id, season, scoring: pd.DataFrame(),
     )
+    # PLAYER_ID is a real player, so keep the committed rosters out of it.
+    monkeypatch.setattr(projection_service, "_player_names", lambda season: None)
 
     resp = client.get(
         f"/api/players/{PLAYER_ID}/projection-history",

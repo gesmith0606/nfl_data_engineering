@@ -40,7 +40,8 @@ RULES:
 - If a player is injured (Out, IR, Doubtful), clearly warn the user with ⚠️.
 - Present numbers clearly: "12.4 pts (floor: 6.2, ceiling: 22.1)".
 - Be concise but thorough. Lead with the recommendation, then explain why.
-- If you don't have data, say so honestly.
+- If you don't have data, say so honestly. When a tool says a player has no projection
+  this week, tell the user that; do not look the player up again.
 - Format responses with **bold player names**, bullet points for key factors, and clear headers.
 
 AVAILABLE CAPABILITIES:
@@ -248,7 +249,7 @@ async function findBoardRow<T extends { player_id: string; player_name: string }
     row: null,
     reason:
       `${who.player_name} (${who.position}, ${who.team}) has no week ${week} projection. ` +
-      'Likely injured, inactive or on bye. Tell the user; do not look this player up again.'
+      'Likely injured, inactive or on bye.'
   };
 }
 
@@ -1157,7 +1158,7 @@ export async function POST(req: Request) {
             scoring,
             // Full slate so name-search reaches mid-tier players. Only the
             // matched player's row is returned to the AI.
-            limit: '200'
+            limit: '1000'
           });
           type ComparisonPayload = {
             rows: Array<{
@@ -1188,7 +1189,10 @@ export async function POST(req: Request) {
           }
 
           const { row: match, reason } = await findBoardRow(
-            result.data.rows,
+            // One player can have two rows, only one with the external numbers.
+            [...result.data.rows].sort(
+              (a, b) => Number(b.delta_vs_ours != null) - Number(a.delta_vs_ours != null)
+            ),
             player_name,
             season,
             resolvedWeek

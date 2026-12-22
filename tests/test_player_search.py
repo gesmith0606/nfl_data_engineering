@@ -10,14 +10,16 @@ from web.api.services import projection_service
 client = TestClient(app)
 
 STATS = [
-    # id, full name, position, team, week, points
-    ("00-1", "Josh Allen", "QB", "BUF", 1, 30.0),
-    ("00-2", "Lamar Jackson", "QB", "BAL", 1, 25.0),
-    ("00-3", "Keenan Allen", "WR", "LAC", 1, 10.0),
-    ("00-3", "Keenan Allen", "WR", "CHI", 2, 10.0),
-    ("00-4", "A.J. Brown", "WR", "NE", 1, 12.0),
-    ("00-5", "Kenneth Walker III", "RB", "KC", 1, 11.0),
-    ("00-6", "Josh Allen", "LB", "JAX", 1, 0.0),
+    # id, short name, full name, position, team, week, points
+    ("00-1", "J.Allen", "Josh Allen", "QB", "BUF", 1, 30.0),
+    ("00-2", "L.Jackson", "Lamar Jackson", "QB", "BAL", 1, 25.0),
+    ("00-3", "K.Allen", "Keenan Allen", "WR", "LAC", 1, 10.0),
+    ("00-3", "K.Allen", "Keenan Allen", "WR", "CHI", 2, 10.0),
+    ("00-4", "A.Brown", "A.J. Brown", "WR", "NE", 1, 12.0),
+    ("00-5", "K.Walker", "Kenneth Walker III", "RB", "KC", 1, 11.0),
+    ("00-6", "J.Allen", "Josh Allen", "LB", "JAX", 1, 0.0),
+    ("00-8", "T.Pollard", "Tony Pollard", "RB", "TEN", 1, 9.0),
+    ("00-10", "Bi.Robinson", "Bijan Robinson", "RB", "ATL", 1, 20.0),
 ]
 
 
@@ -28,7 +30,14 @@ def bronze(tmp_path, monkeypatch):
     rosters = players / "rosters" / "season=2026"
     weekly.mkdir(parents=True)
     rosters.mkdir(parents=True)
-    cols = ["player_id", "player_display_name", "position", "recent_team", "week"]
+    cols = [
+        "player_id",
+        "player_name",
+        "player_display_name",
+        "position",
+        "recent_team",
+        "week",
+    ]
     # Newest week first: "latest team" must mean the week, not the row order.
     pd.DataFrame(STATS[::-1], columns=cols + ["fantasy_points_ppr"]).to_parquet(
         weekly / "player_weekly_20261222_091357.parquet"
@@ -53,9 +62,14 @@ def _ids(query, params="&season=2026&week=16"):
         ("J.Allen", ["00-1"]),  # the boards' short name
         ("lamar", ["00-2"]),  # partial, and not on the week's board
         ("AJ Brown", ["00-4"]),
+        ("T.Pollard", ["00-8"]),  # normalizing turns Tony into Anthony
+        ("Tony Pollard", ["00-8"]),
+        ("ton", ["00-8"]),
+        ("Bi.Robinson", ["00-10"]),
         ("Kenneth Walker", ["00-5"]),
         ("allen", ["00-1", "00-3"]),  # most points first
         ("Bench Guy", ["00-7"]),  # on a roster, never played
+        ("B.Guy", ["00-7"]),
         ("Nobody Real", []),
         ("...", []),
     ],
@@ -102,3 +116,26 @@ def test_history_names_a_player_who_was_never_projected(monkeypatch):
         "BAL",
         "QB",
     )
+
+
+def test_season_alone_never_needs_the_schedule(monkeypatch):
+    def broken():
+        raise FileNotFoundError("no schedule")
+
+    monkeypatch.setattr("web.api.routers.players.get_current_week", broken)
+    assert _ids("Lamar Jackson", params="&season=2026") == ["00-2"]
+    assert client.get("/api/players/search?q=lamar").status_code == 404
+    assert client.get("/api/players/search?q=lamar&season=2015").status_code == 404
+
+
+def test_history_of_a_roster_only_player_and_an_unknown_id(monkeypatch):
+    monkeypatch.setattr(
+        projection_service, "get_player_projection_weeks", lambda *a: ({}, True)
+    )
+    monkeypatch.setattr(
+        projection_service, "get_player_game_log", lambda *a: pd.DataFrame()
+    )
+    out = client.get("/api/players/00-7/projection-history?season=2026").json()
+    assert (out["player_name"], out["weeks"]) == ("Bench Guy", [])
+    unknown = client.get("/api/players/00-404/projection-history?season=2026")
+    assert unknown.status_code == 404

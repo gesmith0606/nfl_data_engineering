@@ -266,6 +266,14 @@ describe('PlayerProfile', () => {
       await screen.findByText('No data for this player yet');
     });
 
+    it('does not claim there is no data when the history request fails', async () => {
+      vi.mocked(fetchPlayerProjectionHistory).mockRejectedValue(
+        Object.assign(new Error('failed'), { status: 500 })
+      );
+      renderFailing(404);
+      await screen.findByText('Could not load this player');
+    });
+
     it('does not blame a missing projection for a server error', async () => {
       renderFailing(500);
       await screen.findByText('Could not load this player');

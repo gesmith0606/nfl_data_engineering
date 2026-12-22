@@ -88,10 +88,16 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
 
   // No projection this week: the season's history still names the player.
   const noProjection = !player && isNotFoundError(playerError);
-  const { data: history, isLoading: historyLoading } = useQuery({
+  const {
+    data: history,
+    isLoading: historyLoading,
+    error: historyError,
+    refetch: refetchHistory
+  } = useQuery({
     ...playerProjectionHistoryQueryOptions(playerId, gameLogSeason, SCORING),
     enabled: noProjection
   });
+  const nothingKnown = noProjection && (!historyError || isNotFoundError(historyError));
   const profile =
     player ??
     (noProjection && history?.player_name
@@ -142,15 +148,15 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
     return (
       <EmptyState
         icon={Icons.alertCircle}
-        title={noProjection ? 'No data for this player yet' : 'Could not load this player'}
+        title={nothingKnown ? 'No data for this player yet' : 'Could not load this player'}
         description={
-          noProjection
+          nothingKnown
             ? 'There is no projection this week and no games logged this season.'
             : 'Something went wrong. Try again, or search for another player.'
         }
         action={
           <div className='flex gap-[var(--space-2)]'>
-            <Button variant='outline' size='sm' onClick={() => void refetch()}>
+            <Button variant='outline' size='sm' onClick={() => void (noProjection ? refetchHistory() : refetch())}>
               Retry
             </Button>
             <Button variant='outline' size='sm' asChild>
@@ -183,7 +189,7 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
         </>
       ) : (
         <p className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] text-muted-foreground'>
-          No week {week} projection. Likely injured, inactive or on bye; see the news below.
+          No week {week} projection for this player. Check the news below for the latest.
         </p>
       )}
 
