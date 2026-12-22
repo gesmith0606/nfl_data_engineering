@@ -74,17 +74,19 @@ export function PlayerProfileHeader({ player }: PlayerProfileHeaderProps) {
             {player.player_name}
           </h1>
         </div>
-        <div className='shrink-0 text-right'>
-          <div
-            className='wc-display font-extrabold tabular-nums'
-            style={{ fontSize: 'clamp(28px, 4vw, 40px)', color: 'var(--wc-mint,#91edd0)' }}
-          >
-            {player.projected_points?.toFixed(1) ?? '–'}
+        {player.projected_points != null && (
+          <div className='shrink-0 text-right'>
+            <div
+              className='wc-display font-extrabold tabular-nums'
+              style={{ fontSize: 'clamp(28px, 4vw, 40px)', color: 'var(--wc-mint,#91edd0)' }}
+            >
+              {player.projected_points.toFixed(1)}
+            </div>
+            <div className='text-[length:var(--fs-xs)] tracking-[0.1em] text-white/50 uppercase'>
+              projected pts · wk {player.week}
+            </div>
           </div>
-          <div className='text-[length:var(--fs-xs)] tracking-[0.1em] text-white/50 uppercase'>
-            {player.projected_points == null ? 'no projection' : 'projected pts'} · wk {player.week}
-          </div>
-        </div>
+        )}
       </div>
     </BroadcastPanel>
   );
