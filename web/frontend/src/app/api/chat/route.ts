@@ -1772,7 +1772,7 @@ export async function POST(req: Request) {
       // break that card.
       recommendStartSit: tool({
         description:
-          'Get a start/sit recommendation for 2-4 players using this week\'s matchup: projected points, floor/ceiling, injury status, opponent defensive rank vs their position, and rest-of-season value. Returns which player is recommended and why. Prefer this over compareStartSit when the user wants a definitive verdict with matchup context, not just raw side-by-side numbers.',
+          'Get a start/sit recommendation for 2-4 players using this week\'s matchup: projected points, floor/ceiling, injury status, opponent defensive rank vs their position, and rest-of-season value. Returns which player is recommended and why. Players listed in players_without_projection have no projection this week: say so, never treat it as 0 points, and if no player is marked recommended, do not pick a starter. Prefer this over compareStartSit when the user wants a definitive verdict with matchup context, not just raw side-by-side numbers.',
         inputSchema: z.object({
           playerNames: z
             .array(z.string())
@@ -1843,6 +1843,7 @@ export async function POST(req: Request) {
               recommended: boolean;
             }>;
             reason: string;
+            missing_player_ids?: string[];
           };
           const result = await fastapiGet<ComparePayload>(`/api/tools/compare?${params}`);
 
@@ -1857,6 +1858,9 @@ export async function POST(req: Request) {
             resolved_week_auto: resolvedWeekAuto,
             scoring_format: scoring,
             players: result.data.players,
+            players_without_projection: matches
+              .filter((m) => result.data.missing_player_ids?.includes(m!.player_id))
+              .map((m) => m!.player_name),
             reason: result.data.reason
           };
         }

@@ -49,8 +49,8 @@ const ROS: RosResponse = {
 };
 
 // Recommended player (P1) has a clear projection edge (18.0 vs 12.0) plus
-// floor/ceiling and opp-rank data, so the verdict banner should render a
-// confidence percentage and every "why" factor.
+// floor/ceiling and opp-rank data, so the verdict banner should render the
+// point advantage and every "why" factor.
 const COMPARE: ToolsCompareResponse = {
   season: 2025,
   week: 3,
@@ -86,7 +86,7 @@ const COMPARE: ToolsCompareResponse = {
   ]
 };
 
-function renderStartSit() {
+function renderStartSit(compare: ToolsCompareResponse | null = COMPARE) {
   const client = new QueryClient({
     // staleTime: Infinity keeps the seeded cache entries fresh so no
     // background refetch flips isFetching mid-assertion.
@@ -99,7 +99,7 @@ function renderStartSit() {
   client.setQueryData(['nfl', 'ros', toolSeason(CURRENT_WEEK.season)], ROS);
   // Also seed the compare result for the P1+P2 pick sequence the tests use,
   // so the verdict renders synchronously once both players are picked.
-  client.setQueryData(
+  if (compare) client.setQueryData(
     [
       'nfl',
       'start-sit',
@@ -107,7 +107,7 @@ function renderStartSit() {
       CURRENT_WEEK.week,
       ['P1', 'P2']
     ],
-    COMPARE
+    compare
   );
   return render(
     <QueryClientProvider client={client}>
@@ -135,23 +135,64 @@ describe('StartSitView verdict + why breakdown (market-gap redesign, 2026-08)', 
     vi.mocked(fetchStartSitCompare).mockResolvedValue(COMPARE);
   });
 
-  it('renders a derived confidence percentage for the recommended starter', async () => {
+  it('shows the point advantage over the runner-up, not a confidence %', async () => {
     await pickTwoPlayers();
 
-    // gap = 18 - 12 = 6, gapPct = 6/18 = 1/3 -> 50 + (1/3)*150 = 100, clamped to 95.
-    // findByText IS the assertion (throws if absent). Holding the node for
-    // toBeInTheDocument raced verdict re-renders that replace the node.
-    await screen.findByText('95%');
+    await screen.findByText('+6.0 pts');
+    expect(screen.getByText('over Josh Jacobs')).toBeInTheDocument();
+    expect(screen.queryByText(/confidence|%/i)).not.toBeInTheDocument();
   });
 
   it('renders the why-breakdown factors backing the verdict', async () => {
     await pickTwoPlayers();
 
-    await screen.findByText('Projection edge');
-    expect(screen.getByText('Floor (downside)')).toBeInTheDocument();
+    await screen.findByText('Floor (downside)');
+    expect(screen.queryByText('Projection edge')).not.toBeInTheDocument();
     expect(screen.getByText('Matchup (opp rank)')).toBeInTheDocument();
     await waitFor(() =>
       expect(screen.getAllByText('Christian McCaffrey').length).toBeGreaterThan(0)
     );
+  });
+});
+
+describe('StartSitView with missing projections', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    vi.mocked(fetchCurrentWeek).mockResolvedValue(CURRENT_WEEK);
+    vi.mocked(fetchRosRankings).mockResolvedValue(ROS);
+  });
+
+  async function pickWith(seed: ToolsCompareResponse) {
+    renderStartSit(seed);
+    const input = await screen.findByPlaceholderText('Add 2-4 players to compare...');
+    fireEvent.change(input, { target: { value: 'Christian' } });
+    fireEvent.click(await screen.findByText('Christian McCaffrey'));
+    fireEvent.change(input, { target: { value: 'Josh' } });
+    fireEvent.click(await screen.findByText('Josh Jacobs'));
+  }
+
+  it('names the missing player and keeps the valid row', async () => {
+    await pickWith({
+      ...COMPARE,
+      reason: 'No comparison: a projection is missing.',
+      players: [{ ...COMPARE.players[0], recommended: false }],
+      missing_player_ids: ['P2']
+    });
+
+    await screen.findByText(/No week 3 projection for Josh Jacobs/);
+    expect(screen.getByText(/No comparison: a projection is missing/)).toBeInTheDocument();
+    expect(screen.getByText('18.0')).toBeInTheDocument();
+    expect(screen.queryByText('Recommended starter')).not.toBeInTheDocument();
+    expect(screen.queryByText(/published yet/)).not.toBeInTheDocument();
+  });
+
+  it('shows the unpublished copy only for a 404', async () => {
+    vi.mocked(fetchStartSitCompare).mockRejectedValue(
+      Object.assign(new Error('nope'), { status: 404 })
+    );
+    await pickWith(null as unknown as ToolsCompareResponse);
+
+    await screen.findByText(/published yet/);
+    expect(screen.queryByText(/season starts/)).not.toBeInTheDocument();
   });
 });

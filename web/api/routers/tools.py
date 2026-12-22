@@ -108,6 +108,10 @@ class CompareResponse(BaseModel):
     scoring_format: str
     players: List[ComparePlayer]
     reason: str
+    missing_player_ids: List[str] = Field(
+        default_factory=list,
+        description="Requested ids with no projection for this week",
+    )
 
 
 class AuctionPlayer(BaseModel):
@@ -592,13 +596,13 @@ def compare_players(
     opp_ranks = _opp_rank_lookup(season, week)
 
     players: List[ComparePlayer] = []
+    missing: List[str] = []
     for pid in id_list:
         hit = df[df["player_id"].astype(str) == pid]
-        if hit.empty:
-            raise HTTPException(
-                status_code=404,
-                detail=f"Player {pid} not found in season={season} week={week}",
-            )
+        # No row, or a row with no number: unknown, never 0 points.
+        if hit.empty or pd.isna(hit.iloc[0].get("projected_points")):
+            missing.append(pid)
+            continue
         row = hit.iloc[0]
         team = str(row.get("team") or "")
         pos = str(row.get("position") or "").upper()
@@ -614,7 +618,7 @@ def compare_players(
                 player_name=str(row.get("player_name") or ""),
                 team=team or None,
                 position=pos,
-                projected_points=float(row.get("projected_points") or 0),
+                projected_points=float(row["projected_points"]),
                 projected_floor=(
                     float(row["projected_floor"])
                     if pd.notna(row.get("projected_floor"))
@@ -631,27 +635,52 @@ def compare_players(
             )
         )
 
-    # Recommendation: highest projection; floor breaks near-ties (<0.5 pt).
-    best = max(players, key=lambda p: (p.projected_points, p.projected_floor or 0))
-    near = [
-        p
-        for p in players
-        if abs(p.projected_points - best.projected_points) < 0.5 and p is not best
-    ]
-    for p in players:
-        p.recommended = p is best
-    if near:
+    if len(players) < 2:
         reason = (
-            f"Start {best.player_name} — projections are near-even, "
-            f"but the floor ({best.projected_floor}) is safer."
+            "No comparison: at least one player has no projection for this "
+            "week, so no starter is recommended."
         )
     else:
-        reason = (
-            f"Start {best.player_name} — highest projection "
-            f"({best.projected_points:.1f} pts) this week."
-        )
+        # Recommendation: highest projection; floor breaks exact ties.
+        best = max(players, key=lambda p: (p.projected_points, p.projected_floor or 0))
+        best.recommended = True
+        near = [
+            p
+            for p in players
+            if abs(p.projected_points - best.projected_points) < 0.5 and p is not best
+        ]
+        floor = best.projected_floor
+        if (
+            near
+            and floor is not None
+            and all(
+                p.projected_floor is not None and floor > p.projected_floor
+                for p in near
+            )
+        ):
+            reason = (
+                f"Start {best.player_name} — projections are near-even, "
+                f"but the floor ({floor:.1f}) is safer."
+            )
+        elif near:
+            reason = (
+                f"Start {best.player_name} — projections are near-even "
+                f"({best.projected_points:.1f} pts)."
+            )
+        else:
+            reason = (
+                f"Start {best.player_name} — highest projection "
+                f"({best.projected_points:.1f} pts) this week."
+            )
+        if missing:
+            reason += " Players without a projection are not compared."
     return CompareResponse(
-        season=season, week=week, scoring_format=scoring, players=players, reason=reason
+        season=season,
+        week=week,
+        scoring_format=scoring,
+        players=players,
+        reason=reason,
+        missing_player_ids=missing,
     )
 
 

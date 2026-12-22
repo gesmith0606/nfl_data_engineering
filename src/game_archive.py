@@ -399,9 +399,11 @@ def get_season_leaders(
     position: Optional[str] = None,
     limit: int = 50,
 ) -> pd.DataFrame:
-    """Get season-long fantasy point leaders.
+    """Get regular-season fantasy point leaders.
 
-    Aggregates weekly stats across all weeks for a season.
+    Aggregates weekly stats across regular-season weeks only; playoff rows
+    are excluded. One row per player_id, with the latest name, position and
+    team.
 
     Args:
         season: NFL season year.
@@ -422,6 +424,7 @@ def get_season_leaders(
         )
 
     pw = _load_player_weekly(season)
+    pw = pw[pw["season_type"] == "REG"]
     pw = _compute_fumbles_lost(pw)
     pw = _compute_two_pt(pw)
     pw = calculate_fantasy_points_df(pw, scoring_format, output_col="fantasy_points")
@@ -432,10 +435,12 @@ def get_season_leaders(
     if position:
         pw = pw[pw["position"].str.upper() == position.upper()]
 
-    # Aggregate by player
+    # Aggregate by player_id only: the short name can change between weeks
     agg = (
-        pw.groupby(["player_id", "player_name", "position"])
+        pw.groupby("player_id")
         .agg(
+            player_name=("player_name", "last"),
+            position=("position", "last"),
             team=("team", "last"),
             total_fantasy_points=("fantasy_points", "sum"),
             games_played=("fantasy_points", "count"),
@@ -443,6 +448,7 @@ def get_season_leaders(
             worst_week=("fantasy_points", "min"),
         )
         .reset_index()
+        .dropna(subset=["player_name", "position"])
     )
     agg["ppg"] = (agg["total_fantasy_points"] / agg["games_played"]).round(2)
     agg["total_fantasy_points"] = agg["total_fantasy_points"].round(2)

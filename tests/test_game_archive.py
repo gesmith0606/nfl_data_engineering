@@ -302,6 +302,43 @@ class TestGetSeasonLeaders:
         result = get_season_leaders(2024, limit=2)
         assert len(result) <= 2
 
+    @patch("game_archive._load_schedules")
+    @patch("game_archive._load_player_weekly")
+    def test_playoff_rows_excluded_from_leaders_not_game_log(self, mock_pw, mock_sched):
+        from game_archive import get_player_game_log, get_season_leaders
+
+        regular = _mock_player_weekly_multi_week()
+        playoff = _mock_player_weekly_df()
+        playoff["week"] = 19
+        playoff["season_type"] = "POST"
+        playoff["passing_yards"] = 600.0  # would be the best week if counted
+        mock_sched.return_value = _mock_schedule_df()
+        mock_pw.return_value = regular
+        expected = get_season_leaders(2024)
+
+        mock_pw.return_value = pd.concat([regular, playoff], ignore_index=True)
+
+        pd.testing.assert_frame_equal(get_season_leaders(2024), expected)
+        assert (expected["games_played"] == 2).all()
+        assert list(get_player_game_log("00-0033873", 2024)["week"]) == [1, 2, 19]
+
+    @patch("game_archive._load_player_weekly")
+    def test_short_name_change_does_not_split_player(self, mock_pw):
+        from game_archive import get_season_leaders
+
+        pw = _mock_player_weekly_multi_week()
+        pw.loc[(pw["player_id"] == "00-0033873") & (pw["week"] == 2), "player_name"] = (
+            "Pa.Mahomes"
+        )
+        mock_pw.return_value = pw
+
+        result = get_season_leaders(2024)
+
+        rows = result[result["player_id"] == "00-0033873"]
+        assert len(rows) == 1
+        assert rows.iloc[0]["games_played"] == 2
+        assert rows.iloc[0]["player_name"] == "Pa.Mahomes"
+
     def test_pre_2016_raises(self):
         from game_archive import get_season_leaders
 
