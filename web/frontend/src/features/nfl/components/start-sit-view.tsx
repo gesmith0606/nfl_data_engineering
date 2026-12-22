@@ -233,7 +233,7 @@ export function StartSitView({ initialPlayerIds = [] }: { initialPlayerIds?: str
       key: 'status',
       header: 'Status',
       accessor: (p) =>
-        p.injury_status ? (
+        p.injury_status && p.injury_status !== 'Active' ? (
           <Badge variant='destructive'>{p.injury_status}</Badge>
         ) : (
           <span className='text-muted-foreground text-xs'>Healthy</span>

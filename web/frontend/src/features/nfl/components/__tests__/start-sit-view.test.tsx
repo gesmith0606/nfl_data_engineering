@@ -171,6 +171,21 @@ describe('StartSitView with missing projections', () => {
     fireEvent.click(await screen.findByText('Josh Jacobs'));
   }
 
+  it('shows an Active player as healthy, and flags only a real injury status', async () => {
+    const [p1, p2] = COMPARE.players;
+    await pickWith({
+      ...COMPARE,
+      players: [
+        { ...p1, injury_status: 'Active' },
+        { ...p2, injury_status: 'Questionable' }
+      ]
+    });
+
+    await screen.findByText('Questionable');
+    expect(screen.getByText('Healthy')).toBeInTheDocument();
+    expect(screen.queryByText('Active')).not.toBeInTheDocument();
+  });
+
   it('names the missing player and keeps the valid row', async () => {
     await pickWith({
       ...COMPARE,
