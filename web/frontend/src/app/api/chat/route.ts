@@ -24,6 +24,8 @@ import { normalizePlayerName } from '@/lib/alerts/assemble';
 
 export const maxDuration = 30;
 
+const MAX_STEPS = 5;
+
 const FASTAPI_URL =
   process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
 
@@ -38,7 +40,8 @@ RULES:
 - If a player is injured (Out, IR, Doubtful), clearly warn the user with ⚠️.
 - Present numbers clearly: "12.4 pts (floor: 6.2, ceiling: 22.1)".
 - Be concise but thorough. Lead with the recommendation, then explain why.
-- If you don't have data, say so honestly.
+- If you don't have data, say so honestly. When a tool says a player has no projection
+  this week, tell the user that; do not look the player up again.
 - Format responses with **bold player names**, bullet points for key factors, and clear headers.
 
 AVAILABLE CAPABILITIES:
@@ -215,6 +218,41 @@ async function resolvePlayers(
   });
 }
 
+type PlayerIdentity = ResolvedPlayer & { team: string; position: string };
+
+/**
+ * Find a player's row on a weekly board, which shortens names ("J.Allen") and
+ * leaves out players who are injured or on bye. Returns the row, or a reason
+ * that tells those players apart from a name nobody has.
+ */
+async function findBoardRow<T extends { player_id: string; player_name: string }>(
+  rows: T[],
+  name: string,
+  season: number,
+  week: number
+): Promise<{ row: T; reason?: undefined } | { row: null; reason: string }> {
+  const lower = name.toLowerCase();
+  const direct =
+    rows.find((r) => r.player_name.toLowerCase() === lower) ??
+    rows.find((r) => r.player_name.toLowerCase().includes(lower));
+  if (direct) return { row: direct };
+
+  const search = await fastapiGet<PlayerIdentity[]>(
+    `/api/players/search?${new URLSearchParams({ q: name, season: String(season) })}`
+  );
+  if (!search.ok) return { row: null, reason: search.message };
+  const who = search.data[0];
+  if (!who) return { row: null, reason: `Player "${name}" not found.` };
+  const row = rows.find((r) => r.player_id === who.player_id);
+  if (row) return { row };
+  return {
+    row: null,
+    reason:
+      `${who.player_name} (${who.position}, ${who.team}) has no week ${week} projection. ` +
+      'Likely injured, inactive or on bye.'
+  };
+}
+
 type LeagueDecisionPayload = {
   available: boolean;
   message: string | null;
@@ -300,7 +338,10 @@ export async function POST(req: Request) {
     model,
     system: SYSTEM_PROMPT + buildLeagueContextPrompt(leagues) + buildFocusPrompt(focus, leagues),
     messages: await convertToModelMessages(messages),
-    stopWhen: stepCountIs(5),
+    stopWhen: stepCountIs(MAX_STEPS),
+    // The last step must be an answer: ending on a tool call shows a blank reply.
+    prepareStep: ({ stepNumber }) =>
+      stepNumber === MAX_STEPS - 1 ? { toolChoice: 'none' } : {},
     tools: {
       getPlayerProjection: tool({
         description:
@@ -351,17 +392,13 @@ export async function POST(req: Request) {
             return { found: false, message: `No projection data for week ${week} of ${season}.` };
           }
 
-          const name = playerName.toLowerCase();
-          const match = result.data.projections.find((p) =>
-            p.player_name.toLowerCase().includes(name)
+          const { row: match, reason } = await findBoardRow(
+            result.data.projections,
+            playerName,
+            season,
+            week
           );
-
-          if (!match) {
-            return {
-              found: false,
-              message: `Player "${playerName}" not found in week ${week} projections.`
-            };
-          }
+          if (!match) return { found: false, message: reason };
 
           return {
             found: true,
@@ -403,6 +440,7 @@ export async function POST(req: Request) {
             limit: '1000'
           });
           type ComparePayload = { available?: boolean; is_season_total?: boolean; message?: string | null; latest_available_week?: number | null; projections: Array<{
+            player_id: string;
             player_name: string;
             team: string;
             position: string;
@@ -422,15 +460,9 @@ export async function POST(req: Request) {
             return { found: false, message: `No projection data for week ${week} of ${season}.` };
           }
 
-          const findPlayer = (name: string) => {
-            const lower = name.toLowerCase();
-            return result.data.projections.find((p) =>
-              p.player_name.toLowerCase().includes(lower)
-            ) ?? null;
-          };
-
-          const p1 = findPlayer(player1);
-          const p2 = findPlayer(player2);
+          const [{ row: p1, reason: reason1 }, { row: p2, reason: reason2 }] = await Promise.all(
+            [player1, player2].map((n) => findBoardRow(result.data.projections, n, season, week))
+          );
 
           return {
             found: true,
@@ -448,7 +480,7 @@ export async function POST(req: Request) {
                   ceiling: p1.projected_ceiling,
                   injury_status: p1.injury_status ?? 'Active'
                 }
-              : { name: player1, error: 'Not found in projections' },
+              : { name: player1, error: reason1 },
             player2: p2
               ? {
                   name: p2.player_name,
@@ -459,7 +491,7 @@ export async function POST(req: Request) {
                   ceiling: p2.projected_ceiling,
                   injury_status: p2.injury_status ?? 'Active'
                 }
-              : { name: player2, error: 'Not found in projections' }
+              : { name: player2, error: reason2 }
           };
         }
       }),
@@ -1126,10 +1158,11 @@ export async function POST(req: Request) {
             scoring,
             // Full slate so name-search reaches mid-tier players. Only the
             // matched player's row is returned to the AI.
-            limit: '200'
+            limit: '1000'
           });
           type ComparisonPayload = {
             rows: Array<{
+              player_id: string;
               player_name: string;
               position: string | null;
               team: string | null;
@@ -1155,17 +1188,16 @@ export async function POST(req: Request) {
             };
           }
 
-          const name = player_name.toLowerCase();
-          const match = result.data.rows.find((r) =>
-            r.player_name.toLowerCase().includes(name)
+          const { row: match, reason } = await findBoardRow(
+            // One player can have two rows, only one with the external numbers.
+            [...result.data.rows].sort(
+              (a, b) => Number(b.delta_vs_ours != null) - Number(a.delta_vs_ours != null)
+            ),
+            player_name,
+            season,
+            resolvedWeek
           );
-
-          if (!match) {
-            return {
-              found: false,
-              message: `"${player_name}" not found in the week ${resolvedWeek} projection comparison.`
-            };
-          }
+          if (!match) return { found: false, message: reason };
 
           return {
             found: true,

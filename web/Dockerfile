@@ -37,6 +37,7 @@ COPY data/bronze/sentiment/ ./data/bronze/sentiment/
 # and lineups. Without these the endpoints return 503. Phase 66 / v7.0.
 COPY data/bronze/schedules/ ./data/bronze/schedules/
 COPY data/bronze/players/rosters/ ./data/bronze/players/rosters/
+COPY data/bronze/players/weekly/ ./data/bronze/players/weekly/
 
 # Bronze depth charts: required by /api/lineups (lineup_builder reads
 # `data/bronze/depth_charts/season=YYYY/*.parquet` to identify starters).

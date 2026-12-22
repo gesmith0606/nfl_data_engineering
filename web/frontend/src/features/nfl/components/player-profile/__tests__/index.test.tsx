@@ -43,7 +43,8 @@ vi.mock('@/lib/nfl/api', () => ({
   fetchRosRankings: vi.fn(),
   fetchGameSeasons: vi.fn(),
   fetchPlayerGameLog: vi.fn(),
-  fetchPlayerProjectionHistory: vi.fn()
+  fetchPlayerProjectionHistory: vi.fn(),
+  isNotFoundError: (e: { status?: number } | null) => e?.status === 404
 }));
 
 const CURRENT_WEEK: CurrentWeekResponse = { season: 2025, week: 3, source: 'schedule' };
@@ -236,5 +237,46 @@ describe('PlayerProfile', () => {
     await screen.findByText('vs DAL');
     expect(screen.getByText('18.4')).toBeInTheDocument();
     expect(screen.getByText(/doesn.t carry a per-week projected/)).toBeInTheDocument();
+  });
+
+  describe('without a projection this week', () => {
+    function renderFailing(status: number) {
+      vi.mocked(fetchPlayer).mockRejectedValue(Object.assign(new Error('failed'), { status }));
+      const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+      return render(
+        <QueryClientProvider client={client}>
+          <PlayerProfile playerId='P1' />
+        </QueryClientProvider>
+      );
+    }
+
+    it('still shows who the player is and the game log', async () => {
+      renderFailing(404);
+      await screen.findByText('vs DAL');
+      expect(screen.getByText('Christian McCaffrey')).toBeInTheDocument();
+      expect(screen.getByText(/No week 3 projection/)).toBeInTheDocument();
+      expect(screen.queryByText('Weekly Fantasy Points')).not.toBeInTheDocument();
+    });
+
+    it('says so when nothing is known about the player', async () => {
+      vi.mocked(fetchPlayerProjectionHistory).mockRejectedValue(
+        Object.assign(new Error('failed'), { status: 404 })
+      );
+      renderFailing(404);
+      await screen.findByText('No data for this player yet');
+    });
+
+    it('does not claim there is no data when the history request fails', async () => {
+      vi.mocked(fetchPlayerProjectionHistory).mockRejectedValue(
+        Object.assign(new Error('failed'), { status: 500 })
+      );
+      renderFailing(404);
+      await screen.findByText('Could not load this player');
+    });
+
+    it('does not blame a missing projection for a server error', async () => {
+      renderFailing(500);
+      await screen.findByText('Could not load this player');
+    });
   });
 });
