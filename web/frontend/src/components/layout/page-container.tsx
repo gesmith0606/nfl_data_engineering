@@ -80,7 +80,14 @@ export default function PageContainer({
   );
 
   if (scrollable) {
-    return <ScrollArea className='h-[calc(100dvh-52px)]'>{inner}</ScrollArea>;
+    // Radix wraps the content in a display:table div that grows to the widest
+    // table, clipping the whole page on phones. As a block it stays at the
+    // viewport width and wide tables scroll inside their own container.
+    return (
+      <ScrollArea className='h-[calc(100dvh-52px)] [&>[data-slot=scroll-area-viewport]>div]:block!'>
+        {inner}
+      </ScrollArea>
+    );
   }
 
   return inner;
