@@ -19,6 +19,7 @@ from ..models.schemas import (
     PlayerSearchResult,
 )
 from ..services import projection_service
+from ..services.team_roster_service import get_current_week
 
 router = APIRouter(prefix="/players", tags=["players"])
 
@@ -133,10 +134,16 @@ def get_player_projection_history(
 @router.get("/search", response_model=List[PlayerSearchResult])
 def search_players(
     q: str = Query(..., min_length=2, description="Player name search query"),
-    season: int = Query(2024, ge=1999, le=2030),
-    week: int = Query(17, ge=1, le=18),
+    season: Optional[int] = Query(
+        None, ge=1999, le=2030, description="Defaults to the current season"
+    ),
+    week: Optional[int] = Query(None, ge=1, le=18),
 ) -> List[PlayerSearchResult]:
-    """Search for players by name (case-insensitive partial match)."""
+    """Search for players by full, partial or short ("J.Allen") name."""
+    if season is None or week is None:
+        current = get_current_week()
+        season = season or current.season
+        week = week or current.week
     try:
         df = projection_service.search_players(query=q, season=season, week=week)
     except FileNotFoundError as exc:

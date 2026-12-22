@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { EmptyState } from '@/components/EmptyState';
 import { Icons } from '@/components/icons';
 import { FadeIn } from '@/lib/motion-primitives';
+import { isNotFoundError } from '@/lib/nfl/api';
 import { nflSeasonYear, toolSeason } from '@/lib/nfl/season';
 import type { RosPlayer } from '@/lib/nfl/types';
 import {
@@ -14,6 +15,7 @@ import {
   gameSeasonsQueryOptions,
   playerDetailQueryOptions,
   playerGameLogQueryOptions,
+  playerProjectionHistoryQueryOptions,
   projectionsQueryOptions,
   rosRankingsQueryOptions
 } from '../../api/queries';
@@ -37,8 +39,8 @@ const SCORING = 'half_ppr' as const;
  * (1) the ESPN "Bottom Line" one-sentence verdict, and (2) the Opta
  * raw-value+percentile bars. See the individual section components for the
  * derivation of each. Loading is skeletons throughout (no spinners); a
- * player with no current-week projection (rookie, or off the active slate)
- * gets a named empty state rather than a blank page or crash.
+ * player with no current-week projection (injured, or on bye) keeps
+ * their history, news and game log; only an unknown player gets the empty state.
  */
 export function PlayerProfile({ playerId }: PlayerProfileProps) {
   const { data: cw } = useQuery(currentWeekQueryOptions());
@@ -48,7 +50,7 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
   const {
     data: player,
     isLoading: playerLoading,
-    isError: playerError,
+    error: playerError,
     refetch
   } = useQuery(playerDetailQueryOptions(playerId, season, week, SCORING));
 
@@ -84,6 +86,26 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
     playerGameLogQueryOptions(playerId, gameLogSeason, SCORING)
   );
 
+  // No projection this week: the season's history still names the player.
+  const noProjection = !player && isNotFoundError(playerError);
+  const { data: history, isLoading: historyLoading } = useQuery({
+    ...playerProjectionHistoryQueryOptions(playerId, gameLogSeason, SCORING),
+    enabled: noProjection
+  });
+  const profile =
+    player ??
+    (noProjection && history?.player_name
+      ? {
+          player_name: history.player_name,
+          team: history.team ?? '',
+          position: history.position ?? '',
+          position_rank: null,
+          injury_status: null,
+          projected_points: null,
+          week
+        }
+      : null);
+
   const weeklyPositionPool = useMemo(
     () => weeklyPoolResp?.projections ?? [],
     [weeklyPoolResp]
@@ -106,7 +128,7 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
     });
   }, [player, weeklyPositionPool, rosPlayer, rosResp]);
 
-  if (playerLoading) {
+  if (playerLoading || historyLoading) {
     return (
       <div className='space-y-[var(--gap-section)]'>
         <PlayerProfileHeaderSkeleton />
@@ -116,12 +138,16 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
     );
   }
 
-  if (playerError || !player) {
+  if (!profile) {
     return (
       <EmptyState
         icon={Icons.alertCircle}
-        title='No projection data for this player yet'
-        description='This can happen for a rookie or a player without a current-week projection. Check back once the slate is published, or search for another player.'
+        title={noProjection ? 'No data for this player yet' : 'Could not load this player'}
+        description={
+          noProjection
+            ? 'There is no projection this week and no games logged this season.'
+            : 'Something went wrong. Try again, or search for another player.'
+        }
         action={
           <div className='flex gap-[var(--space-2)]'>
             <Button variant='outline' size='sm' onClick={() => void refetch()}>
@@ -147,11 +173,19 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
         </Button>
       </div>
 
-      <PlayerProfileHeader player={player} />
+      <PlayerProfileHeader player={profile} />
 
-      <BottomLinePanel player={player} positionPool={weeklyPointsPool} />
+      {player ? (
+        <>
+          <BottomLinePanel player={player} positionPool={weeklyPointsPool} />
 
-      {poolLoading ? <PercentileBarsSkeleton /> : <PercentileBars metrics={metrics} />}
+          {poolLoading ? <PercentileBarsSkeleton /> : <PercentileBars metrics={metrics} />}
+        </>
+      ) : (
+        <p className='text-[length:var(--fs-sm)] leading-[var(--lh-sm)] text-muted-foreground'>
+          No week {week} projection. Likely injured, inactive or on bye; see the news below.
+        </p>
+      )}
 
       {/* Projected-vs-actual overlay — same season resolution as the Game
        *  Log below (gameLogSeason: current season if it has played games,
@@ -171,15 +205,17 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
           Game Log — {gameLogSeason}
         </h2>
         <GameLogTable
-          position={player.position}
+          position={profile.position}
           rows={gameLogResp?.game_log ?? []}
           isLoading={gameLogLoading}
-          emptyMessage={`No completed games logged for ${player.player_name} in ${gameLogSeason} yet.`}
+          emptyMessage={`No completed games logged for ${profile.player_name} in ${gameLogSeason} yet.`}
         />
         <p className='mt-[var(--space-2)] text-[length:var(--fs-xs)] text-muted-foreground'>
           Actual results only — the game log endpoint doesn&apos;t carry a per-week projected
-          value, so this week&apos;s projection (above) is the only projected number available
-          for this player right now.
+          value
+          {player
+            ? ', so this week’s projection (above) is the only projected number available for this player right now.'
+            : '.'}
         </p>
       </div>
     </FadeIn>

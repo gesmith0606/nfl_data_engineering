@@ -22,7 +22,11 @@ export function PlayerProfileHeaderSkeleton() {
 }
 
 export interface PlayerProfileHeaderProps {
-  player: PlayerProjection;
+  /** `projected_points` is null when the player has no projection this week. */
+  player: Pick<
+    PlayerProjection,
+    'player_name' | 'team' | 'position' | 'position_rank' | 'injury_status' | 'week'
+  > & { projected_points: number | null };
 }
 
 /**
@@ -75,10 +79,10 @@ export function PlayerProfileHeader({ player }: PlayerProfileHeaderProps) {
             className='wc-display font-extrabold tabular-nums'
             style={{ fontSize: 'clamp(28px, 4vw, 40px)', color: 'var(--wc-mint,#91edd0)' }}
           >
-            {player.projected_points.toFixed(1)}
+            {player.projected_points?.toFixed(1) ?? '–'}
           </div>
           <div className='text-[length:var(--fs-xs)] tracking-[0.1em] text-white/50 uppercase'>
-            projected pts · wk {player.week}
+            {player.projected_points == null ? 'no projection' : 'projected pts'} · wk {player.week}
           </div>
         </div>
       </div>

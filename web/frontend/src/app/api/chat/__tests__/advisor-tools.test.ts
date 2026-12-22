@@ -79,6 +79,69 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
     vi.unstubAllGlobals();
   });
 
+  describe('weekly boards with short names', () => {
+    const BOARD = [
+      { player_id: '00-1', player_name: 'J.Allen', team: 'BUF', position: 'QB', projected_points: 25.4 }
+    ];
+    const DIRECTORY: Record<string, object[]> = {
+      'Josh Allen': [{ player_id: '00-1', player_name: 'Josh Allen', team: 'BUF', position: 'QB' }],
+      'Lamar Jackson': [{ player_id: '00-2', player_name: 'Lamar Jackson', team: 'BAL', position: 'QB' }]
+    };
+    const base = { season: 2026, week: 16, scoring: 'half_ppr' };
+
+    beforeEach(() => {
+      vi.stubGlobal(
+        'fetch',
+        vi.fn(async (input: string) => {
+          const url = new URL(input);
+          const body = url.pathname.endsWith('/players/search')
+            ? (DIRECTORY[url.searchParams.get('q') ?? ''] ?? [])
+            : { projections: BOARD, rows: BOARD, source_labels: {} };
+          return new Response(JSON.stringify(body), { status: 200 });
+        })
+      );
+    });
+
+    it('finds a player by full name', async () => {
+      const tools = await getTools();
+      const one = await tools.getPlayerProjection.execute({ ...base, playerName: 'Josh Allen' } as never);
+      expect(one).toMatchObject({ found: true, player_name: 'J.Allen' });
+      const cmp = await tools.getProjectionComparison.execute({
+        ...base,
+        player_name: 'Josh Allen'
+      } as never);
+      expect(cmp).toMatchObject({ found: true, player_name: 'J.Allen' });
+    });
+
+    it('separates a player without a projection from an unknown name', async () => {
+      const tools = await getTools();
+      const ask = (playerName: string) =>
+        tools.getPlayerProjection.execute({ ...base, playerName } as never);
+      expect((await ask('Lamar Jackson')).message).toMatch(/Lamar Jackson \(QB, BAL\) has no week 16/);
+      expect((await ask('Nobody Real')).message).toMatch(/"Nobody Real" not found/);
+    });
+
+    it('compares by full name and explains the missing side', async () => {
+      const tools = await getTools();
+      const out = await tools.compareStartSit.execute({
+        ...base,
+        player1: 'Josh Allen',
+        player2: 'Lamar Jackson'
+      } as never);
+      expect(out.player1).toMatchObject({ name: 'J.Allen', projected_points: 25.4 });
+      expect(out.player2).toMatchObject({ error: expect.stringMatching(/no week 16 projection/) });
+    });
+  });
+
+  it('forbids tool calls on the last step, so the reply is never blank', async () => {
+    await getTools();
+    const { prepareStep } = mockStreamText.mock.calls[0][0] as unknown as {
+      prepareStep: (o: { stepNumber: number }) => object;
+    };
+    expect(prepareStep({ stepNumber: 3 })).toEqual({});
+    expect(prepareStep({ stepNumber: 4 })).toEqual({ toolChoice: 'none' });
+  });
+
   describe('getProjectionComparison', () => {
     it('returns the matched player\'s per-source comparison', async () => {
       const tools = await getTools();

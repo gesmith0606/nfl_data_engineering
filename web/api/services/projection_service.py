@@ -21,6 +21,7 @@ import logging
 import re
 from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta
+from functools import lru_cache
 from pathlib import Path
 from typing import Dict, Optional, Tuple
 
@@ -31,6 +32,8 @@ import pandas as pd
 from game_archive import get_player_game_log
 from board_selection import generated_at
 from board_selection import scoring_board as _shared_scoring_board
+
+from src.sleeper_player_map import normalize_name
 
 from ..config import (
     DATA_DIR,
@@ -719,6 +722,71 @@ def _get_projections_parquet(
     return df
 
 
+_SEARCH_POSITIONS = ("QB", "RB", "FB", "WR", "TE", "K")
+
+
+@lru_cache(maxsize=8)
+def _read_player_names(paths: Tuple[str, ...]) -> pd.DataFrame:
+    """One row per player from Bronze files, the first file listed winning.
+
+    Cached by path: ingestion writes a new timestamped file each run.
+    """
+    frames = []
+    for path in paths:
+        df = pd.read_parquet(path)
+        if "player_display_name" in df.columns:  # weekly stats, one row per game
+            df = df.assign(
+                player_name=df["player_display_name"],
+                team=df["recent_team"],
+                points=df.groupby("player_id")["fantasy_points_ppr"].transform("sum"),
+            )
+            df = df.sort_values("week", kind="stable").drop_duplicates(
+                "player_id", keep="last"
+            )
+        else:
+            df = df.assign(points=0.0)
+        frames.append(df[["player_id", "player_name", "team", "position", "points"]])
+    names = pd.concat(frames, ignore_index=True)
+    names = names[names["position"].isin(_SEARCH_POSITIONS)]
+    names = names.dropna(subset=["player_id", "player_name"])
+    names = names.drop_duplicates("player_id").reset_index(drop=True)
+    tokens = names["player_name"].map(normalize_name).str.split()
+    names["full_key"] = tokens.str.join("")
+    # "Josh Allen" -> "jallen", so the boards' own "J.Allen" still matches.
+    names["short_key"] = tokens.map(lambda t: t[0][:1] + "".join(t[1:]) if t else "")
+    return names
+
+
+def _player_names(season: int) -> Optional[pd.DataFrame]:
+    """Full names, GSIS ids, team and position for *season*, or None.
+
+    Weekly stats hold everyone who has played, this year's rookies and injured
+    players included; the roster file adds those who have not. Projection
+    boards are no use here: they shorten names and drop injured players.
+    """
+    players = DATA_DIR / "bronze" / "players"
+    paths = []
+    for directory in (players / "weekly", players / "rosters"):
+        season_dir = directory / f"season={season}"
+        files = sorted(season_dir.glob("*.parquet"), key=lambda p: p.stem[-15:])
+        if files:
+            paths.append(str(files[-1]))
+    return _read_player_names(tuple(paths)) if paths else None
+
+
+def _search_player_names(names: pd.DataFrame, query: str) -> pd.DataFrame:
+    """Players matching *query*: exact names first, then most points scored."""
+    key = normalize_name(query).replace(" ", "")
+    if not key:
+        return names.iloc[0:0][["player_id", "player_name", "team", "position"]]
+    exact = (names["full_key"] == key) | (names["short_key"] == key)
+    match = exact | names["full_key"].str.contains(key, regex=False)
+    hits = names.assign(exact=exact)[match].sort_values(
+        ["exact", "points"], ascending=False, kind="stable"
+    )
+    return hits[["player_id", "player_name", "team", "position"]].head(50)
+
+
 def _search_players_parquet(
     query: str,
     season: int,
@@ -1088,7 +1156,9 @@ def search_players(
 ) -> pd.DataFrame:
     """Search for players whose name matches *query* (case-insensitive).
 
-    Tries PostgreSQL first; falls back to Parquet on any DB error.
+    Searches the season's full player names. Only when Bronze has no names
+    for the season does it search that week's board (PostgreSQL first, then
+    Parquet).
 
     Args:
         query: Partial player name to search for.
@@ -1101,6 +1171,9 @@ def search_players(
     Raises:
         FileNotFoundError: If no data exists.
     """
+    names = _player_names(season)
+    if names is not None:
+        return _search_player_names(names, query)
     if is_db_enabled():
         try:
             return _search_players_db(query, season, week)
@@ -1309,6 +1382,16 @@ def get_player_projection_history(
         player_name = p.get("player_name") or player_name
         team = p.get("team") or team
         position = p.get("position") or position
+    if player_name is None:
+        # Played, but never projected: the actuals carry no name.
+        names = _player_names(season)
+        if names is not None:
+            for _, row in names[names["player_id"] == player_id].iterrows():
+                player_name, team, position = (
+                    row["player_name"],
+                    row["team"],
+                    row["position"],
+                )
 
     weeks = [
         {
