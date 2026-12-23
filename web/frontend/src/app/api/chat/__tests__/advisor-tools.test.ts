@@ -63,6 +63,8 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
 
   beforeEach(() => {
     resetChatLimiter();
+    // POST looks up the current week; keep that off the network.
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ season: 2026, week: 16 })));
     vi.clearAllMocks();
     process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'test-key';
     mockGetSubscriptionStatus.mockResolvedValue({
@@ -142,7 +144,7 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
         player_name: 'Josh Allen'
       } as never);
       expect(out).toMatchObject({ sleeper: 22.8, delta_vs_ours: -2.5 });
-      expect(String(fetchSpy.mock.calls[0][0])).toContain('limit=1000');
+      expect(fetchSpy.mock.calls.map(([url]) => url).join(' ')).toContain('limit=1000');
     });
 
     it('compares by full name and explains the missing side', async () => {
@@ -155,6 +157,16 @@ describe('advisor tools — Phase 83 (TOOL-01/TOOL-02)', () => {
       expect(out.player1).toMatchObject({ name: 'J.Allen', projected_points: 25.4 });
       expect(out.player2).toMatchObject({ error: expect.stringMatching(/no week 16 projection/) });
     });
+  });
+
+  it('tells the model which week it is, and never guesses one', async () => {
+    const systemWith = async (response: Response) => {
+      vi.stubGlobal('fetch', vi.fn(async () => response));
+      await getTools();
+      return (mockStreamText.mock.lastCall![0] as unknown as { system: string }).system;
+    };
+    expect(await systemWith(Response.json({ season: 2026, week: 16 }))).toContain('Current week: 16.');
+    expect(await systemWith(new Response('', { status: 503 }))).toContain('Current week: unknown.');
   });
 
   it('forbids tool calls on the last step, so the reply is never blank', async () => {

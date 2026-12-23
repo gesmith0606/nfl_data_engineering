@@ -96,9 +96,7 @@ WAIVER WIRE:
 - Prioritize handcuffs (backup RBs behind injured starters) and slot receivers getting increased targets.
 - Factor in upcoming schedule: avoid players with tough matchups in the next 2 weeks.
 
-Current season: 2026
-Default scoring: Half-PPR (unless user specifies otherwise)
-Current week: Check projections data for the latest week available.`;
+Default scoring: Half-PPR (unless user specifies otherwise)`;
 
 /**
  * Returns the primary Gemini model, falling back to Groq Llama if Google
@@ -125,13 +123,14 @@ type FetchResult<T> =
   | { ok: false; reason: 'backend_down' | 'not_found' | 'error'; message: string };
 
 /** Fetch a JSON resource from the FastAPI backend (server-side only). */
-async function fastapiGet<T>(path: string): Promise<FetchResult<T>> {
+async function fastapiGet<T>(path: string, timeoutMs?: number): Promise<FetchResult<T>> {
   const url = `${FASTAPI_URL}${path}`;
   try {
     const res = await fetch(url, {
       headers: { 'Content-Type': 'application/json' },
       // Next.js: opt out of caching for live data
-      cache: 'no-store'
+      cache: 'no-store',
+      signal: timeoutMs ? AbortSignal.timeout(timeoutMs) : undefined
     });
     if (res.status === 404) {
       return { ok: false, reason: 'not_found', message: `No data found at ${path}` };
@@ -216,6 +215,19 @@ async function resolvePlayers(
     if (!k) return null;
     return (pool.find((x) => x.k === k) ?? pool.find((x) => x.k.includes(k)))?.p ?? null;
   });
+}
+
+/** Without the real week the model guesses week 1 and quotes stale numbers. */
+async function buildWeekPrompt(): Promise<string> {
+  const now = await fastapiGet<{ season: number; week: number }>('/api/teams/current-week', 3000);
+  if (!now.ok) {
+    return '\n\nCurrent season: 2026\nCurrent week: unknown. If a tool needs a week and none is on screen, ask.';
+  }
+  const { season, week } = now.data;
+  return (
+    `\n\nCurrent season: ${season}\nCurrent week: ${week}. When a tool needs a week, use it unless the ` +
+    'user names a week or one is on screen (see CURRENT FOCUS). If it has no projections yet, say so.'
+  );
 }
 
 type PlayerIdentity = ResolvedPlayer & { team: string; position: string };
@@ -333,10 +345,11 @@ export async function POST(req: Request) {
     'No Sleeper league is connected. Ask the user to connect their league at /dashboard/leagues, then try again.';
 
   const model = getModel();
+  const weekPrompt = await buildWeekPrompt();
 
   const result = streamText({
     model,
-    system: SYSTEM_PROMPT + buildLeagueContextPrompt(leagues) + buildFocusPrompt(focus, leagues),
+    system: SYSTEM_PROMPT + weekPrompt + buildLeagueContextPrompt(leagues) + buildFocusPrompt(focus, leagues),
     messages: await convertToModelMessages(messages),
     stopWhen: stepCountIs(MAX_STEPS),
     // The last step must be an answer: ending on a tool call shows a blank reply.

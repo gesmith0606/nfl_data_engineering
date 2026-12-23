@@ -109,6 +109,8 @@ describe('advisor focus — selected league, week, player, comparison', () => {
   const originalKey = process.env.GOOGLE_GENERATIVE_AI_API_KEY;
   beforeEach(() => {
     resetChatLimiter();
+    // POST looks up the current week; keep that off the network.
+    vi.stubGlobal('fetch', vi.fn(async () => Response.json({ season: 2026, week: 16 })));
     vi.clearAllMocks();
     process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'test-key';
     vi.mocked(getSubscriptionStatus).mockResolvedValue({
