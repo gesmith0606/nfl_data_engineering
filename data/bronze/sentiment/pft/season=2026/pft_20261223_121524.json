@@ -1,0 +1,604 @@
+{
+  "fetch_run_id": "e1aa085a-5af9-4861-9de2-1e686c043b14",
+  "source": "pft",
+  "fetched_at": "2026-12-23T12:15:24.281052+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rams-draws-much-larger-audience-for-cbs-than-bears-bills",
+      "permalink": "",
+      "title": "Cowboys-Rams draws much larger audience for CBS than Bears-Bills",
+      "body_text": "When it comes to TV audiences for NFL games, matchups matter.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-22T22:15:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bills When"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-andre-cisco-and-josh-downs-on-pace-to-play-18-games-this-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-andre-cisco-and-josh-downs-on-pace-to-play-18-games-this-season",
+      "permalink": "",
+      "title": "Kirk Cousins, Andre Cisco and Josh Downs on pace to play 18 games this season",
+      "body_text": "Three NFL players are set to do what the league might some day ask every player to do, and play 18 games in the regular season.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-23T11:10:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kirk Cousins",
+        "Andre Cisco",
+        "Josh Downs"
+      ],
+      "resolved_player_ids": [
+        "00-0029604",
+        "00-0036941",
+        "00-0038997"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-have-lost-an-nfl-high-eight-games-they-were-favored-to-win",
+      "permalink": "",
+      "title": "Texans have lost an NFL-high eight games they were favored to win",
+      "body_text": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-23T09:16:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-worked-out-qbs-mark-gronowski-seth-henigan",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-worked-out-qbs-mark-gronowski-seth-henigan",
+      "permalink": "",
+      "title": "Steelers worked out QBs Mark Gronowski, Seth Henigan",
+      "body_text": "The Steelers had four quarterbacks on the active roster for much of the season.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T04:40:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mark Gronowski",
+        "Seth Henigan",
+        "The Steelers"
+      ],
+      "resolved_player_ids": [
+        "00-0041156",
+        "00-0040330"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-eddy-pineiro-struggling-49ers-work-out-three-kickers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-eddy-pineiro-struggling-49ers-work-out-three-kickers",
+      "permalink": "",
+      "title": "With Eddy Piñeiro struggling, 49ers work out three kickers",
+      "body_text": "Nick Folk, Dustin Hopkins, Younghoe Koo get tryouts on Tuesday.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T04:24:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "With Eddy",
+        "Nick Folk",
+        "Dustin Hopkins",
+        "Younghoe Koo"
+      ],
+      "resolved_player_ids": [
+        "00-0025565",
+        "00-0030098",
+        "00-0033702"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-ebooks-are-coming-your-way-for-christmas",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-ebooks-are-coming-your-way-for-christmas",
+      "permalink": "",
+      "title": "Free ebooks are coming your way for Christmas",
+      "body_text": "Contrary to those who may regard me as a Grinch or a no-days-off Scrooge, I love Christmas.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T03:11:15+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Christmas Contrary"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-estimate-rb-zach-charbonnet-cb-josh-jobe-as-non-participants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-estimate-rb-zach-charbonnet-cb-josh-jobe-as-non-participants",
+      "permalink": "",
+      "title": "Seahawks estimate RB Zach Charbonnet, CB Josh Jobe as non-participants",
+      "body_text": "The Seahawks began preparations for Friday's game against the Rams with a walkthrough Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T02:49:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zach Charbonnet",
+        "Josh Jobe",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0039165",
+        "00-0037137"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-listed-as-limited-participant-in-his-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-listed-as-limited-participant-in-his-return",
+      "permalink": "",
+      "title": "Davante Adams listed as limited participant in his return",
+      "body_text": "Rams wide receiver Davante Adams returned to practice as a limited participant on Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T02:25:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Davante Adams"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devitos-father-message-to-tone-it-done-came-from-me",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devitos-father-message-to-tone-it-done-came-from-me",
+      "permalink": "",
+      "title": "Tommy DeVito's father: Message to \"tone it down\" came from me",
+      "body_text": "The return of quarterback Tommy DeVito to a role of temporary NFL prominence has brought back to the forefront agent Sean Stellato, a real-life cartoon character who had ESPN cameras cutting to him throughout Monday night's game between the Patriots and the Chiefs.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T01:30:09+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Sean Stellato"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/24-1-million-watched-lions-vikings-on-sunday-night",
+      "permalink": "",
+      "title": "24.1 million watched Lions-Vikings on Sunday night",
+      "body_text": "The Sunday night showdown between a pair of 10-3 teams delivered, as expected.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T00:51:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-list-ot-mike-mcglinchey-as-limited-participant-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-list-ot-mike-mcglinchey-as-limited-participant-tuesday",
+      "permalink": "",
+      "title": "Broncos list OT Mike McGlinchey as limited participant Tuesday",
+      "body_text": "Broncos offensive tackle Mike McGlinchey reportedly has a high-ankle sprain, but that might not keep him from playing.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T00:46:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tuesday Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-derek-stingley-jr-de-will-anderson-jr-return-to-full-participation-in-tuesdays-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cb-derek-stingley-jr-de-will-anderson-jr-return-to-full-participation-in-tuesdays-practice",
+      "permalink": "",
+      "title": "CB Derek Stingley Jr., DE Will Anderson Jr. return to full participation in Tuesday's practice",
+      "body_text": "The Texans had five players return to full participation in Tuesday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T00:27:06+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derek Stingley Jr",
+        "Will Anderson Jr",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0037237",
+        "00-0039108"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-devonta-smith-te-dallas-goedert-estimated-as-full-participants-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-devonta-smith-te-dallas-goedert-estimated-as-full-participants-tuesday",
+      "permalink": "",
+      "title": "WR DeVonta Smith, TE Dallas Goedert estimated as full participants Tuesday",
+      "body_text": "Eagles running back Saquon Barkley remained a non-participant on Tuesday's estimated practice report.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T00:02:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dallas Goedert",
+        "Tuesday Eagles",
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0034351",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir",
+      "permalink": "",
+      "title": "Cardinals place TE Teagan Quitoriano on IR",
+      "body_text": "The Cardinals placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T23:18:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Teagan Quitoriano",
+        "The Cardinals"
+      ],
+      "resolved_player_ids": [
+        "00-0037277"
+      ],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice",
+      "permalink": "",
+      "title": "Bills list Greg Rousseau as limited in practice",
+      "body_text": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T23:09:47+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Greg Rousseau",
+        "The Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0036914"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday",
+      "permalink": "",
+      "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
+      "body_text": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T22:54:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Stefon Diggs",
+        "Frankie Luvu",
+        "Tuesday The"
+      ],
+      "resolved_player_ids": [
+        "00-0031588",
+        "00-0034302"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
+      "permalink": "",
+      "title": "Dolphins sign OT Alan Herron off Saints' practice squad",
+      "body_text": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T22:42:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Alan Herron",
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [
+        "00-0041330"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+      "permalink": "",
+      "title": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
+      "body_text": "The Colts announced on Tuesday that a pair of defensive players will miss the rest of the season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T22:38:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Grover Stewart",
+        "The Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0033952"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mike-mcglinchey-has-high-ankle-sprain-but-not-ruled-out-for-christmas-vs-bills",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mike-mcglinchey-has-high-ankle-sprain-but-not-ruled-out-for-christmas-vs-bills",
+      "permalink": "",
+      "title": "Report: Mike McGlinchey has high-ankle sprain, but not ruled out for Christmas vs. Bills",
+      "body_text": "There is some more clarity on the ankle injury to Broncos offensive tackle Mike McGlinchey.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-22T21:58:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bills There"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dont-expect-drake-maye-to-practice-this-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dont-expect-drake-maye-to-practice-this-week",
+      "permalink": "",
+      "title": "Patriots don't expect Drake Maye to practice this week",
+      "body_text": "Maye has missed the last four games with a fractured fibula.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T21:36:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Drake Maye"
+      ],
+      "resolved_player_ids": [
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-listed-as-full-christian-watson-limited-on-tuesday-injury-report",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-listed-as-full-christian-watson-limited-on-tuesday-injury-report",
+      "permalink": "",
+      "title": "Micah Parsons listed as full, Christian Watson limited on Tuesday injury report",
+      "body_text": "While the Packers held a walk-through on Tuesday, there are some notable entries on their first injury report of the week.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-22T21:31:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Micah Parsons",
+        "Christian Watson"
+      ],
+      "resolved_player_ids": [
+        "00-0036932",
+        "00-0038124"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-kyle-van-noy-as-out-of-practice-aaron-jones-as-a-limited-participant-on-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-kyle-van-noy-as-out-of-practice-aaron-jones-as-a-limited-participant-on-tuesday",
+      "permalink": "",
+      "title": "Vikings list Kyle Van Noy as out of practice, Aaron Jones as a limited participant on Tuesday",
+      "body_text": "The Vikings did not practice on Tuesday, but they released an estimated injury report because they will be playing the Commanders on Tuesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T21:28:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Van",
+        "Aaron Jones",
+        "Tuesday The"
+      ],
+      "resolved_player_ids": [
+        "00-0033293"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-returns-to-practice-as-limited-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-returns-to-practice-as-limited-participant",
+      "permalink": "",
+      "title": "Colston Loveland returns to practice as limited participant",
+      "body_text": "There is some positive news on the injury front for the Bears as they get ready to play the Packers on Christmas Day.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-22T20:51:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Colston Loveland",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [
+        "00-0040126"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-has-eight-game-winning-drives-this-season-tied-for-the-most-in-nfl-history",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-has-eight-game-winning-drives-this-season-tied-for-the-most-in-nfl-history",
+      "permalink": "",
+      "title": "Bo Nix has eight game-winning drives this season, tied for the most in NFL history",
+      "body_text": "Broncos quarterback Bo Nix did what he so often does on Sunday in Las Vegas: He stunk for three quarters, and then late in the game he marched the Broncos down the field for a touchdown in a 31-30 win over the Raiders.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-22T21:26:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bo Nix",
+        "Las Vegas"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-defends-keeping-bengals-starters-in-game-late-in-blowout-loss-to-the-panthers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-defends-keeping-bengals-starters-in-game-late-in-blowout-loss-to-the-panthers",
+      "permalink": "",
+      "title": "Zac Taylor defends keeping Bengals starters in game late in blowout loss to the Panthers",
+      "body_text": "Bengals running back Chase Brown's status for Week 16 is in question due to an ankle injury and quarterback Joe Burrow is going to be limited in practice this week due to soreness, but neither situation has head coach Zac Taylor second-guessing his decisions to keep them in last Sunday's blowout loss to the Panthers in the fourth quarter.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T21:21:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zac Taylor",
+        "Panthers Bengals",
+        "Chase Brown",
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0038597",
+        "00-0036442"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacoby-brissett-will-start-at-qb-for-ravens-against-browns-in-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacoby-brissett-will-start-at-qb-for-ravens-against-browns-in-week-16",
+      "permalink": "",
+      "title": "Jacoby Brissett will start at QB for Ravens against Browns in Week 16",
+      "body_text": "On Monday, Ravens head coach Jesse Minter did not rule out moving quarterback Joe Fagnano up to start at quarterback now that the team has been officially eliminated from postseason contention.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-22T21:17:51+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jacoby Brissett",
+        "On Monday",
+        "Jesse Minter",
+        "Joe Fagnano"
+      ],
+      "resolved_player_ids": [
+        "00-0033119"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-dt-jaden-crumedy-from-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-dt-jaden-crumedy-from-practice-squad",
+      "permalink": "",
+      "title": "Texans sign DT Jaden Crumedy from practice squad",
+      "body_text": "The Texans signed defensive tackle from their practice squad to the 53-player roster, the team announced Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T21:11:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jaden Crumedy",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0039402"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-place-cole-van-lanen-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-place-cole-van-lanen-on-injured-reserve",
+      "permalink": "",
+      "title": "Jaguars place Cole Van Lanen on injured reserve",
+      "body_text": "The Jaguars moved offensive tackle Cole Van Lanen to injured reserve on Tuesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T21:06:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Cole Van",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-inducted-chris-johnson-into-their-ring-of-honor-at-his-home-last-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-inducted-chris-johnson-into-their-ring-of-honor-at-his-home-last-week",
+      "permalink": "",
+      "title": "Titans inducted Chris Johnson into their Ring of Honor at his home last week",
+      "body_text": "The Titans postponed plans to induct Chris Johnson into their Ring of Honor earlier this year and they announced on Tuesday that the ceremony took place in private last week.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-22T20:57:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Johnson",
+        "The Titans"
+      ],
+      "resolved_player_ids": [
+        "00-0035456"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-expects-to-do-great-things-with-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-expects-to-do-great-things-with-bears",
+      "permalink": "",
+      "title": "C.J. Gardner-Johnson expects to do \"great things\" with Bears",
+      "body_text": "Defensive back C.J.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-22T20:24:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bears Defensive"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "fetch_run_id": "73174edf-6a7b-45d1-bfc8-7542e36ecb3b",
+  "source": "rotowire",
+  "fetched_at": "2026-12-23T12:15:18.821647+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl654769",
+      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "permalink": "",
+      "title": "Davante Adams: Listed as limited Tuesday",
+      "body_text": "Adams (hamstring) was deemed a limited participant in Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-22T05:14:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Davante Adams",
+        "Tuesday Adams",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "nfl654763",
+      "url": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "permalink": "",
+      "title": "Zach Charbonnet: Deemed DNP for Tuesday walkthrough",
+      "body_text": "Charbonnet (concussion) was listed as a non-participant for Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-22T05:06:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zach Charbonnet",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "nfl654745",
+      "url": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "permalink": "",
+      "title": "Joe Burrow: Deemed limited to open Week 16 prep",
+      "body_text": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-22T04:33:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Burrow",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl654736",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "permalink": "",
+      "title": "Samaje Perine: Limited Tuesday due to hip issue",
+      "body_text": "Perine (hip) was listed as a limited participant for Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-22T04:18:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Samaje Perine",
+        "Limited Tuesday",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0033526"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "nfl654728",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "permalink": "",
+      "title": "Chase Brown: Listed as limited for walkthrough Tuesday",
+      "body_text": "Brown (ankle) was deemed a limited participant in Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-22T04:08:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chase Brown",
+        "Tuesday Brown",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0038597"
+      ],
+      "team_hint": null
+    }
+  ]
+}

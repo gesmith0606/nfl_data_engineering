@@ -1,0 +1,101 @@
+{
+  "fetch_run_id": "a16cf2fe-a322-4640-b229-18ff60d6671d",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-23T12:15:08.987522+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654769",
+      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "title": "Davante Adams: Listed as limited Tuesday",
+      "body_text": "Adams (hamstring) was deemed a limited participant in Tuesday's practice walkthrough, John Boyle of the Seahawks' official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-22T05:14:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Davante Adams",
+        "Tuesday Adams",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654763",
+      "url": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "title": "Zach Charbonnet: Deemed DNP for Tuesday walkthrough",
+      "body_text": "Charbonnet (concussion) was listed as a non-participant for Tuesday's practice walkthrough, John Boyle of the Seahawks' official site reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-22T05:06:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Zach Charbonnet",
+        "John Boyle"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654745",
+      "url": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "title": "Joe Burrow: Deemed limited to open Week 16 prep",
+      "body_text": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-22T04:33:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Joe Burrow",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654736",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "title": "Samaje Perine: Limited Tuesday due to hip issue",
+      "body_text": "Perine (hip) was listed as a limited participant for Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-22T04:18:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Samaje Perine",
+        "Limited Tuesday",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0033526"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654728",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "title": "Chase Brown: Listed as limited for walkthrough Tuesday",
+      "body_text": "Brown (ankle) was deemed a limited participant in Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-22T04:08:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Chase Brown",
+        "Tuesday Brown",
+        "Charlie Goldsmith",
+        "Now Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0038597"
+      ],
+      "team_hint": null
+    }
+  ]
+}
