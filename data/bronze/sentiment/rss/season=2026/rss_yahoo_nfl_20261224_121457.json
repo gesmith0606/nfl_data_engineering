@@ -1,0 +1,813 @@
+{
+  "fetch_run_id": "746ad73e-fed7-490b-ba78-7eaa211f60e1",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-24T12:14:57.819992+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "e38bef58-60ec-453b-ae19-6aae8e8a108d",
+      "url": "https://sports.yahoo.com/nfl/article/houston-texans-vs-philadelphia-eagles-how-to-watch-thursday-night-football-tonight-120700669.html",
+      "title": "Houston Texans vs. Philadelphia Eagles: How to watch Thursday Night Football tonight",
+      "body_text": "How to watch tonight's Thursday Night Football game between the Houston Texans and Philadelphia Eagles.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-24T12:07:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Houston Texans",
+        "Philadelphia Eagles",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "166bc8cb-7a28-3ac9-b3c3-ca6a7156b865",
+      "url": "https://sports.yahoo.com/nfl/articles/washington-commander-vs-vikings-week-120000709.html",
+      "title": "Washington Commander vs. Vikings in Week 16: Inside the Matchup",
+      "body_text": "Hogs Haven looks at key factors that affect this Week 16 road game between the Commanders and Vikings",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Washington Commander",
+        "Matchup Hogs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "5bc8eada-960c-31db-b371-22a33e4f31ae",
+      "url": "https://sports.yahoo.com/nfl/articles/2027-csr-nfl-christmas-eve-120000886.html",
+      "title": "2027 CSR NFL Christmas Eve Mock Draft",
+      "body_text": "Take a break from in-laws and wrapping presents to enjoy this mock draft!",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Mock Draft"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "6041e1db-c550-3613-9bd5-dae8446c8688",
+      "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-16-hart-120000784.html",
+      "title": "2026 NFL Week 16: Hart’s Picks",
+      "body_text": "Mile High Report’s Christopher Hart predicts the straight-up winners for every Week 16 matchup of the 2026 season.",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Picks Mile",
+        "High Report",
+        "Christopher Hart"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7399f1a2-395e-30a1-8a1d-04a7b9ec8ec1",
+      "url": "https://sports.yahoo.com/betting/articles/full-list-week-16-nfl-120000265.html",
+      "title": "Full list of Week 16 NFL picks with confidence levels",
+      "body_text": "David Fucillo makes picks for all 16 NFL games with levels of confidence ahead of Week 16.",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Fucillo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "8dfac330-baed-3ed1-9d9c-1e7b312ad4b7",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-joey-porter-jr-120000015.html",
+      "title": "Cowboys news: Joey Porter Jr. reflects on first season in Dallas",
+      "body_text": "Here is today's Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joey Porter Jr",
+        "Dallas Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0039167"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d1a0dc28-698c-372f-835f-489d472ec76b",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-submit-nyj-120000779.html",
+      "title": "New York Jets News: Submit Your NYJ Christmas Wish List for Santa",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Submit Your",
+        "Christmas Wish",
+        "Santa Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "06d1dcc2-4b54-3581-abe4-6b86e1dc8e41",
+      "url": "https://sports.yahoo.com/nfl/articles/poll-nfl-games-christmas-111532817.html",
+      "title": "POLL: Should the NFL have games on Christmas?",
+      "body_text": "The NFL has taken over Christmas with an annual double or tripleheader. Is that a good thing?",
+      "author": "",
+      "published_at": "2026-12-24T11:15:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "b57dc8e9-79de-3734-b279-553dbd659fc3",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-bracket-matchups-entering-110535763.html",
+      "title": "NFL playoff bracket, matchups entering Christmas week games",
+      "body_text": "Four teams have clinched a playoff spot through 15 weeks. Here's a look at the projected matchups and playoff bracket entering Week 16.",
+      "author": "",
+      "published_at": "2026-12-24T11:05:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "52e65bcd-f7ed-388f-8397-bacd16bb40bf",
+      "url": "https://sports.yahoo.com/nfl/articles/grading-nfls-10-first-coaches-110514503.html",
+      "title": "Grading NFL's 10 first-year coaches: Who got tough marks in 2026?",
+      "body_text": "From John Harbaugh to Mike McCarthy, the NFL's 10 new head-coaching hires in 2026 have had wildly disparate results. How did each one grade?",
+      "author": "",
+      "published_at": "2026-12-24T11:05:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "From John"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "809749b4-f394-39c0-b2d7-de0968248133",
+      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110244891.html",
+      "title": "Is there a 'Thursday Night Football' game tonight? NFL Christmas week schedule",
+      "body_text": "Many fans might be wondering if there is a &quot;Thursday Night Football&quot; game the week of Christmas with a modified NFL schedule. Here's the answer.",
+      "author": "",
+      "published_at": "2026-12-24T11:02:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "27a3e152-76ed-35bf-9c07-637875e2a247",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-picks-seahawks-110000031.html",
+      "title": "NFL Week 16 picks: Seahawks defeat the Rams; Lions beat Giants",
+      "body_text": "Sam Farmer makes his picks and predictions for Week 16 of the NFL season, with the Seahawks defeating the Rams and the Lions beating the Giants.",
+      "author": "",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Giants Sam"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "5ac24997-35f0-31c7-9ff8-dfd5f8b240ab",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-news-key-matchups-giants-110000403.html",
+      "title": "Giants news: Key matchups for Giants-Lions, Arvell Reese, Jaxson Dart, more",
+      "body_text": "New York Giants headlines for Thursday.",
+      "author": "",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Arvell Reese",
+        "Jaxson Dart",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "8f96764a-43a3-3810-aaed-9e437ab15fec",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-green-bay-packers-110000604.html",
+      "title": "The Bear’s Den: Will the Green Bay Packers be Grinches?",
+      "body_text": "The Green Bay Packers and the Chicago Bears both have been hit by the injury bug this season, will it matter Friday?",
+      "author": "",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Green Bay",
+        "The Green",
+        "Bay Packers",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "aa8a09e6-82d3-338f-9184-193456c49570",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-tale-two-110000584.html",
+      "title": "Cleveland Browns news: A tale of two teams headed in opposite directions",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 24 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "ffd18514-aa10-3926-8401-0fb78a5788ab",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-race-bottom-4-0-110000651.html",
+      "title": "Cardinals Race to the Bottom 4.0: Can they achieve the first overall pick?",
+      "body_text": "Every game the Cardinals get closer",
+      "author": "",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals Race"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "9a8e0e44-b8cd-3840-8043-7f8967a8a0c8",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-christmas-games-2026-schedule-103055512.html",
+      "title": "NFL Christmas games 2026 schedule highlighted by Bills vs. Broncos showdown",
+      "body_text": "Josh Allen and the Buffalo Bills get another shot at the Denver team that ended their season. Times channels and stakes for all three NFL Christmas games.",
+      "author": "",
+      "published_at": "2026-12-24T10:30:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "16c9569c-b4ab-3f2b-a80e-b0bc4aad6774",
+      "url": "https://sports.yahoo.com/nfl/articles/sick-short-handed-facing-josh-101531124.html",
+      "title": "Sick, short-handed and facing Josh Allen. Merry Christmas, Broncos defense | Opinion",
+      "body_text": "So many Broncos defenders have gotten sick this week that the unit is wearing masks to try to stop the spread as they prepare to face Josh Allen in a crucial game.",
+      "author": "",
+      "published_at": "2026-12-24T10:15:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "Merry Christmas"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "7608274b-2fb2-3020-87ff-f83897301bf2",
+      "url": "https://sports.yahoo.com/nfl/articles/christian-gonzalez-plans-appeal-fine-100000802.html",
+      "title": "Christian Gonzalez plans to appeal fine for hit on Patrick Mahomes",
+      "body_text": "Gonzalez was flagged for unnecessary roughness.",
+      "author": "",
+      "published_at": "2026-12-24T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christian Gonzalez",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0039147",
+        "00-0033873"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "7988fb84-bcea-36a3-aae2-b2c3677e1ac8",
+      "url": "https://sports.yahoo.com/nfl/articles/josh-allen-closing-6-000-091157688.html",
+      "title": "Josh Allen closing in on 6,000 career rushing yards",
+      "body_text": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+      "author": "",
+      "published_at": "2026-12-24T09:11:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Allen",
+        "If Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "0e82ee93-6b6f-349c-bc6e-db12abccd39e",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-draft-eagles-opportunity-070000414.html",
+      "title": "Roob's Observations: Draft will give Eagles an opportunity they rarely have",
+      "body_text": "A batch of statistical oddities, back-in-the-day memories and more in this edition of Roob's Random Eagles Observations.",
+      "author": "",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Random Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "239f0bfe-d28a-3330-ab81-7548d289f32a",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-notebook-exciting-whites-reunion-070000882.html",
+      "title": "Eagles notebook: An Exciting Whites reunion on Christmas Eve",
+      "body_text": "In the latest Eagles notebook: Cooper DeJean and Reed Blankenship reunited, Jeremiah Trotter Jr. on his brother and more.",
+      "author": "",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "An Exciting",
+        "Christmas Eve",
+        "Reed Blankenship",
+        "Jeremiah Trotter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0037130",
+        "00-0039826"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "bd6fb3b9-f405-3d3c-badc-fed6b74d2bbc",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-predictions-week-070000364.html",
+      "title": "Eagles vs. Texans predictions for Week 16 of 2026 NFL season",
+      "body_text": "Here are our predictions for Eagles-Texans in Week 16 of the 2026 NFL season on Christmas Eve.",
+      "author": "",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5ded4edd-3049-4923-b759-58247886d212",
+      "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html",
+      "title": "2027 NFL mock draft 3.0:  3 QBs land in top 5, including Arch Manning with the Saints",
+      "body_text": "A Manning back in New Orleans? That's one way to boost the PR for a franchise needing some good news. Meanwhile, quarterbacks Drew Mestemaker, Austin Simmons and CJ Carr join the top-10 parade.",
+      "author": "Nate Tice",
+      "published_at": "2026-12-24T05:36:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Arch Manning",
+        "New Orleans",
+        "Drew Mestemaker",
+        "Austin Simmons"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "98e3fa77-404f-3e56-8ac3-433c6a4fccad",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-really-over-achieving-limited-050000421.html",
+      "title": "Are Commanders really over-achieving with a limited roster? – All aTwitter",
+      "body_text": "Kevin Sheehan has thoughts about the Commanders, Jayden Daniels, and Washington’s chances to win on Saturday in Minnesota",
+      "author": "",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Are Commanders",
+        "Kevin Sheehan",
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "75a28908-2d67-3fe5-84a9-be2acfaa1027",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-lb-tyron-hopper-got-040412639.html",
+      "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
+      "body_text": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+      "author": "",
+      "published_at": "2026-12-24T04:04:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ron Hopper",
+        "All Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "5a8c308a-6773-3a54-8af8-c5ceb4ed2f72",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-film-review-willie-lampkin-031154298.html",
+      "title": "Eagles Film Review: Willie Lampkin warrants more of a look at center",
+      "body_text": "Philadelphia shouldn’t be in a rush to put Drew Kendall back in the middle of the offensive line.",
+      "author": "",
+      "published_at": "2026-12-24T03:11:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Film",
+        "Willie Lampkin",
+        "Drew Kendall"
+      ],
+      "resolved_player_ids": [
+        "00-0040631",
+        "00-0040587"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9349caca-7ea6-3ad1-89e3-8253c3b25ec3",
+      "url": "https://sports.yahoo.com/nfl/articles/philadelphia-eagles-week-16-rooting-024900547.html",
+      "title": "Philadelphia Eagles Week 16 rooting guide",
+      "body_text": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿Handy dandy reference material.﻿",
+      "author": "",
+      "published_at": "2026-12-24T02:49:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Philadelphia Eagles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5f01570d-018a-3cbc-a804-1cd13b61020b",
+      "url": "https://sports.yahoo.com/nfl/articles/tommy-devito-polarizing-agent-gives-024006211.html",
+      "title": "Tommy DeVito’s polarizing agent gives his side of Patriots drama",
+      "body_text": "There is no drama between Sean Stellato and the Patriots — and that's from the man himself.",
+      "author": "",
+      "published_at": "2026-12-24T02:40:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sean Stellato"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "601f87b3-4f5e-3877-8fa7-3c50aa0a377b",
+      "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-logs-full-practice-022309747.html",
+      "title": "Matthew Stafford logs full practice on Wednesday",
+      "body_text": "Los Angeles Rams QB Matthew Stafford fully practices Wednesday",
+      "author": "",
+      "published_at": "2026-12-24T02:23:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Wednesday Los",
+        "Angeles Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "44da1c81-5ae5-3fa7-9f55-f80d1b78cad8",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-chiefs-delivers-season-high-015735912.html",
+      "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
+      "body_text": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
+      "author": "",
+      "published_at": "2026-12-24T01:57:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Monday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7dbe17a2-d628-3d0c-8ea9-d6c990e9561d",
+      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-waited-earn-voice-015544285.html",
+      "title": "Myles Garrett waited to earn his voice. Now, his Rams teammates are listening",
+      "body_text": "Myles Garrett believes the Rams have to put aside outside expectations and &quot;write our own story&quot; over the final stretch of the regular season.",
+      "author": "",
+      "published_at": "2026-12-24T01:55:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "1c6c12bf-f102-498f-baaa-84d9a7a4a25b",
+      "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html",
+      "title": "Texans at Eagles Christmas Eve betting odds, picks and predictions: Best bets, player props",
+      "body_text": "Our NFL handicapper breaks down his favorite bets in the Texans-Eagles matchup on &quot;Thursday Night Football.&quot;",
+      "author": "Jeremy Pond",
+      "published_at": "2026-12-24T01:54:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles Christmas",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "ba86e258-ee32-3f6f-ae1d-e58a2bb57695",
+      "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-16-injury-report-222502637.html",
+      "title": "NFL Week 16 Injury Report: Davante Adams ruled out, Chase Brown banged up, plus more",
+      "body_text": "Track the injuries to know around the NFL, all in one place.",
+      "author": "",
+      "published_at": "2026-12-24T01:45:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Injury Report",
+        "Davante Adams",
+        "Chase Brown"
+      ],
+      "resolved_player_ids": [
+        "00-0031381",
+        "00-0038597"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "495bc388-7ef9-3aee-a1ba-5b97562a0021",
+      "url": "https://sports.yahoo.com/nfl/articles/wednesday-saints-vs-cardinals-injury-013807601.html",
+      "title": "Wednesday’s Saints vs. Cardinals Injury Report: 4 players did not practice",
+      "body_text": "The Saints had 4 players miss practice on Wednesday",
+      "author": "",
+      "published_at": "2026-12-24T01:38:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cardinals Injury",
+        "The Saints"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "be2997fe-9d0e-364e-a3f3-fa7b4eba26b1",
+      "url": "https://sports.yahoo.com/nfl/articles/report-bill-belichick-consider-cowboys-013000857.html",
+      "title": "Report: Bill Belichick ‘would consider’ Cowboys head coach position",
+      "body_text": "Bill Belichick would reportedly consider the Cowboys job if they called",
+      "author": "",
+      "published_at": "2026-12-24T01:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bill Belichick"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ed43ba8c-733d-30f3-be03-fbb9b9e7e031",
+      "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-wants-sam-darnold-012340745.html",
+      "title": "Rams’ Myles Garrett reveals plan to disrupt Sam Darnold in must-win Seahawks showdown",
+      "body_text": "Myles Garrett doesn’t care much for the ghosts of Christmas past. He’s more interested in making Sam Darnold see a few on Christmas Day. The Rams superstar defensive end knows...",
+      "author": "",
+      "published_at": "2026-12-24T01:23:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "Sam Darnold",
+        "Christmas Day",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868",
+        "00-0034869"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "5fd2a670-ded7-305b-89b2-d1bac06d1eb2",
+      "url": "https://sports.yahoo.com/nfl/articles/chase-brown-remains-limited-wednesday-011351898.html",
+      "title": "Chase Brown remains limited Wednesday",
+      "body_text": "Cincinnati Bengals RB Chase Brown limited at Wednesday's practice",
+      "author": "",
+      "published_at": "2026-12-24T01:13:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chase Brown",
+        "Wednesday Cincinnati"
+      ],
+      "resolved_player_ids": [
+        "00-0038597"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "8451e63c-207b-4396-b221-d1817e8af2c3",
+      "url": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
+      "title": "Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers?",
+      "body_text": "The Chiefs aren't a bad team, but the 49ers are clearly on another level.",
+      "author": "Frank Schwab",
+      "published_at": "2026-12-23T21:26:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Can Chiefs",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "a8b6a707-3d2b-37bf-9e34-3ef9c7dd5bf3",
+      "url": "https://sports.yahoo.com/nfl/articles/greg-newsome-ii-coy-potential-010103979.html",
+      "title": "Greg Newsome II coy about potential Giants return with defensive back corps thinned by injuries",
+      "body_text": "Dru Phillips, Ar’Darius Washington and Jevón Holland stood alone as the three healthy defensive backs not involved in a special teams drill.",
+      "author": "",
+      "published_at": "2026-12-24T01:01:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Greg Newsome II",
+        "Dru Phillips",
+        "Darius Washington"
+      ],
+      "resolved_player_ids": [
+        "00-0036996"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "dabd74c7-20fc-3a1b-954c-402bea1e83b7",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-fans-post-game-010000631.html",
+      "title": "Miami Dolphins Fans: Your Post-Game Week 15 Vs Green Bay Packers Takeaways",
+      "body_text": "Miami Dolphins fans sound off with their takes from Sunday’s loss to the Green Bay Packers.",
+      "author": "",
+      "published_at": "2026-12-24T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Your Post",
+        "Game Week",
+        "Vs Green",
+        "Bay Packers",
+        "Takeaways Miami",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "283ac334-c428-3fd5-9e9e-10c5cb6a4741",
+      "url": "https://sports.yahoo.com/nfl/articles/examining-biggest-broncos-tendencies-week-003812441.html",
+      "title": "Examining biggest Broncos tendencies before Week 16’s game vs. Bills",
+      "body_text": "Here’s what the Broncos like to do on both sides of the ball",
+      "author": "",
+      "published_at": "2026-12-24T00:38:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bills Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "c6dce32d-f442-3a2a-9398-cd655626f9e3",
+      "url": "https://sports.yahoo.com/nfl/articles/ben-roethlisberger-makes-coaching-pitch-003233635.html",
+      "title": "Ben Roethlisberger makes coaching pitch amid Mike McCarthy-Steelers drama: ‘Throw my hat in the ring’",
+      "body_text": "The former Steelers quarterback said Tuesday on his &quot;Footbahlin&quot; podcast that he'd be ready to coach his old team if people wanted his name in the conversation.",
+      "author": "",
+      "published_at": "2026-12-24T00:32:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ben Roethlisberger"
+      ],
+      "resolved_player_ids": [
+        "00-0022924"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "458a24fc-6d17-35c0-b627-99863fa58d39",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-point-counterpoint-playing-string-003000081.html",
+      "title": "Cowboys point/counterpoint: Playing out the string",
+      "body_text": "The Cowboys are playing meaningless football in December again",
+      "author": "",
+      "published_at": "2026-12-24T00:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "3ce7a9d0-b996-3201-bf60-e311d96949ad",
+      "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-takes-part-practice-002641453.html",
+      "title": "Patrick Mahomes takes part in practice Wednesday",
+      "body_text": "Chiefs QB Patrick Mahomes opens up week with a full practice despite dealing with multiple injuries",
+      "author": "",
+      "published_at": "2026-12-24T00:26:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Wednesday Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "204d4f24-afc1-3070-8c77-913c5d1370a4",
+      "url": "https://sports.yahoo.com/nfl/articles/davante-adams-ruled-pivotal-seahawks-000930844.html",
+      "title": "Davante Adams ruled out for pivotal Seahawks vs. Rams showdown",
+      "body_text": "The Seattle Seahawks will not have to face the elite red zone target.",
+      "author": "",
+      "published_at": "2026-12-24T00:09:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Davante Adams",
+        "The Seattle"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "dea20163-2625-39f0-a986-c653706649ff",
+      "url": "https://sports.yahoo.com/nfl/articles/texans-rule-four-wr-tank-000411967.html",
+      "title": "Texans rule out four; WR Tank Dell is questionable",
+      "body_text": "The Texans ruled out four players for Thursday's game against the Eagles.",
+      "author": "",
+      "published_at": "2026-12-24T00:04:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tank Dell",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0038977"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "716bb3ba-9354-351f-b52e-8c1b3a539207",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-power-rankings-week-16-000128343.html",
+      "title": "NFL Power Rankings: Week 16 Edition",
+      "body_text": "﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿100% accurate ranking of all 32 NFL teams.﻿﻿﻿",
+      "author": "",
+      "published_at": "2026-12-24T00:01:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0785a5dd-b1b6-38ec-be47-e529d40ae5eb",
+      "url": "https://sports.yahoo.com/nfl/articles/vance-joseph-says-good-those-000000259.html",
+      "title": "Vance Joseph says ‘he’s good with those guys’ regarding tackling",
+      "body_text": "Just days after head coach Sean Payton blasted the team’s tackling effort this season, defensive coordinator Vance Joseph is saying he isn’t sure what has led to poor tackling in the win over the Las Vegas Raiders. As a fan, this is mildly infuriating considering the Denver Broncos have been terrible tackling all season long […]",
+      "author": "",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vance Joseph",
+        "Sean Payton",
+        "Las Vegas",
+        "Denver Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "2f87c965-eb2e-3c06-9761-427d146f9a04",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-embracing-challenge-stopping-jaxon-235841324.html",
+      "title": "Rams embracing challenge of stopping Jaxon Smith-Njigba with season on the line",
+      "body_text": "Rams cornerbacks Trent McDuffie and Emmanuel Forbes Jr. explain how they plan to contain Jaxon Smith-Njigba in a crucial Christmas Day showdown in Seattle.",
+      "author": "",
+      "published_at": "2026-12-23T23:58:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Emmanuel Forbes Jr",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [
+        "00-0039151"
+      ],
+      "team_hint": "LA"
+    }
+  ]
+}

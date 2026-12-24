@@ -1,0 +1,602 @@
+{
+  "fetch_run_id": "efc95692-977d-4254-af89-ef3597968f03",
+  "source": "pft",
+  "fetched_at": "2026-12-24T12:15:13.257284+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
+      "permalink": "",
+      "title": "Dan Campbell: Cam Skattebo has a style of running that you don't see anymore",
+      "body_text": "\"He'll run over you, run through you, step on top of you,\" the Lions' head coach said of the Giants' running back.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-24T10:21:16+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dan Campbell",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0002565",
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
+      "permalink": "",
+      "title": "Josh Allen closing in on 6,000 career rushing yards",
+      "body_text": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-24T09:11:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Josh Allen",
+        "If Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch",
+      "permalink": "",
+      "title": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
+      "body_text": "Dart suffered a knee injury on September 21.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T05:50:50+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jaxson Dart"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
+      "permalink": "",
+      "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
+      "body_text": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T04:04:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ron Hopper",
+        "All Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal",
+      "permalink": "",
+      "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
+      "body_text": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T02:30:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kelvin Sheppard",
+        "Jack Campbell",
+        "Mike Tirico",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0028006",
+        "00-0039018"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
+      "permalink": "",
+      "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
+      "body_text": "The Christmas holiday has arrived.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T02:21:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Christmas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ready-for-a-second-chance-to-start",
+      "permalink": "",
+      "title": "Carson Beck ready for a second chance to start",
+      "body_text": "Carson Beck was named the Cardinals' starter in Week 10 and was expected to start the team's final eight games.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T02:05:45+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Carson Beck"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-chiefs-delivers-a-season-high-23-4-million-viewers-for-monday-night-football",
+      "permalink": "",
+      "title": "Patriots-Chiefs delivers a season-high 23.4 million viewers for Monday Night Football",
+      "body_text": "Monday night's upset of the Chiefs by the Patriots delivered for the umpteen Disney networks that televised the game.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T01:57:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday Night",
+        "Football Monday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-doesnt-rule-out-adding-a-kicker-to-the-practice-squad-given-eddy-pineiros-struggles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-doesnt-rule-out-adding-a-kicker-to-the-practice-squad-given-eddy-pineiros-struggles",
+      "permalink": "",
+      "title": "Kyle Shanahan doesn't rule out adding a kicker to the practice squad, given Eddy Piñeiro's struggles",
+      "body_text": "The 49ers have fired a shot across the bow at kicker Eddy Piñeiro, working out three kickers (Nick Folk, Dustin Hopkins, Younghoe Koo) but for now signing none of them.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T01:16:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Shanahan",
+        "Nick Folk",
+        "Dustin Hopkins",
+        "Younghoe Koo"
+      ],
+      "resolved_player_ids": [
+        "00-0025565",
+        "00-0030098",
+        "00-0033702"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday",
+      "permalink": "",
+      "title": "Lions WR Amon-Ra St. Brown says it's too early to know if he will play Monday",
+      "body_text": "Lions wide receiver Amon-Ra St.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T01:11:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
+      "permalink": "",
+      "title": "The rewritten Quarterback of the Future is fully posted, and free",
+      "body_text": "Quarterback of the Future is officially in the past.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T00:59:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-out-of-practice-davante-adams-limited-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-out-of-practice-davante-adams-limited-again",
+      "permalink": "",
+      "title": "Myles Garrett remains out of practice; Davante Adams limited but won't play Friday",
+      "body_text": "Rams wide receiver Davante Adams remained limited in Wednesday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T23:16:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett",
+        "Davante Adams",
+        "Friday Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868",
+        "00-0031381"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-four-wr-tank-dell-is-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-four-wr-tank-dell-is-questionable",
+      "permalink": "",
+      "title": "Texans rule out four; WR Tank Dell is questionable",
+      "body_text": "The Texans ruled out four players for Thursday's game against the Eagles.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T00:04:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tank Dell",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0038977"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-dont-know-what-future-holds-but-playing-well-sunday-helps-everybody",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-dont-know-what-future-holds-but-playing-well-sunday-helps-everybody",
+      "permalink": "",
+      "title": "Daniel Jones: Don't know what future holds, but playing well Sunday helps everybody",
+      "body_text": "Jones will make his first start for the Falcons this week.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-23T23:31:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-og-quenton-nelson-returns-to-limited-participation",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-og-quenton-nelson-returns-to-limited-participation",
+      "permalink": "",
+      "title": "Seahawks OG Quenton Nelson returns to limited participation",
+      "body_text": "Seahawks offensive guard Quenton Nelson (knee) returned to practice Wednesday as a limited participant.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T22:52:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Quenton Nelson"
+      ],
+      "resolved_player_ids": [
+        "00-0034342"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/alex-singleton-jonathon-cooper-remain-out-of-broncos-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/alex-singleton-jonathon-cooper-remain-out-of-broncos-practice",
+      "permalink": "",
+      "title": "Alex Singleton, Jonathon Cooper remain out of Broncos practice",
+      "body_text": "The Broncos were missing a number of defensive players at Wednesday's practice.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-23T22:45:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Alex Singleton",
+        "Jonathon Cooper",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [
+        "00-0031898",
+        "00-0036952"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out",
+      "permalink": "",
+      "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
+      "body_text": "Vikings tight end T.J.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-23T22:30:53+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Van"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-gonzalez-was-fined-for-hit-on-patrick-mahomes-on-chiefs-final-offensive-play",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-gonzalez-was-fined-for-hit-on-patrick-mahomes-on-chiefs-final-offensive-play",
+      "permalink": "",
+      "title": "Christian Gonzalez was fined for hit on Patrick Mahomes on Chiefs' final offensive play",
+      "body_text": "As time expired on Monday night, the Chiefs attempted a Stanford Band multiple-lateral play, and when one of those laterals went back to Patrick Mahomes, Patriots cornerback Christian Gonzalez drilled him.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-23T20:31:29+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Christian Gonzalez",
+        "Patrick Mahomes",
+        "Stanford Band"
+      ],
+      "resolved_player_ids": [
+        "00-0039147",
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-i-want-to-lead-the-steelers-to-the-playoffs-and-make-a-run",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-i-want-to-lead-the-steelers-to-the-playoffs-and-make-a-run",
+      "permalink": "",
+      "title": "Will Howard: I want to lead the Steelers to the playoffs and make a run",
+      "body_text": "Steelers quarterback Will Howard is set to make the first start of his career on Sunday, and he believes he can keep starting for the Steelers deep into the playoffs.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-23T22:21:04+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-make-several-moves-but-none-involve-jeremiyah-love",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-make-several-moves-but-none-involve-jeremiyah-love",
+      "permalink": "",
+      "title": "Cardinals make several moves, but none involve Jeremiyah Love",
+      "body_text": "The Cardinals announced a handful of moves Wednesday, but they did not activate running back Jeremiyah Love from injured reserve.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T22:15:27+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jeremiyah Love",
+        "The Cardinals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-did-not-practice-on-wednesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-did-not-practice-on-wednesday",
+      "permalink": "",
+      "title": "Chiefs C Creed Humphrey did not practice on Wednesday",
+      "body_text": "Chiefs center Creed Humphrey did not practice on Wednesday, but the team is hopeful that he'll be ready to go for Sunday's game against the 49ers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-23T22:09:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Creed Humphrey",
+        "Wednesday Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0036623"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-dont-expect-cade-mays-back-this-season-unsure-on-penei-sewell",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-dont-expect-cade-mays-back-this-season-unsure-on-penei-sewell",
+      "permalink": "",
+      "title": "Lions don't expect Cade Mays back this season, unsure on Penei Sewell",
+      "body_text": "Lions head coach Dan Campbell shared updates on a couple of injured offensive linemen on Wednesday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-23T22:01:20+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Cade Mays",
+        "Penei Sewell",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0037297",
+        "00-0036880",
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-rhamondre-stevenson-listed-as-limited-on-wednesday-injury-report",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-rhamondre-stevenson-listed-as-limited-on-wednesday-injury-report",
+      "permalink": "",
+      "title": "Tommy DeVito, Rhamondre Stevenson listed as limited on Wednesday injury report",
+      "body_text": "Coming off Monday night's big victory over the Chiefs, the Patriots have some key players who are listed as limited in practice to start Week 16.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-23T21:54:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rhamondre Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bill-belichick-would-consider-cowboys-job-if-dallas-reached-out",
+      "permalink": "",
+      "title": "Report: Bill Belichick would \"consider\" Cowboys job, \"if Dallas reached out\"",
+      "body_text": "The recent chatter linking North Carolina coach Bill Belichick to potential NFL vacancies that have yet to emerge seems to be a media creation, possibly stoked by Belichick himself.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T21:49:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-listed-as-full-participant-in-wednesdays-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-listed-as-full-participant-in-wednesdays-practice",
+      "permalink": "",
+      "title": "Trevor Lawrence listed as full participant in Wednesday's practice",
+      "body_text": "Jaguars quarterback Trevor Lawrence appears on track to return for Sunday’s game against the Cowboys.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-23T21:31:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-qb-joe-milton-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-place-qb-joe-milton-on-injured-reserve",
+      "permalink": "",
+      "title": "Eagles place QB Joe Milton on injured reserve",
+      "body_text": "The Eagles officially placed running back Saquon Barkley on injured reserve Wednesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T21:31:28+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Milton",
+        "The Eagles",
+        "Saquon Barkley"
+      ],
+      "resolved_player_ids": [
+        "00-0039398",
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-day-i-told-quentin-johnston-to-catch-1-000-balls-a-day-its-on-you-to-change",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-day-i-told-quentin-johnston-to-catch-1-000-balls-a-day-its-on-you-to-change",
+      "permalink": "",
+      "title": "Shane Day: I told Quentin Johnston to catch 1,000 balls a day, it's on you to change",
+      "body_text": "Since entering the league as the No. 21 overall pick in the 2023 draft, Chargers receiver Quentin Johnston has had issues with drops.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-23T21:18:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Shane Day",
+        "Quentin Johnston"
+      ],
+      "resolved_player_ids": [
+        "00-0038544"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-headed-to-ir-jalen-carter-questionable-for-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-headed-to-ir-jalen-carter-questionable-for-thursday",
+      "permalink": "",
+      "title": "Saquon Barkley headed to IR; Jalen Carter questionable for Thursday",
+      "body_text": "The Eagles ruled out running back Saquon Barkley with a stinger.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-23T21:17:50+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Saquon Barkley",
+        "Jalen Carter",
+        "Thursday The"
+      ],
+      "resolved_player_ids": [
+        "00-0034844",
+        "00-0038386"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-eagles-draws-only-14-711-million-on-saturday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-eagles-draws-only-14-711-million-on-saturday",
+      "permalink": "",
+      "title": "Seahawks-Eagles draws only 14.711 million on Saturday",
+      "body_text": "The NFL realizes the value of peeling games away from the cluster of Sunday afternoon games and dropping them into standalone windows.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-23T21:09:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Saturday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fred-warner-mike-evans-deebo-samuel-among-49ers-who-wont-practice-on-wednesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fred-warner-mike-evans-deebo-samuel-among-49ers-who-wont-practice-on-wednesday",
+      "permalink": "",
+      "title": "Fred Warner, Mike Evans, Deebo Samuel among 49ers who won't practice on Wednesday",
+      "body_text": "The 49ers will have some key players sidelined for Wednesday's practice, head coach Kyle Shanahan told reporters in his Wednesday press conference.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-23T20:48:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Fred Warner",
+        "Mike Evans",
+        "Deebo Samuel",
+        "Wednesday The",
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [
+        "00-0034815",
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "SF"
+    }
+  ]
+}

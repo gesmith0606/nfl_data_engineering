@@ -1,0 +1,552 @@
+{
+  "fetch_run_id": "746ad73e-fed7-490b-ba78-7eaa211f60e1",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-24T12:14:58.363004+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "f6839245-bca6-4b8b-8c03-a55712d5656e",
+      "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
+      "body_text": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-23T21:28:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Saquon Barkley",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d7dd7eac-f075-4ced-963c-e295061138c6",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "body_text": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "author": "Joel Corry",
+      "published_at": "2026-12-23T19:14:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Machiavellian",
+        "Lamar Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "0c7212c1-c2e5-49eb-a4b8-a64337de5962",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-nfl-week-16-christmas-day-slate/",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for NFL Week 16 Christmas Day slate",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader",
+      "author": "Will Brinson",
+      "published_at": "2026-12-23T16:42:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Day",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "debf8cfd-8a92-42da-acc3-27522b898bf7",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
+      "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
+      "body_text": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "author": "John Breech",
+      "published_at": "2026-12-23T14:41:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North With",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "8a4b3744-f170-4c5e-9e44-d0e8bb969af3",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
+      "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
+      "body_text": "Tyler Sullivan picks every game on the Week 16 schedule, including five locks against the spread",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-23T14:41:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyler Sullivan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "3ecd45e2-7e5f-4b1c-b623-6120d85cb4c9",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
+      "title": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
+      "body_text": "Plus, Cleveland and Arizona are ripe to pick up surprising road wins",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-23T14:20:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mile High"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "4ff08bb1-ac0c-4dda-aa25-f6b3932a1e74",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-qb-power-rankings-bryce-young-patrick-mahomes/",
+      "title": "Week 16 QB Power Rankings: Bryce Young climbs into top five, Patrick Mahomes continues slump",
+      "body_text": "Plus, where does Will Howard enter the rankings ahead of his first start for the Steelers?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-23T20:56:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Bryce Young",
+        "Patrick Mahomes",
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0039150",
+        "00-0033873",
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a2adc086-4646-4523-87c7-536c47e9dc76",
+      "url": "https://www.cbssports.com/nba/news/nba-13b-las-vegas-expansion-cfb-transfer-portal-qbs-schottenheimer-cowboys-nfl/",
+      "title": "Inside NBA's $13B Las Vegas expansion; top transfer portal QBs; Brian Schottenheimer on hot seat?",
+      "body_text": "Plus, Pete Prisco's Week 16 NFL Power Rankings",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T13:37:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Las Vegas",
+        "Brian Schottenheimer",
+        "Pete Prisco",
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "67f6b6ef-1f47-4258-ab13-e41c802d5df2",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16/",
+      "title": "AFC playoff picture: Ranking wild card contenders in Week 16 after Patriots stun Chiefs",
+      "body_text": "The difference between the No. 5 seed and the first team out is minuscule",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T12:42:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chiefs The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d6a26d43-9851-4f7d-94d9-1ef94df03055",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
+      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
+      "body_text": "We assess the NFL title race after Week 15 and identify four upcoming games that could reshape the Super Bowl picture",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T12:40:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "2d2566db-6778-401d-875c-7152f47830e6",
+      "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
+      "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+      "body_text": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-23T16:17:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl",
+        "Lions Kansas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b29cdd2f-52b6-4447-beec-d4935dec0006",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
+      "body_text": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-23T13:57:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e1997d1a-615f-4b5d-b0d9-db15e26a1f2e",
+      "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+      "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+      "body_text": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-22T19:58:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Rashod Bateman"
+      ],
+      "resolved_player_ids": [
+        "00-0036550"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "2d1d9801-e482-4705-8a91-a0789658fe50",
+      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
+      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "body_text": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-22T19:42:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Draft History"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "2e6d7e50-a71f-4a60-8cbc-0fa30edc08bd",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
+      "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
+      "body_text": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
+      "author": "John Breech",
+      "published_at": "2026-12-22T19:15:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "19fa5cd1-9127-40e4-b3e6-e1a53f46a79b",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+      "body_text": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "author": "John Breech",
+      "published_at": "2026-12-23T02:34:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Seahawks John",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "8bd043bd-1485-461d-8a51-a620ac33be2c",
+      "url": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+      "title": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
+      "body_text": "Jones will become Atlanta's fourth starting quarterback this season, replacing Andy Dalton",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-22T17:00:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones",
+        "Andy Dalton"
+      ],
+      "resolved_player_ids": [
+        "00-0035710",
+        "00-0027973"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "a3624819-487c-49dc-ba21-02deaa63d5b9",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-key-games-broncos-bills-afcs-no-1-seed-dolphins-chargers-top-pick-draft/",
+      "title": "What's at stake in NFL Week 16: Broncos-Bills for AFC's No. 1 seed, Dolphins-Chargers for top pick in draft",
+      "body_text": "Plus, an NFC West showdown could determine the NFC's No. 7 seed",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-22T16:52:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "d3f030cb-bc3c-4da3-b1b0-bd963a862ae4",
+      "url": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+      "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+      "body_text": "The NFL's best team just got flexed out of Sunday night",
+      "author": "John Breech",
+      "published_at": "2026-12-23T02:46:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "f7a8a898-1b4f-4380-b331-0916754ef69b",
+      "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-jerry-jones-brian-schottenheimers/",
+      "title": "Jerry Jones drops telling hint about Brian Schottenheimer's future as Cowboys coach",
+      "body_text": "Jerry Jones appears to be losing patience with Brian Schottenheimer, but his apparent vision for the Cowboys' next coaching hire could create even bigger problems",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-22T16:14:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "9069b668-f41a-4c20-a223-c23c3ec6daaa",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "body_text": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-22T15:00:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "ed02fae3-cfa5-4b62-a637-a6198dda9216",
+      "url": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+      "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+      "body_text": "The Eagles are making another quarterback change after Joe Milton III suffered an injury that could end his season, putting Tanner McKee back under center",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-22T14:42:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Milton III",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0039398"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b2918e82-7383-401c-b68c-546903c826c8",
+      "url": "https://www.cbssports.com/nfl/news/how-patriots-stunned-chiefs-to-regain-playoff-position-michigan-qb-bryce-underwood-to-enter-transfer-portal/",
+      "title": "How Patriots stunned Chiefs to regain playoff position; Michigan QB Bryce Underwood to enter transfer portal",
+      "body_text": "Plus, we reseed the College Football Playoff field prior to the quarterfinals",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-22T13:58:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Patriots",
+        "Bryce Underwood",
+        "College Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "8dddcfd8-484a-4619-8cf9-ccf34c04dfba",
+      "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
+      "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
+      "body_text": "Will Howard will make his first NFL start against the Panthers after Mason Rudolph's injury",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-22T13:54:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Howard",
+        "Ohio State",
+        "Mason Rudolph"
+      ],
+      "resolved_player_ids": [
+        "00-0040203",
+        "00-0034771"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "c39d0c5b-6382-491c-b295-818223ef0f3f",
+      "url": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-nfl-packers-rams-2026/",
+      "title": "NFC playoff picture: Ranking 5 wild-card contenders as Packers, Rams fight for postseason spots",
+      "body_text": "With three weeks remaining, the NFC wild-card race is heating up",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-22T15:25:41+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "9b31e4e9-3035-4ab5-bab0-faad419eb964",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
+      "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
+      "body_text": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-22T14:32:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e85608c6-d092-48e4-a51c-a2667b3dcd80",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+      "body_text": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-22T15:13:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "4aa6dd34-c2da-4705-9913-95face683a60",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+      "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
+      "body_text": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+      "author": "John Breech",
+      "published_at": "2026-12-22T04:59:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "743a93f3-49bc-448d-996c-a590928515d2",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
+      "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
+      "body_text": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-22T04:55:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "6eaed687-1339-4393-8e96-67922ac60d98",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "title": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-22T04:30:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "868e1844-9839-489c-b7ae-391d11280063",
+      "url": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+      "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+      "body_text": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-22T00:55:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "14d675ff-97ce-4949-9629-9e58adb033c3",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Patriots vs. Chiefs prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Chiefs vs. Patriots on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-22T00:52:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "04623403-cf89-449a-ad6b-c931795aa5dc",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-patriots-vs-chiefs-nfl-week-15-monday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Patriots vs. Chiefs NFL Week 15 Monday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Patriots vs. Chiefs MNF in NFL Week 15",
+      "author": "James Holliman",
+      "published_at": "2026-12-22T00:43:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "6a5edccc-9d46-4827-9422-77311ba2dc45",
+      "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-odds-picks-player-props-experts-nfl-week-15-best-bets-for-monday-night-football-battle/",
+      "title": "Patriots vs. Chiefs odds, picks, player props: Expert's NFL Week 15 best bets for Monday Night Football battle",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Chiefs host the Patriots",
+      "author": "Will Brinson",
+      "published_at": "2026-12-21T23:45:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "39de840d-0efc-4c34-90b0-ba430b8611ea",
+      "url": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-chiefs/",
+      "title": "Week 15 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Patriots-Chiefs",
+      "body_text": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-21T21:50:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chiefs Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "83730149-0d17-407f-b623-8e8e6598cdd2",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
+      "title": "Chiefs vs. Patriots prediction: Can Mahomes bounce back against Pats team looking for playoff spot??",
+      "body_text": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-21T21:18:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Mahomes"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    }
+  ]
+}

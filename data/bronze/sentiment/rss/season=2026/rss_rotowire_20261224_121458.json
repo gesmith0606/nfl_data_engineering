@@ -1,0 +1,94 @@
+{
+  "fetch_run_id": "746ad73e-fed7-490b-ba78-7eaa211f60e1",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-24T12:14:58.532096+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654926",
+      "url": "https://www.rotowire.com//football/player/michael-mayer-16666",
+      "title": "Michael Mayer: Absent from practice with knee injury",
+      "body_text": "Mayer didn't practice Wednesday due to a knee injury.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-23T03:00:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Michael Mayer"
+      ],
+      "resolved_player_ids": [
+        "00-0039066"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654920",
+      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "title": "Davante Adams: Ruled out for Friday",
+      "body_text": "Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-23T02:37:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Davante Adams",
+        "Friday Adams",
+        "Sarah Barshop"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654918",
+      "url": "https://www.rotowire.com//football/player/brock-bowers-17693",
+      "title": "Brock Bowers: Limited at practice Wednesday",
+      "body_text": "Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-23T02:34:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Brock Bowers",
+        "Wednesday Bowers",
+        "Sam Warren",
+        "The Athletic"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654916",
+      "url": "https://www.rotowire.com//football/player/pat-freiermuth-15267",
+      "title": "Pat Freiermuth: Sidelined Wednesday with knee issue",
+      "body_text": "Freiermuth didn't participate in Wednesday's practice due to a knee injury.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-23T02:31:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Pat Freiermuth",
+        "Sidelined Wednesday"
+      ],
+      "resolved_player_ids": [
+        "00-0036894"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl654914",
+      "url": "https://www.rotowire.com//football/player/tj-hockenson-13610",
+      "title": "T.J. Hockenson: Logs full practice Wednesday",
+      "body_text": "Hockenson (chest) practiced fully Wednesday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-23T02:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Wednesday Hockenson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}
