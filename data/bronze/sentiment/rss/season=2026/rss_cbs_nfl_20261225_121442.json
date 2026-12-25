@@ -1,0 +1,571 @@
+{
+  "fetch_run_id": "08e4d8bb-d142-4e85-a3d3-908f4cd68f57",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-25T12:14:42.721207+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "06e8651c-bcc8-49a8-b7da-5abf181971fa",
+      "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
+      "title": "Bills vs. Broncos prediction, odds, where to watch: AFC's top seed on the line in Christmas Day showdown",
+      "body_text": "Josh Allen and the Bills look to maintain their grip on the AFC's top seed against Bo Nix and a surging Broncos team on Christmas Day",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-25T00:42:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Day",
+        "Josh Allen",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0039732"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "656e5cfc-7b4c-4258-92e5-2dd26ab7c810",
+      "url": "https://www.cbssports.com/betting/news/texans-vs-eagles-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+      "title": "Texans vs. Eagles odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Philadelphia Eagles vs. Houston Texans on Thursday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-24T23:59:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Philadelphia Eagles",
+        "Houston Texans"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "154a58d1-8cce-45b3-8e3d-2a2e112c1188",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/",
+      "title": "Use FanDuel promo code to get $150 in bonus bets on Texans vs. Eagles, NFL Christmas Eve",
+      "body_text": "Sign up with the latest FanDuel promo code and wager on Thursday Night Football and more on Christmas Eve to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-24T23:57:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "cd78283c-5ca0-4ee4-9d4a-553cb82c20a1",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-texans-vs-eagles-thursday-night-football-nfl-week-16/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Texans vs. Eagles, Thursday Night Football, NFL Week 16",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday Night Football in NFL Week 16",
+      "author": "James Holliman",
+      "published_at": "2026-12-24T23:36:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2f7a51fe-0814-4ea7-a316-0ab9d09e6b23",
+      "url": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
+      "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
+      "body_text": "Mixon has not played since the end of the 2024 season",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-24T22:45:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zach Charbonnet",
+        "Joe Mixon",
+        "Rams Mixon"
+      ],
+      "resolved_player_ids": [
+        "00-0039165",
+        "00-0033897"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "b9295bda-33cf-46ef-9de4-d27febb2ff63",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-texans-eagles-unlv-san-diego-state-christmas-eve/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texans-Eagles, UNLV-San Diego State on Christmas Eve",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-24T22:12:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "San Diego",
+        "Christmas Eve",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "79c16dd9-da6e-4af3-a18b-4b437d33295b",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-parlays-for-favorites-underdogs-includes-jaguars-chiefs/",
+      "title": "NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs",
+      "body_text": "SportsLine football expert Mike Tierney gives out his top Week 16 NFL parlays",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-24T21:55:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Tierney"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d6a33328-9908-4047-94ef-258ed1d1b1bc",
+      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+      "title": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+      "body_text": "Lawrence missed a Week 15 win over the Texans after but said Thursday he's 'feeling great now'",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-24T20:42:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b9ffe2ba-caa7-48c5-82cd-9a1bd0c1bd25",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-texans-at-eagles-nfl-week-16-tnf-hawaii-bowl-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Texans at Eagles NFL Week 16 TNF, Hawaii Bowl and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Christmas Eve from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-24T20:30:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Hawaii Bowl",
+        "Christmas Eve",
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "abb972a0-467c-45ea-ad70-2111bf67e32d",
+      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+      "body_text": "Denver will be without one of its defensive leaders for the foreseeable future",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-24T19:16:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Alex Singleton"
+      ],
+      "resolved_player_ids": [
+        "00-0031898"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "d37cf384-03a0-4d6d-8f41-c0bc324d9572",
+      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
+      "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 24",
+      "author": "John Breech",
+      "published_at": "2026-12-24T18:56:29+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ba2bcdeb-2052-4254-b68d-e1c9f1ae89d7",
+      "url": "https://www.cbssports.com/nfl/news/bucky-irving-update-retirement-instagram-buccaneers-hints-at-possible-return/",
+      "title": "Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts",
+      "body_text": "The Bucs have been more optimistic this week about a possible return as the team works to support his mental health",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-24T17:32:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving",
+        "The Bucs"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "6b893631-e7a4-4d45-9741-2743454f86da",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-49ers-10-storylines-to-watch-patrick-mahomes-brock-purdy/",
+      "title": "Patrick Mahomes vs. Brock Purdy: 10 storylines to watch as Chiefs host 49ers in battle of stars",
+      "body_text": "The Chiefs are looking to bounce back from Monday's upset, and the 49ers can make another statement in this Super Bowl rematch",
+      "author": "Douglas Clawson",
+      "published_at": "2026-12-24T15:26:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Brock Purdy",
+        "The Chiefs",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0037834"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "dd4189ea-1ac6-4837-bc07-c9cf8f4010ab",
+      "url": "https://www.cbssports.com/nfl/news/eagles-vs-texans-prediction-how-to-watch-preview-odds-spread/",
+      "title": "Eagles vs. Texans prediction: Will Houston or Philly snap three-game skid on Christmas Eve?",
+      "body_text": "One team will end its losing streak on the Christmas edition of \"Thursday Night Football\"",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-24T14:39:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Houston",
+        "Christmas Eve",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "45ff0688-ca33-4524-9562-b071ba7040a7",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-rams-where-to-watch-tv-channel-streaming-prediction-christmas/",
+      "title": "Seahawks vs. Rams where to watch: TV channel, streaming, prediction for Christmas showdown",
+      "body_text": "Seattle looks to protect its hold on the NFC's final playoff spot as Los Angeles arrives on Christmas Day with a chance to shake up the postseason race",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-24T14:16:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Los Angeles",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "b4576af6-13e9-4e85-be5d-99b75abb1e49",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-spread-predictions-best-bets-today-week-16-2026/",
+      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Falcons",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-24T14:14:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "ecb5489c-8848-4135-90f6-af0cda46d28f",
+      "url": "https://www.cbssports.com/nfl/news/nfl-expert-picks-for-49ers-chiefs-loaded-week-16-christmas-wish-lists-for-nba-mlb-teams/",
+      "title": "NFL expert picks for 49ers-Chiefs, loaded Week 16; Christmas wish lists for NBA, MLB teams",
+      "body_text": "Plus, Tom Fornelli knows who's been naughty or nice in the sports world",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-24T14:13:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tom Fornelli"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ca50193e-8640-4467-a217-d4b5c7e7882e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
+      "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
+      "body_text": "Best bets, player props and anytime touchdown scorer picks for the holiday slate, featuring Texans-Eagles on Christmas Eve and a massive Christmas Day triple-header led by Packers-Bears",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-24T13:11:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "62c21fee-07e1-434f-8877-51b86772c511",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+      "title": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
+      "body_text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-24T12:53:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jordan Dajani",
+        "Jared Dubin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "22ae2487-235a-4148-810e-54f5f2c90167",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
+      "title": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
+      "body_text": "From a potential shakeup in the AFC playoff race to breakout performances from unexpected stars, Week 16 could deliver plenty of surprises",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-24T12:40:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Carson Beck"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "f6839245-bca6-4b8b-8c03-a55712d5656e",
+      "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
+      "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
+      "body_text": "The Eagles are shutting down their star running back after multiple stingers derailed what became one of the least productive seasons of his career",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-23T21:28:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Saquon Barkley",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0034844"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d7dd7eac-f075-4ced-963c-e295061138c6",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "body_text": "Jackson has almost all of the leverage entering this offseason, and he should use it to his advantage",
+      "author": "Joel Corry",
+      "published_at": "2026-12-24T13:15:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Machiavellian",
+        "Lamar Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "0c7212c1-c2e5-49eb-a4b8-a64337de5962",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-nfl-week-16-christmas-day-slate/",
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for NFL Week 16 Christmas Day slate",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for an exciting Christmas Day NFL tripleheader",
+      "author": "Will Brinson",
+      "published_at": "2026-12-23T16:42:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Day",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "debf8cfd-8a92-42da-acc3-27522b898bf7",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
+      "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
+      "body_text": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "author": "John Breech",
+      "published_at": "2026-12-23T14:41:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North With",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "8a4b3744-f170-4c5e-9e44-d0e8bb969af3",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-jaguars-steamroll-cowboys-vikings-browns-bounce-back/",
+      "title": "NFL Week 16 picks, best bets: Jaguars steamroll Cowboys, Vikings and Browns bounce back",
+      "body_text": "Tyler Sullivan picks every game on the Week 16 schedule, including five locks against the spread",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-23T14:41:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tyler Sullivan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "3ecd45e2-7e5f-4b1c-b623-6120d85cb4c9",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-upset-picks-best-bets-broncos-patriots/",
+      "title": "NFL Week 16 upset picks: Broncos defend Mile High as home dogs, Patriots stay hot",
+      "body_text": "Plus, Cleveland and Arizona are ripe to pick up surprising road wins",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-23T14:20:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mile High"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "4ff08bb1-ac0c-4dda-aa25-f6b3932a1e74",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-qb-power-rankings-bryce-young-patrick-mahomes/",
+      "title": "Week 16 QB Power Rankings: Bryce Young climbs into top five, Patrick Mahomes continues slump",
+      "body_text": "Plus, where does Will Howard enter the rankings ahead of his first start for the Steelers?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-23T20:56:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Bryce Young",
+        "Patrick Mahomes",
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0039150",
+        "00-0033873",
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "a2adc086-4646-4523-87c7-536c47e9dc76",
+      "url": "https://www.cbssports.com/nba/news/nba-13b-las-vegas-expansion-cfb-transfer-portal-qbs-schottenheimer-cowboys-nfl/",
+      "title": "Inside NBA's $13B Las Vegas expansion; top transfer portal QBs; Brian Schottenheimer on hot seat?",
+      "body_text": "Plus, Pete Prisco's Week 16 NFL Power Rankings",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T13:37:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Las Vegas",
+        "Brian Schottenheimer",
+        "Pete Prisco",
+        "Power Rankings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "67f6b6ef-1f47-4258-ab13-e41c802d5df2",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-week-16/",
+      "title": "AFC playoff picture: Ranking wild card contenders in Week 16 after Patriots stun Chiefs",
+      "body_text": "The difference between the No. 5 seed and the first team out is minuscule",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T12:42:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chiefs The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "d6a26d43-9851-4f7d-94d9-1ef94df03055",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-super-bowl-stock-report-lions-bengals-division-races/",
+      "title": "Week 16 Super Bowl stock report: Lions become complete team, Bengals go cold in tight division races",
+      "body_text": "We assess the NFL title race after Week 15 and identify four upcoming games that could reshape the Super Bowl picture",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-23T12:40:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "2d2566db-6778-401d-875c-7152f47830e6",
+      "url": "https://www.cbssports.com/nfl/news/naughty-or-nice-projected-playoff-teams-super-bowl-chances/",
+      "title": "Naughty or Nice? Sorting projected playoff teams by Super Bowl chances, with tough call on Chiefs and Lions",
+      "body_text": "Kansas City and Detroit are seemingly headed in opposite directions, but where do they land on these lists?",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-23T16:17:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl",
+        "Lions Kansas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b29cdd2f-52b6-4447-beec-d4935dec0006",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
+      "body_text": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-23T13:57:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e1997d1a-615f-4b5d-b0d9-db15e26a1f2e",
+      "url": "https://www.cbssports.com/nfl/news/ravens-wr-rashod-bateman-nfl-exempt-list-domestic-violence-indictment/",
+      "title": "Ravens WR Rashod Bateman placed on NFL exempt list following domestic violence indictment",
+      "body_text": "Bateman is barred from Ravens games and team activities after being indicted on charges stemming from an alleged incident involving the mother of his child",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-22T19:58:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Rashod Bateman"
+      ],
+      "resolved_player_ids": [
+        "00-0036550"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "2d1d9801-e482-4705-8a91-a0789658fe50",
+      "url": "https://www.cbssports.com/nfl/news/when-tanking-goes-wrong-chargers-dolphins-2027-nfl-draft/",
+      "title": "When tanking goes wrong: How the Chargers-Dolphins winner could win again at the 2027 NFL Draft",
+      "body_text": "History is littered with teams that won meaningless games and landed franchise-changing players.",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-22T19:42:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Draft History"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "2e6d7e50-a71f-4a60-8cbc-0fa30edc08bd",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-16-2026-scenarios/",
+      "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
+      "body_text": "The Bears, Lions, Vikings, Giants and Broncos can all clinch playoff berths in Week 16, while the Bills and 49ers have a chance to secure home-field advantage throughout the postseason",
+      "author": "John Breech",
+      "published_at": "2026-12-22T19:15:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "19fa5cd1-9127-40e4-b3e6-e1a53f46a79b",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+      "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+      "body_text": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+      "author": "John Breech",
+      "published_at": "2026-12-23T02:34:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Seahawks John",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    }
+  ]
+}

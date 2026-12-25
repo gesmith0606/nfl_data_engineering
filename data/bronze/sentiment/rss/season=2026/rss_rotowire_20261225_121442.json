@@ -1,0 +1,83 @@
+{
+  "fetch_run_id": "08e4d8bb-d142-4e85-a3d3-908f4cd68f57",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-25T12:14:42.820324+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655100",
+      "url": "https://www.rotowire.com//football/player/tanner-mckee-16686",
+      "title": "Tanner McKee: Lackluster showing in start",
+      "body_text": "McKee completed 14 of 26 passes for 119 yards with no touchdowns or interceptions and rushed once for five yards in the Eagles' 17-13 loss to the Texans on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-24T09:56:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655099",
+      "url": "https://www.rotowire.com//football/player/marvin-harrison-17674",
+      "title": "Marvin Harrison: Game-winning TD grab Thursday",
+      "body_text": "Harrison secured six of eight targets for 66 yards and a touchdown in the Texans' 17-13 win over the Eagles on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-24T09:47:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Marvin Harrison",
+        "Thursday Harrison"
+      ],
+      "resolved_player_ids": [
+        "00-0039849"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655098",
+      "url": "https://www.rotowire.com//football/player/tank-bigsby-16705",
+      "title": "Tank Bigsby: Efficient performance in expanded role",
+      "body_text": "Bigsby rushed 12 times for 69 yards and a touchdown and brought in both targets for minus-12 yards in the Eagles' 17-13 loss to the Texans on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-24T09:40:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tank Bigsby"
+      ],
+      "resolved_player_ids": [
+        "00-0038555"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655097",
+      "url": "https://www.rotowire.com//football/player/woody-marks-18449",
+      "title": "Woody Marks: Navigates ankle issue in win",
+      "body_text": "Marks rushed 17 times for 68 yards and brought in both targets for 11 yards in the Texans' 17-13 win over the Eagles on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-24T09:33:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Woody Marks"
+      ],
+      "resolved_player_ids": [
+        "00-0040583"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655096",
+      "url": "https://www.rotowire.com//football/player/cj-stroud-16886",
+      "title": "C.J. Stroud: Two TD strikes in win",
+      "body_text": "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-24T09:26:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    }
+  ]
+}

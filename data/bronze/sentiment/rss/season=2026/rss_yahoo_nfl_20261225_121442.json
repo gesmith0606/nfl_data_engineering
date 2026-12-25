@@ -1,0 +1,782 @@
+{
+  "fetch_run_id": "08e4d8bb-d142-4e85-a3d3-908f4cd68f57",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-25T12:14:42.175081+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "071f8e71-2346-36c0-ad18-cc265db740a0",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-watch-game-120000328.html",
+      "title": "Broncos vs. Bills: How to watch, game time, TV schedule, game preview and more",
+      "body_text": "Here’s how to watch today’s game between the Denver Broncos and Buffalo Bills in Week 16.",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0cfd152a-890a-35d5-8e2b-9e16839ed504",
+      "url": "https://sports.yahoo.com/nfl/articles/fan-confidence-plunges-9-commanders-120000932.html",
+      "title": "Fan confidence plunges to 9% as Commanders fans debate Sonny Styles vs. Jayden Daniels - survey results",
+      "body_text": "In our Wk 16 Reacts poll, fans weighed durability and floor for Styles vs ceiling for Daniels as confidence in the team hits a new season low",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sonny Styles",
+        "Jayden Daniels"
+      ],
+      "resolved_player_ids": [
+        "00-0039910"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "13ca0d5b-394d-3613-a535-ff45a90e0dfc",
+      "url": "https://sports.yahoo.com/nfl/articles/10-000-games-later-bears-120000252.html",
+      "title": "10,000 Games Later: Can the Bears Rebound against the Packers?",
+      "body_text": "10,000 Games Later: Can the Bears Rebound against the Packers? A look inside the numbers using @iamcogs simulations.",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Games Later",
+        "Bears Rebound"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "1c92c23b-61c9-4bcc-ab42-2e85b9028da0",
+      "url": "https://sports.yahoo.com/nfl/article/los-angeles-rams-vs-seattle-seahawks-how-to-watch-the-nfl-on-christmas-night-plus-tv-channel-and-streaming-info-120000448.html",
+      "title": "Los Angeles Rams vs. Seattle Seahawks: How to watch the NFL on Christmas night, plus TV channel and streaming info",
+      "body_text": "How to watch tonight's Los Angeles Rams vs. Seattle Seahawks game.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Los Angeles",
+        "Seattle Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "5d5be1d9-0460-3473-8159-d047b78ef1a2",
+      "url": "https://sports.yahoo.com/nfl/articles/panthers-vs-bengals-game-review-120000018.html",
+      "title": "Panthers vs Bengals game review: We’re good, we’re good",
+      "body_text": "Bryce Young says it, so it must be true. I trust him.",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0039150"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "7923ccb2-ff9a-365c-b1e8-01b26577dd93",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-ceedee-lamb-jerry-120000419.html",
+      "title": "Cowboys news: CeeDee Lamb, Jerry Jones sound off",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "86e1fecd-d1db-323d-a598-a4db377b115b",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-rb-love-activated-ir-120000843.html",
+      "title": "Cardinals RB Love activated from IR. What now?",
+      "body_text": "Does this mean he will play Sunday?",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "9acc518d-fae6-343c-a521-276715c1174c",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-qb-trevor-lawrence-cleared-120000380.html",
+      "title": "Jaguars QB Trevor Lawrence has cleared concussion protocol",
+      "body_text": "Lawrence has the go-ahead to start against Dallas on Sunday Night Football.",
+      "author": "",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "c9012167-3c58-4b58-98c4-91c997f3615e",
+      "url": "https://sports.yahoo.com/nfl/article/green-bay-packers-vs-chicago-bears-how-to-watch-the-christmas-day-nfl-game-113000918.html",
+      "title": "Green Bay Packers vs. Chicago Bears: How to watch the Christmas Day NFL game",
+      "body_text": "Here's how to tune into this week's Christmas Day game between the Green Bay Packers and Chicago Bears.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-25T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Green Bay",
+        "Chicago Bears",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "2b3a9621-4500-42b5-91f0-4c3900273492",
+      "url": "https://sports.yahoo.com/nfl/article/buffalo-bills-vs-denver-broncos-how-to-watch-the-christmas-day-nfl-game-111500490.html",
+      "title": "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
+      "body_text": "Here's how to tune into this week's Christmas Day game between the Bills and Broncos.",
+      "author": "Liz Kocan",
+      "published_at": "2026-12-25T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Buffalo Bills",
+        "Denver Broncos",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "7881f03f-5717-3197-b3d8-23554e35377a",
+      "url": "https://sports.yahoo.com/nfl/articles/channel-nfl-christmas-games-schedule-110251570.html",
+      "title": "What channel are the NFL Christmas games on? Schedule, start time",
+      "body_text": "Christmas Day promises three must-see NFL matchups that could alter the playoff picture. Here is how to watch all the action.",
+      "author": "",
+      "published_at": "2026-12-25T11:02:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "e0cf2311-a386-347c-bb8e-5bb28b25045f",
+      "url": "https://sports.yahoo.com/nfl/articles/announcers-nfl-christmas-day-games-110051919.html",
+      "title": "Who are the announcers for NFL Christmas Day games? Netflix, Fox full list",
+      "body_text": "The NFL will serve up three national games on Christmas Day for football-hungry fans. Here's the full list of announcers for Netflix and Fox.",
+      "author": "",
+      "published_at": "2026-12-25T11:00:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "36a34c67-588f-34a6-9441-6b9e22532466",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-look-home-field-advantage-110000238.html",
+      "title": "Broncos look to make home-field advantage count on Christmas",
+      "body_text": "With a Christmas Day matchup vs Buffalo at Mile High, the Broncos will look to use the home field to their advantage.",
+      "author": "",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas With",
+        "Christmas Day",
+        "Mile High"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "473e0723-61df-38c0-9a73-259205fc75f4",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-j-j-110000508.html",
+      "title": "NY Giants news: J.J. McCarthy, Cam Skattebo, more",
+      "body_text": "New York Giants headlines for Thursday",
+      "author": "",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "e8d266b7-8a69-38f3-9e9b-2c3fed6d6eab",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-merry-christmas-110000091.html",
+      "title": "Cleveland Browns news: Merry Christmas to all!",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 25 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Merry Christmas",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "fd1c4354-2d09-3425-8749-7c3dcdd72701",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-colts-watch-game-110000833.html",
+      "title": "Bengals vs. Colts: How to watch, game time, TV info, online stream, radio, and more",
+      "body_text": "Everything you need to know for when the Bengals take on the Colts this Saturday.",
+      "author": "",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "bdca1289-77c4-37ff-9379-a0e81662043a",
+      "url": "https://sports.yahoo.com/betting/articles/seahawks-playoff-picture-odds-remaining-105942258.html",
+      "title": "Seahawks playoff picture: Odds, remaining schedule, wild-card chances",
+      "body_text": "The Seahawks can't win the NFC West, but they still have a path into the NFL playoffs. Here's a look at their postseason chances as of Christmas.",
+      "author": "",
+      "published_at": "2026-12-25T10:59:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "d49bd523-7a94-305f-8ba7-123e3a66f8f5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "All three Christmas Day NFL games have major playoff implications for both teams.",
+      "author": "",
+      "published_at": "2026-12-25T10:48:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "aabfd67f-d57c-3b3f-99dd-2b3a1f0605e0",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-race-rams-put-104550112.html",
+      "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+      "body_text": "A Christmas Day win would put the Rams level with Seattle in the race for the NFC’s final wildcard spot. Defeat would all but end their playoff hopes",
+      "author": "",
+      "published_at": "2026-12-25T10:45:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "f892d9e4-1b91-3fa3-ad7a-5ee59a8b8ad8",
+      "url": "https://sports.yahoo.com/betting/articles/packers-playoffs-odds-remaining-schedule-102918232.html",
+      "title": "Will Packers make the playoffs? Odds, remaining schedule, wild-card chances",
+      "body_text": "The Packers have been the NFC's No. 7 seed in three straight seasons. Can they do it again? Here's a look at Green Bay's playoff chances.",
+      "author": "",
+      "published_at": "2026-12-25T10:29:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Will Packers",
+        "The Packers",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "f4151369-197e-3f80-98f0-18b68980efc1",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-picture-odds-remaining-102628201.html",
+      "title": "Rams playoff picture: Odds, remaining schedule, wild-card chances",
+      "body_text": "The Rams are facing a critical matchup against the Seahawks on Christmas that could determine their chances of making the 2026 NFL playoffs.",
+      "author": "",
+      "published_at": "2026-12-25T10:26:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "04470c2e-eb3b-3663-9dd9-d8accefd9670",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-channels-tv-100310328.html",
+      "title": "What NFL games are on today? Channels, TV schedule for Week 16 games on Christmas",
+      "body_text": "How to watch the Christmas games on the NFL schedule today, including times, TV channels and where to live stream the matchups.",
+      "author": "",
+      "published_at": "2026-12-25T10:03:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas How"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2f584f70-e841-3674-b35c-a1c40e8f20db",
+      "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-rivalries-uniforms-nod-100257819.html",
+      "title": "Chicago Bears' new 'Rivalries' uniforms a nod to 'Monsters of the Midway' era",
+      "body_text": "Chicago's &quot;Rivalries&quot; kit uses team's familiar design elements, with a callback to the 1948 jerseys and an Easter Egg on the back helmet bumper.",
+      "author": "",
+      "published_at": "2026-12-25T10:02:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chicago Bears",
+        "Easter Egg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7530aaa2-feef-3f99-901c-c34c118a1985",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-packers-play-100000677.html",
+      "title": "The Bear’s Den: Bears, Packers to play Christmas game today",
+      "body_text": "The Chicago Bears are hosting the Green Bay Packers for a Christmas Day game today. Bear Down!",
+      "author": "",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "The Chicago",
+        "Green Bay",
+        "Christmas Day",
+        "Bear Down"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "7edca7ce-8b43-3272-a79a-d8750e4b6289",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-merry-christmas-y-100000217.html",
+      "title": "Golden Nuggets: Merry Christmas y’all (and especially to the Packers)",
+      "body_text": "Your daily San Francisco 49ers news for Friday, December 25th, 2026",
+      "author": "",
+      "published_at": "2026-12-25T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Merry Christmas",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "2b240629-7c1d-31c0-af48-8e629f2e103e",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-nba-continue-christmas-tv-093047910.html",
+      "title": "NFL and NBA continue their Christmas TV battle. Who is winning?",
+      "body_text": "The NFL will play three Christmas Day games for the fourth time in five years. Here's how its schedule and viewership compare with the NBA.",
+      "author": "",
+      "published_at": "2026-12-25T09:30:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "bbd5dc33-2e1b-3f8f-bbe0-35bff070d433",
+      "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-disrespected-likely-last-080039915.html",
+      "title": "Zach Ertz was disrespected in what was likely his last home game with the Eagles",
+      "body_text": "Sad to see.",
+      "author": "",
+      "published_at": "2026-12-25T08:00:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Ertz",
+        "Eagles Sad"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3f350bdc-1352-3ce6-95bd-a82c84d14108",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-grades-positions-christmas-eve-070000432.html",
+      "title": "Eagles grades by positions after Christmas Eve loss to Texans",
+      "body_text": "Here are our grades by position after the Eagles' 17-13 loss to the Texans on Christmas Eve.",
+      "author": "",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Texans Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "4fd7bcc9-4091-3d27-8b02-f87370d7278d",
+      "url": "https://sports.yahoo.com/nfl/articles/devonta-smith-hard-himself-failing-070000733.html",
+      "title": "DeVonta Smith hard on himself after failing to make play in clutch",
+      "body_text": "Eagles receiver DeVonta Smith was hard on himself after failing to make what would have been a game-winning play.",
+      "author": "",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "0e36b78d-dd45-381e-b084-2c36bceff9f4",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-good-bad-064829684.html",
+      "title": "Eagles vs. Texans: The good, the bad, and the ugly",
+      "body_text": "Highlights and lowlights from Philadelphia’s Week 16 loss.",
+      "author": "",
+      "published_at": "2026-12-25T06:48:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "445c9756-0309-3f65-b2c1-d96c8c01c461",
+      "url": "https://sports.yahoo.com/articles/eagles-2027-first-round-pick-194510753.html",
+      "title": "Eagles 2027 first-round pick tracker",
+      "body_text": "Keeping an eye on the Jaguars.",
+      "author": "",
+      "published_at": "2026-12-25T06:20:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e83dad18-bf38-4e60-be73-696a8c1dd3a1",
+      "url": "https://sports.yahoo.com/nfl/article/eagles-dont-get-zach-ertz-the-ball-with-record-in-reach-and-tony-gonzalez-wasnt-happy-about-it-060513062.html",
+      "title": "Eagles don't get Zach Ertz the ball with record in reach, and Tony Gonzalez wasn't happy about it",
+      "body_text": "&quot;I wish he would have gotten it today,&quot; head coach Nick Sirianni told reporters postgame.  &quot;I take full responsibility for that.",
+      "author": "Yahoo Sports Staff",
+      "published_at": "2026-12-25T06:03:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Ertz",
+        "Tony Gonzalez",
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [
+        "00-0030061",
+        "00-0006101"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "7cc36d34-ba9a-3496-8351-9cd671857982",
+      "url": "https://sports.yahoo.com/nfl/articles/paulson-adebo-plotting-giants-return-054000426.html",
+      "title": "Paulson Adebo plotting his Giants return — even if he doesn’t know when it’ll be",
+      "body_text": "Paulson Adebo is confident he will play again this season.",
+      "author": "",
+      "published_at": "2026-12-25T05:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Paulson Adebo"
+      ],
+      "resolved_player_ids": [
+        "00-0036937"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "207ee746-a762-3cb3-9dfa-2bea3436956e",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-fan-confidence-high-packers-053410382.html",
+      "title": "Bears’ Fan Confidence is High for Packers Week",
+      "body_text": "The Bears and Packers meet on Christmas Day and we take a look at the latest odds right here.",
+      "author": "",
+      "published_at": "2026-12-25T05:34:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Fan Confidence",
+        "Packers Week",
+        "The Bears",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "5d4e510d-8d2a-37fd-9bd7-af167cee39c7",
+      "url": "https://sports.yahoo.com/nfl/articles/tony-gonzalez-got-sick-feeling-053211711.html",
+      "title": "Tony Gonzalez got 'sick feeling' over Eagles' 'disrespectful' Zach Ertz snub",
+      "body_text": "Zach Ertz was one catch from history playing in what could be his final Eagles home game. He played just four snaps, which incited fellow TE Tony Gonzalez.",
+      "author": "",
+      "published_at": "2026-12-25T05:32:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tony Gonzalez",
+        "Zach Ertz"
+      ],
+      "resolved_player_ids": [
+        "00-0006101",
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "8b83dd3b-8120-4ce3-880f-d55748770fcf",
+      "url": "https://sports.yahoo.com/nfl/article/whether-head-coach-nick-sirianni-deserves-to-be-fired-from-eagles-is-a-different-question-than-whether-he-will-be-050515957.html",
+      "title": "Whether head coach Nick Sirianni deserves to be fired from Eagles is a different question than whether he will be",
+      "body_text": "Players' insistence he has not lost the locker room nor their trust should help. Also helping Sirianni: This year's head-coaching candidate pool is considered shallow.",
+      "author": "Jori Epstein",
+      "published_at": "2026-12-24T19:06:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "a9c736cc-7b37-3013-8c5a-2df42cd5e367",
+      "url": "https://sports.yahoo.com/nfl/articles/texans-strike-final-minute-beat-044230647.html",
+      "title": "Texans strike in final minute to beat Eagles in rainy Christmas Eve battle",
+      "body_text": "texans-eaglesPHILADELPHIA — C.J Stroud threw a 29-yard touchdown pass to Marvin Harrison Jr. with 46 seconds left and the Houston Texans batted down Tanner McKee’s last-gasp pass in the end...",
+      "author": "",
+      "published_at": "2026-12-25T04:42:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Marvin Harrison Jr",
+        "Houston Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0039849"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5ceb72c6-5aa1-346a-b2a4-3f37ca466cd0",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-announce-waiving-former-first-044207136.html",
+      "title": "Colts announce the waiving of former first round veteran backup defensive tackle",
+      "body_text": "The Colts moved on from a former first round veteran defensive tackle, who didn’t play particularly well for the franchise this season.",
+      "author": "",
+      "published_at": "2026-12-25T04:42:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Colts"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "9c38f6ca-7a11-39bd-9b40-c72587f162c0",
+      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-texans-score-043435016.html",
+      "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+      "body_text": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+      "author": "",
+      "published_at": "2026-12-25T04:34:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Marvin Harrison Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039849"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "bddf9af5-6ec5-398f-9666-0ec3e305a07d",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-live-score-010611341.html",
+      "title": "Eagles-Texans final score: Philly loses to Houston in Christmas Eve slopfest",
+      "body_text": "The Birds are 4-11.",
+      "author": "",
+      "published_at": "2026-12-25T04:23:56+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "The Birds"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "145bb888-1575-3d26-af0c-e2c1e0374877",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-mcdaniel-participate-netflixs-christmas-033207119.html",
+      "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+      "body_text": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+      "author": "",
+      "published_at": "2026-12-25T03:32:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day",
+        "Former Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "656d93ab-517e-4a8f-b0bf-bd68f96115bc",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-reportedly-leave-game-plan-vs-jaguars-on-bench-ahead-of-frisco-bowl-at-practice-facility-033044572.html",
+      "title": "Cowboys reportedly leave game plan vs. Jaguars on bench ahead of Frisco Bowl at practice facility",
+      "body_text": "The New Mexico football team had a surprise waiting for them at the Cowboys' Ford Center at The Star.",
+      "author": "Jack Baer",
+      "published_at": "2026-12-25T03:30:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Frisco Bowl",
+        "The New",
+        "Ford Center",
+        "The Star"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "f6ca4406-7326-39ba-972f-22883debc25e",
+      "url": "https://sports.yahoo.com/nfl/articles/university-mexico-finds-cowboys-game-031833270.html",
+      "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+      "body_text": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+      "author": "",
+      "published_at": "2026-12-25T03:18:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New Mexico",
+        "The Ford",
+        "Center The",
+        "Frisco Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a3e58fa7-1da1-3ec6-9e79-4e278ca72e98",
+      "url": "https://sports.yahoo.com/betting/articles/george-kittle-takes-over-comeback-030919368.html",
+      "title": "George Kittle takes over as Comeback Player of the Year favorite",
+      "body_text": "For most of the season, Chiefs quarterback Patrick Mahomes was the clear favorite to win the NFL's Comeback Player of the Year award.",
+      "author": "",
+      "published_at": "2026-12-25T03:09:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Kittle",
+        "Comeback Player",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033288",
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "35949ffb-9553-382c-b468-48cd35b8acc4",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-officially-not-running-signature-025652204.html",
+      "title": "Eagles are ‘officially not running’ signature Tush Push anymore",
+      "body_text": "After all the talk about banning the Tush Push, the Eagles' signature short-yardage cheat code appears to be a thing of the past.",
+      "author": "",
+      "published_at": "2026-12-25T02:56:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tush Push"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5eef2d45-a77b-3532-b02e-9914da829f38",
+      "url": "https://sports.yahoo.com/nfl/articles/more-injuries-eagles-defense-christmas-025604768.html",
+      "title": "More injuries to the Eagles defense on Christmas Eve",
+      "body_text": "The Eagles have ruled out Jeremiah Trotter Jr. with a knee injury against the Texans.",
+      "author": "",
+      "published_at": "2026-12-25T02:56:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "The Eagles",
+        "Jeremiah Trotter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039826"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "9196bf27-fdf5-316c-8aab-e261f82bbe1c",
+      "url": "https://sports.yahoo.com/nfl/articles/jason-sanders-verge-more-jets-025548716.html",
+      "title": "Jason Sanders on verge of more Jets history in roller-coaster season",
+      "body_text": "Jason Sanders has had a wild ride in 2026.",
+      "author": "",
+      "published_at": "2026-12-25T02:55:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jason Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0034794"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "4b4e5e77-9fc9-39e1-9f25-0f445ada7875",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-vs-texans-live-chat-001500717.html",
+      "title": "Eagles vs. Texans live chat",
+      "body_text": "The Eagles are at home on Christmas Eve!",
+      "author": "",
+      "published_at": "2026-12-25T02:20:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles",
+        "Christmas Eve"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "e253b998-5c17-3f10-8cd7-4d22f3469581",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-lb-jeremiah-trotter-jr-021607257.html",
+      "title": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
+      "body_text": "Eagles linebacker Jeremiah Trotter Jr. was carted to the training room in the second quarter.",
+      "author": "",
+      "published_at": "2026-12-25T02:16:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jeremiah Trotter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039826"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "cbc41eb1-c8cd-3fc1-96d3-5b87a98cbbed",
+      "url": "https://sports.yahoo.com/nfl/articles/one-dinner-changed-everything-giants-014734757.html",
+      "title": "One dinner changed everything for Giants’ Malik Nabers-J.J. McCarthy connection",
+      "body_text": "Sure enough, McCarthy and Nabers were deep in a private conversation in the corner of the locker room after Thursday’s practice.",
+      "author": "",
+      "published_at": "2026-12-25T01:47:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malik Nabers"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    }
+  ]
+}

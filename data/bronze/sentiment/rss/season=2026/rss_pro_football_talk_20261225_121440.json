@@ -1,0 +1,489 @@
+{
+  "fetch_run_id": "08e4d8bb-d142-4e85-a3d3-908f4cd68f57",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-25T12:14:40.885047+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "All three Christmas Day NFL games have major playoff implications for both teams.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-25T10:48:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "body_text": "The Bills, Jaguars and Panthers all clinched playoff berths this week.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-22T05:31:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-take-responsibility-for-zach-ertz-not-getting-the-eagles-receptions-record",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-take-responsibility-for-zach-ertz-not-getting-the-eagles-receptions-record",
+      "title": "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record",
+      "body_text": "Ertz needs one catch to break the Eagles' career record. He got no targets in Thursday night's home finale.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-25T09:56:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Nick Sirianni",
+        "Zach Ertz"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-defends-his-willingness-to-pay-coaches-while-also-floating-a-performance-based-system",
+      "title": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
+      "body_text": "The fact that Cowboys owner and G.M.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-25T04:38:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-score-late-to-beat-eagles-17-13",
+      "title": "Thursday Night Football: Texans score late to beat Eagles 17-13",
+      "body_text": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-25T04:34:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Thursday Night",
+        "Marvin Harrison Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039849"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mcdaniel-will-participate-in-netflixs-christmas-day-broadcast",
+      "title": "Mike McDaniel will participate in Netflix's Christmas Day broadcast",
+      "body_text": "Former Dolphins head coach and Chargers offensive coordinator Mike McDaniel doesn't currently have a job with an NFL team.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-25T03:32:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Christmas Day",
+        "Former Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
+      "title": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+      "body_text": "The University of New Mexico beat Liberty 34-20 in the Frisco Bowl on Wednesday night.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-25T03:18:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "New Mexico",
+        "The Ford",
+        "Center The",
+        "Frisco Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-kittle-takes-over-as-comeback-player-of-the-year-favorite",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-kittle-takes-over-as-comeback-player-of-the-year-favorite",
+      "title": "George Kittle takes over as Comeback Player of the Year favorite",
+      "body_text": "For most of the season, Chiefs quarterback Patrick Mahomes was the clear favorite to win the NFL's Comeback Player of the Year award.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-25T03:09:19+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "George Kittle",
+        "Comeback Player",
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033288",
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+      "title": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
+      "body_text": "Eagles linebacker Jeremiah Trotter Jr. was carted to the training room in the second quarter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-25T02:16:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jeremiah Trotter Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039826"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tank-dell-is-inactive-on-thursday-night",
+      "title": "Tank Dell is inactive on Thursday night",
+      "body_text": "The Texans will be missing wide receiver Tank Dell on Thursday night.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T23:55:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tank Dell",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0038977"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-remain-out-of-49ers-practice",
+      "title": "Mike Evans, Deebo Samuel remain out of 49ers practice",
+      "body_text": "The two wideouts could miss Sunday's game against the Chiefs.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T23:43:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Evans",
+        "Deebo Samuel"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-s-dillon-thieneman-clears-concussion-protocol-set-to-play-friday",
+      "title": "Bears S Dillon Thieneman clears concussion protocol, set to play Friday",
+      "body_text": "The Bears updated their injury report for Friday's game against the Packers on Thursday evening.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T23:35:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Dillon Thieneman",
+        "Friday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-c-creed-humphrey-remains-out-of-practice",
+      "title": "Chiefs C Creed Humphrey remains out of practice",
+      "body_text": "The Chiefs' injury report remained unchanged Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T22:33:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Creed Humphrey",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0036623"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
+      "title": "Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. from practice squad",
+      "body_text": "The Broncos elevated inside linebacker Red Murdock and outside linebacker Johnny Walker Jr. from the practice squad to the active roster for Friday's game, the team announced Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T22:19:32+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Red Murdock",
+        "Johnny Walker Jr",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [
+        "00-0041134",
+        "00-0040452"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-ot-mike-mcglinchey-is-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-ot-mike-mcglinchey-is-questionable",
+      "title": "Broncos OT Mike McGlinchey is questionable",
+      "body_text": "Broncos right tackle Mike McGlinchey has a high-ankle sprain, but he returned to full participation in Thursday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T22:09:23+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-try-for-first-ever-win-over-eagles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-try-for-first-ever-win-over-eagles",
+      "title": "Texans try for first ever win over Eagles",
+      "body_text": "The Texans and the Eagles don't have much to play for, since both teams have been eliminated from postseason contention.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-24T21:54:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Eagles The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-lions-pay-me-a-lot-of-money-ill-try-to-play-through-broken-rib",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-lions-pay-me-a-lot-of-money-ill-try-to-play-through-broken-rib",
+      "title": "Amon-Ra St. Brown: Lions pay me a lot of money, I'll try to play through broken rib",
+      "body_text": "Lions wide receiver Amon-Ra St.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-24T21:54:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
+      "title": "Rams OLB Myles Garrett questionable",
+      "body_text": "Rams outside linebacker Myles Garrett (knee) returned to practice Thursday, getting in limited work ahead of Friday's game against the Seahawks.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T21:14:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-c-j-gardner-johnson-for-fridays-game-against-the-packers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-c-j-gardner-johnson-for-fridays-game-against-the-packers",
+      "title": "Bears elevate C.J. Gardner-Johnson for Friday's game against the Packers",
+      "body_text": "C.J.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T21:12:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-rb-zach-charbonnet",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-out-rb-zach-charbonnet",
+      "title": "Seahawks rule out RB Zach Charbonnet",
+      "body_text": "The Seahawks ruled out running back Zach Charbonnet, who was diagnosed with a concussion during Saturday's victory over the Eagles.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T21:08:04+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zach Charbonnet",
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [
+        "00-0039165"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-questionable-to-play-on-christmas",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-questionable-to-play-on-christmas",
+      "title": "Bills list Greg Rousseau as questionable to play on Christmas",
+      "body_text": "The Bills are hoping to get linebacker Greg Rousseau back on the field for their Christmas Day game against the Broncos.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T21:06:56+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Greg Rousseau",
+        "Christmas The",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [
+        "00-0036914"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-rule-kyle-van-noy-out-for-saturday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-rule-kyle-van-noy-out-for-saturday",
+      "title": "Vikings rule Kyle Van Noy out for Saturday",
+      "body_text": "The Vikings will not have linebacker Kyle Van Noy for Saturday's game against the Commanders.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T21:02:29+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kyle Van",
+        "Saturday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-freiermuth-misses-second-straight-steelers-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-freiermuth-misses-second-straight-steelers-practice",
+      "title": "Pat Freiermuth misses second straight Steelers practice",
+      "body_text": "Tight end Pat Freiermuth remained out of practice for the Steelers on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T20:43:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Pat Freiermuth"
+      ],
+      "resolved_player_ids": [
+        "00-0036894"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-activate-jeremiyah-love-to-the-active-roster",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-activate-jeremiyah-love-to-the-active-roster",
+      "title": "Cardinals activate Jeremiyah Love to the active roster",
+      "body_text": "The Cardinals activated running back Jeremiyah Love from injured reserve, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T20:55:28+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jeremiyah Love",
+        "The Cardinals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-added-to-panthers-injury-report-does-not-practice-due-to-a-quad-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-coker-added-to-panthers-injury-report-does-not-practice-due-to-a-quad-injury",
+      "title": "Jalen Coker added to Panthers injury report, does not practice due to a quad injury",
+      "body_text": "Wide receiver Jalen Coker was added to the Panthers' injury report on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T20:54:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jalen Coker"
+      ],
+      "resolved_player_ids": [
+        "00-0039491"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-sign-dt-mazi-smith-from-practice-squad-activate-dt-warren-brinson-from-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-sign-dt-mazi-smith-from-practice-squad-activate-dt-warren-brinson-from-ir",
+      "title": "Packers sign DT Mazi Smith from practice squad, activate DT Warren Brinson from IR",
+      "body_text": "The Packers signed defensive tackle Mazi Smith from the practice squad to the active roster, the team announced Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T20:42:43+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mazi Smith",
+        "Warren Brinson",
+        "The Packers"
+      ],
+      "resolved_player_ids": [
+        "00-0038545",
+        "00-0040016"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-waive-dt-jerry-tillery",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-waive-dt-jerry-tillery",
+      "title": "Colts waive DT Jerry Tillery",
+      "body_text": "The Colts waived defensive tackle Jerry Tillery, the team announced Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T20:18:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jerry Tillery",
+        "The Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0035674"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-on-will-howard-the-adjustment-has-been-seamless",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-on-will-howard-the-adjustment-has-been-seamless",
+      "title": "DK Metcalf on Will Howard: The adjustment has been seamless",
+      "body_text": "Steelers quarterback Will Howard will make his first career start on Sunday when Pittsburgh plays Carolina.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-24T19:58:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-clears-concussion-protocol-set-to-start-vs-cowboys",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-clears-concussion-protocol-set-to-start-vs-cowboys",
+      "title": "Trevor Lawrence clears concussion protocol, set to start vs. Cowboys",
+      "body_text": "After missing last week's win over Houston, Lawrence is going to play on Sunday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-24T19:45:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Cowboys After"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game",
+      "title": "Packers list DT Warren Brinson as questionable to come off injured reserve for Friday's game",
+      "body_text": "Packers defensive end Warren Brinson could make his season debut in Chicago on Friday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Warren Brinson"
+      ],
+      "resolved_player_ids": [
+        "00-0040016"
+      ],
+      "team_hint": "GB"
+    }
+  ]
+}
