@@ -6,7 +6,13 @@ import { render, screen } from '@testing-library/react';
 vi.mock('next/navigation', () => ({ usePathname: () => '/dashboard' }));
 
 import { MobileTabbar } from '../mobile-tabbar';
-import { ALL_DASHBOARD_LINKS, MOBILE_TABS, WAIVERS_HREF } from '../nav-items';
+import {
+  ALL_DASHBOARD_LINKS,
+  isActiveLink,
+  MOBILE_TABS,
+  PRIMARY,
+  WAIVERS_HREF
+} from '../nav-items';
 import MarketingHome from '@/app/page';
 
 const APP = path.resolve(__dirname, '../../../app');
@@ -63,6 +69,20 @@ describe('mobile tab bar', () => {
     ]);
     const missing = dashboardRoutes().filter((r) => !reachable.has(r));
     expect(missing).toEqual([]);
+  });
+});
+
+describe('NFL Pulse in the navigation', () => {
+  it('leads the primary links and is current only on the dashboard itself', () => {
+    expect(PRIMARY[0]).toEqual({ label: 'Pulse', href: '/dashboard' });
+    expect(isActiveLink('/dashboard', '/dashboard')).toBe(true);
+    expect(isActiveLink('/dashboard/news', '/dashboard')).toBe(false);
+    expect(isActiveLink('/dashboard/players/00-1', '/dashboard/players')).toBe(true);
+  });
+
+  it('is linked from the marketing home', () => {
+    render(<MarketingHome />);
+    expect(screen.getByRole('link', { name: 'Pulse' })).toHaveAttribute('href', '/dashboard');
   });
 });
 

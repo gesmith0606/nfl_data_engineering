@@ -6,7 +6,13 @@
 /** The dedicated waiver review page (the phone Waivers tab points here). */
 export const WAIVERS_HREF = '/dashboard/waivers';
 
+/** Whether a nav link is the current page. ``/dashboard`` matches only itself. */
+export function isActiveLink(pathname: string, href: string): boolean {
+  return href === '/dashboard' ? pathname === href : pathname.startsWith(href);
+}
+
 export const PRIMARY = [
+  { label: 'Pulse', href: '/dashboard' },
   { label: 'News', href: '/dashboard/news' },
   { label: 'Rankings', href: '/dashboard/rankings' },
   { label: 'ADP', href: '/dashboard/adp' },
@@ -17,7 +23,6 @@ export const PRIMARY = [
 ] as const;
 
 export const MORE = [
-  { label: 'Home Hub', href: '/dashboard' },
   { label: 'Projections', href: '/dashboard/projections' },
   { label: 'Players', href: '/dashboard/players' },
   { label: 'Lineups', href: '/dashboard/lineups' },

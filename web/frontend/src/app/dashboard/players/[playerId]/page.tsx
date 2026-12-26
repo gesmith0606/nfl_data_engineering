@@ -10,15 +10,20 @@ export const metadata = {
 
 type Props = {
   params: Promise<{ playerId: string }>;
+  searchParams: Promise<{ scoring?: string }>;
 };
 
 export default async function PlayerProfilePage(props: Props) {
   const { playerId } = await props.params;
+  const { scoring } = await props.searchParams;
 
   return (
     <PageContainer scrollable pageTitle='Player Profile'>
       <Suspense>
-        <PlayerProfile playerId={playerId} />
+        <PlayerProfile
+          playerId={playerId}
+          scoring={scoring === 'ppr' || scoring === 'standard' ? scoring : 'half_ppr'}
+        />
       </Suspense>
     </PageContainer>
   );
