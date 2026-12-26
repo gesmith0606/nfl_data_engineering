@@ -1,0 +1,578 @@
+{
+  "fetch_run_id": "cb47e862-306c-4685-93a9-989d0f7f74c8",
+  "source": "pft",
+  "fetched_at": "2026-12-26T12:13:34.988413+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling",
+      "permalink": "",
+      "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
+      "body_text": "The TV replays didn't show it, but a still photograph published after the game shows that Bryant's key fumble should not have counted.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-26T10:11:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-rams-loss-is-on-me-no-excuse-for-the-fourth-down-quarterback-sneak-i-called",
+      "permalink": "",
+      "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+      "body_text": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-26T09:17:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "permalink": "",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-26T05:50:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Picture",
+        "The Seahawks",
+        "Super Bowl",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night",
+      "permalink": "",
+      "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+      "body_text": "Seattle all but extinguished Los Angeles' postseason hopes with a big victory on Friday. Smith-Njigba finished with 121 yards and a touchdown.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-26T04:25:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jaxon Smith",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me",
+      "permalink": "",
+      "title": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
+      "body_text": "Broncos receiver Pat Bryant II had a strong performance on Friday, catching 10 passes for 131 yards and a touchdown.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T04:05:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Pat Bryant II"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005",
+      "permalink": "",
+      "title": "Packers clinch last place in NFC North for the first time since 2005",
+      "body_text": "The Packers could still finish the 2026 season with a playoff berth.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T03:43:50+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead",
+      "permalink": "",
+      "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+      "body_text": "Rams HC Sean McVay made a poor decision to sneak it with Matthew stafford deep in Rams territory and Los Angeles paid the price.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-26T03:40:31+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "After Rams",
+        "Jaxon Smith",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-didnt-talk-to-reporters-after-loss-to-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-didnt-talk-to-reporters-after-loss-to-bears",
+      "permalink": "",
+      "title": "Micah Parsons didn't talk to reporters after loss to Bears",
+      "body_text": "Packers linebacker Micah Parsons made plenty of noise during Friday's game against the Bears, with two sacks and a forced fumble by quarterback Caleb Williams.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T03:07:57+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Micah Parsons",
+        "Bears Packers",
+        "Caleb Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0036932",
+        "00-0039918"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+      "permalink": "",
+      "title": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
+      "body_text": "Los Angeles got a 31-yard field goal as time expired in the second quarter to tie the game.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-26T02:47:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-pettine-moves-upstairs-for-final-three-cowboys-games",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-pettine-moves-upstairs-for-final-three-cowboys-games",
+      "permalink": "",
+      "title": "Mike Pettine moves upstairs for final three Cowboys games",
+      "body_text": "The Cowboys are cooked for 2026.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T02:30:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Pettine",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+      "permalink": "",
+      "title": "Brian Schottenheimer admits \"scout team packet\" of Jaguars plays was left on bench before Frisco Bowl",
+      "body_text": "At a time when the status of Cowboys coach Brian Schottenheimer is undecided at best, someone on his staff got sloppy.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T02:14:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Frisco Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-denies-cheap-shot-on-kyle-monangai",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-denies-cheap-shot-on-kyle-monangai",
+      "permalink": "",
+      "title": "Zaire Franklin denies cheap shot on Kyle Monangai",
+      "body_text": "Friday's win by the Bears over the Packers came with a cost.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T01:54:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-take-advantage-of-seahawks-penalties-score-for-early-7-0-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-take-advantage-of-seahawks-penalties-score-for-early-7-0-lead",
+      "permalink": "",
+      "title": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
+      "body_text": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-26T01:32:13+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
+      "permalink": "",
+      "title": "Bills come through late, beat Broncos 24-20",
+      "body_text": "The Broncos' run of success in one-score games came to an end on Christmas.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T00:54:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch",
+      "permalink": "",
+      "title": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
+      "body_text": "A questionable pass interference call set up the first Denver TD of the day.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T00:07:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+      "permalink": "",
+      "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
+      "body_text": "Rams edge rusher Myles Garrett is officially active for the final Christmas Day matchup between Los Angeles and Seattle.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-25T23:57:24+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett",
+        "Christmas Rams",
+        "Christmas Day",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-close-within-10-9-after-dj-moore-fumble",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-close-within-10-9-after-dj-moore-fumble",
+      "permalink": "",
+      "title": "Broncos close within 10-9 after DJ Moore fumble",
+      "body_text": "Moore was hurt on the play, but able to return.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T23:45:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-concerned-about-possible-mcl-meniscus-injuries-for-kyle-monangai",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-concerned-about-possible-mcl-meniscus-injuries-for-kyle-monangai",
+      "permalink": "",
+      "title": "Report: Bears concerned about possible MCL, meniscus injuries for Kyle Monangai",
+      "body_text": "The Bears saw running back Kyle Monangai leave Friday's win over the Packers on a cart after having his left leg twisted by Packers linebacker Zaire Franklin after a catch and the team is reportedly concerned about two possible injuries to his knee.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T23:18:53+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Monangai",
+        "The Bears",
+        "Zaire Franklin"
+      ],
+      "resolved_player_ids": [
+        "00-0040236",
+        "00-0034431"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
+      "permalink": "",
+      "title": "Bills lead Broncos 10-6 at halftime",
+      "body_text": "Bills TE Dalton Kincaid had the only touchdown of the first half.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T23:11:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dalton Kincaid"
+      ],
+      "resolved_player_ids": [
+        "00-0038933"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-hits-dalton-kincaid-to-give-bills-10-3-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-hits-dalton-kincaid-to-give-bills-10-3-lead",
+      "permalink": "",
+      "title": "Josh Allen hits Dalton Kincaid to give Bills 10-3 lead",
+      "body_text": "Neither the Bills nor the Broncos found the end zone in the first quarter and it looked like the entire first half might pass before anyone scored a touchdown, but the Bills were able to put that thought to rest late in the second quarter.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T22:47:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Josh Allen",
+        "Dalton Kincaid"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0038933"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-list-chris-boswell-pat-freiermuth-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-list-chris-boswell-pat-freiermuth-as-questionable",
+      "permalink": "",
+      "title": "Steelers list Chris Boswell, Pat Freiermuth as questionable",
+      "body_text": "Steelers kicker Chris Boswell did not play in Week 15 and his status for Sunday's game against the Panthers remains uncertain.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T22:18:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Boswell",
+        "Pat Freiermuth"
+      ],
+      "resolved_player_ids": [
+        "00-0031136",
+        "00-0036894"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+      "permalink": "",
+      "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+      "body_text": "Patriots quarterback Tommy DeVito will carry a questionable designation into Sunday's game against the Jets.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T21:42:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rhamondre Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
+      "permalink": "",
+      "title": "Lions clinch playoff berth due to Packers loss",
+      "body_text": "The Lions will take the field on Monday night knowing that they will be in the postseason.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T21:33:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
+      "permalink": "",
+      "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
+      "body_text": "The Bears were furious at the Packers' linebacker after the play.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-25T20:59:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Monangai",
+        "Zaire Franklin",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0040236",
+        "00-0034431"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
+      "permalink": "",
+      "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
+      "body_text": "The 49ers will be without both wideouts against the Chiefs",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T21:16:27+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Evans",
+        "Deebo Samuel",
+        "Sunday The"
+      ],
+      "resolved_player_ids": [
+        "00-0031408",
+        "00-0035719"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers",
+      "permalink": "",
+      "title": "Bears remain in control of the NFC North with Christmas Day win over Packers",
+      "body_text": "In a hard-fought game in Chicago, the Bears beat their rivals to stay on top of the division with two games to go.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-25T21:10:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-convert-two-more-fourth-downs-score-another-touchdown-to-lead-21-10",
+      "permalink": "",
+      "title": "Bears convert two more fourth downs, score another touchdown to lead 21-10",
+      "body_text": "The Bears are now 4-for-4 on fourth downs today against the Packers.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-25T20:32:59+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-will-play-for-the-cardinals-on-sunday",
+      "permalink": "",
+      "title": "Jeremiyah Love will play for the Cardinals on Sunday",
+      "body_text": "When the Cardinals activated running back Jeremiyah Love from injured reserve on Thursday, they did not commit to playing him in Sunday's game against the Saints.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T20:31:46+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jeremiyah Love",
+        "Sunday When"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-green-ruled-out-kyle-hamilton-listed-as-questionable-for-ravens",
+      "permalink": "",
+      "title": "Mike Green ruled out, Kyle Hamilton listed as questionable for Ravens",
+      "body_text": "The Ravens are banged up on defense heading into Sunday's game against the Browns.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T20:23:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Green",
+        "Kyle Hamilton",
+        "Ravens The"
+      ],
+      "resolved_player_ids": [
+        "00-0040722",
+        "00-0038038"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-is-active-for-the-bills-against-the-broncos",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-is-active-for-the-bills-against-the-broncos",
+      "permalink": "",
+      "title": "Greg Rousseau is active for the Bills against the Broncos",
+      "body_text": "Rousseau missed the last two games with a knee injury, but is back on Christmas.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-25T20:16:25+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Greg Rousseau",
+        "Broncos Rousseau"
+      ],
+      "resolved_player_ids": [
+        "00-0036914"
+      ],
+      "team_hint": "BUF"
+    }
+  ]
+}

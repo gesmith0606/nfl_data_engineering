@@ -1,0 +1,90 @@
+{
+  "fetch_run_id": "d44bfa80-e7c6-4638-ac20-467471e5ff74",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-26T12:13:19.790438+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655272",
+      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "title": "Matthew Stafford: Ragged performance in Week 16 loss",
+      "body_text": "Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-25T10:16:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655271",
+      "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
+      "title": "Sam Darnold: Efficient performance in win",
+      "body_text": "Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-25T10:10:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Sam Darnold"
+      ],
+      "resolved_player_ids": [
+        "00-0034869"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655270",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "title": "Kyren Williams: Modest role again in Week 16",
+      "body_text": "Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-25T09:47:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kyren Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0037840"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655269",
+      "url": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "title": "Emanuel Wilson: Thrives in spot start",
+      "body_text": "Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-25T09:40:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Emanuel Wilson"
+      ],
+      "resolved_player_ids": [
+        "00-0038797"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655266",
+      "url": "https://www.rotowire.com//football/player/blake-corum-17690",
+      "title": "Blake Corum: Scores rush TD in Week 16 loss",
+      "body_text": "Corum rushed 13 times for 56 yards and a touchdown and brought in three of four targets for nine yards in the Rams' 20-13 loss to the Seahawks on Friday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-25T09:20:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Blake Corum"
+      ],
+      "resolved_player_ids": [
+        "00-0039738"
+      ],
+      "team_hint": "LA"
+    }
+  ]
+}

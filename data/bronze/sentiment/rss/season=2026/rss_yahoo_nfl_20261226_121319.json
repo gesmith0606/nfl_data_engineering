@@ -1,0 +1,763 @@
+{
+  "fetch_run_id": "d44bfa80-e7c6-4638-ac20-467471e5ff74",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-26T12:13:19.018242+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "2fd83701-976a-36a3-a1e0-d629e1d213a7",
+      "url": "https://sports.yahoo.com/nfl/articles/channel-bengals-vs-colts-watch-120236159.html",
+      "title": "What channel is Bengals vs Colts? How to watch NFL Saturday game, time, live stream",
+      "body_text": "The Bengals and Colts are each looking to bounce back from Week 15 losses. Here's how to watch them play on Saturday.",
+      "author": "",
+      "published_at": "2026-12-26T12:02:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "3541e2fc-c58d-3513-a4d1-7ff1e4e30afc",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-bills-deliver-120000724.html",
+      "title": "New York Jets News: Bills Deliver Coal to NYJ During Holiday Season",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Bills Deliver",
+        "During Holiday",
+        "Season Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "424b4f58-b76f-381d-8c3f-af5212cc36d9",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-t-afford-let-christmas-120000385.html",
+      "title": "Broncos can’t afford to let Christmas loss to Bills linger",
+      "body_text": "Tough losses hurt, but the Denver Broncos need to move on quickly to prepare for their Week 17 primetime matchup versus the New England Patriots.",
+      "author": "",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Broncos",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ae418ef4-331e-32cc-9caf-36874f0f6846",
+      "url": "https://sports.yahoo.com/betting/articles/chiefs-news-chiefs-home-underdogs-120000798.html",
+      "title": "Chiefs News: Chiefs are home underdogs for first time this season",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "e024e035-c2d2-3f83-817e-afcb453c7923",
+      "url": "https://sports.yahoo.com/nfl/articles/3-players-must-play-better-120000603.html",
+      "title": "3 players who must play better for the Bengals to win the AFC North",
+      "body_text": "Joe Burrow has not played well enough over the last month of the season.",
+      "author": "",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "North Joe"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "5ab44ce2-7e9f-3c2e-b7ed-14a19a338e52",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-news-no-reason-not-115345378.html",
+      "title": "Eagles News: No reason not to play Cole Payton at this point",
+      "body_text": "Philadelphia Eagles news and links for 12/26/26.",
+      "author": "",
+      "published_at": "2026-12-26T11:53:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eagles News",
+        "Cole Payton",
+        "Philadelphia Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0040891"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "106e21ca-8354-3a86-a7ff-79fea410d8bc",
+      "url": "https://sports.yahoo.com/nfl/articles/amon-ra-st-brown-playing-113104364.html",
+      "title": "Is Amon-Ra St. Brown playing this week? Latest updates on Lions WR",
+      "body_text": "The Lions are playing the Giants on 'Monday Night Football' in Week 16. Will Amon-Ra St. Brown be able to play? Here are the latest updates.",
+      "author": "",
+      "published_at": "2026-12-26T11:31:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Is Amon",
+        "The Lions",
+        "Monday Night",
+        "Will Amon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "fa36cbec-e8f6-361a-9248-5b02170f0e01",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-saturday-schedule-matchups-tv-113031305.html",
+      "title": "What is the NFL Saturday schedule? Matchups, TV channels for Week 16 games",
+      "body_text": "Week 16 of the 2026 NFL season features a Saturday doubleheader the day after Christmas. Here's what to know about Saturday's games.",
+      "author": "",
+      "published_at": "2026-12-26T11:30:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "2c9e2ffa-aa9c-37b2-8f04-660f91e6ead9",
+      "url": "https://sports.yahoo.com/nfl/articles/lou-anarumo-defense-performed-season-113000953.html",
+      "title": "How Lou Anarumo’s defense has performed this season as Bengals get set to face Colts",
+      "body_text": "The Bengals face the man who helped them reach back-to-back AFC Championships.",
+      "author": "",
+      "published_at": "2026-12-26T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "How Lou",
+        "Colts The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "7d30eaf1-7af7-34f0-ba8d-f9989aa63d1b",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-16-110230355.html",
+      "title": "What NFL games are on today? Week 16 TV channels, Saturday schedule",
+      "body_text": "The NFL Week 16 slate features a Saturday doubleheader. Here's what to know, including time, TV channel information and the full schedule.",
+      "author": "",
+      "published_at": "2026-12-26T11:02:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ccc3c059-9371-3f01-a09d-b810a7200957",
+      "url": "https://sports.yahoo.com/nfl/articles/tough-loss-broncos-remain-good-110000671.html",
+      "title": "Tough loss for Broncos but they remain in good position",
+      "body_text": "Any of us who have watched football for a fair amount of decades, you know how these games can go. Two Super Bowl contenders in a nationally televised game late in the season. They can get a bit wild. The Denver Broncos had their chances for sure and if Pat Bryant doesn’t fumbled there at […]",
+      "author": "",
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Two Super",
+        "The Denver",
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "cacbb4d1-f8dd-3583-890f-1c8adbf3b8ee",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-seal-play-off-spot-101354854.html",
+      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "body_text": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+      "author": "",
+      "published_at": "2026-12-26T10:28:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Chicago",
+        "Buffalo Bills",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "492b036d-cda8-32e7-826b-4c8dd85cf2ed",
+      "url": "https://sports.yahoo.com/nfl/articles/photo-shows-pat-bryant-down-101103733.html",
+      "title": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
+      "body_text": "The TV replays didn't show it, but a still photograph published after the game shows that Bryant's key fumble should not have counted.",
+      "author": "",
+      "published_at": "2026-12-26T10:11:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "4153c6a4-c9cf-3ab2-ba96-98e3f60b9c42",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-commanders-bring-niners-095700058.html",
+      "title": "Golden Nuggets: Can Commanders bring the Niners a W for Boxing Day?",
+      "body_text": "Your daily San Francisco 49ers news for Saturday, December 26th, 2026",
+      "author": "",
+      "published_at": "2026-12-26T09:57:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Can Commanders",
+        "Boxing Day",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "79390cc7-6da5-3aeb-8d89-2fb400fa8850",
+      "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-rams-loss-no-091702992.html",
+      "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
+      "body_text": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
+      "author": "",
+      "published_at": "2026-12-26T09:17:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "64a044cb-3481-362f-8a54-b5a95a199463",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-made-more-073515987.html",
+      "title": "How Jaxon Smith-Njigba made more NFL history against the Rams",
+      "body_text": "Smith-Njigba is proving to be the NFL’s ultimate cheat code at wide receiver.",
+      "author": "",
+      "published_at": "2026-12-26T07:35:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "How Jaxon",
+        "Rams Smith"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "fca301bb-d4e7-47a2-8842-b679259e1965",
+      "url": "https://sports.yahoo.com/nfl/article/seahawks-on-the-verge-of-a-playoff-berth-relish-in-christmas-day-win-over-rams-were-on-a-roll-right-now-072230898.html",
+      "title": "Seahawks, on the verge of a playoff berth, relish in Christmas Day win over Rams: 'We're on a roll right now'",
+      "body_text": "Seattle has won four straight, and the defending champions suddenly look like a very dangerous team to meet in the playoffs.",
+      "author": "Kari Anderson",
+      "published_at": "2026-12-26T07:13:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "e1a75ade-2715-3198-a4b2-c465fe242e51",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-continues-nfl-070139561.html",
+      "title": "Jaxon Smith-Njigba continues NFL record push with 121 yards in Week 16",
+      "body_text": "Jaxon Smith-Njigba continued his quest to break Calvin Johnson's single-season receiving mark in Week 16, posting 121 yards and a score.",
+      "author": "",
+      "published_at": "2026-12-26T07:01:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0025389"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "1a4dd18d-8741-3263-ad42-27e720326cfc",
+      "url": "https://sports.yahoo.com/nfl/articles/future-eagles-fits-electric-skills-070000348.html",
+      "title": "Future Eagles Fits: The electric skills of South Carolina's Dylan Stewart",
+      "body_text": "Taking a closer look at South Carolina edge rusher Dylan Stewart, who could be a fit for the Eagles.",
+      "author": "",
+      "published_at": "2026-12-26T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Future Eagles",
+        "South Carolina",
+        "Dylan Stewart"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3c585186-d86d-3baf-b106-e3cc4432aa63",
+      "url": "https://sports.yahoo.com/nfl/articles/winners-losers-glorious-seahawks-win-065611723.html",
+      "title": "Winners and Losers from a glorious Seahawks win over the Rams: JSN is our MVP",
+      "body_text": "The Seahawks are red hot, and a grim Thanksgiving weekend has turned into a glorious Christmas.",
+      "author": "",
+      "published_at": "2026-12-26T06:56:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "3c585186-d86d-3baf-b106-e3cc4432aa63",
+      "url": "https://sports.yahoo.com/nfl/articles/winners-losers-glorious-seahawks-win-065611723.html",
+      "title": "Winners and Losers from a glorious Seahawks win over the Rams: JSN is our MVP",
+      "body_text": "The Seahawks are red hot, and a grim Thanksgiving weekend has turned into a glorious Christmas.",
+      "author": "",
+      "published_at": "2026-12-26T06:56:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "49e64276-457d-3c41-91e1-b8cc45bb874d",
+      "url": "https://sports.yahoo.com/nfl/articles/end-matthew-stafford-061954757.html",
+      "title": "Is this the end for Matthew Stafford?",
+      "body_text": "The Rams could be eliminated from the playoffs on Sunday, will Stafford play again if they are?",
+      "author": "",
+      "published_at": "2026-12-26T06:19:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "fb327425-3718-36ed-a9fe-dd855fad2c94",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-christmas-day-060000876.html",
+      "title": "Here’s the AFC playoff picture after Christmas Day’s big game",
+      "body_text": "We explain how Buffalo and Denver changed the AFC playoff race.",
+      "author": "",
+      "published_at": "2026-12-26T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "d49bd523-7a94-305f-8ba7-123e3a66f8f5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Seahawks' win over the Rams puts the defending Super Bowl champions in Seattle in great shape to return to the playoffs, and leaves the preseason Super Bowl favorites in Los Angeles with almost no chance of making the playoffs.",
+      "author": "",
+      "published_at": "2026-12-26T05:50:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Seahawks",
+        "Super Bowl",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "90f32196-5137-3c74-804b-81ec5835a155",
+      "url": "https://sports.yahoo.com/nfl/articles/controversial-play-call-sean-mcvay-053419317.html",
+      "title": "Controversial play call by Sean McVay for Matthew Stafford continues to age worse",
+      "body_text": "Matthew Stafford and Sean McVay have simply not been themselves this season, and a fourth-down call in the fourth quarter was a full-circle moment of this season. In a tied...",
+      "author": "",
+      "published_at": "2026-12-26T05:34:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "9e5da234-0e2d-49a7-916e-d1bd116de15a",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+      "title": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
+      "body_text": "The Vikings can clinch a playoff spot, while the Commanders are trying to stave off postseason execution.",
+      "author": "Eric Edholm",
+      "published_at": "2026-12-26T03:15:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saturday Week",
+        "Commanders The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "ba979fa4-29aa-442c-bb25-ab97e1fa99c4",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/sean-mcvay-takes-blame-for-rams-loss-after-disastrous-qb-sneak-on-fourth-down-this-ones-on-me-051721588.html",
+      "title": "Sean McVay takes blame for Rams' loss after disastrous QB sneak on fourth down: 'This one's on me'",
+      "body_text": "Sean McVay didn't hold back on himself after game that all but ended the Rams' playoff chances.",
+      "author": "Jack Baer",
+      "published_at": "2026-12-26T05:17:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "013f5012-f858-36c5-8dcc-eb9ad823b69f",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-pregame-tradition-goes-horribly-051523175.html",
+      "title": "Seahawks’ pregame tradition goes horribly wrong with scary fan incident",
+      "body_text": "Traditionally, the Seahawks release Taima (an Augur hawk) to fly across Lumen Field before they take the field, but before their Christmas night game against the Rams, that tradition went...",
+      "author": "",
+      "published_at": "2026-12-26T05:15:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lumen Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "7ea5fddf-aa10-3e38-b09c-7fb9ac43fc7e",
+      "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-4th-1-call-051500462.html",
+      "title": "Sean McVay’s 4th & 1 call haunts Rams in Christmas Day loss",
+      "body_text": "The Rams’ hopes for playoff football are denied by a botched QB sneak…",
+      "author": "",
+      "published_at": "2026-12-26T05:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Day",
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "56e1ce93-0caa-3054-95f9-568794bcffbc",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-face-down-tortured-past-050632276.html",
+      "title": "Bills face down tortured past vs. Broncos – setting stage for bright playoff future",
+      "body_text": "Bills &quot;virtually&quot; clinch No. 1 seed for AFC playoffs by winning thriller in Denver – of all places. &quot;It felt like a playoff game,&quot; Ed Oliver said.",
+      "author": "",
+      "published_at": "2026-12-26T05:06:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ed Oliver"
+      ],
+      "resolved_player_ids": [
+        "00-0035230"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0be500ec-c49f-3f97-8de8-43f0fed780d6",
+      "url": "https://sports.yahoo.com/nfl/articles/winners-losers-matthew-stafford-throws-045526726.html",
+      "title": "Winners & Losers: Matthew Stafford throws away Rams season",
+      "body_text": "Matthew Stafford tosses two interceptions in what will likely be his final game as a Ram",
+      "author": "",
+      "published_at": "2026-12-26T04:55:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "249254f5-db98-36ab-a4b4-cf8d30c8cb92",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-reveals-blame-045319986.html",
+      "title": "Rams’ Sean McVay reveals who’s to blame for game-changing sequence",
+      "body_text": "Sean McVay did not hide behind a disputed spot, an unsuccessful quarterback sneak or the players who failed to execute it. The Rams coach pointed directly at himself. And when...",
+      "author": "",
+      "published_at": "2026-12-26T04:53:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "308c312e-d78d-347d-9176-528c9c88b439",
+      "url": "https://sports.yahoo.com/nfl/articles/where-rams-stand-nfc-playoff-044724305.html",
+      "title": "Where the Rams stand in the NFC playoff picture right now",
+      "body_text": "Rams only have one path to the playoffs now, and it’s not good",
+      "author": "",
+      "published_at": "2026-12-26T04:47:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "2b10482e-8bbf-3e34-beab-93bb6cedde33",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-seattle-needs-044207179.html",
+      "title": "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win",
+      "body_text": "The Seahawks played in a huge game on Christmas night. How did it impact the NFC Wild Card standings?",
+      "author": "",
+      "published_at": "2026-12-26T04:42:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Seattle",
+        "The Seahawks",
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "014fd6ee-9c5c-3a65-bdd2-7f199e62f8cc",
+      "url": "https://sports.yahoo.com/nfl/articles/where-vikings-nfc-north-race-044146028.html",
+      "title": "Here’s where the Vikings are in the NFC North race after Week 15",
+      "body_text": "The Vikings didn’t play on Christmas, but two NFC North teams did.",
+      "author": "",
+      "published_at": "2026-12-26T04:41:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "7a798ae6-3fa7-317f-90ae-6c6ebf8dae27",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-life-down-hope-043704343.html",
+      "title": "Rams’ playoff life down to hope and prayer after stunner in Seattle",
+      "body_text": "Los Angeles Rams head coach Sean McVay, quarterback Matthew Stafford and running back Blake Corum.SEATTLE — The Rams’ postseason hopes didn’t die Friday night in their 20-13 loss to the...",
+      "author": "",
+      "published_at": "2026-12-26T04:37:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Seattle Los",
+        "Angeles Rams",
+        "Matthew Stafford",
+        "Blake Corum",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0026498",
+        "00-0039738"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "9213ac64-5a31-3716-9ac8-05ca211ff2e0",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-deal-rams-another-crushing-043623704.html",
+      "title": "Sean McVay takes blame for controversial play in Rams' crushing loss to Seahawks",
+      "body_text": "Rams coach Sean McVay blames himself for calling a bad play in the fourth quarter of a 20-13 loss to the Seahawks that devastates the Rams' playoff hopes.",
+      "author": "",
+      "published_at": "2026-12-26T04:36:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Seahawks Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "61c45a67-9589-3ec4-9b04-e12e847fed4d",
+      "url": "https://sports.yahoo.com/nfl/articles/where-jaguars-afc-playoff-picture-043423333.html",
+      "title": "Where are the Jaguars in the AFC playoff picture after Christmas?",
+      "body_text": "The Jaguars needed help to get the one seed in the AFC and that did not happen on Christmas.",
+      "author": "",
+      "published_at": "2026-12-26T04:34:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "49ab327b-a046-36ea-a0a2-7f67b5724df8",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-numbers-stats-week-16-043355832.html",
+      "title": "Packers By The Numbers: Stats from the Week 16 loss to the Bears",
+      "body_text": "Digging into some numbers from the Packers Week 16 loss to the Bears",
+      "author": "",
+      "published_at": "2026-12-26T04:33:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "By The",
+        "Bears Digging",
+        "Packers Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "8a2127d4-9313-389e-855b-b1900406c7f3",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-first-did-christmas-impact-215103819.html",
+      "title": "The 49ers are in first, but how did Christmas impact their ability to clinch the 1 seed?",
+      "body_text": "We know the 49ers are in first place, but what happened on Christmas will impact them anyway.",
+      "author": "",
+      "published_at": "2026-12-26T04:30:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "8a2127d4-9313-389e-855b-b1900406c7f3",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-first-did-christmas-impact-215103819.html",
+      "title": "The 49ers are in first, but how did Christmas impact their ability to clinch the 1 seed?",
+      "body_text": "We know the 49ers are in first place, but what happened on Christmas will impact them anyway.",
+      "author": "",
+      "published_at": "2026-12-26T04:30:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "5b73559a-6cd1-3c4a-9c0d-7c58075ac38d",
+      "url": "https://sports.yahoo.com/nfl/articles/where-bears-stand-nfc-standings-220000365.html",
+      "title": "Where do the Bears stand in the NFC standings after Christmas?",
+      "body_text": "The Bears played an absolutely huge game on Christmas. How did it impact the NFC standings?",
+      "author": "",
+      "published_at": "2026-12-26T04:29:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "d52607d9-0551-3f3e-af73-0a2ddf713b71",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-goes-off-042526209.html",
+      "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+      "body_text": "Seattle all but extinguished Los Angeles' postseason hopes with a big victory on Friday. Smith-Njigba finished with 121 yards and a touchdown.",
+      "author": "",
+      "published_at": "2026-12-26T04:25:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "388175b9-eaba-3ab9-886e-b547696d0c88",
+      "url": "https://sports.yahoo.com/nfl/articles/blake-corum-scores-week-16-042310080.html",
+      "title": "Blake Corum scores in Week 16 loss",
+      "body_text": "Los Angeles Rams RB Blake Corum runs for 56 yards, TD in Week 16",
+      "author": "",
+      "published_at": "2026-12-26T04:23:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Blake Corum",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0039738"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "d40a42a6-b5fa-490f-acbe-05dcc00e9e86",
+      "url": "https://sports.yahoo.com/nfl/live/seahawks-rams-score-live-updates-highlights-stats-week-16-christmas-000506278.html",
+      "title": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams on brink of elimination from postseason race",
+      "body_text": "Sean McVay's fourth-down decision late cost the Rams dearly.",
+      "author": "Eric Edholm",
+      "published_at": "2026-12-26T00:05:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Emanuel Wilson"
+      ],
+      "resolved_player_ids": [
+        "00-0038797"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "325eb610-9c3b-330e-b6bb-7c586d0d016d",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-rams-score-10-5-042043525.html",
+      "title": "Seahawks-Rams score: 10-5! Seahawks on cusp of playoffs after beating the Rams",
+      "body_text": "The Seahawks pulled away from the Rams in the fourth quarter for a fourth straight win, putting them within touching distance of the playoffs.",
+      "author": "",
+      "published_at": "2026-12-26T04:20:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Rams The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "cf18caa2-41cb-3b3d-83ef-232fc0a80276",
+      "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-clinch-playoff-spot-211149830.html",
+      "title": "Updated playoff picture: Lions clinch, Seahawks close in on WC spot",
+      "body_text": "The Detroit Lions are back in the playoffs for the third time in four years after the Packers lost to the Bears.",
+      "author": "",
+      "published_at": "2026-12-26T04:19:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Detroit"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "d9ef3c35-2c20-3845-9e5a-3ac50cc85677",
+      "url": "https://sports.yahoo.com/nfl/articles/only-one-playoff-path-left-212013455.html",
+      "title": "There is only one playoff path left for the Green Bay Packers",
+      "body_text": "If the Carolina Panthers don’t beat the Seattle Seahawks in Week 17, the Green Bay Packers won’t make the playoffs",
+      "author": "",
+      "published_at": "2026-12-26T04:19:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Green Bay",
+        "Carolina Panthers",
+        "Seattle Seahawks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "a39c476a-b974-3c49-8faf-c3c510f4b436",
+      "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-struggles-week-16-041759774.html",
+      "title": "Matthew Stafford struggles in Week 16 loss",
+      "body_text": "Los Angeles Rams QB Matthew Stafford can't solve Seattle defense",
+      "author": "",
+      "published_at": "2026-12-26T04:17:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "b673080d-19bc-3a88-928b-970da2a36039",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-vs-seahawks-final-score-041754857.html",
+      "title": "Rams vs. Seahawks final score: Playoff hopes all but crushed",
+      "body_text": "The Rams needed a Christmas miracle in Seattle. They didn’t get it.",
+      "author": "",
+      "published_at": "2026-12-26T04:17:54+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    }
+  ]
+}
