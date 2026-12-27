@@ -1,0 +1,482 @@
+{
+  "fetch_run_id": "46d15ef2-88b0-4103-8e15-67f9e107fb7b",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-27T12:14:02.424133+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-some-days-you-have-bad-plays-unfortunately-mine-were-really-bad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-some-days-you-have-bad-plays-unfortunately-mine-were-really-bad",
+      "title": "Anthony Richardson: Some days you have bad plays, unfortunately mine were really bad",
+      "body_text": "Colts quarterback Anthony Richardson acknowledged after Saturday's loss to the Bengals that he couldn't have played much worse.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-27T11:17:58+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-on-interception-t-j-hockenson-was-wide-open-i-tried-to-drive-it-into-him",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-on-interception-t-j-hockenson-was-wide-open-i-tried-to-drive-it-into-him",
+      "title": "Kirk Cousins on interception: T.J. Hockenson was wide open, I tried to drive it into him",
+      "body_text": "Cousins said he didn't think a touch pass over the Commanders' defenders would have reached Hockenson in time.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-27T09:17:10+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Commanders are still alive in the NFC East race, and the Vikings are out of the NFC North race after Washington's win in Minnesota on Saturday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-27T05:50:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-getting-booed-at-home-totally-understand-it",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-oconnell-on-getting-booed-at-home-totally-understand-it",
+      "title": "Kevin O'Connell on getting booed at home: \"Totally understand it\"",
+      "body_text": "The offense is broken, and the Vikings do not feel like true contenders.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-27T06:13:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-deflects-question-about-possible-nfl-return",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-deflects-question-about-possible-nfl-return",
+      "title": "Bill Belichick deflects question about possible NFL return",
+      "body_text": "North Carolina coach Bill Belichick finished his second college season with a loss, dropping his 2026 record to 6-7 and running his streak of losing seasons to four.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-27T05:22:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-slim-postseason-hopes-still-alive-with-vikings-loss-to-commanders",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-slim-postseason-hopes-still-alive-with-vikings-loss-to-commanders",
+      "title": "Rams slim postseason hopes still alive with Vikings loss to Commanders",
+      "body_text": "After Friday night’s loss to the Seahawks, it looked like the Rams season was effectively over.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T04:30:36+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Commanders After"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+      "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
+      "body_text": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T04:21:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-sets-nfl-record-for-receiving-yards-in-first-seven-seasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-sets-nfl-record-for-receiving-yards-in-first-seven-seasons",
+      "title": "Justin Jefferson sets NFL record for receiving yards in first seven seasons",
+      "body_text": "Jefferson passed Torry Holt on the list in the third quarter of Saturday's game against the Commanders.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T03:16:10+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson",
+        "Torry Holt"
+      ],
+      "resolved_player_ids": [
+        "00-0036322",
+        "00-0007681"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacory-croskey-merritt-scores-1-yard-td-ties-commanders-vikings-at-10-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacory-croskey-merritt-scores-1-yard-td-ties-commanders-vikings-at-10-10",
+      "title": "Jacory Croskey-Merritt scores 1-yard TD, ties Commanders-Vikings at 10-10",
+      "body_text": "Croskey-Merritt led the charge on Washington's opening possession of the third quarter.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T02:56:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jacory Croskey"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-lead-commanders-10-3-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-lead-commanders-10-3-at-halftime",
+      "title": "Vikings lead Commanders 10-3 at halftime",
+      "body_text": "While Minnesota's offense started off hot, the unit cooled off as the first half continued on Saturday night.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T02:34:17+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "While Minnesota"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-becomes-second-player-ever-to-have-1-000-yards-in-each-of-his-first-seven-seasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-becomes-second-player-ever-to-have-1-000-yards-in-each-of-his-first-seven-seasons",
+      "title": "Justin Jefferson becomes second player ever to have 1,000 yards in each of his first seven seasons",
+      "body_text": "Vikings wideout Justin Jefferson has reached another career milestone.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T01:58:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Justin Jefferson"
+      ],
+      "resolved_player_ids": [
+        "00-0036322"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-claims-there-was-no-clear-and-obvious-evidence-seen-to-overturn-pat-bryant-ii-fumble",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-claims-there-was-no-clear-and-obvious-evidence-seen-to-overturn-pat-bryant-ii-fumble",
+      "title": "NFL claims there was no \"clear and obvious\" evidence seen to overturn Pat Bryant II fumble",
+      "body_text": "When it comes to officiating, the NFL's current approach to transparency is, in most cases, to state the obvious.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-27T01:53:45+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Pat Bryant II"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+      "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+      "body_text": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-27T01:24:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Kirk Cousins",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+      "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+      "body_text": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-27T00:36:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0039164"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
+      "title": "Illinois beats North Carolina, Bill Belichick finishes his fourth straight losing season",
+      "body_text": "North Carolina made some progress in its second season under head coach Bill Belichick by making a bowl game this year.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-26T23:42:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "North Carolina",
+        "Bill Belichick"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+      "title": "Anthony Richardson returns, but Colts still trail 34-16",
+      "body_text": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has returned to Saturday's game against the Colts.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-27T00:09:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
+      "title": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
+      "body_text": "Richardson appeared to hurt his left elbow while losing a fumble.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T23:55:40+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/frankie-luvu-is-active-for-commanders-vikings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/frankie-luvu-is-active-for-commanders-vikings",
+      "title": "Frankie Luvu is active for Commanders-Vikings",
+      "body_text": "The Commanders will have one of their key defenders available as they try to prevent the Vikings from clinching a postseason berth on Saturday night.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-26T23:54:05+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Frankie Luvu",
+        "Vikings The"
+      ],
+      "resolved_player_ids": [
+        "00-0034302"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-havent-won-in-minnesota-since-2007",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-havent-won-in-minnesota-since-2007",
+      "title": "Commanders haven't won in Minnesota since 2007",
+      "body_text": "When Washington faces the Vikings tonight in Minnesota, the Commanders will be trying to reverse a trend that goes back nearly two decades.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T23:41:08+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "When Washington"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-on-expectations-for-return-i-want-to-go-out-and-be-jeremiyah-love",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-on-expectations-for-return-i-want-to-go-out-and-be-jeremiyah-love",
+      "title": "Jeremiyah Love on expectations for return: I want to go out and be Jeremiyah Love",
+      "body_text": "The Cardinals used the third overall pick on running back Jeremiyah Love.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-26T23:27:20+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jeremiyah Love",
+        "The Cardinals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-cut-bengals-lead-to-20-16-before-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-cut-bengals-lead-to-20-16-before-halftime",
+      "title": "Colts cut Bengals lead to 20-16 before halftime",
+      "body_text": "The Colts and Bengals combined for eight possessions in the first half of Saturday's game in Indianapolis and only one of them ended without points.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T23:04:51+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Colts"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jevon-kearse-rooting-for-david-bailey-to-break-his-rookie-sacks-record",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jevon-kearse-rooting-for-david-bailey-to-break-his-rookie-sacks-record",
+      "title": "Jevon Kearse rooting for David Bailey to break his rookie sacks record",
+      "body_text": "Jevon Kearse's rookie sacks record has stood for 26 seasons.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-26T22:48:07+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jevon Kearse",
+        "David Bailey"
+      ],
+      "resolved_player_ids": [
+        "00-0009056"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
+      "title": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
+      "body_text": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-26T22:30:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Daniel Jones",
+        "Sunday The",
+        "Antwane Wells Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0035710",
+        "00-0040438"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
+      "title": "Colts answer Bengals with a TD of their own, but trail 7-6",
+      "body_text": "There could be a shootout brewing in Indianapolis.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T21:56:48+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-failure-to-notice-pat-bryant-ii-was-down-could-resonate-to-the-super-bowl",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-failure-to-notice-pat-bryant-ii-was-down-could-resonate-to-the-super-bowl",
+      "title": "The failure to notice Pat Bryant II was down could resonate to the Super Bowl",
+      "body_text": "The last time the Bills and Broncos played, the game ended with an obvious controversy regarding a catch turned into an interception.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-26T19:59:35+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Pat Bryant II",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo",
+      "title": "Giants rule out CBs Deonte Banks, Paulson Adebo",
+      "body_text": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T21:44:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Deonte Banks",
+        "Paulson Adebo",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0039000",
+        "00-0036937"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0",
+      "title": "Bengals strike quickly, lead Colts 7-0",
+      "body_text": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T21:42:13+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Bengals",
+        "Chase Brown"
+      ],
+      "resolved_player_ids": [
+        "00-0038597"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
+      "title": "Lions list Amon-Ra St. Brown as questionable for Monday night",
+      "body_text": "St. Brown is trying to play through a broken rib.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T21:32:26+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-dont-activate-isaac-guerendo-for-sundays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-dont-activate-isaac-guerendo-for-sundays-game",
+      "title": "49ers don't activate Isaac Guerendo for Sunday's game",
+      "body_text": "Running back Isaac Guerendo returned to 49ers practice this week, but he will not make his return to game action in Sunday's game against the Chiefs.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-26T20:29:32+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Isaac Guerendo"
+      ],
+      "resolved_player_ids": [
+        "00-0039363"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-cb-nate-wiggins-s-jaylinn-hawkins",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-cb-nate-wiggins-s-jaylinn-hawkins",
+      "title": "Ravens rule out CB Nate Wiggins, S Jaylinn Hawkins",
+      "body_text": "The Ravens will not have at least three defensive starters for Sunday's game against the Browns.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-26T20:27:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Nate Wiggins",
+        "Jaylinn Hawkins",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0039232",
+        "00-0036302"
+      ],
+      "team_hint": "BAL"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "fetch_run_id": "46d15ef2-88b0-4103-8e15-67f9e107fb7b",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-27T12:14:03.650315+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "7c00623c-d860-3c29-b6a8-4f623e628f71",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-playoff-push-113000673.html",
+      "title": "Cleveland Browns news: Playoff push resumes in Baltimore",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 27 edition of the Sunday Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-27T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Baltimore The",
+        "Sunday Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "36b1698a-5bd2-3474-b7a6-9f04ccbb6af2",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-dream-playoff-scenario-112100274.html",
+      "title": "Bengals News: The Dream Playoff Scenario for Cincinnati",
+      "body_text": "The Bengals will be watching more than a couple of games on Sunday, after their dominant win over the Colts.",
+      "author": "",
+      "published_at": "2026-12-27T11:21:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "The Dream",
+        "Playoff Scenario",
+        "Cincinnati The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "6710338d-aa60-331e-825a-f7768ac60b8a",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-16-110348658.html",
+      "title": "What NFL games are on today? Week 16 TV channels, Sunday schedule",
+      "body_text": "The NFL Week 16 slate features 10 games on Sunday. Here's what to know, including times, TV channel information and the full schedule.",
+      "author": "",
+      "published_at": "2026-12-27T11:03:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "060236fb-fc68-3e8e-9da4-84b3fc3e03be",
+      "url": "https://sports.yahoo.com/nfl/articles/asked-answered-ravens-shut-down-110000462.html",
+      "title": "We asked, you answered: the Ravens should shut down Lamar Jackson",
+      "body_text": "Ravens fans agreed: Lamar Jackson should not play again this season.",
+      "author": "",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lamar Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "10a0facd-091b-39b9-88fb-6fb78fb82492",
+      "url": "https://sports.yahoo.com/nfl/articles/nfc-playoff-picture-nfc-north-110000474.html",
+      "title": "NFC playoff picture update: NFC North down to 2 teams",
+      "body_text": "An updated look at the NFC playoff picture, including a Lions vs. Bears showdown in Week 17 likely for the division.",
+      "author": "",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "d0145c7e-cc46-3211-a50c-4119e91da7ac",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-buccaneers-2026-watch-110000500.html",
+      "title": "Falcons vs. Buccaneers 2026: How to watch, start time, TV, and odds for Week 16",
+      "body_text": "Want to watch this NFC South clash? Here’s how you can.",
+      "author": "",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "efc505ed-7473-3b60-a00b-587eda2d14d7",
+      "url": "https://sports.yahoo.com/nfl/articles/tough-loss-bills-hasn-t-110000327.html",
+      "title": "Tough loss to the Bills hasn’t shaken Broncos’ confidence",
+      "body_text": "Despite a disappointing loss, Denver remains focused on the positives and believes it has what it takes moving forward.",
+      "author": "",
+      "published_at": "2026-12-27T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "cacbb4d1-f8dd-3583-890f-1c8adbf3b8ee",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-seal-play-off-spot-101354854.html",
+      "title": "Commanders keep play-off hopes alive as Bengals win",
+      "body_text": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
+      "author": "",
+      "published_at": "2026-12-27T10:44:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Washington",
+        "Cincinnati Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "c24b8578-9f04-31a4-a279-43c4fcc7305f",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-playoff-picture-odds-remaining-103043623.html",
+      "title": "Chiefs playoff picture: Odds, remaining schedule, AFC West standings",
+      "body_text": "The Chiefs are looking to make it back to the NFL playoffs after missing them in 2025. What are their chances of making the postseason?",
+      "author": "",
+      "published_at": "2026-12-27T10:30:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "4cc3b40e-705c-395f-95db-996c9112b00f",
+      "url": "https://sports.yahoo.com/nfl/articles/howard-steelers-starting-qb-starred-101539599.html",
+      "title": "Who is Will Howard? New Steelers starting QB starred at Ohio State",
+      "body_text": "The second-year quarterback is most known for guiding the Buckeyes to a College Football Playoff title at the end of the 2024 season.",
+      "author": "",
+      "published_at": "2026-12-27T10:15:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Will Howard",
+        "New Steelers",
+        "Ohio State",
+        "College Football"
+      ],
+      "resolved_player_ids": [
+        "00-0040203"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "909679eb-7b4f-387c-b6f0-7ed0f23d2f15",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-vs-saints-week-16-100000549.html",
+      "title": "Cardinals vs. Saints Week 16 TV Map",
+      "body_text": "Very little of the country will see this game, or care",
+      "author": "",
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saints Week",
+        "Map Very"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "dcceb663-29cb-3d74-8baf-09daafacdfc2",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-jets-watch-week-100000298.html",
+      "title": "Patriots vs. Jets: How to watch the Week 16 game on Sunday",
+      "body_text": "Everything you need to know about watching Sunday’s game.",
+      "author": "",
+      "published_at": "2026-12-27T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Everything"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "8cca13bc-4fb6-3f35-a432-c8d934f7cc51",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-improve-4-1-1-090000121.html",
+      "title": "Commanders improve to 4-1-1 vs current playoff teams – All aTwitter",
+      "body_text": "Wins: Vikings, Seahawks, Bengals, Giants / Loss: 49ers",
+      "author": "",
+      "published_at": "2026-12-27T09:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "d49bd523-7a94-305f-8ba7-123e3a66f8f5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Commanders are still alive in the NFC East race, and the Vikings are out of the NFC North race after Washington's win in Minnesota on Saturday.",
+      "author": "",
+      "published_at": "2026-12-27T05:50:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "be8e8137-9f08-3b24-bd35-5c0f0fd58882",
+      "url": "https://sports.yahoo.com/nfl/articles/bill-belichick-deflects-possible-nfl-052247026.html",
+      "title": "Bill Belichick deflects question about possible NFL return",
+      "body_text": "North Carolina coach Bill Belichick finished his second college season with a loss, dropping his 2026 record to 6-7 and running his streak of losing seasons to four.",
+      "author": "",
+      "published_at": "2026-12-27T05:22:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "8e0d9ac3-a24b-3de6-867e-e7b918306c4c",
+      "url": "https://sports.yahoo.com/nfl/articles/where-chiefs-afc-playoff-picture-050000164.html",
+      "title": "Where are the Chiefs in the AFC playoff picture after the Bengals game?",
+      "body_text": "We explain how the Bengals game changed the AFC standings",
+      "author": "",
+      "published_at": "2026-12-27T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "16285034-2445-3000-b941-644da6faa5ba",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-path-nfc-east-crown-045647306.html",
+      "title": "Giants’ path to NFC East crown gets a little more complicated with Commanders’ win",
+      "body_text": "The Giants’ NFC East-clinching scenarios are on ice.",
+      "author": "",
+      "published_at": "2026-12-27T04:56:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "dbfabb17-c9b0-3a83-894d-b504cbc0f5f9",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-bizarre-play-call-gets-045227273.html",
+      "title": "Commanders’ bizarre play call gets them a win — and keeps them alive in playoff hunt",
+      "body_text": "The Commanders went deep into the playbook to keep their slim playoff hopes alive.",
+      "author": "",
+      "published_at": "2026-12-27T04:52:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "dff62527-0c26-3d31-b87c-e97bf07b0123",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-playoff-picture-washington-victory-044215603.html",
+      "title": "Commanders playoff picture: Washington victory vs. Vikings heaps pressure on Giants",
+      "body_text": "The Commanders stay in NFC East race after upset vs Vikings, putting pressure on Giants heading into MNF vs. Lions",
+      "author": "",
+      "published_at": "2026-12-27T04:42:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Giants The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "470554d8-c9aa-396a-8187-e4be974673ee",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-vikings-loss-043949726.html",
+      "title": "Seahawks playoff picture: Vikings loss impacts Seattle’s odds for higher seed",
+      "body_text": "The NFC Wild Card standings took another twist on Saturday, and the Seahawks were impacted.",
+      "author": "",
+      "published_at": "2026-12-27T04:39:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "3302ed31-389b-3546-a4d7-30d70fb4c50e",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-win-nfc-north-week-043607846.html",
+      "title": "The Bears can win the NFC North with a Week 17 win over the Lions",
+      "body_text": "The Vikings' loss to the Commanders sets up a hat-and-t-shirt game for the Bears at Soldier Field next week. @wiltfongjr has the details here:",
+      "author": "",
+      "published_at": "2026-12-27T04:36:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bears",
+        "Lions The",
+        "Soldier Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "8381d329-e819-3ed4-a904-3bf090ed4fbe",
+      "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-throws-back-breaking-042148310.html",
+      "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
+      "body_text": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
+      "author": "",
+      "published_at": "2026-12-27T04:21:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "0f52b580-5cad-49a5-9a2a-8db8d04ac465",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-bills-approaching-no-1-seed-rams-commanders-stay-alive-041634113.html",
+      "title": "Week 16 NFL playoff scenarios: Bills approaching No. 1 seed; Rams, Commanders stay alive",
+      "body_text": "Entering Sunday's action the Bills can claim the No. 1 seed in the AFC and the Broncos can clinch a playoff berth.",
+      "author": "Teddy Ricketson",
+      "published_at": "2026-12-22T17:40:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Entering Sunday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "5c365df2-b634-332a-8880-44dea2a62652",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-picture-2026-vikings-041615210.html",
+      "title": "Rams playoff picture 2026: Vikings loss gives L.A. hope",
+      "body_text": "The Rams got the first thing they needed to make the playoffs; 5 more to go",
+      "author": "",
+      "published_at": "2026-12-27T04:16:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Rams"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "7355921c-3733-3ace-80eb-a1a5db06b1f2",
+      "url": "https://sports.yahoo.com/nfl/articles/former-bengals-dc-lou-anarumo-041410282.html",
+      "title": "Former Bengals DC Lou Anarumo congratulates Joe Burrow after win vs. Colts",
+      "body_text": "The two were instrumental in leading the Bengals to back-to-back AFC CHampionship games.",
+      "author": "",
+      "published_at": "2026-12-27T04:14:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Former Bengals",
+        "Lou Anarumo",
+        "Joe Burrow",
+        "Colts The"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "566aaad1-212c-3ac5-b69c-54c023d97b4e",
+      "url": "https://sports.yahoo.com/nfl/articles/not-sean-mcvay-fault-040559110.html",
+      "title": "It’s not all Sean McVay’s fault",
+      "body_text": "He owned a major mistake in Friday’s loss to Seattle",
+      "author": "",
+      "published_at": "2026-12-27T04:05:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "5e461c3b-62fc-3d33-8a5d-d5b628d68c08",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-win-over-vikings-means-040541376.html",
+      "title": "What Commanders win over Vikings means for the playoff picture",
+      "body_text": "The Commanders beat the Vikings in Week 16. We break down the playoff implications.",
+      "author": "",
+      "published_at": "2026-12-27T04:05:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Commanders",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "eb0d193d-58a6-3aa3-8a97-6d47f13ce8bb",
+      "url": "https://sports.yahoo.com/nfl/articles/did-saturday-vikings-loss-shake-040533043.html",
+      "title": "How did Saturday’s Vikings loss shake up the NFC standings?",
+      "body_text": "The Vikings’ loss isn’t likely to cost them a playoff spot.",
+      "author": "",
+      "published_at": "2026-12-27T04:05:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Vikings"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "1cfab428-0050-3f4b-a1ed-a99d2425d888",
+      "url": "https://sports.yahoo.com/nfl/articles/far-ahead-nfc-east-standings-040530400.html",
+      "title": "How far ahead in the NFC East standings are the Giants after the Commanders game?",
+      "body_text": "How far ahead of the Commanders are the Giants right now?",
+      "author": "",
+      "published_at": "2026-12-27T04:05:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "734a7f45-66f1-3b67-be4e-944d3670f029",
+      "url": "https://sports.yahoo.com/nfl/articles/happening-afc-playoff-picture-behind-034155025.html",
+      "title": "What’s happening in the AFC playoff picture behind the Bills?",
+      "body_text": "Here is what is happening behind the Bills in the AFC playoff picture.",
+      "author": "",
+      "published_at": "2026-12-27T03:41:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "b11386e9-6b8c-3dbe-811d-8467368ada99",
+      "url": "https://sports.yahoo.com/nfl/articles/where-jaguars-afc-playoff-picture-033650617.html",
+      "title": "Here’s where the Jaguars are in the AFC playoff picture after Saturday",
+      "body_text": "The Jaguars needed help to get the one seed in the AFC and that did not happen on Christmas.",
+      "author": "",
+      "published_at": "2026-12-27T03:36:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Saturday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "789e4495-2db2-3cf1-8a10-8a93759691b6",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-colton-hood-gets-another-032132742.html",
+      "title": "Giants’ Colton Hood gets another big ‘MNF’ test — and he’s ready for it",
+      "body_text": "Something about “Monday Night Football” seems to demand that rookie Colton Hood be thrown into difficult spots.",
+      "author": "",
+      "published_at": "2026-12-27T03:21:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Colton Hood",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "4d80b8c3-4ca8-3fe5-b48d-57efe03bb774",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-vs-england-patriots-025812044.html",
+      "title": "New York Jets vs New England Patriots Pre-Game Ball",
+      "body_text": "Kingsley Enagbare could be the key to a Jets victory against the Patriots on Sunday",
+      "author": "",
+      "published_at": "2026-12-27T02:58:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "New England",
+        "Patriots Pre",
+        "Game Ball",
+        "Kingsley Enagbare"
+      ],
+      "resolved_player_ids": [
+        "00-0037083"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "55e11673-cf5e-3302-a7ba-d8036f51c706",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-stay-atop-afc-north-024818590.html",
+      "title": "Bengals stay atop AFC North — and help Jets in process",
+      "body_text": "Cincinnati crushed the Colts 41-23 — and forced quarterback Anthony Richardson to turn the ball over five times.",
+      "author": "",
+      "published_at": "2026-12-27T02:48:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "be2ddc6b-21fd-3faa-ac07-c2121fa0626e",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-victory-over-broncos-likely-023032286.html",
+      "title": "Bills victory over Broncos likely eases Jets’ remaining schedule",
+      "body_text": "The Jets will likely be facing the Bills’ backups in the season finale",
+      "author": "",
+      "published_at": "2026-12-27T02:30:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Jets"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "321f0ac1-dbb7-3871-afc9-a34e6ff8fd4f",
+      "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-faced-nfl-bowl-023018823.html",
+      "title": "Bill Belichick faced NFL question after bowl game thrashing. His answer was no laughing matter",
+      "body_text": "North Carolina coach Bill Belichick faced a question about his future in the NFL following UNC football's bowl game loss to Illinois. What he said:",
+      "author": "",
+      "published_at": "2026-12-27T02:30:18+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "77cbeaba-1afa-3104-913c-28254cbd6b0a",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-place-olb-mike-green-021806490.html",
+      "title": "Ravens place OLB Mike Green IR to end breakout 2026 season",
+      "body_text": "A foot injury will sideline Ravens outside linebacker for the rest of the season.",
+      "author": "",
+      "published_at": "2026-12-27T02:18:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Green"
+      ],
+      "resolved_player_ids": [
+        "00-0040722"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "e1f7c788-5da5-3714-a12e-ea47c6dae0e4",
+      "url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-011534700.html",
+      "title": "Where the Broncos stand in the AFC playoff picture after Week 16",
+      "body_text": "Here’s where the Broncos stand in the AFC West and the NFL playoff picture right now.",
+      "author": "",
+      "published_at": "2026-12-27T02:07:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "7330110c-fb5c-3b9e-a6de-6fabecbb5689",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-offensive-line-review-020330913.html",
+      "title": "Miami Dolphins offensive line review: Tracking the guards in Week 15",
+      "body_text": "A weekly scorecard tracking the development of Dolphin guards Kadyn Proctor and Jonah Savaiinaea.",
+      "author": "",
+      "published_at": "2026-12-27T02:03:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Kadyn Proctor",
+        "Jonah Savaiinaea"
+      ],
+      "resolved_player_ids": [
+        "00-0040742"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "dea92264-17da-3238-bd75-a426a69adeb6",
+      "url": "https://sports.yahoo.com/nfl/articles/raider-nation-big-boost-confidence-020000774.html",
+      "title": "Raider Nation has a big boost in confidence before Week 16",
+      "body_text": "checking the pulse of Raider Nation",
+      "author": "",
+      "published_at": "2026-12-27T02:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Raider Nation"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "3ce6e918-0425-333a-97f8-8ed1a40ba1ad",
+      "url": "https://sports.yahoo.com/nfl/articles/dax-hill-forced-exit-against-015720181.html",
+      "title": "Dax Hill forced to exit against Colts",
+      "body_text": "Cincinnati Bengals CB Dax Hill banged up in Week 16 win",
+      "author": "",
+      "published_at": "2026-12-27T01:57:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dax Hill",
+        "Colts Cincinnati"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "857a26e2-214b-343d-b696-049ee1eb2f6a",
+      "url": "https://sports.yahoo.com/college-football/articles/bill-belichick-coy-response-pressed-014920002.html",
+      "title": "Bill Belichick provides coy response as questions about of NFL future swirl",
+      "body_text": "Bill Belichick brushed off questions about an NFL return after North Carolina fell 35-14 to Illinois in the Duke's Mayo Bowl.",
+      "author": "",
+      "published_at": "2026-12-27T01:49:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina",
+        "Mayo Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ce9c79b2-a168-3fcd-98b2-1318b84eade7",
+      "url": "https://sports.yahoo.com/nfl/articles/plan-colts-qb-anthony-richardson-014828783.html",
+      "title": "Plan is for Colts QB Anthony Richardson to remain starter against Browns next week",
+      "body_text": "The Colts plan to stick with QB Anthony Richardson for at least one more start in the 2026 season.",
+      "author": "",
+      "published_at": "2026-12-27T01:48:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson",
+        "The Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "eb6d44be-870f-3fca-804e-e83f25650d37",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-win-over-patriots-reignite-013940399.html",
+      "title": "Jets need win over Patriots to reignite dormant rivalry — and to strengthen Aaron Glenn’s case",
+      "body_text": "Have the Jets turned the corner, or are they heading toward another dead end?",
+      "author": "",
+      "published_at": "2026-12-27T01:39:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Glenn"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "5c6da2e6-631a-36cf-a4e8-252f9a12e5ea",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-gesicki-scores-week-16-013339634.html",
+      "title": "Mike Gesicki scores in Week 16 win",
+      "body_text": "Cincinnati Bengals TE Mike Gesicki has one catch against Indianapolis",
+      "author": "",
+      "published_at": "2026-12-27T01:33:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Gesicki",
+        "Cincinnati Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0034829"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "fec5048a-2531-35d0-b884-9853a685aaa9",
+      "url": "https://sports.yahoo.com/nfl/articles/tee-higgins-makes-lone-catch-012705529.html",
+      "title": "Tee Higgins makes his lone catch count in Week 16",
+      "body_text": "Cincinnati Bengals WR Tee Higgins held to one catch in Week 16",
+      "author": "",
+      "published_at": "2026-12-27T01:27:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tee Higgins",
+        "Cincinnati Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036410"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "3f52f41c-7f48-3a4d-8caf-d602a96eacee",
+      "url": "https://sports.yahoo.com/nfl/articles/wheels-fallen-off-anthony-richardson-012000286.html",
+      "title": "The wheels have fallen off the Anthony Richardson train",
+      "body_text": "The Colts’ loss to the Bengals exposed the same problems that have plagued Richardson throughout his NFL career.",
+      "author": "",
+      "published_at": "2026-12-27T01:20:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson",
+        "The Colts"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "da67c9bb-5efe-3825-8284-72eb211d39fa",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-wr-may-down-critical-011853050.html",
+      "title": "Broncos WR may have been down before critical fumble, new photo shows",
+      "body_text": "A photo from the Denver Post appeared to show Pat Bryant's knee on the ground before he lost a crucial fumble in Broncos' Christmas loss.",
+      "author": "",
+      "published_at": "2026-12-27T01:18:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Denver Post",
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "65b33a41-9fd3-3546-806f-8bc6cc10aacf",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-fans-week-16-010000639.html",
+      "title": "Miami Dolphins Fans: Week 16 Game Vs Los Angeles Chargers Predictions Edition",
+      "body_text": "MIami Dolphins fans share their thoughts and predictions for tomorrow’s home game against the Los Angeles Chargers.",
+      "author": "",
+      "published_at": "2026-12-27T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Vs Los",
+        "Angeles Chargers",
+        "Predictions Edition",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "edfa5e9e-f17b-3ad2-a377-d075f94a77f4",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-offseason-roster-overhaul-might-005444804.html",
+      "title": "Rams’ offseason roster overhaul might reach highest levels",
+      "body_text": "During a season in which the Rams’ expectations were through the roof, LA is sinking fast and could see an extreme amount of turnover this offseason. On Saturday, NFL insider...",
+      "author": "",
+      "published_at": "2026-12-27T00:54:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "On Saturday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    }
+  ]
+}

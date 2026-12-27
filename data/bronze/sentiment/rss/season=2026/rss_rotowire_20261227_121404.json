@@ -1,0 +1,89 @@
+{
+  "fetch_run_id": "46d15ef2-88b0-4103-8e15-67f9e107fb7b",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-27T12:14:04.408485+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655388",
+      "url": "https://www.rotowire.com//football/player/tyler-warren-18534",
+      "title": "Tyler Warren: Leading pass catcher for Colts in loss",
+      "body_text": "Warren caught seven of 10 targets for 83 yards and a touchdown in Saturday's 41-23 loss to the Bengals.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tyler Warren"
+      ],
+      "resolved_player_ids": [
+        "00-0040128"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655387",
+      "url": "https://www.rotowire.com//football/player/jonathan-taylor-14455",
+      "title": "Jonathan Taylor: Finds end zone in loss to Cincy",
+      "body_text": "Taylor carried the ball 13 times for 62 yards and a touchdown and caught one of two targets for three yards in Saturday's 41-23 loss to the Bengals.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-26T10:56:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jonathan Taylor",
+        "Cincy Taylor"
+      ],
+      "resolved_player_ids": [
+        "00-0036223"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655385",
+      "url": "https://www.rotowire.com//football/player/tee-higgins-14506",
+      "title": "Tee Higgins: Lone catch goes for TD in win",
+      "body_text": "Higgins caught one of two targets for a three-yard touchdown in Saturday's 41-23 win over the Colts.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-26T10:46:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tee Higgins"
+      ],
+      "resolved_player_ids": [
+        "00-0036410"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655384",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "title": "Samaje Perine: Career-best numbers in Week 16 win",
+      "body_text": "Perine carried the ball 20 times for 137 yards and a touchdown and caught three of four targets for 29 yards and another TD in Saturday's 41-23 win over the Colts.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-26T10:43:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Samaje Perine"
+      ],
+      "resolved_player_ids": [
+        "00-0033526"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655383",
+      "url": "https://www.rotowire.com//football/player/jamarr-chase-15183",
+      "title": "Ja'Marr Chase: Salvages day with score",
+      "body_text": "Chase caught all five of his targets for 30 yards and a touchdown in Saturday's 41-23 win over the Colts.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-26T10:35:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Marr Chase"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    }
+  ]
+}
