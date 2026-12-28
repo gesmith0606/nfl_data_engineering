@@ -1,0 +1,99 @@
+{
+  "fetch_run_id": "8e8336a4-39b3-433f-b84c-65f398494994",
+  "source": "rotowire",
+  "fetched_at": "2026-12-28T12:15:25.820892+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl655664",
+      "url": "https://www.rotowire.com//football/player/brevyn-spann-ford-17908",
+      "permalink": "",
+      "title": "Brevyn Spann-Ford: Career-best numbers on 27th birthday",
+      "body_text": "Spann-Ford caught all six of his targets for 93 yards and a touchdown in Sunday's 30-24 loss to the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-27T10:15:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brevyn Spann"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "nfl655663",
+      "url": "https://www.rotowire.com//football/player/jk-dobbins-14418",
+      "permalink": "",
+      "title": "J.K. Dobbins: Leading rusher in Week 16 win",
+      "body_text": "Dobbins rushed 13 times for 79 yards and caught his lone target for 10 yards in Sunday's 30-24 win over the Cowboys. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-27T10:13:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl655662",
+      "url": "https://www.rotowire.com//football/player/jakobi-meyers-13517",
+      "permalink": "",
+      "title": "Jakobi Meyers: Paces team's receivers in Week 16 win",
+      "body_text": "Meyers caught all four of his targets for 41 yards and a touchdown in Sunday's 30-24 win over the Cowboys. He also rushed once for 15 yards. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-27T10:10:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jakobi Meyers"
+      ],
+      "resolved_player_ids": [
+        "00-0034960"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "nfl655661",
+      "url": "https://www.rotowire.com//football/player/dak-prescott-11008",
+      "permalink": "",
+      "title": "Dak Prescott: Three TDs, two INTs in Week 16 loss",
+      "body_text": "Prescott completed 26 of 41 passes for 287 yards, three touchdowns and two interceptions in Sunday's 30-24 loss to the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-27T10:09:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "nfl655660",
+      "url": "https://www.rotowire.com//football/player/parker-washington-16690",
+      "permalink": "",
+      "title": "Parker Washington: One catch on seven targets in Week 16",
+      "body_text": "Washington caught one of seven targets for four yards in Sunday's 30-24 win over the Cowboys. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2026-12-27T09:46:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Parker Washington"
+      ],
+      "resolved_player_ids": [
+        "00-0038606"
+      ],
+      "team_hint": "DAL"
+    }
+  ]
+}

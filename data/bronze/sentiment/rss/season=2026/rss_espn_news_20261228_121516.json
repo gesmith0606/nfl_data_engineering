@@ -1,0 +1,428 @@
+{
+  "fetch_run_id": "541a5ac5-8364-41b0-9bdc-7e3802a11544",
+  "source": "rss_espn_news",
+  "fetched_at": "2026-12-28T12:15:16.204904+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 28,
+  "items": [
+    {
+      "external_id": "US-EN-50860999",
+      "url": "https://www.espn.com/nfl/story/_/id/50860999/jaguars-beat-cowboys-sunday-night-trevor-lawrence-george-pickens",
+      "title": "Jaguars send Cowboys to fourth straight loss, remain in play for AFC's No. 2 seed",
+      "body_text": "The Jaguars started and finished fast, overcoming the Cowboys to keep their hopes of a No. 2 seed alive.",
+      "author": "Michael DiRocco and Todd Archer",
+      "published_at": "2026-12-28T04:55:47+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "US-EN-50898509",
+      "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
+      "title": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
+      "body_text": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
+      "author": "Todd Archer",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "US-EN-50893338",
+      "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
+      "title": "Heated Jets blow out Pats after QB Smith hurts knee on low hit: Kept 'receipts'",
+      "body_text": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+      "author": "Rich Cimini",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Heated Jets",
+        "Geno Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "US-EN-50895354",
+      "url": "https://www.espn.com/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win",
+      "title": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
+      "body_text": "One loss from clinching the No. 1 pick in the 2027 draft, Dolphins players expressed an urgency to win after letting victory slip vs. the Chargers.",
+      "author": "Marcel Louis-Jacques",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "US-EN-50896428",
+      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+      "title": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
+      "body_text": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
+      "author": "Brooke Pryor",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Steelers",
+        "Drew Allar"
+      ],
+      "resolved_player_ids": [
+        "00-0041565"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "US-EN-50897502",
+      "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+      "title": "49ers frustrated by sloppy play, missed opportunities as woes vs. Chiefs continue",
+      "body_text": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
+      "author": "Nick Wagoner",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50897682",
+      "url": "https://www.espn.com/nfl/story/_/id/50897682/chiefs-defense-rebounds-lights-performance-vs-49ers",
+      "title": "'Championship defense' by Chiefs keeps division hopes alive",
+      "body_text": "The Chiefs' defense held the 49ers to a season-low nine points while keeping them out of the end zone on Sunday.",
+      "author": "Nate Taylor",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50896302",
+      "url": "https://www.espn.com/nfl/story/_/id/50896302/tyler-loop-fg-ot-ends-ravens-9-game-winless-streak",
+      "title": "Loop's 44-yard FG gives Ravens 1st win since Oct. 11",
+      "body_text": "Tyler Loop kicked a 44-yard field goal in overtime to give the Ravens a 23-20 win over the Browns. It was Baltimore's first win since Oct. 11.",
+      "author": "Jamison Hensley",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Tyler Loop"
+      ],
+      "resolved_player_ids": [
+        "00-0040074"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "US-EN-50895285",
+      "url": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith",
+      "title": "Pats DT Williams defends rep after hit on Smith: 'I don't play this game dirty'",
+      "body_text": "Patriots defensive tackle Milton Williams passionately defended his reputation after his roughing-the-passer penalty for a play on Jets quarterback Geno Smith.",
+      "author": "Mike Reiss",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Milton Williams",
+        "Geno Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0036916",
+        "00-0030565"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "US-EN-50896096",
+      "url": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
+      "title": "😈 'Steal City': Panthers troll Steelers multiple times to lead NFL's petty posts",
+      "body_text": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
+      "author": "Anthony Gharib",
+      "published_at": "2026-12-28T07:06:54+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Steal City",
+        "Carolina Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "US-EN-50867730",
+      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "title": "Can the Chiefs dominate via defense? Browns' playoff hopes over? NFL Week 16 lingering questions",
+      "body_text": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+      "author": "NFL Nation",
+      "published_at": "2026-12-28T06:50:18+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50892627",
+      "url": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur",
+      "title": "Debating Week 16 overreactions: Did Aaron Glenn save his job?",
+      "body_text": "Aaron Glenn staying put? Matt LaFleur on the hot seat? Chiefs winning the AFC West? Let's overreact to Week 16.",
+      "author": "Dan Graziano",
+      "published_at": "2026-12-28T06:50:18+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Debating Week",
+        "Did Aaron",
+        "Aaron Glenn"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "US-EN-50896211",
+      "url": "https://www.espn.com/nfl/story/_/id/50896211/monken-defends-sanders-says-struggles-all-us",
+      "title": "Monken defends QB Sanders, says offensive struggles are on 'all of us'",
+      "body_text": "Browns coach Todd Monken called QB Shedeur Sander's recent struggles a collective issue that spans the entire offense and coaching staff.",
+      "author": "Daniel Oyefusi",
+      "published_at": "2026-12-28T07:09:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Todd Monken",
+        "Shedeur Sander"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "US-EN-50885832",
+      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+      "title": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "body_text": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "author": "Adam Schefter",
+      "published_at": "2026-12-28T07:09:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50893247",
+      "url": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out",
+      "title": "Panthers guard Lewis suffers knee injury vs. Steelers, ruled out",
+      "body_text": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
+      "author": "Mike Kaye",
+      "published_at": "2026-12-28T07:09:27+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Damien Lewis"
+      ],
+      "resolved_player_ids": [
+        "00-0036417"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "US-EN-50891303",
+      "url": "https://www.espn.com/nfl/story/_/id/50891303/sources-bears-kyle-monangai-avoids-major-knee-injury",
+      "title": "Sources: Bears RB Monangai avoided major knee injury on Franklin leg grab",
+      "body_text": "Kyle Monangai's ACL is intact and there is no meniscus damage in the Bears RB's injured left knee, sources told NFL Network.",
+      "author": null,
+      "published_at": "2026-12-28T07:09:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0040236"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "US-EN-50890541",
+      "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+      "title": "Buccaneers RB Irving not expected to play again this season, sources say",
+      "body_text": "Buccaneers running back Bucky Irving is not expected to play again this season, league sources told ESPN.",
+      "author": "Adam Schefter",
+      "published_at": "2026-12-28T07:09:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "US-EN-50894271",
+      "url": "https://www.espn.com/nfl/story/_/id/50894271/titans-cb-alontae-taylor-sustains-concussion-pregame-collision",
+      "title": "Titans CB Taylor ruled out after colliding with teammate",
+      "body_text": "Titans CB Alontae Taylor was ruled out of Sunday's game against the Raiders after he suffered a concussion from colliding with another Titans player pregame.",
+      "author": "Turron Davenport",
+      "published_at": "2026-12-28T07:09:27+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Alontae Taylor"
+      ],
+      "resolved_player_ids": [
+        "00-0038121"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "US-EN-50892704",
+      "url": "https://www.espn.com/nfl/story/_/id/50892704/bengals-de-shemar-stewart-week-week-knee-injury",
+      "title": "Source: Bengals DE Stewart week-to-week with knee injury",
+      "body_text": "Bengals defensive end Shemar Stewart is considered week-to-week with a knee injury, a source told NFL Network's Ian Rapoport.",
+      "author": "Ben Baby",
+      "published_at": "2026-12-28T07:09:27+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Shemar Stewart",
+        "Ian Rapoport"
+      ],
+      "resolved_player_ids": [
+        "00-0040756"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "US-EN-50885553",
+      "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
+      "title": "Sources: Maye likely to practice next week, could play for Pats in Week 18",
+      "body_text": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
+      "author": "Ian Rapoport",
+      "published_at": "2026-12-28T07:09:28+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Drake Maye"
+      ],
+      "resolved_player_ids": [
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "US-EN-FFSundayHighLows-50893066",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50893066/nfl-week-16-fantasy-football-winners-losers-injuries-rankings-more",
+      "title": "Fantasy winners and losers: Perine, JSN lead the way; Henry, McBride, Warren flop",
+      "body_text": "Jaxon Smith-Njigba and Samaje Perine propelled fantasy teams in Week 16, while Christian McCaffrey and Brock Purdy were among the biggest disappointments.",
+      "author": "Matt Bowen and Tristan H. Cockcroft",
+      "published_at": "2026-12-28T00:09:05+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Samaje Perine",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0033526",
+        "00-0037834"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-40699880",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "title": "Fantasy football buzz: Leading scorers in Week 16 through Sunday's early games",
+      "body_text": "The leading scorers in fantasy football for Week 16.",
+      "author": "ESPN Fantasy",
+      "published_at": "2026-12-28T00:09:05+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50875482",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "title": "Sweater weather: Geno Smith headlines Week 16 NFL arrivals",
+      "body_text": "NFL players set the tone in Week 16 by arriving in style.",
+      "author": "Cameron Wolfe",
+      "published_at": "2026-12-27T17:06:37+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "Geno Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50860995",
+      "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+      "title": "From golf carts to dinosaur bones: Holiday gift exchanges are a marquee event in NFL",
+      "body_text": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
+      "author": "John Keim",
+      "published_at": "2026-12-27T17:06:37+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "US-EN-50895971",
+      "url": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt",
+      "title": "'We got our butts whipped': The Patriots must pick up the pieces after their brutal loss to the Jets",
+      "body_text": "Amid a tight chase in the AFC playoff hunt, the Patriots were pummeled 34-0 by the Jets on Sunday. Can New England reset and get right for its final two games?",
+      "author": "Mike Reiss",
+      "published_at": "2026-12-28T01:10:43+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Patriots",
+        "Jets Amid",
+        "Can New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "US-EN-50895488",
+      "url": "https://www.espn.com/nfl/story/_/id/50895488/carolina-panthers-defense-steelers-puzzle-playoffs-2026",
+      "title": "Panthers' defenders putting 'puzzle' together ahead of playoffs",
+      "body_text": "While the offense is thriving, Carolina's defense sealed a win against Pittsburgh and is playing consistent ball at the right time.",
+      "author": "Mike Kaye",
+      "published_at": "2026-12-28T01:10:43+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "US-EN-50874631",
+      "url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
+      "title": "Relive the top 10 iconic SB photos from Elway's helicopter to Tyree's helmet catch",
+      "body_text": "The greatest moments captured in photos, including a pair each from the Patriots and Steelers. Who's No. 1?",
+      "author": "NFL Nation",
+      "published_at": "2026-12-27T12:20:57+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "US-EN-49466506",
+      "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
+      "title": "Betting buzz: Checking in on division future liabilities before NFL endgame",
+      "body_text": "The Giants, Vikings and Jaguars have created liabilities for sportsbooks.",
+      "author": "Doug Greenberg",
+      "published_at": "2026-12-28T00:01:53+00:00",
+      "source": "rss_espn_news",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    }
+  ]
+}

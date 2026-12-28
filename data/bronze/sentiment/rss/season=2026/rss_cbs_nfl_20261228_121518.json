@@ -1,0 +1,540 @@
+{
+  "fetch_run_id": "541a5ac5-8364-41b0-9bdc-7e3802a11544",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-28T12:15:18.013199+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "2e814e6e-e9ff-4c59-b217-4d54ca92c11e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+      "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
+      "body_text": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "author": "John Breech",
+      "published_at": "2026-12-28T05:09:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "c9e860ca-55b0-4a38-9d09-142fedcb4197",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T04:58:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "e91e14f2-8902-4706-9c8e-6527d7a41479",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+      "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+      "body_text": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T02:06:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "San Francisco",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "1b90604e-491f-40b1-b877-3717f322dd89",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-28T00:55:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b9295bda-33cf-46ef-9de4-d27febb2ff63",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-28T00:52:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "00ba1b85-40a3-4272-9147-e16f1f244bcc",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-cowboys-jaguars-sunday-night-football-nfl-week-16/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Jaguars vs. Cowboys, Sunday Night Football, NFL Week 16",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday Night Football, when the Cowboys host the Jaguars in NFL Week 16",
+      "author": "James Holliman",
+      "published_at": "2026-12-28T00:51:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "2a479ff5-fe61-4a8a-b152-91dc007576a4",
+      "url": "https://www.cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats/",
+      "title": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
+      "body_text": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-28T00:43:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "0369b0ff-63f0-4ae8-9320-6152be109e3d",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "body_text": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 9",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-28T00:30:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "b03956f1-06e6-4d20-a94a-0a2d89e583b1",
+      "url": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
+      "title": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
+      "body_text": "The Steelers were booed early and often in a 16-6 loss to the Panthers",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T00:14:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "1cab2f58-85f9-4f9e-980a-0beb677dac88",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/",
+      "title": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust",
+      "body_text": "Postseason hopefuls delivered the best and worst of the holiday-week slate",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T00:26:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ec28e72f-335c-45b6-b64c-8e007ec6db2c",
+      "url": "https://www.cbssports.com/prediction/news/cowboys-vs-jaguars-odds-picks-prediction-time-use-polymarket-promo-code-cbssports-for-70-bonus-on-snf/",
+      "title": "Cowboys vs. Jaguars odds, picks, prediction, time: Use Polymarket promo code CBSSPORTS for $70 bonus on SNF",
+      "body_text": "Use the latest Polymarket promo code to make predictions for Cowboys vs. Jaguars in NFL Week 16 on Sunday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-27T22:52:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "771e73d2-7bad-42ad-8ae7-f86294871c74",
+      "url": "https://www.cbssports.com/prediction/news/jaguars-vs-cowboys-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+      "title": "Jaguars vs. Cowboys odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "Here are the prediction markets available at Kalshi for Jaguars vs. Cowboys SNF in NFL Week 16",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-27T22:52:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ead4e3d2-e495-4213-bc3c-b012292dea9d",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-jaguars-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+      "title": "Cowboys vs. Jaguars odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Cowboys vs. Jaguars on Sunday Night Football in Week 16",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-27T22:49:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b78ed4ad-3378-4e5c-a4f0-8f56d8af858e",
+      "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-cowboys-jaguars-sunday-night-football-betting/",
+      "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Cowboys-Jaguars, Sunday Night Football betting",
+      "body_text": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-27T22:44:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "154a58d1-8cce-45b3-8e3d-2a2e112c1188",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-jaguars-cowboys-sunday-night-football-nfl-week-16/",
+      "title": "Use FanDuel promo code to get $150 in bonus bets for Jaguars vs. Cowboys, Sunday Night Football, NFL Week 16",
+      "body_text": "Sign up to wager on NFL Week 16 Sunday games and more with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-27T22:43:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d3369974-af73-4a12-8bfa-e6f32ad57dee",
+      "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
+      "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
+      "body_text": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-27T22:33:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Panthers The",
+        "Will Howard"
+      ],
+      "resolved_player_ids": [
+        "00-0040203"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "ae1b6274-80be-4759-9316-0a0d6fc386f6",
+      "url": "https://www.cbssports.com/prediction/news/49ers-vs-chiefs-odds-predictions-in-nfl-week-16-use-polymarket-promo-code-cbssports-for-70-bonus/",
+      "title": "49ers vs. Chiefs odds, predictions in NFL Week 16: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "body_text": "Use the latest Polymarket promo code to make predictions for 49ers vs. Chiefs in NFL Week 16 action",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-27T19:55:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "45aedfa0-a74c-476a-8a4b-c309eaf0a688",
+      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "title": "Jets QB Geno Smith suffers MCL injury in win over Patriots, will undergo further testing",
+      "body_text": "The Jets only other quarterback, rookie Cade Klubnik, finished the game",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-27T21:42:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Geno Smith",
+        "The Jets",
+        "Cade Klubnik"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "b4669bf7-c826-4d8e-9f39-837c8feaf7a8",
+      "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
+      "title": "NFL picks against the spread, Week 16 2026: Expert ATS picks, predictions, best bets, player props for Dec. 27",
+      "body_text": "The SportsLine experts have locked in their top Week 16 picks from this week's NFL schedule. See who they are backing and fading here",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-27T17:47:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "a53914a6-17a7-4182-9109-04578006a46e",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-week-16/",
+      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Week 16",
+      "body_text": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-27T17:43:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Top Week",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "b96e5349-8dc3-4d90-836d-ff8984d93447",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-odds-lines-spreads-totals/",
+      "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Panthers-Steelers, 49ers-Chiefs, and more",
+      "body_text": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+      "author": "Dustin Baker",
+      "published_at": "2026-12-27T17:40:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "e84c346f-4659-4c0c-87c7-5910b65fde3a",
+      "url": "https://www.cbssports.com/prediction/news/browns-ravens-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
+      "title": "Browns vs. Ravens odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "The Ravens host the Browns in an NFL Week 16 AFC North battle, and we're looking at the prediction markets available for the game on Kalshi",
+      "author": "James Holliman",
+      "published_at": "2026-12-27T16:47:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Ravens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "b96ea78e-86a7-4a4b-a7ba-084abf3ebd4b",
+      "url": "https://www.cbssports.com/prediction/news/panthers-vs-steelers-odds-week-16-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
+      "title": "Panthers vs. Steelers odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "body_text": "We'll go through the latest prediction markets available at Kalshi for Panthers vs. Steelers in Week 16",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-27T16:44:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "cdc4f0bf-8b74-4b7a-9722-5d2ca515fda1",
+      "url": "https://www.cbssports.com/betting/news/patriots-jets-odds-picks-prediction-spread-nfl-week-16-betting-preview-best-bets/",
+      "title": "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
+      "body_text": "Here's everything bettors need to know for Patriots vs. Jets in NFL Week 16",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-27T16:42:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "b4576af6-13e9-4e85-be5d-99b75abb1e49",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-betting-lines-spread-predictions-best-bets-today-for-week-16-2026/",
+      "title": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-27T16:11:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "c7b5a078-f694-4b85-aff0-a3265a61cdb5",
+      "url": "https://www.cbssports.com/nfl/news/bucky-irving-says-he-will-not-play-for-buccaneers-again/",
+      "title": "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
+      "body_text": "Irving reportedly will not play again this season, but the running back said in a since-deleted post that he's done with Tampa for good",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-27T19:43:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "c1666cf7-19dd-4bf8-898e-dc0dc5a7300f",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+      "title": "NFL Week 16 odds, predictions, expert picks: Panthers over Steelers? Can Chiefs beat 49ers?",
+      "body_text": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-27T11:00:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "b29cdd2f-52b6-4447-beec-d4935dec0006",
+      "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
+      "body_text": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-27T04:35:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ravens Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "6eaed687-1339-4393-8e96-67922ac60d98",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+      "title": "NFL playoff picture, standings: Commanders keep NFC East title hopes alive, Bears and Lions punch tickets",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-27T04:11:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "40a0cb3b-5f8f-405b-bb12-0babfe8861f9",
+      "url": "https://www.cbssports.com/betting/news/commanders-vs-vikings-picks-nfl-odds-prediction-start-time-betting-preview-best-bets-for-saturday/",
+      "title": "Commanders vs. Vikings picks, NFL odds, prediction, start time: Betting preview, best bets for Saturday",
+      "body_text": "Best bets and betting preview for Minnesota Vikings vs. Washington Commanders on Saturday",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-26T23:49:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Saturday Best",
+        "Minnesota Vikings",
+        "Washington Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "510f7348-f28d-4bbd-ae3b-5a7ee7e7c4ec",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-best-bets-last-minute-picks-cam-ward-titans-steelers/",
+      "title": "NFL Week 13 best bets, last-minute picks: Cam Ward stays hot; Titans, Steelers pull off upsets",
+      "body_text": "Need some last-minute advice on how to bet the Week 13 slate? Allow us to be of assistance",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-26T23:30:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Ward"
+      ],
+      "resolved_player_ids": [
+        "00-0040676"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "35d491e6-a98e-4e0c-933f-e85eecef3b49",
+      "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
+      "title": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
+      "body_text": "The Broncos' game-ending fumble might not have been a fumble at all",
+      "author": "John Breech",
+      "published_at": "2026-12-27T00:10:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pat Bryant",
+        "The Broncos"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "561c2217-680f-4bbb-baa6-74094d170948",
+      "url": "https://www.cbssports.com/betting/news/bengals-vs-colts-picks-nfl-odds-prediction-start-time-betting-preview-best-bets-for-saturday-dec-26/",
+      "title": "Bengals vs. Colts picks, NFL odds, prediction, start time: Betting preview, best bets for Saturday, Dec. 26",
+      "body_text": "Best bets and betting preview for Indianapolis Colts vs. Cincinnati Bengals on Saturday",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-26T20:26:06+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Indianapolis Colts",
+        "Cincinnati Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "12a0a769-37de-4251-b75c-8d23654b1a96",
+      "url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+      "title": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+      "body_text": "Are the Rams the most disappointing team of 2026? Pat Bryant no longer 'the guy' in Denver?",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-26T19:42:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christmas Eve",
+        "Christmas Day",
+        "Josh Allen",
+        "Bills Are",
+        "Pat Bryant"
+      ],
+      "resolved_player_ids": [
+        "00-0034857",
+        "00-0040134"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "403b4688-448f-42a3-9e13-ad123ba81e4b",
+      "url": "https://www.cbssports.com/nfl/news/week-16-nfl-player-props-five-anytime-td-bets-derrick-henry/",
+      "title": "Week 16 NFL player props: Five anytime TD bets to consider, including a shocking Derrick Henry price",
+      "body_text": "Targeting value beyond the heavy favorites with smart plays on Derrick Henry, a surging Braelon Allen and Chris Olave facing Arizona's league-worst scoring defense",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-26T18:49:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Derrick Henry",
+        "Braelon Allen",
+        "Chris Olave"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0039794",
+        "00-0037239"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "46729cce-8c14-487d-a830-d446155d8aff",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-last-minute-picks-predictions-best-bets/",
+      "title": "NFL Week 16 last-minute picks, predictions, best bets: Chiefs continue to tumble, Browns pick up key victory",
+      "body_text": "Need some last-minute advice on how to bet the Week 16 slate? Allow us to be of assistance",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-26T15:05:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    }
+  ]
+}

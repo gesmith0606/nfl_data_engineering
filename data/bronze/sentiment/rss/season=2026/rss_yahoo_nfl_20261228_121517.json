@@ -1,0 +1,783 @@
+{
+  "fetch_run_id": "541a5ac5-8364-41b0-9bdc-7e3802a11544",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-28T12:15:17.666133+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "87e88497-53d2-3590-89a3-703c825fb19c",
+      "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-order-browns-114923380.html",
+      "title": "2027 NFL draft order: Browns, Rams losses improve CLE’s future",
+      "body_text": "With both the Cleveland Browns and LA Rams losing in Week 16, the 2027 NFL draft order is one positive result for CLE",
+      "author": "",
+      "published_at": "2026-12-28T11:49:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "45e96e2f-c12e-38b1-95ae-053a7a5419f4",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-week-16-proves-qb-114730252.html",
+      "title": "Browns Week 16 proves QB need remains, playoff hopes lose all steam",
+      "body_text": "Week 16 versus the Ravens proved the Cleveland Browns playoff hopes are failing, as has QB Shedeur Sanders",
+      "author": "",
+      "published_at": "2026-12-28T11:47:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Browns Week",
+        "Cleveland Browns",
+        "Shedeur Sanders"
+      ],
+      "resolved_player_ids": [
+        "00-0040668"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "605af55d-6e69-3d3f-9974-40fdd99c85a0",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-winners-losers-week-16-113312560.html",
+      "title": "Browns winners and losers from Week 16’s Ravens loss: Cleveland can’t move the ball",
+      "body_text": "The Cleveland Browns woke up after Christmas with a loss, not a lot of winners, versus the Baltimore Ravens in Week 16",
+      "author": "",
+      "published_at": "2026-12-28T11:33:12+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cleveland",
+        "Baltimore Ravens"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "b168ab56-5379-3d59-a3d4-c92f5516f747",
+      "url": "https://sports.yahoo.com/nfl/articles/don-t-expect-cashius-howell-113000775.html",
+      "title": "Don’t expect a Cashius Howell return in the regular season",
+      "body_text": "The Bengals miss Howell’s presence.",
+      "author": "",
+      "published_at": "2026-12-28T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cashius Howell",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "d4b72763-f573-3ab6-8cad-d2eb21f8167b",
+      "url": "https://sports.yahoo.com/nfl/articles/three-reasons-why-jaguars-beat-112743867.html",
+      "title": "Three reasons why the Jaguars beat the Cowboys",
+      "body_text": "The Jaguars move to 11-4 after leaving Jerry World with the win.",
+      "author": "",
+      "published_at": "2026-12-28T11:27:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cowboys The",
+        "Jerry World"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "acabc3e6-3412-341b-a047-10c404c36fdd",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-winners-losers-110731581.html",
+      "title": "NFL Week 16 winners and losers: A promising new path for Chiefs?",
+      "body_text": "In the Chiefs' moment of need, Steve Spagnuolo delivered a masterclass against the 49ers. Who else comprised NFL Week 16's winners and losers?",
+      "author": "",
+      "published_at": "2026-12-28T11:07:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Steve Spagnuolo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "79e57417-9ff2-366f-a886-833cebf12ac6",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-insider-sheds-light-joe-110500174.html",
+      "title": "NFL Insider sheds light on Joe Burrow’s rib injury, and it explains a lot",
+      "body_text": "Joe Burrow is hurting but plans to play through the health issues. An end-of-season mini-bye should be helpful.",
+      "author": "",
+      "published_at": "2026-12-28T11:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "204df296-5ad6-35f8-a297-1a26aed4a8d9",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-news-helmet-catch-mccarthy-110000009.html",
+      "title": "Giants news: Helmet catch, McCarthy-Nabers dinner, Jaxson Dart status",
+      "body_text": "New York Giants headlines for Monday.",
+      "author": "",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxson Dart",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "4c383071-4c59-36a4-b21b-c059da3aa557",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-andy-reid-makes-110000575.html",
+      "title": "Chiefs News: Andy Reid makes NFL history with double-digit wins again",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Andy Reid"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7f443439-1599-386c-83e9-9ea4821e28f0",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-playoff-dream-110000528.html",
+      "title": "Cleveland Browns news: The playoff dream takes another hit in Baltimore",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 28 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Baltimore The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "ec5f9d1e-0a05-316f-9773-47d345287755",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-set-sights-110000789.html",
+      "title": "The Bear’s Den: The Bears set sights on Detroit Lions, NFCN title",
+      "body_text": "Bears put Packers win in rear-view mirror, concentrate on Detroit Lions for the NFCN Championship",
+      "author": "",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "The Bears",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "ecc69476-d0ee-3ca2-950d-a49ca9fab41c",
+      "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-steelers-16-6-110000092.html",
+      "title": "5 takeaways from the Steelers’ 16-6 loss to the Carolina Panthers",
+      "body_text": "Takeaways, analysis and overreactions from the Steelers’ Week 16 loss.",
+      "author": "",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Carolina Panthers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "2877b832-f2e3-37d1-a653-24039b96e7a3",
+      "url": "https://sports.yahoo.com/nfl/articles/9-winners-losers-patriots-loss-100000563.html",
+      "title": "9 winners and losers from the Patriots’ loss to the Jets",
+      "body_text": "Christian Gonzalez, Will Campbell, and other noteworthy players from Week 16.",
+      "author": "",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jets Christian",
+        "Will Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0040699"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "d5817b9e-c6e4-3394-b8ad-4c28732fe666",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-2027-first-round-pick-100000550.html",
+      "title": "Cardinals 2027 first-round pick tracker: Where things stand right now",
+      "body_text": "Where do the Cardinals sit in the NFL draft order during Week 16?",
+      "author": "",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "60b373f1-c28f-314b-8452-5183ba19b193",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-remain-kyle-shanahan-49ers-091333643.html",
+      "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+      "body_text": "San Francisco were the NFL’s best team entering Sunday. They still may be – but their vulnerabilities were exposed by a familiar foe",
+      "author": "",
+      "published_at": "2026-12-28T09:13:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Chiefs",
+        "Kyle Shanahan",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "3a87e785-f2a3-3941-a1be-4d5d1f09ce91",
+      "url": "https://sports.yahoo.com/nfl/articles/brian-schottenheimer-says-ceedee-lamb-090946721.html",
+      "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's &quot;fine&quot;",
+      "body_text": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
+      "author": "",
+      "published_at": "2026-12-28T09:09:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "831fc2b0-e552-3efc-8071-dbdd94bdb13f",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-bounce-back-against-49ers-071522255.html",
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "body_text": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "author": "",
+      "published_at": "2026-12-28T07:32:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Kansas",
+        "City Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "7c5f2f46-020d-3911-89d4-ccea604026fd",
+      "url": "https://sports.yahoo.com/nfl/articles/injury-concerns-linger-jaguars-survive-072503253.html",
+      "title": "Injury Concerns Linger as the Jaguars Survive in Dallas",
+      "body_text": "Injuries mounted; adversity followed, but the Jacksonville Jaguars found a way to win in Dallas.",
+      "author": "",
+      "published_at": "2026-12-28T07:25:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Injury Concerns",
+        "Jaguars Survive",
+        "Dallas Injuries",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "82d8161e-4574-41cd-a4d8-7124edd0e989",
+      "url": "https://sports.yahoo.com/nfl/article/did-the-chiefs-expose-the-49ers-who-is-the-real-mvp-this-season-6-instant-takeaways-from-nfl-week-16-071113857.html",
+      "title": "Did the Chiefs expose the 49ers? Who is the REAL MVP this season? 6 INSTANT takeaways from NFL Week 16",
+      "body_text": "Nate Tice & Hayden Winks give their instant takeaways from Week 16 of NFL action.",
+      "author": "Nate Tice,Hayden Winks",
+      "published_at": "2026-12-28T07:11:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nate Tice",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "aa5afbd2-c726-3765-8380-84888186a416",
+      "url": "https://sports.yahoo.com/nfl/articles/roob-stats-dont-believe-one-070000430.html",
+      "title": "Roob Stats: Don't believe this is one of the worst Eagles teams ever? Read on!",
+      "body_text": "The weekly stats column can be anything Roob wants ... but he can't make it say the 2026 Eagles are any good.",
+      "author": "",
+      "published_at": "2026-12-28T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Roob Stats"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "2b0d0342-50b2-316d-b724-3f7fc3df2036",
+      "url": "https://sports.yahoo.com/nfl/articles/fifty-five-yards-bhayshul-tuten-054449574.html",
+      "title": "Fifty-five yards for Bhayshul Tuten on SNF",
+      "body_text": "Bhayshul Tuten ran for 55 yards and scored his 11th touchdown of the season versus the Dallas Cowboys in Week 16.",
+      "author": "",
+      "published_at": "2026-12-28T06:47:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bhayshul Tuten",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0040719"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c8aa1e40-d429-3da4-9952-7f3b50564fe1",
+      "url": "https://sports.yahoo.com/nfl/articles/3-things-learned-cowboys-versus-060000913.html",
+      "title": "3 things we learned about the Cowboys versus the Jaguars",
+      "body_text": "What we learned from the Cowboys and Jags game",
+      "author": "",
+      "published_at": "2026-12-28T06:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars What"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a04454d2-876f-37b3-98e4-bfcfeaabe810",
+      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-looks-more-consistency-055702168.html",
+      "title": "Trevor Lawrence looks for more consistency from offense",
+      "body_text": "Jaguars quarterback Trevor Lawrence missed last week's game against the Texans with a concussion.",
+      "author": "",
+      "published_at": "2026-12-28T05:57:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "428fb186-5e22-3f3e-8058-c89c76ff7c65",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-hold-off-cowboys-keep-055409813.html",
+      "title": "Jaguars hold off Cowboys to keep slim hope for playoff bye alive in Trevor Lawrence’s return",
+      "body_text": "Dak Prescott threw three touchdown passes, including two to George Pickens, but had two interceptions in a fourth consecutive loss for the Cowboys.",
+      "author": "",
+      "published_at": "2026-12-28T05:54:09+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence",
+        "Dak Prescott",
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0036971",
+        "00-0033077",
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5f804804-ac0a-4960-8e92-f0c79459f94f",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/cowboys-wr-ceedee-lamb-in-concussion-protocol-after-leaving-loss-to-jaguars-060924623.html",
+      "title": "Cowboys WR CeeDee Lamb in concussion protocol after leaving loss to Jaguars",
+      "body_text": "Though CeeDee Lamb suffered a concussion on Monday night, Cowboys owner Jerry Jones said his star wide receiver is doing just fine after the loss.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-28T05:53:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars Though",
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "d49bd523-7a94-305f-8ba7-123e3a66f8f5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Jaguars beat the Cowboys on Sunday night, meaning Jacksonville still has an outside shot at the No. 1 seed in the AFC.",
+      "author": "",
+      "published_at": "2026-12-28T05:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "73c703bb-6680-3b63-a509-7dbbfbf0fa61",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-defense-pitches-rare-shutout-053939161.html",
+      "title": "Jets defense pitches rare shutout in dominance of Patriots",
+      "body_text": "The Patriots offense held the ball for just 17:51 to 42:09 for the Jets.",
+      "author": "",
+      "published_at": "2026-12-28T05:39:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patriots The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "9d72e585-db34-3181-9a45-1bf352ad4b72",
+      "url": "https://sports.yahoo.com/betting/articles/cowboys-vs-giants-odds-opening-053000754.html",
+      "title": "Cowboys vs. Giants odds: Opening lines for Week 17 matchup",
+      "body_text": "The Cowboys are underdogs again",
+      "author": "",
+      "published_at": "2026-12-28T05:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4f865c31-8837-3e99-b434-c33cc8d389ef",
+      "url": "https://sports.yahoo.com/nfl/articles/jason-garrett-stumps-mike-tomlin-050748279.html",
+      "title": "Jason Garrett stumps for Mike Tomlin to coach Cowboys as they’re live on NBC — and got priceless response",
+      "body_text": "One former Cowboys coach already has an idea of who he thinks the next one should be.",
+      "author": "",
+      "published_at": "2026-12-28T05:07:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jason Garrett",
+        "Mike Tomlin"
+      ],
+      "resolved_player_ids": [
+        "00-0005794"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ba7870b4-6750-3706-b4ba-c67cde513034",
+      "url": "https://sports.yahoo.com/nfl/articles/bryce-young-does-just-enough-050602308.html",
+      "title": "Bryce Young does just enough to get a win in Week 16 slugfest",
+      "body_text": "Bryce Young's torrid two-game run came to an end in Week 16, as he mustered less than 200 yards of total offense against the Steelers.",
+      "author": "",
+      "published_at": "2026-12-28T05:06:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0039150"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "bb40299e-57e8-403a-86af-01f2f58807ec",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/george-pickens-sensational-catch-off-the-front-of-defenders-helmet-shows-the-upside-the-cowboys-would-miss-by-letting-him-walk-032900052.html",
+      "title": "George Pickens' sensational catch off the front of defender's helmet shows the upside the Cowboys would miss by letting him walk",
+      "body_text": "The Dallas Cowboys have a multitude of problems. George Pickens' ability to make a spectacular catch is not one of them.",
+      "author": "Jason Owens",
+      "published_at": "2026-12-28T03:29:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens",
+        "The Dallas"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "050ec4c6-10ba-3c74-a6b8-2cb7ce8a127b",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-keenan-allen-unleashes-nfl-050022323.html",
+      "title": "49ers' Keenan Allen unleashes on NFL refs after loss to Chiefs, Kyle Shanahan agrees",
+      "body_text": "49ers' Keenan Allen didn't hold back in criticizing NFL officiating, and coach Kyle Shanahan agreed with his complaints following the loss to the Chiefs.",
+      "author": "",
+      "published_at": "2026-12-28T05:00:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Keenan Allen",
+        "Kyle Shanahan"
+      ],
+      "resolved_player_ids": [
+        "00-0030279"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ce4e5cf6-c39c-4403-84f9-8f21bb568fab",
+      "url": "https://sports.yahoo.com/fantasy/article/what-happened-to-all-the-fantasy-football-points-we-needed-in-week-16-020602723.html",
+      "title": "What happened to all the fantasy football points we needed in Week 16?",
+      "body_text": "Fantasy football analyst Chris Allen examines the disappointing action of Week 16.",
+      "author": "Chris Allen",
+      "published_at": "2026-12-28T02:06:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chris Allen"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "43506f41-7905-4f58-afc2-a9ec05758399",
+      "url": "https://sports.yahoo.com/article/fantasy-football-week-16-recap---we-are-the-champions-045847281.html",
+      "title": "Fantasy football week 16 recap - we are the champions?",
+      "body_text": "Josh, Hayden and Matt Harmon break down ALL of the Sunday morning and afternoon action from Week 16 of the 2026 NFL season!",
+      "author": "Hayden Winks,Josh Norris,Matt Harmon",
+      "published_at": "2026-12-28T04:58:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matt Harmon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "b9680665-ff01-3052-b8bc-976d4922dc43",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bills-clinch-190000323.html",
+      "title": "NFL playoff picture: How the Bills can clinch homefield in Week 16",
+      "body_text": "The Bills can lock up homefield advantage throughout the AFC playoffs in Week 16. Here is how",
+      "author": "",
+      "published_at": "2026-12-28T04:48:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "9759d90b-5f9a-3e1d-b95b-d15d6fbeacce",
+      "url": "https://sports.yahoo.com/nfl/articles/sunday-night-football-jaguars-hold-044438750.html",
+      "title": "Sunday Night Football: Jaguars hold off Cowboys 30-24 to move to 11-4",
+      "body_text": "Antonio Johnson broke up Dak Prescott's throw into the end zone with 55 seconds left.",
+      "author": "",
+      "published_at": "2026-12-28T04:44:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Antonio Johnson",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0038596",
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "0f52b580-5cad-49a5-9a2a-8db8d04ac465",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-clinch-bills-49ers-cant-yet-secure-no-1-seeds-044723435.html",
+      "title": "Week 16 NFL playoff scenarios: Broncos clinch; Bills, 49ers can't yet secure No. 1 seeds",
+      "body_text": "Denver lost on Christmas, but got a result it needed to punch its ticket to the playoffs. Meanwhile, Buffalo and San Francisco, the top teams in each conference, haven't secured the No. 1 seeds yet.",
+      "author": "Teddy Ricketson",
+      "published_at": "2026-12-22T17:40:55+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0d740796-ccb7-3138-b976-e1a499f9bfce",
+      "url": "https://sports.yahoo.com/nfl/articles/where-chiefs-afc-playoff-picture-044000694.html",
+      "title": "Where are the Chiefs in the AFC playoff picture after Week 16?",
+      "body_text": "How did the Kansas City Chiefs’ playoff standings change during Week 16?",
+      "author": "",
+      "published_at": "2026-12-28T04:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kansas City"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "1bb0c972-290e-4272-b3fc-997c0399f61f",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/2027-nfl-draft-order-dolphins-all-but-lock-up-no-1-pick-after-bad-interception-loss-to-chargers-211210839.html",
+      "title": "2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers",
+      "body_text": "The Dolphins, after blowing a shot at beating the Chargers, now have a 98% chance at earning the No. 1 overall pick in the 2027 NFL Draft.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-27T21:12:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Draft Order",
+        "Chargers The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "5b9b861c-1ebc-4c52-923d-20c0cae641ec",
+      "url": "https://sports.yahoo.com/nfl/live/jaguars-cowboys-score-live-updates-highlights-stats-week-16-sunday-night-football-235623148.html",
+      "title": "Same old problems doom Cowboys as they lose at home to Jaguars",
+      "body_text": "The Jaguars got off to a good start and finished with the win.",
+      "author": "Frank Schwab",
+      "published_at": "2026-12-27T23:56:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5ff56a86-34b6-32d3-bc19-108ce7986718",
+      "url": "https://sports.yahoo.com/nfl/articles/ceedee-lamb-injury-cowboys-wr-043906664.html",
+      "title": "CeeDee Lamb injury update as Cowboys WR leaves 'Sunday Night Football' vs Jaguars",
+      "body_text": "The Cowboys lost CeeDee Lamb to an apparent injury at the end of his team's loss to the Jaguars. Here's what to know about his injury.",
+      "author": "",
+      "published_at": "2026-12-28T04:39:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Night",
+        "Jaguars The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "63a9988c-9610-3f67-8bba-013a0e8ccaf0",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-vs-jaguars-recap-dallas-043816312.html",
+      "title": "Cowboys vs. Jaguars recap: Dallas reaches 10 losses on Christmas Weekend",
+      "body_text": "Another loss for the Dallas Cowboys",
+      "author": "",
+      "published_at": "2026-12-28T04:38:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Christmas Weekend",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "52e068c9-1bfc-30ea-8d60-27d291b4e88d",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-solidified-spot-top-3-043806061.html",
+      "title": "The Jaguars have solidified their spot in the top 3 of the AFC playoff picture",
+      "body_text": "The Jaguars have moved into a tie for the second seed, but more important they solidified themselves as a top-3 team.",
+      "author": "",
+      "published_at": "2026-12-28T04:38:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "5dbf5563-71fc-3881-ba72-253a00148bb0",
+      "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-got-messier-043704888.html",
+      "title": "The AFC playoff picture got messier behind the Bills on Sunday",
+      "body_text": "The Bills couldn’t quite clinch the one seed and the AFC Wild Card race is a mess. The full AFC playoff picture.",
+      "author": "",
+      "published_at": "2026-12-28T04:37:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday The",
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "ff1e6a68-2ee9-3362-8727-52ca3a030e55",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-win-over-cowboys-means-043659021.html",
+      "title": "What Jaguars win over Cowboys means for playoff picture",
+      "body_text": "The Jaguars beat the Cowboys on Sunday Night Football in Week 16. We break down the playoff implications.",
+      "author": "",
+      "published_at": "2026-12-28T04:36:59+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Jaguars",
+        "The Jaguars",
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "8ba2e46f-9716-35bb-8351-a0818f612a4e",
+      "url": "https://sports.yahoo.com/nfl/articles/titans-player-joined-raiders-huddle-043427774.html",
+      "title": "A Titans player joined the Raiders huddle. Was it intentional?",
+      "body_text": "Titans linebacker Anthony Hill Jr. was evaluated for a concussion after standing in the Raiders' backfield for a couple of seconds.",
+      "author": "",
+      "published_at": "2026-12-28T04:34:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Hill Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0026908"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "9d7621e5-9ebe-3574-9bc9-b7579454ccff",
+      "url": "https://sports.yahoo.com/nfl/articles/32-things-learned-nfl-week-042435031.html",
+      "title": "32 things we learned in NFL Week 16: A half-dozen teams (maybe) appear Super Bowl-caliber",
+      "body_text": "As the 2026 NFL regular season marches toward its conclusion, it feels like the league has entered an era more infused with mediocrity than parity.",
+      "author": "",
+      "published_at": "2026-12-28T04:24:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ebd9a6cc-68c9-3743-853b-2109d11de36d",
+      "url": "https://sports.yahoo.com/fantasy/articles/week-16-stock-stock-down-042344517.html",
+      "title": "Week 16 Stock Up, Stock Down: Sean Tucker's dream end-of-year runout continues",
+      "body_text": "Rivers McCown highlights four fantasy players whose fantasy football stock rose in Week 16 of the NFL season and four whose stock fell.",
+      "author": "",
+      "published_at": "2026-12-28T04:23:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Stock Down",
+        "Sean Tucker"
+      ],
+      "resolved_player_ids": [
+        "00-0038951"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "18945d9b-3d83-3280-8931-88ba0b815049",
+      "url": "https://sports.yahoo.com/nfl/articles/josh-cameron-wont-return-week-042250761.html",
+      "title": "Josh Cameron won't return in Week 16 due to stinger",
+      "body_text": "Jacksonville Jaguars wide receiver Josh Cameron suffered a stinger in Week 16, and he will not return.",
+      "author": "",
+      "published_at": "2026-12-28T04:22:50+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Cameron",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "9270981e-c445-3848-a2a1-6fb7beeff6b5",
+      "url": "https://sports.yahoo.com/betting/articles/chiefs-vs-chargers-opening-odds-040417661.html",
+      "title": "Chiefs vs. Chargers Opening Odds: Bolts face off against Patrick Mahomes",
+      "body_text": "The Los Angeles Chargers are turning the page to their next game against the Kansas City Chiefs.",
+      "author": "",
+      "published_at": "2026-12-28T04:04:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chargers Opening",
+        "Patrick Mahomes",
+        "The Los",
+        "Angeles Chargers",
+        "Kansas City"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    }
+  ]
+}
