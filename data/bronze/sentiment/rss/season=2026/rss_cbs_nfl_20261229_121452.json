@@ -1,0 +1,570 @@
+{
+  "fetch_run_id": "3969cdec-66cb-44fa-81fa-551e68686a36",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-29T12:14:52.099336+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "2e814e6e-e9ff-4c59-b217-4d54ca92c11e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+      "title": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
+      "body_text": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "author": "John Breech",
+      "published_at": "2026-12-29T04:50:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "c9e860ca-55b0-4a38-9d09-142fedcb4197",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-29T04:38:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "f867902f-129f-436f-96b9-9449532cb600",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-29T00:36:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Monday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a53914a6-17a7-4182-9109-04578006a46e",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
+      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
+      "body_text": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-29T00:28:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Top Week",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "66e70c95-8b6a-4073-be24-37250381d635",
+      "url": "https://www.cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf/",
+      "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
+      "body_text": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-29T00:17:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can New",
+        "Detroit Detroit",
+        "New York",
+        "Ford Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "16dca02c-1621-423e-a8c3-2df79a1afa70",
+      "url": "https://www.cbssports.com/nfl/news/ravens-shut-down-lamar-jackson-for-season-qb-2026/",
+      "title": "Ravens shut down Lamar Jackson for season as QB faces uncertain future in Baltimore",
+      "body_text": "With Jackson sidelined for the remainder of the season, the Ravens must navigate a pivotal offseason complicated by his massive salary cap hit and growing trade speculation",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-29T00:16:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Lamar Jackson",
+        "Baltimore With"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "45aedfa0-a74c-476a-8a4b-c309eaf0a688",
+      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "title": "Jets QB Geno Smith suffers MCL sprain in win over Patriots, Week 17 status uncertain, per report",
+      "body_text": "The Jets' only other quarterback, rookie Cade Klubnik, finished the game",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-29T00:17:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Geno Smith",
+        "The Jets",
+        "Cade Klubnik"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "f4021ed5-e9b1-4516-b101-829d4cbfefbf",
+      "url": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Giants vs. Lions prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Lions vs. Giants on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-29T00:05:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "f5e3431f-5e91-44c8-a017-b2a373bc54d9",
+      "url": "https://www.cbssports.com/betting/news/lions-vs-giants-odds-picks-player-props-experts-nfl-week-16-best-bets-for-monday-night-football-battle/",
+      "title": "Lions vs. Giants odds, NFL Week 16 picks, player props: Expert's best bets for Monday Night Football matchup",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Lions host the Giants",
+      "author": "Will Brinson",
+      "published_at": "2026-12-28T23:50:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "58650e51-7b2a-4846-9b13-e916549fcaf8",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
+      "title": "Dolphins' Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick",
+      "body_text": "Willis struggled in 2026 while battling his core muscle injury and a lack of talent around him in Miami",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-28T22:59:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Malik Willis"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "0369b0ff-63f0-4ae8-9320-6152be109e3d",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "body_text": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-28T21:46:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "66a8e972-3e74-4498-ae7a-8020ee20b747",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-playing-status-injury-update-lions-vs-giants-mnf/",
+      "title": "Is Amon-Ra St. Brown playing in Lions-Giants on 'MNF?' Latest updates on star wide receiver",
+      "body_text": "St. Brown is dealing with a broken rib suffered last week",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T21:30:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Is Amon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "5e05298f-c3c8-49da-ba24-a2e752105a3d",
+      "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
+      "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+      "body_text": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T20:33:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Cowboys",
+        "George Pickens",
+        "Jerry Jones",
+        "Dak Prescott",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0037247",
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c303c0b4-994c-4697-9dc4-0b0dd642fa8d",
+      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+      "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+      "body_text": "Adams (hamstring) has not played since Week 6",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T20:02:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Davante Adams",
+        "Buccaneers Adams"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "1de5bde5-41be-443e-8c01-00d486d9c7be",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-giants-vs-lions-on-mnf-cavaliers-vs-celtics-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-28T19:59:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a07e7708-cea8-42c4-83ee-47fa02faa739",
+      "url": "https://www.cbssports.com/nfl/news/problems-pittsburgh-are-steelers-worse-shape-than-nfls-worst-teams/",
+      "title": "Problems in Pittsburgh: Are Steelers in worse shape than some of the NFL's worst teams?",
+      "body_text": "An expensive roster, an ineffective offense and limited draft capital have Pittsburgh boxed in",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-28T18:33:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Are Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "33bf77fc-c3e9-4a46-a6b8-6c49910b8407",
+      "url": "https://www.cbssports.com/nfl/news/commanders-to-sign-jauan-jennings-to-practice-squad-amid-nfc-east-race/",
+      "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
+      "body_text": "Jennings could play a role in determining which team clinches a postseason berth from the NFC East",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T18:24:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jauan Jennings"
+      ],
+      "resolved_player_ids": [
+        "00-0036259"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "9be4763f-be54-45da-ac20-79ecc9a160b1",
+      "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-dolphins-take-jeremiah-smith-with-top-pick/",
+      "title": "2027 NFL mock draft: Dolphins take Jeremiah Smith with top pick, Austin Simmons first QB off board to Jets",
+      "body_text": "Ohio State wideout headlines the class and goes No. 1, Browns select Arch Manning",
+      "author": "JP Acosta",
+      "published_at": "2026-12-28T18:03:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jeremiah Smith",
+        "Austin Simmons",
+        "Jets Ohio",
+        "Arch Manning"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "99a39c08-d03c-42fe-ab74-38498bcd577c",
+      "url": "https://www.cbssports.com/nfl/news/ceedee-lamb-concussion-protocol-cowboys-injury-means-week-17-nfc-east/",
+      "title": "CeeDee Lamb in concussion protocol: What Cowboys injury means for Week 17, NFC East race",
+      "body_text": "Lamb's concussion could impact the postseason race between the Giants and Commanders",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T17:25:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "What Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "dca31069-773e-4f8b-a580-7e6fe7c45c3c",
+      "url": "https://www.cbssports.com/nfl/news/mike-vrabel-update-drake-maye-patriots-qb-fibula-injury/",
+      "title": "Mike Vrabel provides update on Drake Maye as Patriots QB continues to recover from fibula injury",
+      "body_text": "Maye will not practice this week, which effectively rules him out for the Week 17 contest against Denver",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-28T17:07:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Vrabel",
+        "Drake Maye"
+      ],
+      "resolved_player_ids": [
+        "00-0016960",
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "4a92b2c7-918c-42ff-9387-a5e6703dddd9",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-giants-lions-picks-mnf-playoff-picture-plus-13-crazy-stats-week-16/",
+      "title": "Pick Six: Giants-Lions picks for 'MNF,' breaking down playoff picture, plus 13 crazy stats from Week 16",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 28",
+      "author": "John Breech",
+      "published_at": "2026-12-28T16:47:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pick Six"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "c648cfe8-107e-406a-a93e-ae5311ca1706",
+      "url": "https://www.cbssports.com/nfl/news/browns-maliek-collins-suffers-season-ending-achilles-tear/",
+      "title": "Browns' Maliek Collins suffers season-ending Achilles tear with Cleveland one game back of wild card spot",
+      "body_text": "Collins tore his Achilles in Week 16 against the Ravens",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T16:25:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Maliek Collins"
+      ],
+      "resolved_player_ids": [
+        "00-0033131"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "332020c2-b029-4ec2-8d98-020b1c3ff718",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-giants-vs-lions-monday-night-football/",
+      "title": "Use FanDuel promo code to get $150 in bonus bets for Giants vs. Lions, Monday Night Football",
+      "body_text": "Sign up to wager on NFL Week 16 Monday Night Football and more with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2026-12-28T16:02:54+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Football Sign"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "31a607ee-a586-455e-9b19-16be050ca8f2",
+      "url": "https://www.cbssports.com/nfl/news/jerry-jones-dallas-cowboys-coaching-change-7-candidates/",
+      "title": "Jerry Jones says Bill Parcells-like hire may be 'great idea:' 7 coaches Cowboys should consider",
+      "body_text": "Current Cowboys coach Brian Schottenheimer's .391 winning percentage is the second-worst in franchise history, behind only Dave Campo's .313. After Campo, Jones hired Parcells",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-28T14:35:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Bill Parcells",
+        "Current Cowboys",
+        "Brian Schottenheimer",
+        "Dave Campo",
+        "After Campo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "f2812683-91f7-4bea-bf62-2e2680aaeb90",
+      "url": "https://www.cbssports.com/nfl/news/steelers-frustrations-boil-over-nfl-week-16-grades-winners-and-losers/",
+      "title": "Steelers' frustrations boil over; NFL Week 16 grades, winners and losers",
+      "body_text": "Plus LeBron, Bronny James make history on Christmas",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T13:29:45+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bronny James"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c358352e-1dc9-4d34-ad59-23636df71b42",
+      "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-jets-aaron-glenn-saves-his-job-plus-game-balls-biggest-gaffes-week-16/",
+      "title": "Cover 32: Did Aaron Glenn just save his job? Plus game balls, biggest gaffes from Week 16",
+      "body_text": "Tyler Sullivan dives into all of the biggest items from Week 16 in the NFL",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-28T13:58:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Did Aaron",
+        "Tyler Sullivan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "84ec7260-a15e-4bd2-9b15-41f6ce340c04",
+      "url": "https://www.cbssports.com/prediction/news/giants-vs-lions-odds-nfl-week-16-mnf-prediction-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
+      "title": "Giants vs. Lions odds, NFL Week 16 MNF prediction: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "body_text": "Make Monday Night Football predictions in NFL Week 16 at Polymarket with promo code CBSSPORTS",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-28T13:18:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Use Polymarket",
+        "Make Monday",
+        "Night Football"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "c891b1ca-fc62-4481-9c04-236a64a70131",
+      "url": "https://www.cbssports.com/nfl/news/nfl-draft-rams-went-all-in-super-bowl-drafting-ty-simpson-biggest-mistake/",
+      "title": "The Rams went all in on a Super Bowl run. Was drafting Ty Simpson their biggest mistake?",
+      "body_text": "Why taking a quarterback who has yet to throw an NFL pass might turn out to be LA's best move",
+      "author": "Ryan Wilson",
+      "published_at": "2026-12-28T12:55:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Rams",
+        "Super Bowl",
+        "Ty Simpson"
+      ],
+      "resolved_player_ids": [
+        "00-0041568"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "da69056f-0097-4209-9acc-63a092368d59",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos/",
+      "title": "NFL Week 17 early odds: Bears' line shifts against Lions, Patriots home underdogs after demoralizing loss",
+      "body_text": "The Bears enter their NFC North showdown with the Lions as growing favorites, highlighting a Week 17 slate filled with playoff implications and intriguing betting lines",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-28T13:45:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e91e14f2-8902-4706-9c8e-6527d7a41479",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+      "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+      "body_text": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T02:06:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "San Francisco",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "1b90604e-491f-40b1-b877-3717f322dd89",
+      "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
+      "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+      "body_text": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-28T00:55:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sunday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b9295bda-33cf-46ef-9de4-d27febb2ff63",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-28T00:52:08+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "00ba1b85-40a3-4272-9147-e16f1f244bcc",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-cowboys-jaguars-sunday-night-football-nfl-week-16/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Jaguars vs. Cowboys, Sunday Night Football, NFL Week 16",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday Night Football, when the Cowboys host the Jaguars in NFL Week 16",
+      "author": "James Holliman",
+      "published_at": "2026-12-28T00:51:09+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Sunday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "2a479ff5-fe61-4a8a-b152-91dc007576a4",
+      "url": "https://www.cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats/",
+      "title": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
+      "body_text": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-28T00:43:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "b03956f1-06e6-4d20-a94a-0a2d89e583b1",
+      "url": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
+      "title": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
+      "body_text": "The Steelers were booed early and often in a 16-6 loss to the Panthers",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T00:14:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "1cab2f58-85f9-4f9e-980a-0beb677dac88",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-winners-losers-bills-no-1-seed-rams/",
+      "title": "NFL Week 16 winners and losers: Bills near AFC's No. 1 seed, Rams' all-in season a bust",
+      "body_text": "Postseason hopefuls delivered the best and worst of the holiday-week slate",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T00:26:12+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    }
+  ]
+}

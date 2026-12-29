@@ -1,0 +1,771 @@
+{
+  "fetch_run_id": "3969cdec-66cb-44fa-81fa-551e68686a36",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-29T12:14:51.437657+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "0c1f71a6-f245-3912-887f-55352c1ac654",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-aaron-glenn-120000396.html",
+      "title": "New York Jets News: Aaron Glenn Playing Geno Smith Games Before Vikings Matchup",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Aaron Glenn",
+        "Playing Geno",
+        "Smith Games",
+        "Before Vikings",
+        "Matchup Your"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "1bba78ed-3967-3666-b826-14e82dff4a1f",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-sounds-120000415.html",
+      "title": "Cowboys news: Jerry Jones sounds like he’s looking for a new coach",
+      "body_text": "Here is today’s Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "222d1e26-e449-3107-8654-67c968381a35",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-tuesday-trenches-quick-turnaround-120000325.html",
+      "title": "Bengals Tuesday Trenches: A quick turnaround and a chance to build momentum",
+      "body_text": "The Bengals have a chance to win two games in a row (and the division) for the first time since Week 10 on Thursday.",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals Tuesday",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "68746b08-6e95-3f20-9f1a-d386f334a87d",
+      "url": "https://sports.yahoo.com/betting/articles/lions-vs-bears-odds-opening-120000157.html",
+      "title": "Lions vs. Bears odds: Opening lines for Week 17 matchup",
+      "body_text": "Opening betting odds for the Week 17 matchup between the Detroit Lions and the Chicago Bears.",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "84d661a7-e8e5-38a2-af88-2c6330d5b5c1",
+      "url": "https://sports.yahoo.com/nfl/articles/top-running-backs-available-2027-120000833.html",
+      "title": "Top running backs available in 2027 NFL free agency",
+      "body_text": "The top running backs available in free agency this offseason. Who should your team sign?",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c5d9dae5-a919-3716-9f8b-1283d1043227",
+      "url": "https://sports.yahoo.com/nfl/articles/tampa-bay-buccaneers-news-bucs-120000311.html",
+      "title": "Tampa Bay Buccaneers news: Bucs can gain value despite playoff elimination",
+      "body_text": "The Tampa Bay Buccaneers are still competing despite no longer being eligible for the postseason.",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tampa Bay",
+        "The Tampa",
+        "Bay Buccaneers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "cb0a1e0d-e28a-3fe2-96be-f161224d7c8b",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-robert-saleh-120000011.html",
+      "title": "Tennessee Titans news: Robert Saleh exposed in loss vs. Raiders",
+      "body_text": "The Tennessee Titans are still looking for back-to-back wins for the first time in over four years.",
+      "author": "",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "Robert Saleh",
+        "Raiders The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "06e5c5c4-f408-37e9-b9fa-5f3b9591f4fe",
+      "url": "https://sports.yahoo.com/nfl/articles/terps-nfl-week-16-nick-114000294.html",
+      "title": "Terps in the NFL Week 16: Nick Cross helps anchor Washington’s defense against Vikings",
+      "body_text": "Week 16 of the NFL season concluded with 13 Maryland football alumni seeing the field.",
+      "author": "",
+      "published_at": "2026-12-29T11:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nick Cross",
+        "Vikings Week"
+      ],
+      "resolved_player_ids": [
+        "00-0037616"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "488a7863-882c-3d07-bc65-cc6e88f9b8b0",
+      "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-says-doesnt-113333240.html",
+      "title": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
+      "body_text": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
+      "author": "",
+      "published_at": "2026-12-29T11:33:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "793e73f4-a62f-3738-8879-71016c5a4a4f",
+      "url": "https://sports.yahoo.com/nfl/articles/dolphins-playing-spoilers-week-18-111923063.html",
+      "title": "The Dolphins playing spoilers in Week 18 just got harder. Maybe.",
+      "body_text": "The Patriots will close their regular season at home against the Dolphins.",
+      "author": "",
+      "published_at": "2026-12-29T11:19:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Dolphins",
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "f354afcb-32cc-3422-b540-36c1e2f66235",
+      "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-pop-tarts-110658125.html",
+      "title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+      "body_text": "Drew Mestemaker played himself into becoming the top-rated quarterback of the NFL draft in 2026. Does he have one more college football game in him?",
+      "author": "",
+      "published_at": "2026-12-29T11:06:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Will Drew",
+        "Tarts Bowl",
+        "Drew Mestemaker"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "3b447064-1d4c-3ab1-991a-af6a03ad0ae8",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-officially-shut-down-lamar-110000912.html",
+      "title": "Ravens officially shut down Lamar Jackson rest of 2026 season",
+      "body_text": "Ravens head coach Jesse Minter delivered an update on the two-time MVP.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lamar Jackson",
+        "Jesse Minter"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "46521bee-9719-3362-87c9-506fca4a5150",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-back-practice-110000576.html",
+      "title": "The Bear’s Den: The Bears are back at practice following 3-day rest",
+      "body_text": "It’s Lions week, as the Bears prepare for the Lions in a critical NFC North matchup.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "The Bears"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "69af51cc-e293-313c-85b0-cb49d83e39a9",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-does-anyone-110000441.html",
+      "title": "Cleveland Browns news: Does anyone want the final AFC playoff spots?",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 29 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "849c7c0a-b155-3b9e-b532-2e83f777deb0",
+      "url": "https://sports.yahoo.com/nfl/articles/9-winners-7-losers-lions-110000448.html",
+      "title": "9 winners, 7 losers from Lions’ win over the Giants",
+      "body_text": "In a hard-fought primetime battle, which Detroit Lions emerged as winners or losers?",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "aa707b72-5c0b-32a4-bdbb-c47242f8164b",
+      "url": "https://sports.yahoo.com/nfl/articles/horse-tracks-bo-nix-needs-110000163.html",
+      "title": "Horse Tracks: Bo Nix needs to use his legs more",
+      "body_text": "This offense needs more threats.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Horse Tracks",
+        "Bo Nix"
+      ],
+      "resolved_player_ids": [
+        "00-0039732"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "e054fc8b-34ee-333a-aeb8-7027a31088a2",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-giants-fall-110000634.html",
+      "title": "NY Giants news: Giants fall to Lions, await word on McCarthy’s injury, more",
+      "body_text": "New York Giants headlines for Tuesday.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e3ea03ac-e740-3fde-82b4-01aa0c2875ce",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-bud-dupree-happy-110000902.html",
+      "title": "Bengals News: Bud Dupree happy to join Cincinnati",
+      "body_text": "A veteran addition.",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Bud Dupree"
+      ],
+      "resolved_player_ids": [
+        "00-0032146"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "e5199c8e-ca53-3095-80e1-c0a838d75592",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-lafleur-one-done-cardinals-110000994.html",
+      "title": "Should Mike LaFleur be one and done as the Cardinals head coach?",
+      "body_text": "Do Arizona Cardinals fans want to move on from LaFleur?",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Should Mike",
+        "Do Arizona"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "fcbafab4-4ff6-385b-9747-a9e00e3bf618",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-arrowhead-field-replaced-110000248.html",
+      "title": "Chiefs News: Arrowhead field to be replaced before season finale",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "e144375f-b985-3a45-b7a0-f927f8b93556",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-cant-clinch-no-1-103449966.html",
+      "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+      "body_text": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
+      "author": "",
+      "published_at": "2026-12-29T10:34:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "8ab9f479-0150-30b5-bc77-11132b72ad4f",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-philadelphia-100000455.html",
+      "title": "Golden Nuggets: We’re on to Philadelphia",
+      "body_text": "Your daily San Francisco 49ers news for Tuesday, December 29th, 2026",
+      "author": "",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Philadelphia Your",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "b522e103-b3c3-3295-aa54-5a3f5252dedc",
+      "url": "https://sports.yahoo.com/college-football/articles/bill-belichicks-north-carolina-disaster-094021484.html",
+      "title": "Bill Belichick's North Carolina disaster has one year left. Even the NFL can't save him now",
+      "body_text": "Bill Belichick's North Carolina experiment is running out of time, excuses and money. One final season may determine how his coaching career ends.",
+      "author": "",
+      "published_at": "2026-12-29T09:40:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bill Belichick",
+        "North Carolina"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "227f40a8-7735-37cc-8444-3d32075457b5",
+      "url": "https://sports.yahoo.com/nfl/articles/4-things-learned-giants-loss-090000469.html",
+      "title": "4 things we learned from the Giants’ loss to the Lions",
+      "body_text": "A good defensive effort is undermined by the offense and kicking game.",
+      "author": "",
+      "published_at": "2026-12-29T09:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "831fc2b0-e552-3efc-8071-dbdd94bdb13f",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-bounce-back-against-49ers-071522255.html",
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "body_text": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "author": "",
+      "published_at": "2026-12-29T08:53:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Kansas",
+        "City Chiefs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "c1465313-ab53-39ec-b111-546430be2d1e",
+      "url": "https://sports.yahoo.com/nfl/articles/six-receptions-jameson-williams-075315198.html",
+      "title": "Six receptions for Jameson Williams",
+      "body_text": "Jameson Williams caught all six of his targets for 94 yards in a Week 16 victory over the Giants.",
+      "author": "",
+      "published_at": "2026-12-29T07:53:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jameson Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0037240"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "27eedb20-eefb-37d5-b994-61b6a0349637",
+      "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-defends-bypassing-field-071626839.html",
+      "title": "John Harbaugh defends bypassing field goals in loss to Lions",
+      "body_text": "“You don't beat teams by curling up in a ball.”",
+      "author": "",
+      "published_at": "2026-12-29T07:16:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "795887eb-8348-3d58-84fb-5ea4b97535dc",
+      "url": "https://sports.yahoo.com/nfl/articles/2027-eagles-mock-draft-roundup-070000092.html",
+      "title": "2027 Eagles mock draft roundup: A peek before the end of 2026",
+      "body_text": "As the Eagles' 2026 season winds down, here's a look at some draft options in a few months.",
+      "author": "",
+      "published_at": "2026-12-29T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "366bba2d-2925-3eb8-af4e-12e1c69ab337",
+      "url": "https://sports.yahoo.com/nfl/articles/malik-nabers-left-frustrated-brutal-064053503.html",
+      "title": "Malik Nabers left frustrated by brutal drops against Lions",
+      "body_text": "Monday night featured two of the top receivers in the NFL. Only one showed up, and it was the guy with a broken rib.",
+      "author": "",
+      "published_at": "2026-12-29T06:40:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malik Nabers",
+        "Lions Monday"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a2bbfaf5-185c-3a28-b408-78d2c030ac0a",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-cam-skattebo-brushes-off-064051378.html",
+      "title": "Giants’ Cam Skattebo brushes off lack of usage after viral sideline incident with John Harbaugh",
+      "body_text": "Skattebo was seen on the broadcast counting on his fingers in a heated manner toward Harbaugh, who turned away before the Giants threw an incomplete pass on fourth-and-2 late in the first half.",
+      "author": "",
+      "published_at": "2026-12-29T06:40:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "e200ad02-fa45-31e1-83b1-a716f703ba1b",
+      "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-injury-updates-054820899.html",
+      "title": "Dan Campbell provides injury updates on Jahmyr Gibbs, Brian Branch",
+      "body_text": "Detroit Lions coach Dan Campbell gave injury updates on Jahmyr Gibbs, Brian Branch.",
+      "author": "",
+      "published_at": "2026-12-29T06:37:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dan Campbell",
+        "Jahmyr Gibbs",
+        "Brian Branch",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0002565",
+        "00-0039139",
+        "00-0039141"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0961a0e5-274c-34ba-a13c-5b26c76ab9bf",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-lions-kudos-wet-willies-063152599.html",
+      "title": "Giants-Lions ‘Kudos & Wet Willies’ review: Late rally not enough for New York",
+      "body_text": "Who deserves praise, and who does not, after the Giants’ loss to Detroit?",
+      "author": "",
+      "published_at": "2026-12-29T06:31:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Wet Willies",
+        "New York"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "75e84ed7-2dcb-3985-b320-9abf75ca0f2d",
+      "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-tight-lipped-063121005.html",
+      "title": "J.J. McCarthy tight-lipped about his Giants injury status: ‘Too early to tell’",
+      "body_text": "If J.J. McCarthy had any answers when he left the X-ray room at Ford Field, he wasn’t sharing them.",
+      "author": "",
+      "published_at": "2026-12-29T06:31:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ford Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "5eb65397-e03e-3afa-9ca0-92d3a7c6be40",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-got-swallowed-giant-061145136.html",
+      "title": "Joe Burrow got swallowed up by giant American flag prior to Bengals' win vs. Colts",
+      "body_text": "Joe Burrow faced far more adversity prior to kickoff at Lucas Oil Stadium than he did in the Bengals' win over the Colts on Dec. 26.",
+      "author": "",
+      "published_at": "2026-12-29T06:11:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Colts Joe",
+        "Lucas Oil"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "b40ec72e-34ba-385d-9a72-0714a4729cbe",
+      "url": "https://sports.yahoo.com/nfl/articles/isaiah-likely-becomes-latest-tight-061038510.html",
+      "title": "Isaiah Likely becomes the latest tight end to torch the Lions",
+      "body_text": "Isaiah Likely led the Giants in targets (11), receptions (7), and yards (96) while scoring New York's only TD in Week 16 against the Lions.",
+      "author": "",
+      "published_at": "2026-12-29T06:10:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Isaiah Likely",
+        "Lions Isaiah",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0037838"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "70d00dce-539d-3928-96aa-439736f14a94",
+      "url": "https://sports.yahoo.com/nfl/articles/aaron-glenn-loves-throwing-challenge-060623036.html",
+      "title": "Aaron Glenn loves throwing the challenge flag with some flair — and he’s going viral for it",
+      "body_text": "Aaron Glenn has become a social-media sensation.",
+      "author": "",
+      "published_at": "2026-12-29T06:06:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Glenn"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "b2bcd1c9-91df-4e45-be17-44e14ffadf7c",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-17-nfc-north-showdown-looming-and-qb-questions-in-the-afc-054746188.html",
+      "title": "NFL Playoff Picture Week 17: NFC North showdown looming and QB questions in the AFC",
+      "body_text": "The AFC playoff field is more settled than the NFC, with the potential for major shifting before the postseason begins.",
+      "author": "Eric Edholm",
+      "published_at": "2026-12-29T05:47:46+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "6d0fb696-b595-4677-9072-0baff71b7684",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-dealing-with-bone-contusion-following-the-lions-17-10-win-over-the-giants-on-mnf-054737988.html",
+      "title": "Jahmyr Gibbs dealing with bone contusion following the Lions' 17-10 win over the Giants on MNF",
+      "body_text": "Detroit Lions star running back Jahmyr Gibbs powered through a 17-10 &quot;Monday Night Football&quot; victory over the New York Giants, only for a postgame injury update to cast a cloud ahead of next Sunday's NFC North showdown against the Chicago Bears.",
+      "author": "Gabriel Jackson",
+      "published_at": "2026-12-29T05:47:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Detroit Lions",
+        "Monday Night",
+        "New York",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7a8378bc-0e1d-3b6e-b8e4-6fbb9cc4a734",
+      "url": "https://sports.yahoo.com/nfl/articles/pair-nfl-brothers-both-tear-054724484.html",
+      "title": "Pair of NFL brothers both tear ACLs in Week 16 in brutal family blow",
+      "body_text": "Both brothers had been playing well this season, too.",
+      "author": "",
+      "published_at": "2026-12-29T05:47:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ad1e2eda-ec3a-3fb1-9019-0c826c24fc03",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-lions-instant-grades-monday-054517931.html",
+      "title": "Giants-Lions: Instant grades from Monday night loss",
+      "body_text": "The Giants defense forced a close game, but the Lions",
+      "author": "",
+      "published_at": "2026-12-29T05:45:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "3bb80dec-a2de-34d6-8b69-c968fa0bf12e",
+      "url": "https://sports.yahoo.com/nfl/articles/ben-sauls-fourth-quarter-buys-054323694.html",
+      "title": "Ben Sauls’ fourth quarter buys him another week as Giants kicker after early miss",
+      "body_text": "Ben Sauls made the Giants put down the phone for the time being.",
+      "author": "",
+      "published_at": "2026-12-29T05:43:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ben Sauls"
+      ],
+      "resolved_player_ids": [
+        "00-0040530"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "d49bd523-7a94-305f-8ba7-123e3a66f8f5",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-104804877.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
+      "author": "",
+      "published_at": "2026-12-29T05:40:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "e5998cec-b345-383a-a2ba-105d4271fc61",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-don-t-know-severity-053211025.html",
+      "title": "Giants ‘don’t know’ severity of J.J. McCarthy’s hand injury yet",
+      "body_text": "McCarthy says team will know more about the extent of the injury on Tuesday.",
+      "author": "",
+      "published_at": "2026-12-29T05:32:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "0f63debc-415c-3cbf-aa4b-571aed7634eb",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-furious-refs-052828627.html",
+      "title": "Giants’ Malik Nabers furious as refs appear to miss game-changing pass interference call on Lions",
+      "body_text": "Did the Giants get hosed out of a potentially game-changing call?",
+      "author": "",
+      "published_at": "2026-12-29T05:28:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malik Nabers",
+        "Lions Did"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "3477475b-c9b9-3ee0-b9be-5d3bae5813d6",
+      "url": "https://sports.yahoo.com/nfl/articles/second-quarter-sideline-exchange-john-052525302.html",
+      "title": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+      "body_text": "In the first quarter of Monday night's loss to the Lions, Giants running back Cam Skattebo had three carries.",
+      "author": "",
+      "published_at": "2026-12-29T05:25:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "829dc725-7519-3885-ab73-36b9c90562fe",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-lead-nfc-east-shrinks-052130022.html",
+      "title": "Giants’ lead in the NFC East shrinks with loss, Washington victory",
+      "body_text": "Where do the Giants sit in the NFC East standings after Week 16?",
+      "author": "",
+      "published_at": "2026-12-29T05:21:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "e7c2a6a1-b55e-4f9b-8443-f35afa5309d5",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/jj-mccarthy-leaves-giants-loss-to-lions-late-with-hand-injury-will-undergo-mri-051812526.html",
+      "title": "J.J. McCarthy leaves Giants' loss to Lions late with hand injury, will undergo MRI",
+      "body_text": "McCarthy subbed himself out on fourth-and-18 with 24 seconds remaining, apparently unable to grip the ball.",
+      "author": "Jason Owens",
+      "published_at": "2026-12-29T04:30:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "a6879f10-567b-3253-b651-f95dc5a0a2e9",
+      "url": "https://sports.yahoo.com/nfl/articles/5-takeaways-lions-sloppy-win-051533145.html",
+      "title": "5 takeaways from Lions’ sloppy win against Giants",
+      "body_text": "5 takeaways from the Detroit Lions’ sloppy win against the New York Giants, 17-10 on Monday Night Football",
+      "author": "",
+      "published_at": "2026-12-29T05:15:33+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions",
+        "New York",
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "082d0444-d11d-31a0-ad82-174fa211ca65",
+      "url": "https://sports.yahoo.com/nfl/articles/washington-isn-t-just-winning-050514669.html",
+      "title": "Washington isn’t just winning—Commanders are finally playing complementary football - All aTwitter",
+      "body_text": "With a 6–3 record and a +27 scoring differential since the Week 7 bye, the burgundy & gold are pairing steady offense with a much-improved defense",
+      "author": "",
+      "published_at": "2026-12-29T05:05:14+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "a3796dae-b557-301f-a567-ac6dc7815378",
+      "url": "https://sports.yahoo.com/nfl/articles/heroes-zeros-giants-loss-lions-050436904.html",
+      "title": "Heroes, zeros from Giants’ loss to Lions: John Harbaugh’s decisions were questionable",
+      "body_text": "Heroes, zeros and the full blitz from the Giants’ 17-10 loss the Lions on Monday:",
+      "author": "",
+      "published_at": "2026-12-29T05:04:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "fetch_run_id": "3969cdec-66cb-44fa-81fa-551e68686a36",
+  "source": "rss_pro_football_talk",
+  "fetched_at": "2026-12-29T12:14:50.151950+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is",
+      "title": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
+      "body_text": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-29T11:33:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+      "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+      "body_text": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-29T10:34:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "body_text": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-29T05:40:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Playoff Picture",
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears",
+      "title": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
+      "body_text": "The Lions' star running back will be good to go this week after getting banged up on Monday night.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-29T08:41:02+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Bears The"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-second-quarter-sideline-exchange-with-john-harbaugh-cam-skattebo-got-one-carry",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-second-quarter-sideline-exchange-with-john-harbaugh-cam-skattebo-got-one-carry",
+      "title": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+      "body_text": "In the first quarter of Monday night's loss to the Lions, Giants running back Cam Skattebo had three carries.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T05:25:25+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "John Harbaugh",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/before-saturdays-game-at-indy-joe-burrow-was-trapped-under-the-flag",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/before-saturdays-game-at-indy-joe-burrow-was-trapped-under-the-flag",
+      "title": "Before Saturday's game at Indy, Joe Burrow was trapped under the flag",
+      "body_text": "The organization known for hanging banners has a new move — trapping opposing quarterbacks under the flag before the national anthem.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T04:48:22+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Before Saturday",
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+      "title": "Monday Night Football: Lions hold on to defeat Giants 17-10",
+      "body_text": "Giants quarterback J.J. McCarthy injured his throwing hand on the final drive.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T04:34:01+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/landon-dickerson-nick-sirianni-apologized-to-zach-ertz-and-the-team-on-monday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/landon-dickerson-nick-sirianni-apologized-to-zach-ertz-and-the-team-on-monday",
+      "title": "Landon Dickerson: Nick Sirianni apologized to Zach Ertz and the team on Monday",
+      "body_text": "An inconsequential Christmas Eve game in Philly had an unexpected consequence for Eagles coach Nick Sirianni.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T04:15:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Landon Dickerson",
+        "Nick Sirianni",
+        "Zach Ertz",
+        "Christmas Eve"
+      ],
+      "resolved_player_ids": [
+        "00-0037002",
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-convert-jahmyr-gibbs-fumble-into-isaiah-likely-td",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-convert-jahmyr-gibbs-fumble-into-isaiah-likely-td",
+      "title": "Giants convert Jahmyr Gibbs' fumble into an Isaiah Likely TD",
+      "body_text": "The Giants had only 25 yards in the third quarter.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T03:43:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Isaiah Likely",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0037838"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-transported-to-hospital-for-evaluation-of-back-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-transported-to-hospital-for-evaluation-of-back-injury",
+      "title": "Lions DB Brian Branch transported to hospital for evaluation of back injury",
+      "body_text": "Branch was injured on the final play of the first half on a hit on Giants quarterback J.J. McCarthy.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T03:35:12+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brian Branch"
+      ],
+      "resolved_player_ids": [
+        "00-0039141"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-questionable-to-return-j-j-mccarthy-cleared",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-questionable-to-return-j-j-mccarthy-cleared",
+      "title": "Lions DB Brian Branch questionable to return; J.J. McCarthy cleared",
+      "body_text": "Lions defensive back Brian Branch is questionable to return to the second half.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T03:12:05+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brian Branch"
+      ],
+      "resolved_player_ids": [
+        "00-0039141"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime",
+      "title": "Monday Night Football: Jahmyr Gibbs, Lions lead Giants 14-0 at halftime",
+      "body_text": "Gibbs has 57 yards and two touchdowns on 14 touches.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T02:51:52+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+      "title": "Jesse Minter confirms Lamar Jackson will not return this season",
+      "body_text": "Lamar Jackson has played only five games this season.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T02:29:38+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jesse Minter",
+        "Lamar Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-an-early-7-0-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-gives-lions-an-early-7-0-lead",
+      "title": "Jahmyr Gibbs gives Lions an early 7-0 lead",
+      "body_text": "The Lions have a touchdown and a 7-0 lead over the Giants thanks to guess who.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T02:12:31+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-nate-wiggins-keyon-martin-are-full-participants-on-ravens-estimated-injury-report",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cbs-nate-wiggins-keyon-martin-are-full-participants-on-ravens-estimated-injury-report",
+      "title": "CBs Nate Wiggins, Keyon Martin are full participants on Ravens' estimated injury report",
+      "body_text": "The Ravens will play the Bengals on Thursday, and they thus were required to release an estimated injury report.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T02:01:14+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Nate Wiggins",
+        "Keyon Martin",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0039232",
+        "00-0040636"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-geno-smith-has-a-low-grade-mcl-sprain-not-ruled-out-for-sunday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-geno-smith-has-a-low-grade-mcl-sprain-not-ruled-out-for-sunday",
+      "title": "Report: Geno Smith has a low-grade MCL sprain, not ruled out for Sunday",
+      "body_text": "Jets quarterback Geno Smith underwent an MRI on his injured left knee Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T01:41:59+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Geno Smith",
+        "Sunday Jets"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-chase-brown-listed-as-full-participants",
+      "title": "Joe Burrow, Chase Brown listed as full participants",
+      "body_text": "The Bengals did not practice Monday, but they were required to issue an estimated injury report ahead of Thursday's game against the Ravens.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T01:31:18+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Joe Burrow",
+        "Chase Brown",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0036442",
+        "00-0038597"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-wr-amon-ra-st-brown-giants-olb-von-miller-are-active",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-wr-amon-ra-st-brown-giants-olb-von-miller-are-active",
+      "title": "Monday Night Football: Lions WR Amon-Ra St. Brown, Giants OLB Von Miller are active",
+      "body_text": "The Lions will have wide receiver Amon-Ra St.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T00:07:05+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Monday Night",
+        "Von Miller",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0027940"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-speculation-about-his-future-its-real-it-is-what-it-is",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-speculation-about-his-future-its-real-it-is-what-it-is",
+      "title": "Brian Schottenheimer on speculation about his future: It's real; it is what it is",
+      "body_text": "Cowboys owner Jerry Jones alluded to big offseason changes following Sunday's 3024 loss to the Jaguars.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-28T23:42:57+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Brian Schottenheimer",
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-unlikely-to-be-suspended-for-injuring-kyle-monangais-knee",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-unlikely-to-be-suspended-for-injuring-kyle-monangais-knee",
+      "title": "Zaire Franklin unlikely to be suspended for injuring Kyle Monangai's knee",
+      "body_text": "Packers linebacker Zaire Franklin is unlikely to be suspended for injuring the knee of Bears running back Kyle Monangai.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-28T23:20:47+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
+      "title": "Raiders lose center Tyler Linderbaum for season with bicep injury",
+      "body_text": "Raiders center Tyler Linderbaum will miss the rest of the season after injuring his bicep on Sunday against the Titans.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-28T20:12:27+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Tyler Linderbaum"
+      ],
+      "resolved_player_ids": [
+        "00-0037825"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
+      "title": "Mike Vrabel on Patriots' effort at Jets: \"We played like dog sh-t\"",
+      "body_text": "Lost in the conversation regarding whether and when Patriots quarterback Drake Maye will return to the lineup is the question of what in the hell happened to the Patriots against the Jets.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-28T22:51:49+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Mike Vrabel",
+        "Drake Maye"
+      ],
+      "resolved_player_ids": [
+        "00-0016960",
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
+      "title": "Cowboys TE Luke Schoonmaker has high-ankle sprain",
+      "body_text": "Cowboys tight end Luke Schoonmaker's season, and likely his career in Dallas, is finished.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-28T22:42:50+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Luke Schoonmaker"
+      ],
+      "resolved_player_ids": [
+        "00-0038547"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-file-appeal-with-ohio-supreme-court-of-order-that-blocks-600-million-in-stadium-funding",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-file-appeal-with-ohio-supreme-court-of-order-that-blocks-600-million-in-stadium-funding",
+      "title": "Browns file appeal with Ohio Supreme Court of order that blocks $600 million in stadium funding",
+      "body_text": "The Browns' lawyers spent a large chunk of the holiday weekend churning out billable hours.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-28T22:20:00+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Ohio Supreme",
+        "The Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
+      "title": "Malik Willis to have core muscle surgery, will miss the rest of the season",
+      "body_text": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-28T22:08:39+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Malik Willis"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-would-be-kind-of-shocking-to-me-if-zaire-franklin-were-suspended",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-would-be-kind-of-shocking-to-me-if-zaire-franklin-were-suspended",
+      "title": "Matt LaFleur: Would be \"kind of shocking to me\" if Zaire Franklin were suspended",
+      "body_text": "Packers head coach Matt LaFleur told reporters on Monday that he’s not expecting linebacker Zaire Franklin to be suspended after last Friday’s incident with Bears running back Kyle Monangai.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-28T21:56:20+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+      "title": "Carson Beck will start at QB for Cardinals in Week 17",
+      "body_text": "Carson Beck will remain the Cardinals' quarterback in Week 17.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-28T21:54:33+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Carson Beck"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-on-pat-bryant-ii-replay-blunder-nfl-has-all-those-angles",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-on-pat-bryant-ii-replay-blunder-nfl-has-all-those-angles",
+      "title": "Sean Payton on Pat Bryant II replay blunder: NFL has \"all those angles\"",
+      "body_text": "Friday's mistake will likely delay the league's embrace of transparency in the replay process.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-28T21:46:11+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Sean Payton",
+        "Pat Bryant II"
+      ],
+      "resolved_player_ids": [
+        "00-0040134"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-sign-te-zach-davidson-to-active-roster",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-sign-te-zach-davidson-to-active-roster",
+      "title": "Bills sign TE Zach Davidson to active roster",
+      "body_text": "The Bills are signing tight end Zach Davidson to the active roster, the team announced Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-28T21:42:21+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Zach Davidson",
+        "The Bills"
+      ],
+      "resolved_player_ids": [
+        "00-0036640"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
+      "title": "Ravens activate CB Bilhal Kone from injured reserve",
+      "body_text": "The Ravens announced a few roster moves on Monday afternoon.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-28T21:37:06+00:00",
+      "source": "rss_pro_football_talk",
+      "candidate_names": [
+        "Bilhal Kone",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0040073"
+      ],
+      "team_hint": "BAL"
+    }
+  ]
+}

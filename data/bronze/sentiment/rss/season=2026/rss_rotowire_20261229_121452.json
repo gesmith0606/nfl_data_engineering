@@ -1,0 +1,88 @@
+{
+  "fetch_run_id": "3969cdec-66cb-44fa-81fa-551e68686a36",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-29T12:14:52.277297+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655831",
+      "url": "https://www.rotowire.com//football/player/sam-laporta-17033",
+      "title": "Sam LaPorta: Three catches in Week 16 win",
+      "body_text": "LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-28T09:35:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655830",
+      "url": "https://www.rotowire.com//football/player/tyrone-tracy-17967",
+      "title": "Tyrone Tracy: Outpaces Skattebo in loss",
+      "body_text": "Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-28T09:31:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Tyrone Tracy",
+        "Outpaces Skattebo",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0039384"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655828",
+      "url": "https://www.rotowire.com//football/player/cam-skattebo-18514",
+      "title": "Cam Skattebo: Minimal role in loss",
+      "body_text": "Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-28T09:27:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655825",
+      "url": "https://www.rotowire.com//football/player/jameis-winston-10037",
+      "title": "Jameis Winston: Fills in late for McCarthy",
+      "body_text": "Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-28T09:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jameis Winston"
+      ],
+      "resolved_player_ids": [
+        "00-0031503"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655826",
+      "url": "https://www.rotowire.com//football/player/malik-nabers-17704",
+      "title": "Malik Nabers: Frustrating night in loss",
+      "body_text": "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-28T09:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Malik Nabers"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "DET"
+    }
+  ]
+}
