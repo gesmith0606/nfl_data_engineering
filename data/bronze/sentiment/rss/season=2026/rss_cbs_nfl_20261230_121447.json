@@ -1,0 +1,586 @@
+{
+  "fetch_run_id": "c13336c9-4449-4911-8e10-c783622fde13",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-30T12:14:47.171347+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "fb1053df-7317-4cf4-8c57-92ca1b2cc56f",
+      "url": "https://www.cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade/",
+      "title": "Top 10 NFL storylines of 2026: Aaron Rodgers-Steelers fallout, A.J. Brown trade, plus surprising MVP race",
+      "body_text": "Another year of football brought us tons to talk about -- both on and off the field",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-30T12:00:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ec42eb40-c923-408c-9d11-d3095fa4c7b8",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders",
+      "body_text": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-30T11:00:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Commanders Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4c31535e-5a3e-4948-8057-4a098b615f52",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026/",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-30T00:43:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "be759b96-ea3e-4e37-9ce7-fe66463f2adf",
+      "url": "https://www.cbssports.com/nfl/news/could-jaxson-dart-return-for-giants-due-to-j-j-mccarthys-injury-john-harbaugh-speaks/",
+      "title": "Could Jaxson Dart return this season due to J.J. McCarthy's injury? John Harbaugh addresses QB's future",
+      "body_text": "The team may also look into adding a veteran passer to the mix",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-29T22:18:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Could Jaxson",
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "5a8ed605-b880-4ab1-bfc0-956c1f763d7a",
+      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "body_text": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-29T21:11:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Should Giants",
+        "Aaron Rodgers",
+        "Tua Tagovailoa",
+        "Jameis Winston",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0023459",
+        "00-0036212",
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "dfb0086a-7a58-400c-9442-1ecc51aa364e",
+      "url": "https://www.cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys/",
+      "title": "Giants' JJ McCarthy suffers fractured thumb, will be out a few weeks, Jameis Winston to start vs. Cowboys",
+      "body_text": "The Giants will turn to Winston against the Cowboys after McCarthy fractured his thumb in Monday night's loss to the Lions",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T21:01:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jameis Winston",
+        "Cowboys The"
+      ],
+      "resolved_player_ids": [
+        "00-0031503"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "fcc9e71d-2db7-4b58-9d13-b1e5bc9cfcad",
+      "url": "https://www.cbssports.com/nfl/news/cardinals-fire-gm-monti-ossenfort-2026/",
+      "title": "Cardinals fire GM Monti Ossenfort after four seasons as Arizona prepares for major offseason overhaul",
+      "body_text": "Arizona went 19-47 during Ossenfort's tenure and now faces a pivotal offseason that could reshape the franchise from the front office to the quarterback position",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T20:05:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monti Ossenfort"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "105912c3-8d23-4382-b0ec-8e7963e17515",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
+      "title": "NFL playoff picture: Packers or Rams could steal an NFC wild card spot under one of these two scenarios",
+      "body_text": "Green Bay and Los Angeles are still mathematically alive in the NFC playoff race, but there's no scenario in which both teams make the postseason",
+      "author": "John Breech",
+      "published_at": "2026-12-29T18:16:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Green Bay",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "93275f35-d4da-4061-81d0-b781406b2011",
+      "url": "https://www.cbssports.com/nfl/news/eli-manning-misses-cut-hall-of-fame-finalist-ben-roethlisberger-bill-belichick/",
+      "title": "Eli Manning misses cut as Hall of Fame finalist; Ben Roethlisberger, Bill Belichick one step closer",
+      "body_text": "The two-time Super Bowl MVP fell short for a third straight year, while Adrian Peterson, Rob Gronkowski and Jason Witten advanced to the final round of voting",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-29T18:33:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Eli Manning",
+        "Ben Roethlisberger",
+        "Bill Belichick",
+        "Super Bowl",
+        "Adrian Peterson",
+        "Rob Gronkowski",
+        "Jason Witten"
+      ],
+      "resolved_player_ids": [
+        "00-0022803",
+        "00-0022924",
+        "00-0025394",
+        "00-0027656",
+        "00-0022127"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "51ce516f-a812-4779-a952-57108870061c",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-17/",
+      "title": "Here are all 28 NFL playoff clinching scenarios for Week 17: Seven teams can punch their postseason ticket",
+      "body_text": "All 14 playoff spots could be clinched by the end of Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-29T16:54:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "bcf15dca-bc82-4b93-83ff-e5361b4b74c4",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-and-score-predictions-lions-stun-bears-nfc-north/",
+      "title": "NFL Week 17 picks and score predictions: Lions stun Bears in NFC North title game, Jets shock Vikings",
+      "body_text": "The Lions and Bears battle for the NFC North crown, the Bengals can clinch their division, and several playoff contenders face potential upsets in Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-29T16:15:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Vikings The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "ac663d17-fc74-48e7-a72f-071fc5aa825a",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-jerry-jones-says-there-will-be-some-changes-brian-schottenheimer/",
+      "title": "Jerry Jones says 'There will be some changes' this offseason as Brian Schottenheimer's seat gets hotter",
+      "body_text": "The Cowboys will miss the postseason for the third straight year",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T16:14:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4ce9663a-7bdf-4821-a7c2-7b47203cd210",
+      "url": "https://www.cbssports.com/nfl/news/cam-skattebo-addresses-heated-sideline-exchange-john-harbaugh-giants/",
+      "title": "Cam Skattebo addresses heated sideline exchange with John Harbaugh during Giants' loss to Lions",
+      "body_text": "Skattebo admitted that he was frustrated with his reduced role as New York's NFC East lead shrank to one game",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-29T16:01:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "John Harbaugh",
+        "Lions Skattebo",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0a2f0b30-ef95-4ad9-8ca2-af17db832a39",
+      "url": "https://www.cbssports.com/nfl/news/jahmyr-gibbs-injury-update-lions-hip-nfc-north-2026/",
+      "title": "Jahmyr Gibbs injury update: Lions star dealing with hip issue ahead of NFC North clash with Bears",
+      "body_text": "Gibbs suffered a hip injury during Detroit's Monday night win over New York but remains optimistic about playing against Chicago",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-29T15:35:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Bears Gibbs",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "0369b0ff-63f0-4ae8-9320-6152be109e3d",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "body_text": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-29T15:26:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "5ffa43fb-ccb5-48b5-887f-6ee9f1143def",
+      "url": "https://www.cbssports.com/nfl/news/vikings-kevin-oconnell-problem-kirk-cousins-trade-nfl-playoffs-2026/",
+      "title": "Vikings have a Kevin O'Connell problem, and Kirk Cousins' struggles are only making it worse",
+      "body_text": "Kirk Cousins' struggles are only part of the problem in Minnesota, where Kevin O'Connell's stubborn offensive approach is wasting an elite defense",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-29T14:17:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "8d585082-6584-4b67-905f-064675acc8d2",
+      "url": "https://www.cbssports.com/nfl/news/lions-wr-isaac-teslaa-benched-violating-team-rules-dan-campbell/",
+      "title": "Lions WR Isaac TeSlaa benched for 'Monday Night Football' for violating team rules, per Dan Campbell",
+      "body_text": "TeSlaa was a healthy scratch against New York despite not appearing on the injury report, and Campbell explained the decision after Detroit's win",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-29T14:10:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Dan Campbell",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e7f0c835-23aa-4127-bdfe-fbad3d7e7af5",
+      "url": "https://www.cbssports.com/nfl/news/lions-bears-nfc-north-title-college-football-coaching-hires-nfl-mock-draft/",
+      "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+      "body_text": "Plus, USC five-star freshman Luke Wafle is expected to enter the transfer portal",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-29T13:50:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Luke Wafle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c8670302-b570-4573-bd43-9fd700010f5d",
+      "url": "https://www.cbssports.com/nfl/news/nfl-coach-hot-seat-rankings-mike-mccarthy-steelers-2026/",
+      "title": "NFL coaches on the hot seat, ranked: Mike McCarthy, Steelers face critical final stretch",
+      "body_text": "Aaron Glenn bought himself breathing room in New York, but several high-profile coaches face uncertain futures as playoff expectations clash with disappointing seasons",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-29T15:53:27+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "dcd87f57-af0d-4695-8a4b-4161bbd85208",
+      "url": "https://www.cbssports.com/nfl/news/nfl-joe-burrow-video-american-flag-bengals-colts-2026/",
+      "title": "NFL nightmare fuel: Video shows Joe Burrow getting stuck under gigantic American flag before facing Colts",
+      "body_text": "The Bengals quarterback spent more than 90 seconds trapped beneath a massive American flag before escaping and throwing four touchdowns",
+      "author": "John Breech",
+      "published_at": "2026-12-29T13:04:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Colts The"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "a1f224b7-db8c-47db-b097-c7b5ed5445c2",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-2026-wild-card-race-chiefs-steelers-patriots-browns-fight-for-final-spots/",
+      "title": "AFC playoff picture, wild-card race: Chiefs surge as Steelers, Patriots and Browns fight for final spots",
+      "body_text": "Kansas City has taken control of its postseason destiny, but Pittsburgh, New England and Cleveland remain locked in a tightly contested AFC wild-card race",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-29T12:41:34+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "New England"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "96020672-f625-4e26-8d60-282f7aba9ad0",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-week-16-49ers-injury-worry-afc-race-heats-up/",
+      "title": "Six lessons learned in Week 16: 49ers' familiar injury worries reemerge, under-the-radar AFC race heats up",
+      "body_text": "San Francisco needs Mike Evans back to keep this offense humming ahead of the playoffs",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T12:37:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "San Francisco",
+        "Mike Evans"
+      ],
+      "resolved_player_ids": [
+        "00-0031408"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "16a10e63-0044-491b-b3f5-887d3b690d8a",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/",
+      "title": "Prisco's NFL Week 17 Power Rankings: Seahawks surge back, but can they challenge the 49ers?",
+      "body_text": "From first to worst, Pete Prisco ranks every NFL team after a busy Week 16 of action and major changes in the playoff picture for both the NFC and AFC",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-29T17:53:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Pete Prisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "2e814e6e-e9ff-4c59-b217-4d54ca92c11e",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+      "title": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
+      "body_text": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+      "author": "John Breech",
+      "published_at": "2026-12-29T04:50:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "c9e860ca-55b0-4a38-9d09-142fedcb4197",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+      "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+      "body_text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-29T04:38:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "a53914a6-17a7-4182-9109-04578006a46e",
+      "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
+      "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
+      "body_text": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-29T00:28:49+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Top Week",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "66e70c95-8b6a-4073-be24-37250381d635",
+      "url": "https://www.cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf/",
+      "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
+      "body_text": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-29T00:17:02+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can New",
+        "Detroit Detroit",
+        "New York",
+        "Ford Field"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "16dca02c-1621-423e-a8c3-2df79a1afa70",
+      "url": "https://www.cbssports.com/nfl/news/ravens-shut-down-lamar-jackson-for-season-qb-2026/",
+      "title": "Ravens shut down Lamar Jackson for season as QB faces uncertain future in Baltimore",
+      "body_text": "With Jackson sidelined for the remainder of the season, the Ravens must navigate a pivotal offseason complicated by his massive salary cap hit and growing trade speculation",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-29T00:16:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Lamar Jackson",
+        "Baltimore With"
+      ],
+      "resolved_player_ids": [
+        "00-0034796"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "45aedfa0-a74c-476a-8a4b-c309eaf0a688",
+      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "title": "Jets QB Geno Smith suffers MCL sprain in win over Patriots, Week 17 status uncertain, per report",
+      "body_text": "The Jets' only other quarterback, rookie Cade Klubnik, finished the game",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-29T00:17:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Geno Smith",
+        "The Jets",
+        "Cade Klubnik"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "f4021ed5-e9b1-4516-b101-829d4cbfefbf",
+      "url": "https://www.cbssports.com/betting/news/giants-lions-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "title": "Giants vs. Lions prediction, odds, betting preview, start time: Monday Night Football picks, best bets",
+      "body_text": "Best bets and betting preview for Lions vs. Giants on Monday Night Football",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-29T00:05:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "f5e3431f-5e91-44c8-a017-b2a373bc54d9",
+      "url": "https://www.cbssports.com/betting/news/lions-vs-giants-odds-picks-player-props-experts-nfl-week-16-best-bets-for-monday-night-football-battle/",
+      "title": "Lions vs. Giants odds, NFL Week 16 picks, player props: Expert's best bets for Monday Night Football matchup",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football as the Lions host the Giants",
+      "author": "Will Brinson",
+      "published_at": "2026-12-28T23:50:23+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "58650e51-7b2a-4846-9b13-e916549fcaf8",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
+      "title": "Dolphins' Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick",
+      "body_text": "Willis struggled in 2026 while battling his core muscle injury and a lack of talent around him in Miami",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-28T22:59:26+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Malik Willis"
+      ],
+      "resolved_player_ids": [
+        "00-0038128"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "66a8e972-3e74-4498-ae7a-8020ee20b747",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-playing-status-injury-update-lions-vs-giants-mnf/",
+      "title": "Is Amon-Ra St. Brown playing in Lions-Giants on 'MNF?' Latest updates on star wide receiver",
+      "body_text": "St. Brown is dealing with a broken rib suffered last week",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T21:30:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Is Amon"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "5e05298f-c3c8-49da-ba24-a2e752105a3d",
+      "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
+      "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+      "body_text": "The Cowboys might have to pull off some salary cap gymnastics to bring Pickens back on a multi-year deal",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-28T20:33:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "How Cowboys",
+        "George Pickens",
+        "Jerry Jones",
+        "Dak Prescott",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0037247",
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c303c0b4-994c-4697-9dc4-0b0dd642fa8d",
+      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+      "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+      "body_text": "Adams (hamstring) has not played since Week 6",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-28T20:02:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Davante Adams",
+        "Buccaneers Adams"
+      ],
+      "resolved_player_ids": [
+        "00-0031381"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "1de5bde5-41be-443e-8c01-00d486d9c7be",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-giants-vs-lions-on-mnf-cavaliers-vs-celtics-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Giants vs. Lions on MNF, Cavaliers vs. Celtics and more",
+      "body_text": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Scott Erskine",
+      "published_at": "2026-12-28T19:59:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    }
+  ]
+}

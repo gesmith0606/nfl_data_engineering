@@ -1,0 +1,96 @@
+{
+  "fetch_run_id": "c13336c9-4449-4911-8e10-c783622fde13",
+  "source": "rss_rotowire",
+  "fetched_at": "2026-12-30T12:14:47.309817+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655903",
+      "url": "https://www.rotowire.com//football/player/brian-thomas-17716",
+      "title": "Brian Thomas: Estimated as DNP in walkthrough",
+      "body_text": "Thomas (hamstring) was deemed a non-participant in Tuesday's practice walkthrough.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-29T04:42:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Brian Thomas"
+      ],
+      "resolved_player_ids": [
+        "00-0039893"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655886",
+      "url": "https://www.rotowire.com//football/player/stefon-diggs-10133",
+      "title": "Stefon Diggs: Dealing with illness",
+      "body_text": "Diggs (illness) was listed as a non-participant on Tuesday's injury report.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-29T03:19:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Stefon Diggs"
+      ],
+      "resolved_player_ids": [
+        "00-0031588"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655873",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "title": "Samaje Perine: Remains limited Tuesday",
+      "body_text": "Perine (knee) was listed as a limited participant in Tuesday's practice.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-29T02:21:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Samaje Perine",
+        "Tuesday Perine"
+      ],
+      "resolved_player_ids": [
+        "00-0033526"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655864",
+      "url": "https://www.rotowire.com//football/player/kyle-monangai-18520",
+      "title": "Kyle Monangai: Set to miss time",
+      "body_text": "Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) \"will miss some time\" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-29T01:37:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Kyle Monangai",
+        "Ben Johnson",
+        "Chris Emma",
+        "The Score"
+      ],
+      "resolved_player_ids": [
+        "00-0040236",
+        "00-0034557"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl655862",
+      "url": "https://www.rotowire.com//football/player/jameis-winston-10037",
+      "title": "Jameis Winston: Confirmed as Week 17 starter",
+      "body_text": "Giants head coach John Harbaugh confirmed that Winston will start Sunday's game against the Cowboys after J.J. McCarthy sustained a right thumb fracture in Monday's 17-10 loss to the Lions.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-29T01:22:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jameis Winston",
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [
+        "00-0031503"
+      ],
+      "team_hint": "DAL"
+    }
+  ]
+}

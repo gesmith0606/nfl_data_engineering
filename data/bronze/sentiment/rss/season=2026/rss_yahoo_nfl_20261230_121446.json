@@ -1,0 +1,815 @@
+{
+  "fetch_run_id": "c13336c9-4449-4911-8e10-c783622fde13",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-30T12:14:46.606074+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "0bbf4d8a-764f-3e2f-91e2-886e90aa6287",
+      "url": "https://sports.yahoo.com/nfl/articles/top-quarterbacks-2027-nfl-free-120000407.html",
+      "title": "Here are the top quarterbacks in 2027 NFL free agency",
+      "body_text": "Here’s a look at the free agent rankings from the quarterback position heading into the 2027 offseason",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "11cf309b-56ca-35da-ba32-35956200be8f",
+      "url": "https://sports.yahoo.com/nfl/articles/inside-commanders-run-blocking-changes-120000135.html",
+      "title": "Inside the Commanders run-blocking changes that could be key to winning the NFC East",
+      "body_text": "Commanders offensive coordinator David Blough instituted some run-blocking changes that have helped Washington win games",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "East Commanders",
+        "David Blough"
+      ],
+      "resolved_player_ids": [
+        "00-0035040"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "1c867e1e-3007-34e6-8f8d-8fb361af5648",
+      "url": "https://sports.yahoo.com/nfl/articles/survey-lions-beat-bears-week-120000016.html",
+      "title": "Survey: Will the Lions beat the Bears in Week 17?",
+      "body_text": "Looking at predictions and confidence from Detroit Lions fans for Lions vs. Bears in Week 17.",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "405e204e-54c4-35f4-9c6b-d38be18f1fc4",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-reacts-survey-jacksonville-ot-120000468.html",
+      "title": "Jaguars Reacts Survey: Is Jacksonville an OT away from being Super Bowl favorites?",
+      "body_text": "Nov 29, 2026; Jacksonville, Florida, USA; Jacksonville Jaguars head coach Liam Coen and Jacksonville Jaguars quarterback Trevor Lawrence (16) discuss a play during the second quarter against the Tennessee Titans at EverBank Stadium. Mandatory Credit: Nathan Ray Seebeck-Imagn Images | IMAGN IMAGES via Reuters Connect SB Nation Reacts, a survey of fans across the NFL.",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaguars Reacts",
+        "Is Jacksonville",
+        "Super Bowl",
+        "Jacksonville Jaguars",
+        "Liam Coen",
+        "Trevor Lawrence",
+        "Tennessee Titans",
+        "Mandatory Credit",
+        "Nathan Ray",
+        "Imagn Images",
+        "Reuters Connect",
+        "Nation Reacts"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "77d571a9-67e9-369a-830b-9877c926d70a",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-steelers-come-120000650.html",
+      "title": "Tennessee Titans news: Steelers come to town for crucial Week 17 game",
+      "body_text": "The Tennessee Titans are playing against the Pittsburgh Steelers in Week 17.",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "The Tennessee",
+        "Pittsburgh Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "7862fd44-f60d-3eea-b0ba-c475be5eafed",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-jerry-jones-gives-120000725.html",
+      "title": "Cowboys news: Jerry Jones gives fans something to look forward to",
+      "body_text": "Here is today’s Dallas Cowboys news",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "aac96ab1-7954-3c88-88e4-c0c1d068d628",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-secret-superstars-3-underrated-120000960.html",
+      "title": "NFL Secret Superstars: 3 underrated standouts from the AFC in Week 16",
+      "body_text": "Bengals backup Samaje Perine ran for a career-high 137 yards, Dolphins rookie Caleb Douglas made franchise history, and Chiefs cornerback Nohl Williams prevented at least two touchdowns.",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Secret Superstars",
+        "Samaje Perine",
+        "Caleb Douglas",
+        "Nohl Williams"
+      ],
+      "resolved_player_ids": [
+        "00-0033526",
+        "00-0040670"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "bbad72d1-711e-3ab4-bf9b-d67c0728e91e",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-vikings-present-120000078.html",
+      "title": "New York Jets News: Vikings Present Great Opportunity for Upset",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Vikings Present",
+        "Great Opportunity",
+        "Upset Your"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "db7a52bd-dce6-3bfc-ab16-29eaa2bfc09e",
+      "url": "https://sports.yahoo.com/nfl/articles/examining-roster-ties-between-patriots-120000014.html",
+      "title": "Examining the roster ties between Patriots, Broncos ahead of Week 17",
+      "body_text": "The former Patriots and former Broncos in the fold for Sunday night.",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e5654307-2c10-3f5a-b306-6ceb235f3b30",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-secret-superstars-2026-3-120000072.html",
+      "title": "NFL Secret Superstars 2026: 3 surprise standouts in the NFC in Week 16",
+      "body_text": "Spencer Rattler torched his hometown Cardinals, Sean Tucker carried the Buccaneers' run game, and Brevyn Spann-Ford had a career night for the Cowboys",
+      "author": "",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Secret Superstars",
+        "Spencer Rattler",
+        "Sean Tucker",
+        "Brevyn Spann"
+      ],
+      "resolved_player_ids": [
+        "00-0039376",
+        "00-0038951"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "af19b63f-7b21-3b7c-b9c5-e64b05aa3fb3",
+      "url": "https://sports.yahoo.com/nfl/articles/one-day-later-john-harbaugh-113442003.html",
+      "title": "One day later, John Harbaugh denied cutting Cam Skattebo's carries over sideline incident",
+      "body_text": "Immediately after Monday night's loss to the Lions, Giants coach John Harbaugh said the limited workload of running back Cam Skattebo was the result of the game circumstances.",
+      "author": "",
+      "published_at": "2026-12-30T11:34:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "db5def9d-ddb8-372b-a80b-00793c94c134",
+      "url": "https://sports.yahoo.com/nfl/articles/3-reasons-bengals-beat-ravens-113000204.html",
+      "title": "3 Reasons the Bengals will beat the Ravens on TNF, and 3 reasons they won’t",
+      "body_text": "Will the Bengals take care of business?",
+      "author": "",
+      "published_at": "2026-12-30T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "b7987a2b-09fd-3774-9447-81a8ee4a0b92",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-pro-bowl-shakeup-rosters-110711138.html",
+      "title": "NFL Pro Bowl shakeup: When are rosters revealed, when is the game, how does voting work?",
+      "body_text": "Who made the cut for the 2027 Pro Bowl? The NFL reveals its selections at 10 p.m. ET. Here's how the revamped honor works.",
+      "author": "",
+      "published_at": "2026-12-30T11:07:11+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "3f5fab93-c61e-3bfd-bbf6-780883815436",
+      "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-sees-110528710.html",
+      "title": "2027 NFL mock draft sees 4 QBs go in top 8, Browns land potential steal",
+      "body_text": "The Dolphins have all but secured the No. 1 pick in the 2027 NFL Draft. Will they take Drew Mestemaker? Here's USA TODAY Sports' latest mock draft.",
+      "author": "",
+      "published_at": "2026-12-30T11:05:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Dolphins",
+        "Drew Mestemaker"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "37e818f7-edcb-3827-9538-91a3ebc69c19",
+      "url": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-most-tds-ever-110135145.html",
+      "title": "Jahmyr Gibbs has the most TDs ever in a player's first 70 games. He has played 63 games.",
+      "body_text": "Gibbs is scoring touchdowns at a pace never before seen in NFL history.",
+      "author": "",
+      "published_at": "2026-12-30T11:01:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "02115959-4302-351c-a674-923c76d59c49",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-news-j-j-mccarthy-110000545.html",
+      "title": "Giants news: J.J. McCarthy, Jaxson Dart injury updates, more",
+      "body_text": "New York Giants headlines for Wednesday.",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxson Dart",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040691"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "0ce83b63-a6e9-3dce-ac3d-8f93d7687da3",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-turning-page-110000883.html",
+      "title": "Cleveland Browns news: Turning the page to the Colts",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 30 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Colts The",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "342b8e6d-8f3a-3a10-81a7-b8cb9d85ce5c",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-bears-detroit-lions-110000612.html",
+      "title": "The Bear’s Den: Bears and Detroit Lions injury concerns dominate headlines",
+      "body_text": "Every NFL team is fighting through injuries, how the Bears and Lions deal with them is key to this weekend’s game",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "44ed1f73-e4d1-3abd-9807-821b914ed2a1",
+      "url": "https://sports.yahoo.com/nfl/articles/cardinals-special-teams-2026-pro-110000185.html",
+      "title": "Cardinals special teams 2026: Pro Bowl worthy?",
+      "body_text": "Not many roster members will be recognized with this achievement",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "5502af64-cb24-3e65-9fc8-8b50510b91fc",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-news-chris-roland-wallace-110000956.html",
+      "title": "Chiefs News: Chris Roland-Wallace should be extended this offseason",
+      "body_text": "The latest Chiefs news, brought fresh to you every morning!",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chiefs News",
+        "Chris Roland"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "818abfbe-9344-3846-8063-e3ea5bc8175e",
+      "url": "https://sports.yahoo.com/nfl/articles/eli-manning-robbed-110000750.html",
+      "title": "Eli Manning was robbed",
+      "body_text": "The NFL Hall of Fame is shamefully putting in to star players with off the field issues over an upstanding NFL legend",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Eli Manning"
+      ],
+      "resolved_player_ids": [
+        "00-0022803"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "93a64780-5144-3c1d-9645-99d7fbf663f9",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-jersey-combo-ravens-110000577.html",
+      "title": "Bengals News: New jersey combo for Ravens game",
+      "body_text": "Your daily dose of Bengals news.",
+      "author": "",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "20f9c6fa-1e82-3742-82bc-fc75cebbf140",
+      "url": "https://sports.yahoo.com/sports-business/articles/lions-raising-ticket-prices-again-105917680.html",
+      "title": "Lions are raising ticket prices again",
+      "body_text": "Lions fans have grit.",
+      "author": "",
+      "published_at": "2026-12-30T10:59:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0c543769-9a1c-3415-ada7-8bb431de5f55",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-possible-strib-club-100000421.html",
+      "title": "Golden Nuggets: Possible Strib Club reopening today?",
+      "body_text": "Your daily San Francisco 49ers news for Wednesday, December 30th, 2026",
+      "author": "",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Possible Strib",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "680c02f9-29e5-35b6-a89c-25de7a65101f",
+      "url": "https://sports.yahoo.com/nfl/articles/randy-moss-told-al-davis-094323975.html",
+      "title": "Randy Moss: I told Al Davis to draft Calvin Johnson and team us up",
+      "body_text": "Randy Moss and Calvin Johnson may be the two most talented wide receivers ever to play the sport.",
+      "author": "",
+      "published_at": "2026-12-30T09:43:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Randy Moss",
+        "Al Davis",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0011754",
+        "00-0025389"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "7bd99a46-80db-380a-8977-bba5ab3891a7",
+      "url": "https://sports.yahoo.com/nfl/articles/blame-cowboys-disastrous-season-roads-090017999.html",
+      "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+      "body_text": "The franchise known as America’s Team has just five wins and shows few signs of a turnaround. Dak Prescott isn’t the problem, but their chief decision-maker certainly is",
+      "author": "",
+      "published_at": "2026-12-30T09:00:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "0ba4512b-18da-38fd-9c9d-95d3723471c5",
+      "url": "https://sports.yahoo.com/nfl/articles/job-not-finished-jayden-daniels-050000069.html",
+      "title": "The job’s not finished for Jayden Daniels & Commanders – All aTwitter",
+      "body_text": "The Giants travel to Dallas with Jameis Winston at quarterback on Sunday while Washington is at the Jaguars on Saturday",
+      "author": "",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jayden Daniels",
+        "The Giants",
+        "Jameis Winston"
+      ],
+      "resolved_player_ids": [
+        "00-0039910",
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "658f1e35-1851-3811-aafb-c51c9dcd1ebb",
+      "url": "https://sports.yahoo.com/nfl/articles/roger-goodell-enormously-proud-effort-044420835.html",
+      "title": "Roger Goodell ‘enormously proud’ of effort in game between two of NFL’s worst teams",
+      "body_text": "The Dolphins and Chargers have had seasons to forget, but their honest efforts on Sunday drew high praise from Roger Goodell.",
+      "author": "",
+      "published_at": "2026-12-30T04:44:20+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Roger Goodell",
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "e5969873-3421-4568-8cc2-ba908d788222",
+      "url": "https://sports.yahoo.com/article/week-17-fantasy-football-rb-rankings-top-35-041252538.html",
+      "title": "Week 17 fantasy football RB rankings (Top 35)",
+      "body_text": "Josh Norris and Hayden Winks break down Hayden's Week 17 RB rankings.",
+      "author": "Hayden Winks,Josh Norris",
+      "published_at": "2026-12-30T04:12:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Norris",
+        "Hayden Winks"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "40880bef-eb71-3323-be7f-0dfdf9389158",
+      "url": "https://sports.yahoo.com/nfl/articles/adrian-peterson-kevin-williams-list-032951640.html",
+      "title": "Adrian Peterson, Kevin Williams Make List of Pro Football Hall of Fame Finalists",
+      "body_text": "Two well-deserving former Vikings",
+      "author": "",
+      "published_at": "2026-12-30T03:29:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Adrian Peterson",
+        "Kevin Williams",
+        "Make List",
+        "Pro Football",
+        "Fame Finalists"
+      ],
+      "resolved_player_ids": [
+        "00-0025394",
+        "00-0022073"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "052fc1ed-52f8-344e-a5d9-99decc526fa4",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-network-reporter-retracts-portion-032402420.html",
+      "title": "NFL Network reporter retracts portion of George Pickens report",
+      "body_text": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
+      "author": "",
+      "published_at": "2026-12-30T03:24:02+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a0f0c0a9-304f-3308-a1af-0aa6bdf9a379",
+      "url": "https://sports.yahoo.com/nfl/articles/roger-goodell-praises-nfl-teams-030619601.html",
+      "title": "Roger Goodell praises NFL teams amid tanking push by some fans",
+      "body_text": "With speculation that struggling teams might tank for a better draft pick, NFL commissioner Roger Goodell praised teams for competing fiercely in Week 16.",
+      "author": "",
+      "published_at": "2026-12-30T03:06:19+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Roger Goodell"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "9f4d7dcc-b812-3001-8624-384d0adbfdff",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-unpredictability-jameis-winston-back-024815871.html",
+      "title": "Giants get the unpredictability of Jameis Winston back at critical time",
+      "body_text": "“Whatever is required for this team to do what we set out to do from the very beginning of the year,” Winston said. “That time is now.”",
+      "author": "",
+      "published_at": "2026-12-30T02:48:15+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jameis Winston"
+      ],
+      "resolved_player_ids": [
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "5a9211fc-b44e-3936-ab2e-968deb5c89ec",
+      "url": "https://sports.yahoo.com/nfl/articles/week-17-browns-nfl-power-023242292.html",
+      "title": "Week 17 Browns NFL Power Rankings: Cleveland remains stable by virtue of Pittsburgh’s woes, and verge of contention still",
+      "body_text": "The Browns still have a chance at the playoffs, and that is keeping their power ranking stable.",
+      "author": "",
+      "published_at": "2026-12-30T02:32:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "The Browns"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "54dc6595-9f41-3930-ad7b-a459f54240e2",
+      "url": "https://sports.yahoo.com/nfl/articles/stefon-diggs-treylon-burks-listed-023107898.html",
+      "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+      "body_text": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
+      "author": "",
+      "published_at": "2026-12-30T02:31:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Stefon Diggs",
+        "Treylon Burks",
+        "Tuesday The"
+      ],
+      "resolved_player_ids": [
+        "00-0031588",
+        "00-0037742"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "90290aa3-a2b3-3e16-b132-8edde87801d1",
+      "url": "https://sports.yahoo.com/nfl/articles/jonathan-massaquoi-former-falcons-defensive-021932065.html",
+      "title": "Jonathan Massaquoi, former Falcons defensive end and Troy star, dead at 38",
+      "body_text": "No cause of death was provided.",
+      "author": "",
+      "published_at": "2026-12-30T02:19:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jonathan Massaquoi"
+      ],
+      "resolved_player_ids": [
+        "00-0029617"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "ad600ca3-c145-31a4-b290-199fe048938a",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-place-jaylinn-hawkins-season-021621186.html",
+      "title": "Ravens place S Jaylinn Hawkins on season-ending IR; promote DT Rayshaun Benny to active roster",
+      "body_text": "On Tuesday, Baltimore Ravens’ head coach Jesse Minter announced that safety Jaylinn Hawkins will be placed on injured reserve, ending his season with two games remaining. Additionally, Minter said the Ravens will be promoting rookie defensive lineman Rayshaun Benny to the active roster as a practice squad callup. Hawkins suffered a back injury recently that […]",
+      "author": "",
+      "published_at": "2026-12-30T02:16:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaylinn Hawkins",
+        "Rayshaun Benny",
+        "On Tuesday",
+        "Baltimore Ravens",
+        "Jesse Minter"
+      ],
+      "resolved_player_ids": [
+        "00-0036302",
+        "00-0040907"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "0345c9a0-c87d-36f6-a8b1-96492fd3256e",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-defense-sees-rookie-surprise-021539846.html",
+      "title": "Browns defense sees a rookie with surprise snap count, and Jared Verse dominates",
+      "body_text": "Cleveland’s defense tried to keep the team in the game.",
+      "author": "",
+      "published_at": "2026-12-30T02:15:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jared Verse"
+      ],
+      "resolved_player_ids": [
+        "00-0039852"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "253e9e86-ac98-3849-85e0-8ccb9ed5bb19",
+      "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-not-jaguars-injury-020743497.html",
+      "title": "Trevor Lawrence is not on the Jaguars' injury report",
+      "body_text": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
+      "author": "",
+      "published_at": "2026-12-30T02:07:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "e5dea543-8544-3a8e-a81b-7e5c9251f8f4",
+      "url": "https://sports.yahoo.com/nfl/articles/quinshon-judkins-barely-played-against-020339276.html",
+      "title": "Quinshon Judkins barely played against Ravens: More on the Browns’ offense",
+      "body_text": "Quinshon Judkins only had 13 snaps in his return last week.",
+      "author": "",
+      "published_at": "2026-12-30T02:03:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Quinshon Judkins"
+      ],
+      "resolved_player_ids": [
+        "00-0040784"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "4c564aa1-ed85-3dee-b371-9bea54843cfb",
+      "url": "https://sports.yahoo.com/nfl/articles/steelers-reunite-athletic-te-013035779.html",
+      "title": "Steelers reunite with athletic TE",
+      "body_text": "The Steelers shuffle their practice squad ahead of Week 17.",
+      "author": "",
+      "published_at": "2026-12-30T01:30:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Steelers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "c123541a-ad39-36b8-83ac-22ed4fc4bac9",
+      "url": "https://sports.yahoo.com/nfl/articles/pat-freiermuth-sounds-off-steelers-013000177.html",
+      "title": "Pat Freiermuth sounds off on Steelers offensive struggles",
+      "body_text": "Pat Freiermuth is fed up with the Steelers offensive struggles.",
+      "author": "",
+      "published_at": "2026-12-30T01:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pat Freiermuth"
+      ],
+      "resolved_player_ids": [
+        "00-0036894"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "38832a72-5155-3cec-b9f8-2ffb5100244a",
+      "url": "https://sports.yahoo.com/nfl/articles/roger-goodell-applauds-chargers-dolphins-012739842.html",
+      "title": "Roger Goodell applauds Chargers and Dolphins for not tanking",
+      "body_text": "The first rule of Tank Club is you do not talk about Tank Club.",
+      "author": "",
+      "published_at": "2026-12-30T01:27:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Roger Goodell",
+        "Tank Club"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "56e35a5d-15f4-3acd-9b21-a572f28ae987",
+      "url": "https://sports.yahoo.com/nfl/articles/former-colts-great-reggie-wayne-011857319.html",
+      "title": "Former Colts great Reggie Wayne surprisingly snubbed among this year’s Pro Football HoF finalists",
+      "body_text": "It was surprisingly tough Hall of Fame news for former Colts wideout Reggie Wayne.",
+      "author": "",
+      "published_at": "2026-12-30T01:18:57+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Former Colts",
+        "Reggie Wayne",
+        "Pro Football"
+      ],
+      "resolved_player_ids": [
+        "00-0020498"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "998c2790-0aba-3f38-b232-cac83f45a34c",
+      "url": "https://sports.yahoo.com/nfl/articles/former-nfl-linebacker-jonathan-massaquoi-011842972.html",
+      "title": "Former NFL linebacker Jonathan Massaquoi dies at 38",
+      "body_text": "The Falcons announced that former NFL linebacker Jonathan Massaquoi died at age of 38. Atlanta selected the former Troy star in the 2012 NFL Draft.",
+      "author": "",
+      "published_at": "2026-12-30T01:18:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jonathan Massaquoi",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0029617"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "9519ca8f-18af-4866-a579-559d8374a2e4",
+      "url": "https://sports.yahoo.com/nfl/article/as-jerry-jones-details-painful-reality-who-might-cowboys-explore-to-succeed-brian-schottenheimer-011429012.html",
+      "title": "As Jerry Jones details 'painful' reality, who might Cowboys explore to succeed Brian Schottenheimer?",
+      "body_text": "In Dallas, two top issues are hindering a return to the playoffs and the snapping of a 30-year conference championship appearance drought.",
+      "author": "Jori Epstein",
+      "published_at": "2026-12-30T01:14:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "As Jerry",
+        "Brian Schottenheimer",
+        "In Dallas"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5f62b097-d6fc-3d2f-8c59-b0a52a1537e6",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-power-rankings-version-pats-010129902.html",
+      "title": "Patriots Power Rankings: Which version of the Pats shows up in Week 17?",
+      "body_text": "Check out where the experts ranked the Patriots heading into Week 17",
+      "author": "",
+      "published_at": "2026-12-30T01:01:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patriots Power"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "0c249879-c245-36a0-ae70-99b941c3d27d",
+      "url": "https://sports.yahoo.com/nfl/articles/miami-dolphins-discussion-week-17-010000877.html",
+      "title": "Miami Dolphins Discussion: Week 17 Game Vs Buffalo Bills Predictions Edition",
+      "body_text": "We ask our fellow Phins fans for their takes & prediction on the away game this coming Sunday against the Buffalo Bills.",
+      "author": "",
+      "published_at": "2026-12-30T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Miami Dolphins",
+        "Vs Buffalo",
+        "Bills Predictions",
+        "Buffalo Bills"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "10f8c8af-fb52-3700-a276-63afff2965b8",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-rookie-report-caleb-downs-010000552.html",
+      "title": "Cowboys rookie report: Caleb Downs delivers a takeaway against Jacksonville",
+      "body_text": "Here is this week’s rookie report",
+      "author": "",
+      "published_at": "2026-12-30T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Downs",
+        "Jacksonville Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "ebcc8c61-834e-33dd-bf81-07c61ef719e4",
+      "url": "https://sports.yahoo.com/sports-business/articles/no-audience-numbers-emerged-week-005522412.html",
+      "title": "No audience numbers have emerged for Week 16",
+      "body_text": "Much was made about the NFL's first ever five-day stretch of football — Thursday through Monday, with eight standalone games and 49ers-Chiefs leading the 4:25 p.m.",
+      "author": "",
+      "published_at": "2026-12-30T00:55:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    }
+  ]
+}

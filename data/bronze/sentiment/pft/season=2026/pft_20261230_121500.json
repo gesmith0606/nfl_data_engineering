@@ -1,0 +1,597 @@
+{
+  "fetch_run_id": "3d67dc58-9a60-45cf-b52d-8badf8e3bf12",
+  "source": "pft",
+  "fetched_at": "2026-12-30T12:15:00.120318+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-day-later-john-harbaugh-denied-cutting-cam-skattebos-carries-over-sideline-incident",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-day-later-john-harbaugh-denied-cutting-cam-skattebos-carries-over-sideline-incident",
+      "permalink": "",
+      "title": "One day later, John Harbaugh denied cutting Cam Skattebo's carries over sideline incident",
+      "body_text": "Immediately after Monday night's loss to the Lions, Giants coach John Harbaugh said the limited workload of running back Cam Skattebo was the result of the game circumstances.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-30T11:34:42+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "John Harbaugh",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-has-the-most-tds-ever-in-a-players-first-70-games-he-has-played-63-games",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-has-the-most-tds-ever-in-a-players-first-70-games-he-has-played-63-games",
+      "permalink": "",
+      "title": "Jahmyr Gibbs has the most TDs ever in a player's first 70 games. He has played 63 games.",
+      "body_text": "Gibbs is scoring touchdowns at a pace never before seen in NFL history.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-30T11:01:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-are-raising-ticket-prices-again",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-are-raising-ticket-prices-again",
+      "permalink": "",
+      "title": "Lions are raising ticket prices again",
+      "body_text": "Lions fans have grit.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-30T10:59:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/randy-moss-i-told-al-davis-to-draft-calvin-johnson-and-team-us-up",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/randy-moss-i-told-al-davis-to-draft-calvin-johnson-and-team-us-up",
+      "permalink": "",
+      "title": "Randy Moss: I told Al Davis to draft Calvin Johnson and team us up",
+      "body_text": "Randy Moss and Calvin Johnson may be the two most talented wide receivers ever to play the sport.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-30T09:43:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Randy Moss",
+        "Al Davis",
+        "Calvin Johnson"
+      ],
+      "resolved_player_ids": [
+        "00-0011754",
+        "00-0025389"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-hurricanes-qb-darian-mensah-says-he-might-wait-until-2028-to-enter-the-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-hurricanes-qb-darian-mensah-says-he-might-wait-until-2028-to-enter-the-draft",
+      "permalink": "",
+      "title": "Miami Hurricanes QB Darian Mensah says he might wait until 2028 to enter the draft",
+      "body_text": "Mensah reportedly could make $!0 million in NIL money if he stays in college football.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-30T08:50:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Miami Hurricanes",
+        "Darian Mensah"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
+      "permalink": "",
+      "title": "NFL Network reporter retracts portion of George Pickens report",
+      "body_text": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-30T03:24:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
+      "permalink": "",
+      "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
+      "body_text": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-30T02:31:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Stefon Diggs",
+        "Treylon Burks",
+        "Tuesday The"
+      ],
+      "resolved_player_ids": [
+        "00-0031588",
+        "00-0037742"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
+      "permalink": "",
+      "title": "Trevor Lawrence is not on the Jaguars' injury report",
+      "body_text": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-30T02:07:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-assistant-dylan-roney-to-join-brian-kellys-staff-at-western-michigan",
+      "permalink": "",
+      "title": "Chargers assistant Dylan Roney to join Brian Kelly's staff at Western Michigan",
+      "body_text": "Chargers outside linebackers coach Dylan Roney is joining Brian Kelly at Western Michigan.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-30T01:40:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dylan Roney",
+        "Brian Kelly",
+        "Western Michigan"
+      ],
+      "resolved_player_ids": [
+        "00-0009106"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/roger-goodell-applauds-chargers-and-dolphins-for-not-tanking",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/roger-goodell-applauds-chargers-and-dolphins-for-not-tanking",
+      "permalink": "",
+      "title": "Roger Goodell applauds Chargers and Dolphins for not tanking",
+      "body_text": "The first rule of Tank Club is you do not talk about Tank Club.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-30T01:27:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Roger Goodell",
+        "Tank Club"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/no-audience-numbers-have-emerged-for-week-16",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/no-audience-numbers-have-emerged-for-week-16",
+      "permalink": "",
+      "title": "No audience numbers have emerged for Week 16",
+      "body_text": "Much was made about the NFL's first ever five-day stretch of football — Thursday through Monday, with eight standalone games and 49ers-Chiefs leading the 4:25 p.m.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-30T00:55:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-falcons-de-jonathan-massaquoi-dies-at-38",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-falcons-de-jonathan-massaquoi-dies-at-38",
+      "permalink": "",
+      "title": "Former Falcons DE Jonathan Massaquoi dies at 38",
+      "body_text": "Former Falcons defensive end Jonathan Massaquoi died Tuesday at the age of 38, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-30T00:39:58+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Former Falcons",
+        "Jonathan Massaquoi"
+      ],
+      "resolved_player_ids": [
+        "00-0029617"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-responds-to-report-that-he-was-benched-for-sneaking-out-of-team-hotel",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-responds-to-report-that-he-was-benched-for-sneaking-out-of-team-hotel",
+      "permalink": "",
+      "title": "George Pickens denies that he was benched for sneaking women into team hotel",
+      "body_text": "Cowboys receiver George Pickens was benched for the first series of the Week 15 loss to the Rams because \"team requirements were not met.\"",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T22:25:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/utah-rb-wayshawn-parker-says-he-will-declare-for-the-2027-draft",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/utah-rb-wayshawn-parker-says-he-will-declare-for-the-2027-draft",
+      "permalink": "",
+      "title": "Utah RB Wayshawn Parker says he will declare for the 2027 draft",
+      "body_text": "Utah running back Wayshawn Parker will enter the NFL draft after the Utes' season ends, he said Tuesday during the Fiesta Bowl media day.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T23:54:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Wayshawn Parker",
+        "Fiesta Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
+      "permalink": "",
+      "title": "Chargers place DL Teair Tart on IR",
+      "body_text": "The Chargers placed defensive lineman Teair Tart on injured reserve Tuesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T23:41:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Teair Tart",
+        "The Chargers"
+      ],
+      "resolved_player_ids": [
+        "00-0036181"
+      ],
+      "team_hint": "LAC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-db-billy-bowman-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-db-billy-bowman-on-ir",
+      "permalink": "",
+      "title": "Falcons place DB Billy Bowman on IR",
+      "body_text": "The Falcons placed defensive back Billy Bowman on injured reserve, the team announced Tuesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T23:06:34+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Billy Bowman",
+        "The Falcons"
+      ],
+      "resolved_player_ids": [
+        "00-0040156"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-sign-lb-cameron-robertson-to-active-roster-place-dl-jared-harrison-hunte-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-sign-lb-cameron-robertson-to-active-roster-place-dl-jared-harrison-hunte-on-ir",
+      "permalink": "",
+      "title": "Cardinals sign LB Cameron Robertson to active roster, place DL Jared Harrison-Hunte on IR",
+      "body_text": "The Cardinals fired General Manager Monti Ossenfort on Tuesday morning.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T22:28:38+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Cameron Robertson",
+        "Jared Harrison",
+        "The Cardinals",
+        "General Manager",
+        "Monti Ossenfort"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-ronnie-stanley-marlon-humphrey-listed-as-dnps-on-tuesday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-ronnie-stanley-marlon-humphrey-listed-as-dnps-on-tuesday",
+      "permalink": "",
+      "title": "Kyle Hamilton, Ronnie Stanley, Marlon Humphrey listed as DNPs on Tuesday",
+      "body_text": "Playing the Bengals on Thursday, the Ravens have listed a few veteran players as non-participants on their injury report for the second consecutive day.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T22:04:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kyle Hamilton",
+        "Ronnie Stanley",
+        "Marlon Humphrey",
+        "Tuesday Playing"
+      ],
+      "resolved_player_ids": [
+        "00-0038038",
+        "00-0032965",
+        "00-0033281"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-estimated-injury-report-remains-the-same-as-monday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-estimated-injury-report-remains-the-same-as-monday",
+      "permalink": "",
+      "title": "Bengals' estimated injury report remains the same as Monday",
+      "body_text": "The Bengals' estimated injury report Tuesday didn't change from Monday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T22:11:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Monday The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-doesnt-close-door-on-jaxson-darts-return-this-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-doesnt-close-door-on-jaxson-darts-return-this-season",
+      "permalink": "",
+      "title": "John Harbaugh doesn't close door on Jaxson Dart's return this season",
+      "body_text": "The Giants lost their second quarterback of the season and turn back to Jameis Winston to try and secure a playoff spot.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T21:55:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "John Harbaugh",
+        "Jaxson Dart",
+        "The Giants",
+        "Jameis Winston"
+      ],
+      "resolved_player_ids": [
+        "00-0040691",
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-was-not-happy-with-zaire-franklin-grabbing-and-holding-kyle-monangais-leg",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-was-not-happy-with-zaire-franklin-grabbing-and-holding-kyle-monangais-leg",
+      "permalink": "",
+      "title": "Ben Johnson was \"not happy\" with Zaire Franklin grabbing and holding Kyle Monangai's leg",
+      "body_text": "In the immediate aftermath of Friday's win over the Packers, Bears coach Ben Johnson hadn't seen the maneuver from Green Bay linebacker Zaire Franklin that resulted in a knee injury to Chicago running back Kyle Monangai.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T21:52:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Ben Johnson",
+        "Zaire Franklin",
+        "Kyle Monangai",
+        "Green Bay"
+      ],
+      "resolved_player_ids": [
+        "00-0034557",
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-add-lb-matt-milano-to-practice-squad",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-add-lb-matt-milano-to-practice-squad",
+      "permalink": "",
+      "title": "Bears add LB Matt Milano to practice squad",
+      "body_text": "The Bears are adding a veteran defender to their extended roster.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T21:33:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Matt Milano",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0033571"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-ot-chris-hubbard-out-for-season-with-knee-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-ot-chris-hubbard-out-for-season-with-knee-injury",
+      "permalink": "",
+      "title": "Lions OT Chris Hubbard out for season with knee injury",
+      "body_text": "The Lions have lost yet another offensive tackle to a long-term injury.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T20:41:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chris Hubbard",
+        "The Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-ol-michael-jordan-place-lb-dennis-gardeck-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-ol-michael-jordan-place-lb-dennis-gardeck-on-ir",
+      "permalink": "",
+      "title": "Jaguars sign OL Michael Jordan, place LB Dennis Gardeck on IR",
+      "body_text": "Needing some depth, the Jaguars have added an offensive lineman.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T21:10:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Michael Jordan",
+        "Dennis Gardeck"
+      ],
+      "resolved_player_ids": [
+        "00-0034473"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-may-not-need-surgery-on-fractured-thumb",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-may-not-need-surgery-on-fractured-thumb",
+      "permalink": "",
+      "title": "J.J. McCarthy may not need surgery on fractured thumb",
+      "body_text": "HC John Harbaugh said McCarthy would be out for a few weeks, but potentially could return for the postseason.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T20:57:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-place-s-jaylinn-hawkins-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-place-s-jaylinn-hawkins-on-ir",
+      "permalink": "",
+      "title": "Ravens place S Jaylinn Hawkins on IR",
+      "body_text": "The Ravens placed safety Jaylinn Hawkins on injured reserve Tuesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T20:55:39+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jaylinn Hawkins",
+        "The Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0036302"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-qb-malik-willis-cb-jaylin-simpson-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-place-qb-malik-willis-cb-jaylin-simpson-on-ir",
+      "permalink": "",
+      "title": "Dolphins place QB Malik Willis, CB Jaylin Simpson on IR",
+      "body_text": "The Dolphins placed quarterback Malik Willis on injured reserve Tuesday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-29T20:42:08+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Malik Willis",
+        "Jaylin Simpson",
+        "The Dolphins"
+      ],
+      "resolved_player_ids": [
+        "00-0038128",
+        "00-0039383"
+      ],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-place-dt-maliek-collins-on-injured-reserve",
+      "permalink": "",
+      "title": "Browns place DT Maliek Collins on injured reserve",
+      "body_text": "The Browns have made a few roster moves on Tuesday.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-29T19:51:01+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Maliek Collins",
+        "The Browns"
+      ],
+      "resolved_player_ids": [
+        "00-0033131"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-once-again-downplays-the-value-of-hiring-a-proven-nfl-coach",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-once-again-downplays-the-value-of-hiring-a-proven-nfl-coach",
+      "permalink": "",
+      "title": "Jerry Jones once again downplays the value of hiring a proven NFL coach",
+      "body_text": "In many respects, Cowboys owner and G.M.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-29T19:07:05+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jerry Jones"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-hips-a-little-sore-expect-to-be-better-next-couple-days",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-hips-a-little-sore-expect-to-be-better-next-couple-days",
+      "permalink": "",
+      "title": "Trevor Lawrence: Hip's a little sore, expect to be better next couple days",
+      "body_text": "Jaguars quarterback Trevor Lawrence never left last Sunday night's win over the Cowboys, but he did get some treatment on his hip during the game.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-29T19:10:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Trevor Lawrence"
+      ],
+      "resolved_player_ids": [
+        "00-0036971"
+      ],
+      "team_hint": "DAL"
+    }
+  ]
+}
