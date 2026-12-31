@@ -1,0 +1,863 @@
+{
+  "fetch_run_id": "18eab690-7fa0-45ba-b906-36833bf1e856",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2026-12-31T12:15:00.674877+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "170e3548-a421-37bb-8ff1-4af501266cae",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-dak-prescott-talks-120000390.html",
+      "title": "Cowboys news: Dak Prescott talks future in Dallas",
+      "body_text": "Here is today's Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott",
+        "Dallas Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4c885a1e-164d-30c0-811e-d3dc3a2b79b2",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-nissan-stadium-120000826.html",
+      "title": "Tennessee Titans news: Nissan Stadium bids farewell vs. Steelers",
+      "body_text": "The Tennessee Titans will open the new Nissan Stadium in 2027.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "Nissan Stadium",
+        "Steelers The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "b7e0fe89-b537-323c-b6e2-2791168621ea",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-jason-sanders-120000634.html",
+      "title": "New York Jets News: Jason Sanders got Robbed (Pro Bowl Snub)",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Jason Sanders",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0034794"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "c8cbdd62-3fe8-31a6-aa15-48ac213b5517",
+      "url": "https://sports.yahoo.com/nfl/articles/full-list-week-17-nfl-120000087.html",
+      "title": "Full list of Week 17 NFL picks with confidence levels",
+      "body_text": "David Fucillo makes picks for all 16 NFL games with levels of confidence ahead of Week 17.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Fucillo"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "ccfc79a1-774f-3f18-a680-743fb5079685",
+      "url": "https://sports.yahoo.com/nfl/articles/doesn-t-sherlock-deduce-panthers-120000317.html",
+      "title": "It doesn’t take Sherlock to deduce that the Panthers should be interested in Holmes",
+      "body_text": "Let’s take a closer look at one of the prospects the Panthers could select in the 2027 NFL Draft.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Holmes Let"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "ddbe8d25-779d-3a1f-b693-472036444b28",
+      "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-letting-colts-off-120000688.html",
+      "title": "Anthony Richardson is letting the Colts off the hook",
+      "body_text": "Richardson isn’t doing himself any favors in the eyes of the Colts.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "f9e7d4e8-be47-3db7-bcf3-e1b21ddd8c10",
+      "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-17-hart-120000504.html",
+      "title": "2026 NFL Week 17: Hart’s Picks",
+      "body_text": "Mile High Report’s Christopher Hart predicts the straight-up winners for every Week 17 matchup of the 2026 season.",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Picks Mile",
+        "High Report",
+        "Christopher Hart"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "faa4bd9e-a737-3a99-b471-04464f503d37",
+      "url": "https://sports.yahoo.com/nfl/articles/listing-top-offensive-tackles-available-120000551.html",
+      "title": "Listing the top offensive tackles available in 2027 NFL free agency",
+      "body_text": "The top offensive guards available in free agency this offseason. Who should your team sign?",
+      "author": "",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "19473833-9d4d-3e95-b80b-864947406de9",
+      "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-wont-waive-no-114116337.html",
+      "title": "Dak Prescott won't waive no-trade clause in offseason",
+      "body_text": "Cowboys can't trade Prescott, even if they get a Herschel Walker-style offer.",
+      "author": "",
+      "published_at": "2026-12-31T11:41:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott",
+        "Herschel Walker"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "54a4b6da-366e-3e43-9285-e9663476c149",
+      "url": "https://sports.yahoo.com/nfl/articles/dalton-risner-knee-infection-gut-111500961.html",
+      "title": "Dalton Risner’s knee infection is a gut punch for the Bengals’ line at the worst possible time",
+      "body_text": "The Bengals’ veteran guard is dealing with a lingering knee issue that could be more serious than originally thought.",
+      "author": "",
+      "published_at": "2026-12-31T11:15:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dalton Risner",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0035702"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "a65cda1f-0163-35c8-aa9e-eb643d571322",
+      "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-roundup-110843354.html",
+      "title": "2027 NFL mock draft roundup as top half of draft order becomes clearer",
+      "body_text": "Here are the latest predictions of how the first round of the 2027 NFL Draft might go from experts across the web.",
+      "author": "",
+      "published_at": "2026-12-31T11:08:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "39b13ccb-0b15-3743-b982-a77380493ca2",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-playoff-picture-scenarios-chances-110831226.html",
+      "title": "Bengals playoff picture: Scenarios, chances for Cincinnati to win AFC North",
+      "body_text": "The Bengals can clinch the AFC North in Week 17. Here's a look at how Cincinnati can get the job done.",
+      "author": "",
+      "published_at": "2026-12-31T11:08:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "North The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "cb77a225-d3a0-3469-9c10-c0655529c02e",
+      "url": "https://sports.yahoo.com/nfl/articles/lions-fans-wish-caleb-williams-110310158.html",
+      "title": "Lions fans get their wish, with Caleb Williams and Jared Goff both in the Pro Bowl",
+      "body_text": "The Lions wanted Williams to make the Pro Bowl for its negative impact on the Bears' salary cap. They got their wish, and also got to see Jared Goff selected.",
+      "author": "",
+      "published_at": "2026-12-31T11:03:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Caleb Williams",
+        "Jared Goff",
+        "Pro Bowl",
+        "The Lions"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0033106"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "6f9eb48e-9ef9-396c-8c50-145c8d35355f",
+      "url": "https://sports.yahoo.com/nfl/articles/channel-bengals-vs-ravens-today-110251367.html",
+      "title": "What channel is Bengals vs. Ravens on today? Time, schedule to watch Thursday Night Football",
+      "body_text": "Joe Burrow and the Bengals can win the division on New Year's Eve. Here's the channel, time and streaming info for the Bengals vs. Ravens game.",
+      "author": "",
+      "published_at": "2026-12-31T11:02:51+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Football Joe",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "7d141519-6e83-34a3-b271-d54a46fb7981",
+      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110236161.html",
+      "title": "Is there a Thursday Night Football game tonight on New Year's Eve? NFL Week 17 schedule",
+      "body_text": "The NFL schedule continues to dominate the holiday season. Does that mean there is a Thursday Night Football game tonight on New Year's Eve?",
+      "author": "",
+      "published_at": "2026-12-31T11:02:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "48cc33de-2f50-3774-a26e-2b6b97d67df6",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-vs-ravens-week-17-110000310.html",
+      "title": "Bengals vs. Ravens Week 17 news and pregame discussion",
+      "body_text": "Time to shine in the last game of 2026.",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ravens Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "78d879db-f6d3-383d-9630-193ba9b3bc68",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-four-bears-elected-110000272.html",
+      "title": "The Bear’s Den: Four Bears elected to the Pro-Bowl, plus much more",
+      "body_text": "Caleb Williams, Joe Thuney, Darnell Wright and Jeffery Simmons were honored by the players and fans with Pro-Bowl nods",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Four Bears",
+        "Caleb Williams",
+        "Joe Thuney",
+        "Darnell Wright",
+        "Jeffery Simmons"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0032391",
+        "00-0038932",
+        "00-0035643"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "897885e5-3290-339c-a7fb-5ad41e120449",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-doesn-t-110000025.html",
+      "title": "Cleveland Browns news: Who doesn’t love a feisty HC in a playoff race?",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the December 31 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "8fc80cf1-04a3-3ddb-84d7-01f3e8306c6b",
+      "url": "https://sports.yahoo.com/nfl/articles/six-broncos-earn-2027-pro-110000899.html",
+      "title": "Six Broncos earn 2027 Pro Bowl accolades",
+      "body_text": "The NFL announced their 2027 Pro Bowlers last evening. Six Denver Broncos made the list, two of them being first-time recipients of the accolade.",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Six Broncos",
+        "Pro Bowl",
+        "Pro Bowlers",
+        "Six Denver"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "ac8a1aeb-fb04-386d-aae9-35b6519471f8",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-rule-kyle-hamilton-3-110000544.html",
+      "title": "Ravens rule out Kyle Hamilton, 3 other starters vs. Bengals",
+      "body_text": "The Ravens will be without arguably their best player not named Lamar Jackson on Thursday night against the Bengals.",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kyle Hamilton",
+        "Bengals The",
+        "Lamar Jackson"
+      ],
+      "resolved_player_ids": [
+        "00-0038038",
+        "00-0034796"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "b3c148c9-a59e-3a85-a1f3-ddae1614aef0",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-week-17-picks-rams-110000024.html",
+      "title": "NFL Week 17 picks: Rams stay alive in playoff chase; Bears beat Lions",
+      "body_text": "Sam Farmer makes his picks and predictions for Week 17 of the NFL season, with the Rams staying alive in the NFC playoff race.",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Lions Sam"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "bf7b4324-296a-388e-82c2-a47531be620e",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-interest-aaron-110000758.html",
+      "title": "NY Giants news: Interest in Aaron Rodgers, Greg Newsome back to practice, more",
+      "body_text": "New York Giants headlines for Thursday",
+      "author": "",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Aaron Rodgers",
+        "Greg Newsome",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0023459",
+        "00-0036996"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "70670e2b-f956-31e4-b432-2a0eb4369565",
+      "url": "https://sports.yahoo.com/nfl/articles/four-jaguars-named-2027-pro-105927789.html",
+      "title": "Four Jaguars named to 2027 Pro Bowl roster",
+      "body_text": "Jessie Bates III, Travis Hunter, Parker Washington and Ross Matiscik earn recognition after impressive 2026 campaigns.",
+      "author": "",
+      "published_at": "2026-12-31T10:59:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Four Jaguars",
+        "Pro Bowl",
+        "Jessie Bates III",
+        "Travis Hunter",
+        "Parker Washington",
+        "Ross Matiscik"
+      ],
+      "resolved_player_ids": [
+        "00-0034675",
+        "00-0040718",
+        "00-0038606",
+        "00-0035827"
+      ],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "73cdfca6-9462-365d-bfcc-521ba22e6922",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-seahawks-christmas-night-averaged-105913922.html",
+      "title": "Rams-Seahawks on Christmas night averaged 25.592 million viewers",
+      "body_text": "The trio of Christmas games ended with the first of two annual meetings between the Rams and the Seahawks.",
+      "author": "",
+      "published_at": "2026-12-31T10:59:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "30699a5d-e771-32d1-a362-6bc921cd1db4",
+      "url": "https://sports.yahoo.com/nfl/articles/best-worst-nfl-drama-2026-101535804.html",
+      "title": "Best and worst NFL drama of 2026, from Aikman-Buck to Rodgers-McCarthy | Opinion",
+      "body_text": "From a celeb wedding to a terrible reunion to a sting arrest, NFL columnist Jarrett Bell recaps 2026 for the most visible, hyped and dramatic league in the world.",
+      "author": "",
+      "published_at": "2026-12-31T10:15:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Opinion From",
+        "Jarrett Bell"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "007f6cb8-c5bb-33f9-8b04-92f8e5b7a717",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-happy-years-niners-095600327.html",
+      "title": "Golden Nuggets: Happy New Years, Niners Nation!",
+      "body_text": "Your daily San Francisco 49ers news for Thursday, December 31st, 2026",
+      "author": "",
+      "published_at": "2026-12-31T09:56:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Happy New",
+        "Niners Nation",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "0d75db47-9012-3920-b082-a43a28af4000",
+      "url": "https://sports.yahoo.com/nfl/articles/chuba-hubbard-pro-bowl-snub-090640968.html",
+      "title": "Chuba Hubbard a Pro Bowl snub, Panthers have no selections despite winning NFC South",
+      "body_text": "Panthers QB Bryce Young and WR Tetairoa McMillan were also among the snubs.",
+      "author": "",
+      "published_at": "2026-12-31T09:06:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chuba Hubbard",
+        "Pro Bowl",
+        "South Panthers",
+        "Bryce Young"
+      ],
+      "resolved_player_ids": [
+        "00-0036555",
+        "00-0039150"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "556ffd1e-9187-3936-ab0a-d2385afe19ef",
+      "url": "https://sports.yahoo.com/nfl/articles/espn-analyst-says-2-rams-083025935.html",
+      "title": "ESPN analyst says these 2 Rams should not have made Pro Bowl",
+      "body_text": "Bill Barnwell doesn’t think Myles Garrett or Nate Landman should be Pro Bowlers",
+      "author": "",
+      "published_at": "2026-12-31T08:30:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Bill Barnwell",
+        "Myles Garrett",
+        "Nate Landman",
+        "Pro Bowlers"
+      ],
+      "resolved_player_ids": [
+        "00-0033868",
+        "00-0037587"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "5a75fbf3-7c88-378d-866e-37e494988b05",
+      "url": "https://sports.yahoo.com/nfl/articles/nick-foles-explains-benefit-playing-070000533.html",
+      "title": "Nick Foles explains benefit of playing Cole Payton down the stretch",
+      "body_text": "Eagles legend Nick Foles explains the benefit for Cole Payton if the rookie plays down the stretch in 2026.",
+      "author": "",
+      "published_at": "2026-12-31T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Nick Foles",
+        "Cole Payton"
+      ],
+      "resolved_player_ids": [
+        "00-0029567",
+        "00-0040891"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d20eed5b-e719-3656-a2d4-8aee3589bdb3",
+      "url": "https://sports.yahoo.com/nfl/articles/people-shouldnt-feel-bad-zach-070000251.html",
+      "title": "‘People shouldn't feel bad for me': Zach Ertz opens up after record debacle",
+      "body_text": "On Wednesday, Ertz addressed not breaking Harold Carmichael's record in the Eagles' Christmas Eve loss to the Texans.",
+      "author": "",
+      "published_at": "2026-12-31T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Ertz",
+        "On Wednesday",
+        "Harold Carmichael",
+        "Christmas Eve"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5edcc3c3-3566-3cd6-bd03-35870ea27868",
+      "url": "https://sports.yahoo.com/nfl/articles/vikes-views-vikings-pass-rush-061600048.html",
+      "title": "Vikes Views: Vikings’ Pass Rush vs Jets’ Beat-up OL",
+      "body_text": "Stop me if this sounds familiar. Think back to the Lions game. The Minnesota Vikings’ defense is preparing to face another offensive line dealing with significant injuries. The New York Jets could be missing several starters up front on Sunday. On paper, this looks like a great opportunity for Brian Flores and his defense. Of […]",
+      "author": "",
+      "published_at": "2026-12-31T06:16:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikes Views",
+        "Pass Rush",
+        "The Minnesota",
+        "The New",
+        "York Jets",
+        "Brian Flores"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "fb10660e-3b66-3341-bb8c-68a3261689c8",
+      "url": "https://sports.yahoo.com/college-football/articles/good-bad-ugly-utah-utes-054204336.html",
+      "title": "The Good, The Bad, and The Ugly: Utah Utes College Football Playoff Quarterfinal 2026 Edition",
+      "body_text": "Miami folded in the second half and got their doors blown off by Utah to end the season in a spectacular blaze of failure",
+      "author": "",
+      "published_at": "2026-12-31T05:42:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Good",
+        "The Bad",
+        "The Ugly",
+        "Utah Utes",
+        "College Football",
+        "Playoff Quarterfinal",
+        "Edition Miami"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "a4e6bc0b-5a21-3798-924d-225de1a452b2",
+      "url": "https://sports.yahoo.com/nfl/articles/aj-shipley-ranks-commanders-ol-050000762.html",
+      "title": "AQ Shipley ranks Commanders OL 4th-best in Week 16 – All aTwitter",
+      "body_text": "Shipley poured out love for TE Ben Sinnott in his weekly OL ranking segment on the Pat McAfee show",
+      "author": "",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Ben Sinnott"
+      ],
+      "resolved_player_ids": [
+        "00-0039912"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "2d0b29de-d01c-41f3-809d-1f4cd51aa658",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/pro-bowl-snubs-travis-kelce-jordan-love-among-players-to-feel-sting-of-roster-limits-045540608.html",
+      "title": "Pro Bowl snubs: Travis Kelce, Jordan Love among players to feel sting of roster limits",
+      "body_text": "Travis Kelce's run of 11 straight Pro Bowl selections is over.",
+      "author": "Yahoo Sports Staff",
+      "published_at": "2026-12-31T04:55:40+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Travis Kelce",
+        "Jordan Love"
+      ],
+      "resolved_player_ids": [
+        "00-0030506",
+        "00-0036264"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "7c9f5f94-af9c-39ae-a0a9-0ffe62b15ecc",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-fully-shut-pro-bowl-042742804.html",
+      "title": "Giants get fully shut out of Pro Bowl in snub stunner",
+      "body_text": "Giants (8-6-1) were one of seven teams not to get a player chosen.",
+      "author": "",
+      "published_at": "2026-12-31T04:27:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "a3ccd983-5b20-4124-bb80-180d9b21bf4a",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/bills-broncos-sets-all-time-streaming-christmas-nfl-viewership-records-on-netflix-041210714.html",
+      "title": "Bills-Broncos sets all-time streaming, Christmas NFL viewership records on Netflix",
+      "body_text": "The Buffalo Bills' 24-20 fourth-quarter comeback win over the Denver Broncos on Christmas Day officially became the most-watched Christmas NFL game ever and the most-streamed NFL game in U.S. history, according to Netflix.",
+      "author": "Gabriel Jackson",
+      "published_at": "2026-12-31T04:12:10+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Netflix The",
+        "Buffalo Bills",
+        "Denver Broncos",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "a19214a3-5d9b-3f7c-919e-ebaeeed23c89",
+      "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-doesn-t-want-041100257.html",
+      "title": "Zach Ertz doesn’t want pity, still feels fortunate to be an Eagle",
+      "body_text": "The Eagles TE is ready to move on, and says of his relationship with Nick Sirianni, “We’re good.”",
+      "author": "",
+      "published_at": "2026-12-31T04:11:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Zach Ertz",
+        "Eagle The",
+        "Nick Sirianni"
+      ],
+      "resolved_player_ids": [
+        "00-0030061"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "3c538a31-940e-4100-9975-18c5517a999b",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-pro-bowl-rosters-revealed-caleb-williams-jared-goff-make-nfc-cut-joe-burrow-named-starter-in-afc-032047299.html",
+      "title": "NFL Pro Bowl rosters revealed: Caleb Williams, Jared Goff make NFC cut, Joe Burrow named starter in AFC",
+      "body_text": "The Pro Bowl as a competition is defunct. But the best players from each conference continue to be honored.",
+      "author": "Jason Owens",
+      "published_at": "2026-12-31T03:20:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Caleb Williams",
+        "Jared Goff",
+        "Joe Burrow",
+        "The Pro"
+      ],
+      "resolved_player_ids": [
+        "00-0039918",
+        "00-0033106",
+        "00-0036442"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "826e6590-3287-3403-8b6a-68f11048f941",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-dominance-nfl-season-reflected-040232577.html",
+      "title": "49ers’ dominance of NFL this season reflected in Pro Bowl selections",
+      "body_text": "San Francisco had 10 players selected, its most Pro Bowl nods since 2012 and the most in the NFL.",
+      "author": "",
+      "published_at": "2026-12-31T04:02:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "6c05d750-415b-397b-be59-6b92db6a34e4",
+      "url": "https://sports.yahoo.com/nfl/articles/5-chiefs-honored-pro-bowl-040000236.html",
+      "title": "5 Chiefs honored as Pro Bowl selections for 2026 season",
+      "body_text": "Kansas City had some notable names missing from this year’s Pro Bowl selections.",
+      "author": "",
+      "published_at": "2026-12-31T04:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Kansas City"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ce1c8938-b48c-434a-8817-5bcb110eb4aa",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/dak-prescott-wants-to-remain-in-dallas-despite-latest-team-struggles-speculation-im-a-cowboy-033625802.html",
+      "title": "Dak Prescott wants to remain in Dallas despite latest team struggles, speculation: 'I'm a Cowboy'",
+      "body_text": "Despite another statistically great season from Dak Prescott, the Cowboys keep losing and will miss the playoffs yet again.",
+      "author": "Ryan Young",
+      "published_at": "2026-12-31T03:36:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "cfd86113-5623-3006-b0d9-34acdff1adaa",
+      "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-rams-week-17-035026138.html",
+      "title": "Buccaneers vs. Rams Week 17 injury report: Three Bucs listed as non-participants Wednesday",
+      "body_text": "The Tampa Bay Buccaneers released their initial injury report Wednesday ahead of their final home game of the season against the Los Angeles Rams. The Buccaneers held a walkthrough Wednesday, making the team’s participation designations an estimation of what would have been had they held a full practice. Running back Bucky Irving (ankle/personal), cornerback Jacob […]",
+      "author": "",
+      "published_at": "2026-12-31T03:50:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Rams Week",
+        "Three Bucs",
+        "Wednesday The",
+        "Tampa Bay",
+        "Los Angeles",
+        "The Buccaneers",
+        "Bucky Irving"
+      ],
+      "resolved_player_ids": [
+        "00-0039361"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "5db395b3-d47b-39af-86cc-243de1cf0a6e",
+      "url": "https://sports.yahoo.com/nfl/articles/pro-bowl-rosters-announced-49ers-033821734.html",
+      "title": "Pro Bowl rosters announced: 49ers lead with 10 players",
+      "body_text": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
+      "author": "",
+      "published_at": "2026-12-31T03:38:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Travis Hunter",
+        "David Bailey",
+        "Caleb Williams",
+        "Pro Bowlers"
+      ],
+      "resolved_player_ids": [
+        "00-0040718",
+        "00-0039918"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c2c977c9-8c2c-3324-8f95-67c5d31dd166",
+      "url": "https://sports.yahoo.com/nfl/articles/lions-receiver-explains-surprise-reason-033548294.html",
+      "title": "Lions receiver explains surprise reason why he was ‘MNF’ scratch",
+      "body_text": "On Wednesday, Isaac TeSlaa revealed that he indeed violated team rules.",
+      "author": "",
+      "published_at": "2026-12-31T03:35:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "On Wednesday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "5636818e-8d32-3287-af6a-6b28545b0826",
+      "url": "https://sports.yahoo.com/nfl/articles/xavier-mckinney-packers-lone-pro-033047366.html",
+      "title": "Xavier McKinney is the Packers’ lone Pro Bowler for 2026",
+      "body_text": "The Packers’ Xavier McKinney was named the NFC’s starting free safety for 2026",
+      "author": "",
+      "published_at": "2026-12-31T03:30:47+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowler",
+        "The Packers"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "4ceb3bec-9f3e-3ed1-ae03-86cee820f3a8",
+      "url": "https://sports.yahoo.com/nfl/articles/2026-eagles-2-pro-bowl-032948720.html",
+      "title": "The 2026 Eagles have 2 Pro Bowl selections",
+      "body_text": "Q and the Breadman.",
+      "author": "",
+      "published_at": "2026-12-31T03:29:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "004ba97e-26b5-3c0d-b752-efe50e476969",
+      "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-5-las-vegas-032405385.html",
+      "title": "Brock Bowers, 5 Las Vegas Raiders make 2027 Pro Bowl",
+      "body_text": "The Silver and Black’s most selections since 2022",
+      "author": "",
+      "published_at": "2026-12-31T03:24:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Brock Bowers",
+        "Las Vegas",
+        "Pro Bowl",
+        "The Silver"
+      ],
+      "resolved_player_ids": [
+        "00-0039338"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "a10a3a7e-0538-3fc1-9bb0-7c57188be1d7",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-shut-pro-bowl-sam-032249847.html",
+      "title": "Commanders shut out of Pro Bowl, with Sam Cosmi and Sonny Styles shockingly snubbed",
+      "body_text": "The Commanders didn’t get a single player on the NFC Pro Bowl roster despite a few deserving candidates",
+      "author": "",
+      "published_at": "2026-12-31T03:22:49+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Sam Cosmi",
+        "Sonny Styles",
+        "The Commanders"
+      ],
+      "resolved_player_ids": [
+        "00-0036618"
+      ],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "b0df2560-2957-3b94-bb11-635bb73eb76c",
+      "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-calls-idea-cam-032153132.html",
+      "title": "John Harbaugh calls idea that Cam Skattebo was benched ‘complete BS’",
+      "body_text": "“There was no benching, that’s complete BS,’’ an irritated John Harbaugh said Wednesday, regarding the turmoil surrounding Cam Skattebo this week.",
+      "author": "",
+      "published_at": "2026-12-31T03:21:53+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "John Harbaugh",
+        "Cam Skattebo"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "dc4ec9a2-20e6-326e-b5b7-92878ae133dc",
+      "url": "https://sports.yahoo.com/nfl/articles/colts-rb-jonathan-taylor-named-032000092.html",
+      "title": "Colts RB Jonathan Taylor named to fourth career Pro Bowl",
+      "body_text": "Taylor earns his third consecutive Pro Bowl selection following another productive season in Indianapolis.",
+      "author": "",
+      "published_at": "2026-12-31T03:20:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jonathan Taylor",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0036223"
+      ],
+      "team_hint": "IND"
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "fetch_run_id": "18eab690-7fa0-45ba-b906-36833bf1e856",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2026-12-31T12:15:01.257740+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "fe91b2cb-be05-4d3e-ab72-15d76bf46a86",
+      "url": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
+      "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+      "body_text": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T04:02:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "bb70eab7-b1c0-41f9-9830-aa097b4247de",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
+      "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
+      "body_text": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T00:20:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "ecf04c56-6d1e-47c9-9611-22b08c2a990b",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
+      "title": "Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report",
+      "body_text": "The wideout reportedly hasn't spoken to reporters in over a month",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T22:17:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5244faeb-4883-45e2-be53-af3c5c142f53",
+      "url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+      "title": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
+      "body_text": "With the former Georgia star sidelined for the final two weeks of the regular season, rookie Ty Simpson steps in as Matthew Stafford's primary backup",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T21:27:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Stetson Bennett",
+        "Ty Simpson",
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0039107",
+        "00-0041568",
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "f8264a4c-262e-456a-955a-a7ed3f203f54",
+      "url": "https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/",
+      "title": "Packers' Zaire Franklin issued fine for tackle that hurt Bears' Kyle Monangai",
+      "body_text": "Monangai suffered a sprained MCL on the play some are calling 'dirty'",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T20:33:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "18d9b658-3dd2-495a-81f7-174a79018e5d",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-2026-performance-bonuses-christian-watson-james-cook-paid/",
+      "title": "Agent's Take: How 2026 performance bonuses can get Christian Watson, James Cook, others paid",
+      "body_text": "With the end of the 2026 season fast approaching, Joel Corry breaks down how some of the league's biggest names can earn themselves an extra payday over the next two weeks",
+      "author": "Joel Corry",
+      "published_at": "2026-12-30T20:16:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Watson",
+        "James Cook",
+        "Joel Corry"
+      ],
+      "resolved_player_ids": [
+        "00-0038124",
+        "00-0037248"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "b6656112-2139-4a73-b3c7-fa4b2c342f09",
+      "url": "https://www.cbssports.com/nfl/news/titans-tony-pollard-sad-response-favorite-memory-nissan-stadium/",
+      "title": "Titans' Tony Pollard offers sad response when asked about his favorite memory at Nissan Stadium",
+      "body_text": "Tennessee is set to play its final game in its first home this Sunday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T20:09:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tony Pollard",
+        "Nissan Stadium"
+      ],
+      "resolved_player_ids": [
+        "00-0035261"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "a9e4132a-92f9-4dee-825b-b333deb9bdbc",
+      "url": "https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/",
+      "title": "Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach",
+      "body_text": "New York has won four of five, but is that enough to give Glenn a third year?",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-30T20:46:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Should Jets",
+        "Aaron Glenn",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "a7535752-8257-46ba-a3b2-1c5dbb448c00",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/",
+      "title": "Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run",
+      "body_text": "With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "author": "John Breech",
+      "published_at": "2026-12-30T16:22:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "66f23ebd-c084-4c1d-b501-aa79eebc3054",
+      "url": "https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/",
+      "title": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
+      "body_text": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-30T16:19:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New York",
+        "Big Blue"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0e86d784-d8e8-44db-a14c-dd5966698cba",
+      "url": "https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/",
+      "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
+      "body_text": "The NFL definitely doesn't want this to happen entering the final week of the season",
+      "author": "John Breech",
+      "published_at": "2026-12-31T00:21:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "7ca1c74e-817c-4b40-80ac-887faf4207ec",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/",
+      "title": "NFL Week 17 picks, best bets: Bills cover monster spread en route to No. 1 seed, Bears edge Lions",
+      "body_text": "Tyler Sullivan picks every game on the Week 17 schedule, including five locks against the spread",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-30T16:01:16+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Lions Tyler"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "1b7977fc-74e8-4f3a-b2c9-3280df2defdf",
+      "url": "https://www.cbssports.com/nfl/news/micah-parsons-discusses-aaron-rodgers-steelers-drama-mike-mccarthy/",
+      "title": "Micah Parsons on Aaron Rodgers-Steelers drama: 'If Aaron did it the right way, people would apologize more'",
+      "body_text": "McCarthy's former player gives his opinion on the Rodgers-McCarthy breakup",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-30T15:44:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Micah Parsons",
+        "Aaron Rodgers",
+        "If Aaron"
+      ],
+      "resolved_player_ids": [
+        "00-0036932",
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "0cd8e989-3850-451e-9cdb-0721c1a06321",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-qb-power-rankings-patrick-mahomes-sam-darnold/",
+      "title": "Week 17 QB Power Rankings: Patrick Mahomes, Sam Darnold climb upwards as playoffs near",
+      "body_text": "Plus, where does Cade Klubnik enter the rankings ahead of what will likely be his first start for the Jets?",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-30T15:02:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Power Rankings",
+        "Patrick Mahomes",
+        "Sam Darnold",
+        "Cade Klubnik"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0034869"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "f74ab00c-7139-45b5-a91f-ae31b932b24d",
+      "url": "https://www.cbssports.com/nfl/news/upset-alert-nfl-week-17-can-jameis-winston-propel-giants-vikings-vulnerable/",
+      "title": "Upset alert for NFL Week 17: Can Jameis Winston propel Giants over Cowboys? Vikings vulnerable",
+      "body_text": "Plus, more misery for the Mike McCarthy-led Steelers in Nashville",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-30T15:01:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Jameis"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "a0cf397b-a423-4557-87e3-380e93ffffdd",
+      "url": "https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/",
+      "title": "Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury",
+      "body_text": "Monangai suffered a sprained MCL and will miss 2-4 weeks, while the Packers linebacker faces a likely fine rather than a suspension for holding on after the whistle",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-30T15:01:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ben Johnson",
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034557",
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "b78b03f2-1f72-4c54-8180-dec010cb11d2",
+      "url": "https://www.cbssports.com/nfl/news/anthony-davis-trade-winners-losers-ranking-nfl-moments-2026-cfp-quarterfinal-picks/",
+      "title": "Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks",
+      "body_text": "Plus, looking back on the biggest QB matchups in CFP history ahead of Mensah vs. Dampier",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-30T13:47:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Anthony Davis"
+      ],
+      "resolved_player_ids": [
+        "00-0027863"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "752693a2-7071-4548-926c-ebf97210ec33",
+      "url": "https://www.cbssports.com/nfl/news/nfc-playoff-picture-wild-card-race-postseason-hopes-for-packers-and-rams-all-but-gone/",
+      "title": "NFC playoff picture, wild-card race: Postseason hopes for Packers and Rams all but gone",
+      "body_text": "With two weeks remaining, the NFC wild-card contenders are beginning to see their playoff road maps condense",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-30T13:31:30+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "5a8ed605-b880-4ab1-bfc0-956c1f763d7a",
+      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "body_text": "Jameis Winston will start New York's Week 17 matchup against Dallas",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-30T13:16:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Should Giants",
+        "Aaron Rodgers",
+        "Tua Tagovailoa",
+        "Jameis Winston",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0023459",
+        "00-0036212",
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "57a29ff3-f54d-427e-a6cf-5ca78f2042d8",
+      "url": "https://www.cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists/",
+      "title": "Ranking NFL MVP candidates into tiers: The seven finalists -- plus a defensive selection",
+      "body_text": "Ranking MVP candidates into tiers: The QB favorites, the offensive juggernauts, plus a defensive surprise",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T13:10:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "fb1053df-7317-4cf4-8c57-92ca1b2cc56f",
+      "url": "https://www.cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade/",
+      "title": "Top 10 NFL storylines of 2026: Aaron Rodgers-Steelers fallout, A.J. Brown trade, plus surprising MVP race",
+      "body_text": "Another year of football brought us tons to talk about -- both on and off the field",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-30T12:00:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Rodgers"
+      ],
+      "resolved_player_ids": [
+        "00-0023459"
+      ],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ec42eb40-c923-408c-9d11-d3095fa4c7b8",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 17 NFL picks: Bengals rout Ravens on Thursday, Jaguars over Commanders",
+      "body_text": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2026-12-30T11:00:15+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Commanders Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "be759b96-ea3e-4e37-9ce7-fe66463f2adf",
+      "url": "https://www.cbssports.com/nfl/news/could-jaxson-dart-return-for-giants-due-to-j-j-mccarthys-injury-john-harbaugh-speaks/",
+      "title": "Could Jaxson Dart return this season due to J.J. McCarthy's injury? John Harbaugh addresses QB's future",
+      "body_text": "The team may also look into adding a veteran passer to the mix",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2026-12-29T22:18:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Could Jaxson",
+        "John Harbaugh"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "dfb0086a-7a58-400c-9442-1ecc51aa364e",
+      "url": "https://www.cbssports.com/nfl/news/giants-j-j-mccarthy-injury-week-17-cowboys/",
+      "title": "Giants' JJ McCarthy suffers fractured thumb, will be out a few weeks, Jameis Winston to start vs. Cowboys",
+      "body_text": "The Giants will turn to Winston against the Cowboys after McCarthy fractured his thumb in Monday night's loss to the Lions",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T21:01:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jameis Winston",
+        "Cowboys The"
+      ],
+      "resolved_player_ids": [
+        "00-0031503"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "fcc9e71d-2db7-4b58-9d13-b1e5bc9cfcad",
+      "url": "https://www.cbssports.com/nfl/news/cardinals-fire-gm-monti-ossenfort-2026/",
+      "title": "Cardinals fire GM Monti Ossenfort after four seasons as Arizona prepares for major offseason overhaul",
+      "body_text": "Arizona went 19-47 during Ossenfort's tenure and now faces a pivotal offseason that could reshape the franchise from the front office to the quarterback position",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T20:05:42+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monti Ossenfort"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "105912c3-8d23-4382-b0ec-8e7963e17515",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-packers-rams-wildcard-2026/",
+      "title": "NFL playoff picture: Packers or Rams could steal an NFC wild card spot under one of these two scenarios",
+      "body_text": "Green Bay and Los Angeles are still mathematically alive in the NFC playoff race, but there's no scenario in which both teams make the postseason",
+      "author": "John Breech",
+      "published_at": "2026-12-29T18:16:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Green Bay",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "93275f35-d4da-4061-81d0-b781406b2011",
+      "url": "https://www.cbssports.com/nfl/news/eli-manning-misses-cut-hall-of-fame-finalist-ben-roethlisberger-bill-belichick/",
+      "title": "Eli Manning misses cut as Hall of Fame finalist; Ben Roethlisberger, Bill Belichick one step closer",
+      "body_text": "The two-time Super Bowl MVP fell short for a third straight year, while Adrian Peterson, Rob Gronkowski and Jason Witten advanced to the final round of voting",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-30T13:06:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Eli Manning",
+        "Ben Roethlisberger",
+        "Bill Belichick",
+        "Super Bowl",
+        "Adrian Peterson",
+        "Rob Gronkowski",
+        "Jason Witten"
+      ],
+      "resolved_player_ids": [
+        "00-0022803",
+        "00-0022924",
+        "00-0025394",
+        "00-0027656",
+        "00-0022127"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "51ce516f-a812-4779-a952-57108870061c",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-17/",
+      "title": "Here are all 28 NFL playoff clinching scenarios for Week 17: Seven teams can punch their postseason ticket",
+      "body_text": "All 14 playoff spots could be clinched by the end of Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-29T16:54:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "bcf15dca-bc82-4b93-83ff-e5361b4b74c4",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-and-score-predictions-lions-stun-bears-nfc-north/",
+      "title": "NFL Week 17 picks and score predictions: Lions stun Bears in NFC North title game, Jets shock Vikings",
+      "body_text": "The Lions and Bears battle for the NFC North crown, the Bengals can clinch their division, and several playoff contenders face potential upsets in Week 17",
+      "author": "John Breech",
+      "published_at": "2026-12-29T16:15:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Vikings The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "ac663d17-fc74-48e7-a72f-071fc5aa825a",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-jerry-jones-says-there-will-be-some-changes-brian-schottenheimer/",
+      "title": "Jerry Jones says 'There will be some changes' this offseason as Brian Schottenheimer's seat gets hotter",
+      "body_text": "The Cowboys will miss the postseason for the third straight year",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-29T16:14:48+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jerry Jones",
+        "Brian Schottenheimer",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "4ce9663a-7bdf-4821-a7c2-7b47203cd210",
+      "url": "https://www.cbssports.com/nfl/news/cam-skattebo-addresses-heated-sideline-exchange-john-harbaugh-giants/",
+      "title": "Cam Skattebo addresses heated sideline exchange with John Harbaugh during Giants' loss to Lions",
+      "body_text": "Skattebo admitted that he was frustrated with his reduced role as New York's NFC East lead shrank to one game",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-29T16:01:47+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Cam Skattebo",
+        "John Harbaugh",
+        "Lions Skattebo",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0040715"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "0a2f0b30-ef95-4ad9-8ca2-af17db832a39",
+      "url": "https://www.cbssports.com/nfl/news/jahmyr-gibbs-injury-update-lions-hip-nfc-north-2026/",
+      "title": "Jahmyr Gibbs injury update: Lions star dealing with hip issue ahead of NFC North clash with Bears",
+      "body_text": "Gibbs suffered a hip injury during Detroit's Monday night win over New York but remains optimistic about playing against Chicago",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-29T15:35:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Bears Gibbs",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "0369b0ff-63f0-4ae8-9320-6152be109e3d",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "body_text": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
+      "author": "Kevin Steimle",
+      "published_at": "2026-12-29T15:26:51+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "5ffa43fb-ccb5-48b5-887f-6ee9f1143def",
+      "url": "https://www.cbssports.com/nfl/news/vikings-kevin-oconnell-problem-kirk-cousins-trade-nfl-playoffs-2026/",
+      "title": "Vikings have a Kevin O'Connell problem, and Kirk Cousins' struggles are only making it worse",
+      "body_text": "Kirk Cousins' struggles are only part of the problem in Minnesota, where Kevin O'Connell's stubborn offensive approach is wasting an elite defense",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-29T14:17:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "8d585082-6584-4b67-905f-064675acc8d2",
+      "url": "https://www.cbssports.com/nfl/news/lions-wr-isaac-teslaa-benched-violating-team-rules-dan-campbell/",
+      "title": "Lions WR Isaac TeSlaa benched for 'Monday Night Football' for violating team rules, per Dan Campbell",
+      "body_text": "TeSlaa was a healthy scratch against New York despite not appearing on the injury report, and Campbell explained the decision after Detroit's win",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-29T14:10:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Monday Night",
+        "Dan Campbell",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0002565"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "e7f0c835-23aa-4127-bdfe-fbad3d7e7af5",
+      "url": "https://www.cbssports.com/nfl/news/lions-bears-nfc-north-title-college-football-coaching-hires-nfl-mock-draft/",
+      "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+      "body_text": "Plus, USC five-star freshman Luke Wafle is expected to enter the transfer portal",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-29T13:50:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Luke Wafle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    }
+  ]
+}
