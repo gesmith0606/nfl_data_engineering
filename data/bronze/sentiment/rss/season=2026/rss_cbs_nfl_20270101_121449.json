@@ -1,0 +1,572 @@
+{
+  "fetch_run_id": "ee6acab8-6052-47cd-b60f-b6a36d7eae9b",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2027-01-01T12:14:49.816094+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "813b93d4-ec45-468a-a8bb-04f29f16f0be",
+      "url": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/",
+      "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "body_text": "The numbers say that Henry stands among the greatest running backs of all time.",
+      "author": "Carter Bahns",
+      "published_at": "2027-01-01T05:31:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Derrick Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0032764"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "332020c2-b029-4ec2-8d98-020b1c3ff718",
+      "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
+      "title": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
+      "body_text": "Sign up to wager on Thursday Night Football and more with the latest FanDuel promo code to get your bonus bets",
+      "author": "James Holliman",
+      "published_at": "2027-01-01T00:25:11+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f1438f9f-efa3-4aad-bada-b204a78fd950",
+      "url": "https://www.cbssports.com/betting/news/ravens-vs-bengals-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365/",
+      "title": "Ravens vs. Bengals odds, prediction, betting preview, time: Thursday Night Football picks, best bets at bet365",
+      "body_text": "Best bets and betting preview for Cincinnati Bengals vs. Baltimore Ravens for Thursday Night Football on New Year's Eve",
+      "author": "Matt Fitzgerald",
+      "published_at": "2027-01-01T00:00:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Cincinnati Bengals",
+        "Baltimore Ravens",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "5c2a3bdc-2198-495d-aa1f-55de9c96c370",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-ravens-vs-bengals-nfl-week-17-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Ravens vs. Bengals, NFL Week 17 Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday Night Football in NFL Week 17",
+      "author": "James Holliman",
+      "published_at": "2026-12-31T23:56:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f867902f-129f-436f-96b9-9449532cb600",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-bengals-ravens-thursday-night-football-predictions/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Ravens-Bengals, Thursday Night Football predictions",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's games",
+      "author": "Chinmay Vaidya",
+      "published_at": "2026-12-31T23:54:44+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "New Kalshi"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "fdecee77-2aec-4eb4-b906-08d94025e314",
+      "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+      "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+      "body_text": "McCaffrey did not practice on Thursday because of the kidney problem",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T23:38:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "85944ee8-3514-4578-b92b-607f94da4db1",
+      "url": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-nfl-week-17-picks-and-prediction-best-bets-player-props-for-thursday-night-football/",
+      "title": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
+      "author": "Will Brinson",
+      "published_at": "2026-12-31T23:30:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "81934ce9-05c1-4044-9397-59ce323abc34",
+      "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+      "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+      "body_text": "The Bengals starter is reportedly on the road to recovery after undergoing emergency surgery",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T23:18:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dalton Risner",
+        "Ravens The"
+      ],
+      "resolved_player_ids": [
+        "00-0035702"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "80c56738-c8d9-49a3-b809-f52960fd1d81",
+      "url": "https://www.cbssports.com/betting/news/week-17-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-bengals-ravens/",
+      "title": "Week 17 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Bengals-Ravens",
+      "body_text": "Top Week 17 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "author": "Owen OBrien",
+      "published_at": "2026-12-31T23:16:24+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ravens Top",
+        "Fanatics Sportsbook",
+        "Hard Rock"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "e53ecd30-a99d-42c3-a5cd-bb029e3a728b",
+      "url": "https://www.cbssports.com/nfl/news/george-pickens-cowboys-future-2026-interview/",
+      "title": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+      "body_text": "After weeks of avoiding reporters, Pickens returned to the microphone with sharp responses, evasive answers and little interest in addressing the controversies surrounding him",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-31T23:15:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5ab076bc-d804-44da-90dd-9f9972f5f7a5",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
+      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
+      "body_text": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T22:33:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Baltimore",
+        "The Bengals",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ffbc4e5f-0686-41b5-96b2-f3b672d96224",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
+      "body_text": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-31T20:36:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Texas Bowl",
+        "Winter Classic",
+        "New Year",
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "a260d33e-09ec-42b3-8372-9f8d6610f9dd",
+      "url": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+      "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "body_text": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T19:00:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "James Pearce Jr",
+        "Darius Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "3cbf1a60-bdab-4984-91aa-7c55bb623ad5",
+      "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+      "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+      "body_text": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T17:23:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ee446217-8528-4ac8-a8fc-6eacb2319983",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/",
+      "title": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 31",
+      "author": "John Breech",
+      "published_at": "2026-12-31T17:12:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New Year",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "4ce04b7b-55f2-4e79-9156-e957df4d3e67",
+      "url": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
+      "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+      "body_text": "Carolina's high-powered trio got bypassed despite historic numbers, while passing leader Jordan Love was among several stars left off the revamped all-star celebration",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T17:06:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Jordan Love"
+      ],
+      "resolved_player_ids": [
+        "00-0036264"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "083f97f4-5290-4020-84cc-e19c61f822ab",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears/",
+      "title": "NFL Week 17 picks: Experts split on Ravens at Bengals on 'TNF' and big Lions vs. Bears matchup",
+      "body_text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T14:48:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jordan Dajani",
+        "Jared Dubin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "4c31535e-5a3e-4948-8057-4a098b615f52",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-best-bets-today-week-17-2026/",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2026-12-31T14:14:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "71d9fcbb-8631-4377-adae-7e0fb049e734",
+      "url": "https://www.cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury/",
+      "title": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
+      "body_text": "Jones was elevated to Atlanta's 53-man roster on Wednesday",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T14:02:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "74598ef9-e905-4930-9c65-c782aa7dfe3d",
+      "url": "https://www.cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks/",
+      "title": "Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
+      "body_text": "Plus, we have CFP quarterfinal previews for New Year's Day",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-31T13:42:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Fiesta Bowl",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "52761d18-37a7-41b8-9b3f-a6c25479d933",
+      "url": "https://www.cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award/",
+      "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
+      "body_text": "Josh Allen and five other quarterbacks dominate the betting board, but a deep look at the contenders shows why the race should break from tradition",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-31T14:42:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "2fcfc02f-389e-4708-9bd9-910cbe7914af",
+      "url": "https://www.cbssports.com/nfl/news/most-important-nfl-week-17-games-nfc-east-afc-wild-card/",
+      "title": "Most important NFL Week 17 games: NFC East, AFC wild card battles take center stage",
+      "body_text": "The Commanders can put pressure on the injured Giants with a win over the Jaguars on Saturday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-31T12:49:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "bd07dbc5-f433-4e58-87ef-25add7be4b48",
+      "url": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
+      "title": "Week 17 Super Bowl stock report: Chiefs build compelling resume with win over 49ers, Broncos' luck runs out",
+      "body_text": "We assess the NFL title race after Week 16 and identify four upcoming games that could reshape the Super Bowl picture",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T12:48:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "c5ad25a0-2260-400a-ac3f-5d05aaefbafb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-wouldnt-shock-me-rams-playoff-hopes-david-bailey-history/",
+      "title": "In Week 17, it wouldn't shock me if ... Rams keep playoff hopes alive, David Bailey makes history",
+      "body_text": "From more playoff jockeying to some standout performances, Week 17 has the chance to surprise us",
+      "author": "Tyler Sullivan",
+      "published_at": "2026-12-31T14:19:28+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "In Week",
+        "David Bailey"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "9d612464-85e9-4ae0-b086-1b57d3567867",
+      "url": "https://www.cbssports.com/nfl/news/2027-new-years-resolutions-nfl-team-super-bowl-49ers-cowboys/",
+      "title": "2027 New Year's resolutions for every NFL team: Super Bowl or bust for 49ers, Cowboys need overhaul",
+      "body_text": "The biggest goal for all 32 franchises as they flip the calendar",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T12:45:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New Year",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "fe91b2cb-be05-4d3e-ab72-15d76bf46a86",
+      "url": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
+      "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
+      "body_text": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T04:02:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "bb70eab7-b1c0-41f9-9830-aa097b4247de",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
+      "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
+      "body_text": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T00:20:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "ecf04c56-6d1e-47c9-9611-22b08c2a990b",
+      "url": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
+      "title": "Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report",
+      "body_text": "The wideout reportedly hasn't spoken to reporters in over a month",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T22:17:40+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5244faeb-4883-45e2-be53-af3c5c142f53",
+      "url": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
+      "title": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
+      "body_text": "With the former Georgia star sidelined for the final two weeks of the regular season, rookie Ty Simpson steps in as Matthew Stafford's primary backup",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T21:27:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Stetson Bennett",
+        "Ty Simpson",
+        "Matthew Stafford"
+      ],
+      "resolved_player_ids": [
+        "00-0039107",
+        "00-0041568",
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "f8264a4c-262e-456a-955a-a7ed3f203f54",
+      "url": "https://www.cbssports.com/nfl/news/packers-zaire-franklin-issued-fine-tackle-bears-kyle-monangai/",
+      "title": "Packers' Zaire Franklin issued fine for tackle that hurt Bears' Kyle Monangai",
+      "body_text": "Monangai suffered a sprained MCL on the play some are calling 'dirty'",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T20:33:14+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Zaire Franklin",
+        "Kyle Monangai"
+      ],
+      "resolved_player_ids": [
+        "00-0034431",
+        "00-0040236"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "18d9b658-3dd2-495a-81f7-174a79018e5d",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-2026-performance-bonuses-christian-watson-james-cook-paid/",
+      "title": "Agent's Take: How 2026 performance bonuses can get Christian Watson, James Cook, others paid",
+      "body_text": "With the end of the 2026 season fast approaching, Joel Corry breaks down how some of the league's biggest names can earn themselves an extra payday over the next two weeks",
+      "author": "Joel Corry",
+      "published_at": "2026-12-30T20:16:50+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Christian Watson",
+        "James Cook",
+        "Joel Corry"
+      ],
+      "resolved_player_ids": [
+        "00-0038124",
+        "00-0037248"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "b6656112-2139-4a73-b3c7-fa4b2c342f09",
+      "url": "https://www.cbssports.com/nfl/news/titans-tony-pollard-sad-response-favorite-memory-nissan-stadium/",
+      "title": "Titans' Tony Pollard offers sad response when asked about his favorite memory at Nissan Stadium",
+      "body_text": "Tennessee is set to play its final game in its first home this Sunday",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-30T20:09:37+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Tony Pollard",
+        "Nissan Stadium"
+      ],
+      "resolved_player_ids": [
+        "00-0035261"
+      ],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "a9e4132a-92f9-4dee-825b-b333deb9bdbc",
+      "url": "https://www.cbssports.com/nfl/news/should-jets-keep-aaron-glenn-coach-2027-nfl-coaching-carousel/",
+      "title": "Should Jets keep Aaron Glenn in 2027? Pros, cons of sticking with second-year coach",
+      "body_text": "New York has won four of five, but is that enough to give Glenn a third year?",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-30T20:46:55+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Should Jets",
+        "Aaron Glenn",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0006034"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "a7535752-8257-46ba-a3b2-1c5dbb448c00",
+      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-scenarios-predicting-full-playoff-bracket-week-17/",
+      "title": "Predicting full NFL playoff bracket heading into Week 17: Seahawks make improbable postseason run",
+      "body_text": "With two weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
+      "author": "John Breech",
+      "published_at": "2026-12-30T16:22:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "66f23ebd-c084-4c1d-b501-aa79eebc3054",
+      "url": "https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/",
+      "title": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
+      "body_text": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-30T16:19:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New York",
+        "Big Blue"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "0e86d784-d8e8-44db-a14c-dd5966698cba",
+      "url": "https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/",
+      "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
+      "body_text": "The NFL definitely doesn't want this to happen entering the final week of the season",
+      "author": "John Breech",
+      "published_at": "2026-12-31T00:21:25+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    }
+  ]
+}

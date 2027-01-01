@@ -1,0 +1,790 @@
+{
+  "fetch_run_id": "ee6acab8-6052-47cd-b60f-b6a36d7eae9b",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2027-01-01T12:14:49.299236+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "8051c8d5-00ab-33d8-b878-a2f6c6ad0833",
+      "url": "https://sports.yahoo.com/nfl/articles/top-offensive-tackles-2027-nfl-120000987.html",
+      "title": "Here are the top offensive tackles in 2027 NFL free agency",
+      "body_text": "The top offensive tackles available in free agency this offseason. Who should your team sign?",
+      "author": "",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "8734672e-e450-3fa5-9fb6-7642d946451d",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-george-pickens-breaks-120000597.html",
+      "title": "Cowboys news: George Pickens breaks his silence ahead of Week 17",
+      "body_text": "Here is today’s Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "947e80ae-a549-3916-8e56-5b8d0bcb7989",
+      "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-news-2027-gives-120000145.html",
+      "title": "Tennessee Titans news: 2027 gives fresh start for the franchise",
+      "body_text": "The Tennessee Titans have a chance to start fresh in the new year.",
+      "author": "",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Tennessee Titans",
+        "The Tennessee"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "TEN"
+    },
+    {
+      "external_id": "f0036787-650b-3d95-beef-78db4604f7f0",
+      "url": "https://sports.yahoo.com/nfl/articles/jaguars-vs-commanders-key-matchups-120000672.html",
+      "title": "Jaguars vs Commanders key matchups: Mobile QB offers unique threat to Hines-Allen",
+      "body_text": "Jacksonville faces a dangerous Washington offense in their regular-season home finale.",
+      "author": "",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Allen Jacksonville"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "68fba1fd-75c3-339b-9e1a-a0cba1a4f630",
+      "url": "https://sports.yahoo.com/nfl/articles/colt-fans-over-anthony-richardson-110406328.html",
+      "title": "What do Colt fans, who are over Anthony Richardson, watch for over the final two games?",
+      "body_text": "Is there anything else to see?",
+      "author": "",
+      "published_at": "2027-01-01T11:04:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Anthony Richardson"
+      ],
+      "resolved_player_ids": [
+        "00-0039164"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "79ceceeb-a7d5-3c97-8fab-7d72cf844d6b",
+      "url": "https://sports.yahoo.com/nfl/articles/bear-den-happy-110000395.html",
+      "title": "The Bear’s Den: Happy New Year To You All!",
+      "body_text": "Happy New Year to one and all (except Zaire Franklin, obviously). Let the games begin!",
+      "author": "",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bear",
+        "Happy New",
+        "To You",
+        "Zaire Franklin"
+      ],
+      "resolved_player_ids": [
+        "00-0034431"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "d18e9c9b-5ab7-390d-8f8e-ff0e5dfcf58d",
+      "url": "https://sports.yahoo.com/nfl/articles/broncos-know-respond-adversity-strikes-110000565.html",
+      "title": "Broncos know how to respond when adversity strikes",
+      "body_text": "Denver has consistently responded to setbacks under Sean Payton, and the Broncos will look to do it again on Sunday.",
+      "author": "",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sean Payton"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "d6f4cdf2-b1f6-3dd2-bef4-5b6fc984def0",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-pro-bowl-110000920.html",
+      "title": "NY Giants news: Pro Bowl snubs fuel defense, Carson Wentz, Daniel Jones, more",
+      "body_text": "New York Giants headlines for New Year’s Day 2027.",
+      "author": "",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Carson Wentz",
+        "Daniel Jones",
+        "New York",
+        "New Year"
+      ],
+      "resolved_player_ids": [
+        "00-0032950",
+        "00-0035710"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "ebb52360-efc6-3978-9a0f-00003f96150d",
+      "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-news-welcome-2027-110000757.html",
+      "title": "Cleveland Browns news: Welcome to 2027!",
+      "body_text": "The latest Cleveland Browns news and notes from around the NFL in the January 1 edition of the Daily Dawg Chow.",
+      "author": "",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Cleveland Browns",
+        "Daily Dawg"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "cfb3d491-a2aa-32cb-b270-bb64c872ced0",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-prayers-christian-mccaffrey-101804408.html",
+      "title": "Golden Nuggets: Prayers up to Christian McCaffrey",
+      "body_text": "Your daily San Francisco 49ers news for Friday, January 1st, 2027",
+      "author": "",
+      "published_at": "2027-01-01T10:18:04+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "09014714-34ad-39b3-81c2-6339740f8b8f",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-beating-ravens-means-patriots-100000959.html",
+      "title": "What Bengals beating Ravens means for the Patriots’ playoff outlook",
+      "body_text": "How the AFC playoff picture changed on Thursday.",
+      "author": "",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "What Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "1e2f0115-d680-38b4-9814-81e3dce4f23a",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-four-400-yard-094632658.html",
+      "title": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two",
+      "body_text": "Bengals quarterback Joe Burrow passed for 410 yards in Thursday night's win over the Ravens, the fourth time this season he has topped the 400-yard mark.",
+      "author": "",
+      "published_at": "2027-01-01T09:46:32+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "d166f586-f758-3972-b937-1ff44bab6c2f",
+      "url": "https://sports.yahoo.com/nfl/articles/jets-young-safety-finding-niche-093656407.html",
+      "title": "Jets’ young safety finding niche while learning from vets: ‘blessing in disguise’",
+      "body_text": "The two moments, in a way, provided some validation for Malachi Moore.",
+      "author": "",
+      "published_at": "2027-01-01T09:36:56+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Malachi Moore"
+      ],
+      "resolved_player_ids": [
+        "00-0040165"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "945e4e8a-740b-393a-830f-d6e18a147bad",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-beat-ravens-overtime-play-091457029.html",
+      "title": "Bengals beat Ravens in overtime to make play-offs",
+      "body_text": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
+      "author": "",
+      "published_at": "2027-01-01T09:36:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Cincinnati Bengals",
+        "Baltimore Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f6613dff-c9c0-3fbf-806c-1c12f60fb5a9",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-race-bears-lions-090017609.html",
+      "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "body_text": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge",
+      "author": "",
+      "published_at": "2027-01-01T09:00:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "7560ac13-8acb-3964-a4d4-0a62ce33d827",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-49ers-matchups-watch-week-070000983.html",
+      "title": "Eagles-49ers matchups to watch in Week 17",
+      "body_text": "Here are some key matchups to watch when the Eagles play the 49ers in California on Sunday.",
+      "author": "",
+      "published_at": "2027-01-01T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "b3ccfa2f-3fbd-3031-9f65-c6c567f19cea",
+      "url": "https://sports.yahoo.com/nfl/articles/andy-harmon-ben-hawkins-other-070000498.html",
+      "title": "Andy Harmon, Ben Hawkins and other massive Pro Bowl snubs from Eagles history",
+      "body_text": "A look back over the years at the biggest Eagles Pro Bowl snubs of all time.",
+      "author": "",
+      "published_at": "2027-01-01T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Andy Harmon",
+        "Ben Hawkins",
+        "Pro Bowl",
+        "Eagles Pro"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "bbe28e74-64a1-3941-a2cd-7ef0f0115e50",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-rookie-havent-thought-season-070000328.html",
+      "title": "The Eagles rookie you haven't thought about all season — for good reason",
+      "body_text": "Eagles long snapper Rocco Underwood is having a quiet (but good) season in 2026.",
+      "author": "",
+      "published_at": "2027-01-01T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Eagles",
+        "Rocco Underwood"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "806107d7-57ea-3781-b1d7-5c4ff90115ce",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-2026-updated-193217582.html",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+      "body_text": "Week 17 started in Cincinnati, where the Bengals clinched the AFC North by beating the Ravens.",
+      "author": "",
+      "published_at": "2027-01-01T05:32:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "d28dc1b4-cb73-3746-8ea5-3ea090964510",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrow-bengals-keep-battling-050805880.html",
+      "title": "Joe Burrow, Bengals keep battling, claim AFC North title: TNF winners, losers",
+      "body_text": "The Cincinnati Bengals defeated the Baltimore Ravens to win the AFC North. But winners and losers of the &quot;TNF&quot; contest go beyond that.",
+      "author": "",
+      "published_at": "2027-01-01T05:08:05+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "The Cincinnati",
+        "Baltimore Ravens"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "3b51180a-ee5c-357e-a926-559a3ade8790",
+      "url": "https://sports.yahoo.com/nfl/articles/updating-afc-playoff-picture-bengals-050000408.html",
+      "title": "Updating the AFC playoff picture after the Bengals game Thursday",
+      "body_text": "The Bengals are the most likely Chiefs’ Wild Card opponent, so how did their game on Thursday impact the standings?",
+      "author": "",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday The",
+        "Wild Card"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "1ee6f0c1-2d5f-3835-bfe4-c156678d83bc",
+      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-bengals-clinch-045143028.html",
+      "title": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+      "body_text": "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+      "author": "",
+      "published_at": "2027-01-01T04:51:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Marr Chase",
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "91d259cd-930f-46e2-ac3a-163fc4abbd4e",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-bengals-clinch-afc-north-bills-can-lock-down-afcs-no-1-seed-browns-in-must-win-mode-045037876.html",
+      "title": "NFL Week 17 playoff scenarios: Bengals clinch AFC North, Bills can lock down AFC's No. 1 seed; Browns in must-win mode",
+      "body_text": "Barring a tie, the NFC North will be decided this weekend.",
+      "author": "Teddy Ricketson",
+      "published_at": "2026-12-29T17:13:27+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e1b1c2cf-78c1-4636-b02f-87363a18cf82",
+      "url": "https://sports.yahoo.com/nfl/live/bengals-ravens-score-live-updates-highlights-stats-week-17-thursday-night-football-000803746.html",
+      "title": "Bengals claw back to beat Ravens in overtime, clinch AFC North title",
+      "body_text": "The Bengals will clinch the AFC North division title with a win or tie over the Ravens Thursday night.",
+      "author": "Eric Edholm",
+      "published_at": "2027-01-01T00:08:03+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bengals",
+        "Ravens Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f88d52de-4395-3e16-b0f5-841887fb10b0",
+      "url": "https://sports.yahoo.com/nfl/articles/were-steelers-eliminated-afc-north-044406928.html",
+      "title": "Were the Steelers eliminated from the AFC North race on Thursday night?",
+      "body_text": "How did the Thursday night Bengals game impact the AFC North standings?",
+      "author": "",
+      "published_at": "2027-01-01T04:44:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "9d95c196-4bab-3b6b-a6b9-ba9748d354f2",
+      "url": "https://sports.yahoo.com/nfl/articles/did-browns-eliminated-afc-north-044316658.html",
+      "title": "Did the Browns get eliminated from the AFC North race on Thursday night?",
+      "body_text": "Was the AFC North race finalized on Thursday night with a Bengals victory or do the Browns have a 2nd playoff route open?",
+      "author": "",
+      "published_at": "2027-01-01T04:43:16+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "d0c01dfe-f167-3f32-bc1a-696bb4837563",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-playoff-standings-bengals-clinch-044244643.html",
+      "title": "Bills playoff standings: Bengals clinch the AFC North Thursday",
+      "body_text": "Here is what is happening behind the Bills in the AFC playoff picture on Thursday night.",
+      "author": "",
+      "published_at": "2027-01-01T04:42:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "North Thursday"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "e0b047e1-da1f-3a3e-bcad-7ace940604fd",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-bengals-win-044125445.html",
+      "title": "NFL playoff picture: What the Bengals’ win over the Ravens means in Week 17",
+      "body_text": "Here’s what the Bengals’ win over the Ravens means for the AFC playoff picture",
+      "author": "",
+      "published_at": "2027-01-01T04:41:25+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "070c4e9c-21fc-342d-b349-44e75adf6270",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-clinch-afc-north-week-140000704.html",
+      "title": "How the Bengals can clinch the AFC North in Week 17",
+      "body_text": "The Bengals can clinch the AFC North in Week 17. Here is how.",
+      "author": "",
+      "published_at": "2027-01-01T04:39:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Bengals"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "cc191d42-dcb7-3ce3-9d04-be48024f9868",
+      "url": "https://sports.yahoo.com/nfl/articles/23-2-million-watched-giants-033936784.html",
+      "title": "23.2 million watched Giants-Lions on Monday night",
+      "body_text": "Too much is never enough.",
+      "author": "",
+      "published_at": "2027-01-01T03:39:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "9f8ad520-359e-3bcf-a63c-6f9de43f4334",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-using-pro-bowl-shutout-032721908.html",
+      "title": "Giants using Pro Bowl shutout as extra motivation: ‘Go take the respect’",
+      "body_text": "“Respect is earned,” receiver Malik Nabers said, “but sometimes you have to take it.”",
+      "author": "",
+      "published_at": "2027-01-01T03:27:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Malik Nabers"
+      ],
+      "resolved_player_ids": [
+        "00-0039337"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "0a0c2741-4e5b-323c-a484-2b97d3524de5",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-24-20-lead-bengals-032052149.html",
+      "title": "Ravens take 24-20 lead on Bengals",
+      "body_text": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
+      "author": "",
+      "published_at": "2027-01-01T03:20:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals The",
+        "Andrei Iosivas"
+      ],
+      "resolved_player_ids": [
+        "00-0038619"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "446aacf7-68e4-309a-9f96-2b2acc0ebbd1",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-safety-leaves-game-early-031921985.html",
+      "title": "Bengals safety exits early after a scary collision with Derrick Henry",
+      "body_text": "Cook’s head collided with Henry’s left thigh as the 6-foot-3, 252-pound back rumbled into a end zone for a 9-yard touchdown in the first quarter to cap a six-play, 89-yard drive.",
+      "author": "",
+      "published_at": "2027-01-01T03:19:21+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Derrick Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0032764"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "aaf5eb44-ee93-35aa-85b6-0673017f0f55",
+      "url": "https://sports.yahoo.com/college-football/articles/position-grades-kentucky-031217645.html",
+      "title": "Position Grades: Kentucky",
+      "body_text": "I don’t know about you, but that Music City Bowl felt like it encapsulated Matt Campbell’s first year as Penn State head coach through four quarters: A roller coaster-ride of a game that featured some great plays as well as some absolutely bone-headed ones, moments where you felt PSU was going to run their opponent […]",
+      "author": "",
+      "published_at": "2027-01-01T03:12:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Position Grades",
+        "Music City",
+        "Matt Campbell",
+        "Penn State"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "1b115f1f-6a19-32e6-aa0d-5bcc59b78c5b",
+      "url": "https://sports.yahoo.com/nfl/articles/full-practice-matthew-stafford-thursday-030923827.html",
+      "title": "Full practice for Matthew Stafford Thursday",
+      "body_text": "Los Angeles Rams QB Matthew Stafford fully practices Thursday",
+      "author": "",
+      "published_at": "2027-01-01T03:09:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Matthew Stafford",
+        "Thursday Los",
+        "Angeles Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0026498"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "771baf54-c115-305f-b256-49719231f510",
+      "url": "https://sports.yahoo.com/nfl/articles/jaxon-smith-njigba-back-practice-025535248.html",
+      "title": "Jaxon Smith-Njigba back at practice Thursday",
+      "body_text": "Seattle Seahawks WR Jaxon Smith-Njigba fully practices Thursday",
+      "author": "",
+      "published_at": "2027-01-01T02:55:35+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Thursday Seattle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "0fa88f35-ce1c-3d8c-87f9-94f4844902b3",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-saints-injury-report-025452131.html",
+      "title": "Falcons vs. Saints injury report: Bijan Robinson, Drake London log full practices",
+      "body_text": "Happy New Year, Falcoholics! As we enter a new year, we hope that the Falcons will also turn a corner, as on Thursday they were involved in some very embarrassing news on former first-round pick James Pearce Jr., which you can read about that here. With that, we re-focus ourselves on the rest of the […]",
+      "author": "",
+      "published_at": "2027-01-01T02:54:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bijan Robinson",
+        "Drake London",
+        "Happy New",
+        "James Pearce Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0038542",
+        "00-0037238",
+        "00-0040578"
+      ],
+      "team_hint": "NO"
+    },
+    {
+      "external_id": "7ee38227-c54e-331a-b202-888be1255c50",
+      "url": "https://sports.yahoo.com/nfl/articles/george-pickens-gives-two-word-024929488.html",
+      "title": "George Pickens gives two-word answer when asked about relationship with Cowboys coach",
+      "body_text": "George Pickens gave a two-word answer when asked about his relationship with Dallas Cowboys head coach Brian Schottenheimer.",
+      "author": "",
+      "published_at": "2027-01-01T02:49:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens",
+        "Dallas Cowboys",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "aebfb34a-da42-30c6-a4d7-7fe0058a01ed",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-could-three-key-defenders-022958429.html",
+      "title": "Giants could get three key defenders back for cricual Cowboys showdown",
+      "body_text": "The Giants secondary might go from ravaged to whole in one week’s time.",
+      "author": "",
+      "published_at": "2027-01-01T02:29:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "55effb5b-f0fa-355e-b869-8b554287dec7",
+      "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-passes-jamal-lewis-020637503.html",
+      "title": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
+      "body_text": "Derrick Henry was stopped on fourth down on the Ravens' first drive.",
+      "author": "",
+      "published_at": "2027-01-01T02:06:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Derrick Henry",
+        "Jamal Lewis"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0019693"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "d70c67e6-365c-4f4c-8ac5-6260e08d36ce",
+      "url": "https://sports.yahoo.com/fantasy/article/week-17-yahoo-fantasy-x-arena-club-slab-packs-chase-joe-burrow-jaxon-smith-njigba-and-ashton-jeanty-grails-015023790.html",
+      "title": "Week 17 Yahoo Fantasy x Arena Club Slab Packs: Chase Joe Burrow, Jaxon Smith-Njigba and Ashton Jeanty grails",
+      "body_text": "This week, the Yahoo Fantasy x Arena Club Slab packs will feature grails ofcurrent stars.",
+      "author": "Yahoo Sports Fantasy Staff",
+      "published_at": "2027-01-01T01:50:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Yahoo Fantasy",
+        "Arena Club",
+        "Slab Packs",
+        "Chase Joe",
+        "Jaxon Smith",
+        "Ashton Jeanty"
+      ],
+      "resolved_player_ids": [
+        "00-0040122"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "dcd32618-4766-312e-b080-96e5d4c5ec7c",
+      "url": "https://sports.yahoo.com/nfl/articles/vikings-waive-qb-carson-wentz-014901828.html",
+      "title": "Vikings Waive QB Carson Wentz",
+      "body_text": "The Vikings aren’t rostering four quarterbacks anymore",
+      "author": "",
+      "published_at": "2027-01-01T01:49:01+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings Waive",
+        "Carson Wentz",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0032950"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "014e31fe-4829-341a-8537-23091111f488",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-rooting-guide-week-17-014543424.html",
+      "title": "Patriots rooting guide for Week 17",
+      "body_text": "Rooting information, kickoff times, TV schedule and more for NFL Week 17.",
+      "author": "",
+      "published_at": "2027-01-01T01:45:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "327f46c4-dd4b-3ba6-9e03-6b12013e4b6e",
+      "url": "https://sports.yahoo.com/nfl/articles/joe-burrows-td-pass-jamarr-014041838.html",
+      "title": "Joe Burrow's TD pass to Ja'Marr Chase gives Bengals 7-0 lead",
+      "body_text": "Bengals quarterback Joe Burrow threw for 292 yards and four touchdowns in the first game against the Ravens, with one of those going to Ja'Marr Chase.",
+      "author": "",
+      "published_at": "2027-01-01T01:40:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Joe Burrow",
+        "Marr Chase"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "38fb10cf-175c-307b-9da3-5eda0a6face1",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-teammate-opens-fights-led-013338081.html",
+      "title": "Falcons teammate opens up on fights that led to James Pearce’s dismissal: ‘Socked him in the face’",
+      "body_text": "Za’Darius Smith’s issues with James Pearce Jr. began long before the latter’s release this week.",
+      "author": "",
+      "published_at": "2027-01-01T01:33:38+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "James Pearce",
+        "Darius Smith",
+        "James Pearce Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "ea00c4ca-9a10-30d3-b2f2-46a841c5c3df",
+      "url": "https://sports.yahoo.com/betting/articles/nfl-week-17-schedule-odds-013241799.html",
+      "title": "NFL Week 17 schedule: Odds, winner picks for Bills vs. Dolphins, with picks, odds for every game",
+      "body_text": "Our Week 17 predictions are here. Join our season-long picks pool.",
+      "author": "",
+      "published_at": "2027-01-01T01:32:41+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Our Week"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "0f9769e7-72dc-4969-bdf4-17376f2de843",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/george-pickens-breaks-media-silence-after-100k-fine-declines-to-talk-about-his-relationship-with-brian-schottenheimer-next-question-013209623.html",
+      "title": "George Pickens breaks media silence after $100K fine, declines to talk about his relationship with Brian Schottenheimer: 'Next question'",
+      "body_text": "Pickens showed up for a post-practice media scrum and was asked about his future with the Cowboys, his relationship with team leadership and whether or not he shows up on time to work.",
+      "author": "Jason Owens",
+      "published_at": "2027-01-01T01:28:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "George Pickens",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "15860500-7591-3624-b69c-3f00aa29ffd1",
+      "url": "https://sports.yahoo.com/nfl/articles/treveyon-henderson-unable-practice-thursday-011652633.html",
+      "title": "TreVeyon Henderson unable to practice Thursday",
+      "body_text": "New England Patriots RB TreVeyon Henderson remains sidelined Thursday",
+      "author": "",
+      "published_at": "2027-01-01T01:16:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Thursday New",
+        "England Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "7fa09033-c3dd-3458-809f-886c5a13b5d9",
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-talk-potential-james-pearce-011144961.html",
+      "title": "49ers to ‘talk about’ potential James Pearce addition despite checkered past",
+      "body_text": "The San Francisco 49ers recently placed pass rushing defensive end Romello Height on injured reserve which could lead them to looking into a controversial replacement. 49ers defensive coordinator Raheem Morris...",
+      "author": "",
+      "published_at": "2027-01-01T01:11:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "James Pearce",
+        "The San",
+        "Romello Height",
+        "Raheem Morris"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "1cd22b92-6537-39b4-9d88-b17a2a885015",
+      "url": "https://sports.yahoo.com/nfl/articles/10-moments-defined-patriots-2026-010417021.html",
+      "title": "10 moments that defined the Patriots’ 2026",
+      "body_text": "The year 2026 is coming to an end, so now’s the perfect time to take a look back.",
+      "author": "",
+      "published_at": "2027-01-01T01:04:17+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    }
+  ]
+}

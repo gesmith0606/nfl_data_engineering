@@ -1,0 +1,588 @@
+{
+  "fetch_run_id": "5df33170-6288-4fd5-ab69-e6c1b3f547c8",
+  "source": "pft",
+  "fetched_at": "2027-01-01T12:15:02.470039+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-17",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-17",
+      "permalink": "",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+      "body_text": "Week 17 started in Cincinnati, where the Bengals clinched the AFC North by beating the Ravens.",
+      "author": "Michael David Smith",
+      "published_at": "2027-01-01T05:32:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-has-four-400-yard-games-this-season-all-other-nfl-qbs-combined-have-two",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-has-four-400-yard-games-this-season-all-other-nfl-qbs-combined-have-two",
+      "permalink": "",
+      "title": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two",
+      "body_text": "Bengals quarterback Joe Burrow passed for 410 yards in Thursday night's win over the Ravens, the fourth time this season he has topped the 400-yard mark.",
+      "author": "Michael David Smith",
+      "published_at": "2027-01-01T09:46:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bengals-clinch-afc-north-with-37-30-overtime-win",
+      "permalink": "",
+      "title": "Thursday Night Football: Bengals clinch AFC North with 37-30 overtime win",
+      "body_text": "Ja'Marr Chase caught 12 passes for 185 yards and three TDs, and Joe Burrow threw for 410 yards and four TDs.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T04:51:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Marr Chase",
+        "Joe Burrow"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/23-2-million-watched-giants-lions-on-monday-night",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/23-2-million-watched-giants-lions-on-monday-night",
+      "permalink": "",
+      "title": "23.2 million watched Giants-Lions on Monday night",
+      "body_text": "Too much is never enough.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-01T03:39:36+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-24-20-lead-on-bengals",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-24-20-lead-on-bengals",
+      "permalink": "",
+      "title": "Ravens take 24-20 lead on Bengals",
+      "body_text": "The Bengals opened the second half with a field goal after Andrei Iosivas' 27-yard touchdown was overturned by replay.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T03:20:52+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bengals The",
+        "Andrei Iosivas"
+      ],
+      "resolved_player_ids": [
+        "00-0038619"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-ravens-bengals-tied-17-17-at-halftime",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-ravens-bengals-tied-17-17-at-halftime",
+      "permalink": "",
+      "title": "Thursday Night Football: Ravens, Bengals tied 17-17 at halftime",
+      "body_text": "Derrick Henry and Ja'Marr Chase each have two touchdowns.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T02:47:45+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Derrick Henry",
+        "Marr Chase"
+      ],
+      "resolved_player_ids": [
+        "00-0032764"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-mccaffrey-is-not-expected-to-play-this-week",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-mccaffrey-is-not-expected-to-play-this-week",
+      "permalink": "",
+      "title": "Report: Christian McCaffrey is not expected to play this week",
+      "body_text": "The 49ers running back is undergoing further testing on his kidney issue.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T02:20:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-passes-jamal-lewis-for-most-rushing-tds-in-team-history",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-passes-jamal-lewis-for-most-rushing-tds-in-team-history",
+      "permalink": "",
+      "title": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
+      "body_text": "Derrick Henry was stopped on fourth down on the Ravens' first drive.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T02:06:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derrick Henry",
+        "Jamal Lewis"
+      ],
+      "resolved_player_ids": [
+        "00-0032764",
+        "00-0019693"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-reveals-he-is-playing-through-two-broken-ribs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-reveals-he-is-playing-through-two-broken-ribs",
+      "permalink": "",
+      "title": "Amon-Ra St. Brown reveals he is playing through two broken ribs",
+      "body_text": "Lions wide receiver Amon-Ra St.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T01:46:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrows-td-pass-to-jamarr-chase-gives-bengals-7-0-lead",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrows-td-pass-to-jamarr-chase-gives-bengals-7-0-lead",
+      "permalink": "",
+      "title": "Joe Burrow's TD pass to Ja'Marr Chase gives Bengals 7-0 lead",
+      "body_text": "Bengals quarterback Joe Burrow threw for 292 yards and four touchdowns in the first game against the Ravens, with one of those going to Ja'Marr Chase.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T01:40:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Joe Burrow",
+        "Marr Chase"
+      ],
+      "resolved_player_ids": [
+        "00-0036442"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-a-non-participant-in-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-a-non-participant-in-practice",
+      "permalink": "",
+      "title": "Myles Garrett remains a non-participant in practice",
+      "body_text": "Rams outside linebacker Myles Garrett (knee) missed practice again Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T00:40:15+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-questionable",
+      "permalink": "",
+      "title": "Rams OLB Myles Garrett questionable",
+      "body_text": "Rams outside linebacker Myles Garrett (knee) returned to practice Thursday, getting in limited work ahead of Friday's game against the Seahawks.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-24T21:14:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-mclaughlin-frustrated-and-disappointed-bucs-havent-offered-contract-extension",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-mclaughlin-frustrated-and-disappointed-bucs-havent-offered-contract-extension",
+      "permalink": "",
+      "title": "Chase McLaughlin \"frustrated\" and \"disappointed\" Bucs haven't offered contract extension",
+      "body_text": "Chase McLaughlin became the first Buccaneers kicker to earn Pro Bowl honors since Martin Gramatica in 2000.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T00:23:30+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Pro Bowl",
+        "Martin Gramatica"
+      ],
+      "resolved_player_ids": [
+        "00-0006223"
+      ],
+      "team_hint": "TB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
+      "permalink": "",
+      "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
+      "body_text": "The Bengals elevated defensive lineman Bud Dupree for Thursday Night Football.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T00:03:09+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Thursday Night",
+        "Bud Dupree",
+        "The Bengals"
+      ],
+      "resolved_player_ids": [
+        "00-0032146"
+      ],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-pro-bowl-snub-i-dont-play-for-those-things-i-play-to-help-my-team-win",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-pro-bowl-snub-i-dont-play-for-those-things-i-play-to-help-my-team-win",
+      "permalink": "",
+      "title": "Chuba Hubbard on Pro Bowl snub: I don't play for those things, I play to help my team win",
+      "body_text": "Panthers running back Chuba Hubbard wasn't one of the three NFC Pro Bowl running backs despite being second in the conference in rushing yards, rushing touchdowns, scrimmage yards and total touchdowns.",
+      "author": "Michael David Smith",
+      "published_at": "2026-12-31T23:20:51+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Chuba Hubbard",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0036555"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
+      "permalink": "",
+      "title": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
+      "body_text": "The Cowboys placed three players on season-ending injured reserve Wednesday.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-31T22:46:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Shavon Revel",
+        "Luke Schoonmaker",
+        "Jonathan Mingo",
+        "The Cowboys"
+      ],
+      "resolved_player_ids": [
+        "00-0040008",
+        "00-0038547",
+        "00-0039062"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
+      "permalink": "",
+      "title": "Christian McCaffrey misses practice with a kidney issue",
+      "body_text": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T22:44:37+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
+      "permalink": "",
+      "title": "Rhamondre Stevenson downgraded to out of practice Thursday",
+      "body_text": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T22:34:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rhamondre Stevenson",
+        "Thursday Patriots"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
+      "permalink": "",
+      "title": "Josh Jacobs did not practice on Thursday",
+      "body_text": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T22:25:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Josh Jacobs",
+        "Thursday The"
+      ],
+      "resolved_player_ids": [
+        "00-0035700"
+      ],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+      "permalink": "",
+      "title": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+      "body_text": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-31T22:15:53+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0039139"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-saying-im-dirty-is-an-indictment-of-my-character",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-saying-im-dirty-is-an-indictment-of-my-character",
+      "permalink": "",
+      "title": "Zaire Franklin: \"Saying I'm dirty is an indictment of my character\"",
+      "body_text": "Christmas Day included an unexpected incident that looked like a pro wrestling script gone haywire.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-31T22:15:11+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zaire Franklin",
+        "Christmas Day"
+      ],
+      "resolved_player_ids": [
+        "00-0034431"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
+      "permalink": "",
+      "title": "DJ Moore, Dawson Knox remain out of Bills' practice",
+      "body_text": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-31T22:04:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Dawson Knox"
+      ],
+      "resolved_player_ids": [
+        "00-0035689"
+      ],
+      "team_hint": "BUF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
+      "permalink": "",
+      "title": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
+      "body_text": "The Vikings added left tackle Christian Darrisaw to their injury report on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T21:50:38+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Christian Darrisaw",
+        "The Vikings"
+      ],
+      "resolved_player_ids": [
+        "00-0036616"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-feel-the-same-way-as-dak-prescott-hes-a-cowboy",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-feel-the-same-way-as-dak-prescott-hes-a-cowboy",
+      "permalink": "",
+      "title": "Jerry Jones: \"I feel the same way as Dak [Prescott], he's a Cowboy\"",
+      "body_text": "With speculation commencing that Dak Prescott could be traded in the offseason, Prescott made it clear on Wednesday that he won't be waiving his no-trade clause.",
+      "author": "Mike Florio",
+      "published_at": "2026-12-31T21:41:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jerry Jones",
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
+      "permalink": "",
+      "title": "CeeDee Lamb remains out of practice with a concussion",
+      "body_text": "Cowboys wide receiver CeeDee Lamb remained out of practice Thursday, which doesn't bode well for his availability for Sunday's game against the Giants.",
+      "author": "Charean Williams",
+      "published_at": "2026-12-31T21:31:12+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-list-travis-hunter-jessie-bates-as-questionable-to-play-on-saturday",
+      "permalink": "",
+      "title": "Jaguars list Travis Hunter, Jessie Bates as questionable to play on Saturday",
+      "body_text": "The Jaguars played without cornerback/wide receiver Travis Hunter in last Sunday's win over the Cowboys and his availability for Saturday's game against the Commanders is uncertain.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T21:27:40+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Travis Hunter",
+        "Jessie Bates",
+        "Saturday The"
+      ],
+      "resolved_player_ids": [
+        "00-0040718",
+        "00-0034675"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/g-francis-mauigoa-remains-out-of-giants-practice-cb-paulson-adebo-returns-to-action",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/g-francis-mauigoa-remains-out-of-giants-practice-cb-paulson-adebo-returns-to-action",
+      "permalink": "",
+      "title": "G Francis Mauigoa remains out of Giants practice, CB Paulson Adebo returns to action",
+      "body_text": "The Giants were missing a starting offensive lineman at practice for the second straight day on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T21:21:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Francis Mauigoa",
+        "Paulson Adebo",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0036937"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday",
+      "permalink": "",
+      "title": "Geno Smith limited in Jets practice again on Thursday",
+      "body_text": "There was no change in Jets quarterback Geno Smith's practice status on Thursday.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T21:13:33+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Geno Smith",
+        "Thursday There"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-elevate-bud-dupree-for-thursday-vs-ravens",
+      "permalink": "",
+      "title": "Bengals elevate Bud Dupree for Thursday vs. Ravens",
+      "body_text": "Bud Dupree is set to make his Bengals debut on Thursday night.",
+      "author": "Myles Simmons",
+      "published_at": "2026-12-31T21:13:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Bud Dupree",
+        "Ravens Bud"
+      ],
+      "resolved_player_ids": [
+        "00-0032146"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-on-relationship-with-brian-schottenheimer-next-question",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-on-relationship-with-brian-schottenheimer-next-question",
+      "permalink": "",
+      "title": "George Pickens on relationship with Brian Schottenheimer: Next question",
+      "body_text": "Pickens spoke to the media for the first time in several weeks, but didn't want to talk about his head coach.",
+      "author": "Josh Alper",
+      "published_at": "2026-12-31T21:07:17+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "George Pickens",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": null
+    }
+  ]
+}

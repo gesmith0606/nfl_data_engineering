@@ -1,0 +1,91 @@
+{
+  "fetch_run_id": "ee6acab8-6052-47cd-b60f-b6a36d7eae9b",
+  "source": "rss_rotowire",
+  "fetched_at": "2027-01-01T12:14:49.920165+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl656271",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "title": "Samaje Perine: Lackluster encore in OT win",
+      "body_text": "Perine rushed eight times for 22 yards and brought in three of four targets for 13 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-31T10:20:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Samaje Perine"
+      ],
+      "resolved_player_ids": [
+        "00-0033526"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl656270",
+      "url": "https://www.rotowire.com//football/player/justice-hill-13427",
+      "title": "Justice Hill: Back in complementary role Thursday",
+      "body_text": "Hill rushed 10 times for 37 yards and brought in all six targets for 53 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-31T10:16:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Justice Hill",
+        "Thursday Hill"
+      ],
+      "resolved_player_ids": [
+        "00-0034975"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl656269",
+      "url": "https://www.rotowire.com//football/player/jacoby-brissett-10919",
+      "title": "Jacoby Brissett: Productive in Week 17 OT loss",
+      "body_text": "Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-31T10:09:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Jacoby Brissett"
+      ],
+      "resolved_player_ids": [
+        "00-0033119"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl656268",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "title": "Chase Brown: Quiet night in return",
+      "body_text": "Brown rushed four times for 12 yards and brought in five of six targets for 30 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-31T10:03:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Chase Brown"
+      ],
+      "resolved_player_ids": [
+        "00-0038597"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "https://www.rotowire.com/rss/nfl656267",
+      "url": "https://www.rotowire.com//football/player/zay-flowers-16919",
+      "title": "Zay Flowers: Records 159 scrimmage yards in loss",
+      "body_text": "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday.\n\n        Visit RotoWire.com for more analysis on this update.",
+      "author": null,
+      "published_at": "2026-12-31T09:55:00+00:00",
+      "source": "rss_rotowire",
+      "candidate_names": [
+        "Zay Flowers"
+      ],
+      "resolved_player_ids": [
+        "00-0039064"
+      ],
+      "team_hint": "BAL"
+    }
+  ]
+}
