@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:14:37.927498+00:00",
+  "generated_at": "2027-01-01T18:11:33.637142+00:00",
   "repo": "gesmith0606/nfl_data_engineering",
   "workflows": [
     {
@@ -35,15 +35,15 @@
       "schedule": "Daily 12:00 UTC",
       "purpose": "News ingestion + rankings refresh + archive",
       "last_run": {
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "started_at": "2027-01-01T12:13:15Z",
-        "duration_seconds": null,
+        "duration_seconds": 178,
         "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53136811420",
         "event": "schedule"
       },
       "recent": [
-        "in_progress",
+        "success",
         "success",
         "success",
         "success",
@@ -64,9 +64,9 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "started_at": "2026-12-31T22:02:37Z",
-        "duration_seconds": 121,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53045370765",
+        "started_at": "2027-01-01T13:06:49Z",
+        "duration_seconds": 84,
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53142694866",
         "event": "schedule"
       },
       "recent": [
@@ -143,15 +143,15 @@
       "schedule": "Every 6 hours",
       "purpose": "Data staleness probe (builds this dashboard)",
       "last_run": {
-        "status": "queued",
+        "status": "in_progress",
         "conclusion": null,
-        "started_at": "2027-01-01T12:14:23Z",
+        "started_at": "2027-01-01T18:11:16Z",
         "duration_seconds": null,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53136928524",
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53178506125",
         "event": "schedule"
       },
       "recent": [
-        "queued",
+        "in_progress",
         "success",
         "success",
         "success",
@@ -172,9 +172,9 @@
       "last_run": {
         "status": "completed",
         "conclusion": "failure",
-        "started_at": "2026-12-31T14:34:53Z",
-        "duration_seconds": 88,
-        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/52982777429",
+        "started_at": "2027-01-01T14:34:44Z",
+        "duration_seconds": 79,
+        "html_url": "https://github.com/gesmith0606/nfl_data_engineering/actions/runs/53152599227",
         "event": "schedule"
       },
       "recent": [
@@ -184,12 +184,12 @@
         "failure",
         "failure",
         "failure",
-        "success",
+        "failure",
         "success",
         "success",
         "success"
       ],
-      "success_rate": 0.4
+      "success_rate": 0.3
     }
   ],
   "llm_costs": {
