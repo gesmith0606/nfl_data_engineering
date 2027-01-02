@@ -1,0 +1,589 @@
+{
+  "fetch_run_id": "0353d6c1-52d3-4b40-96ad-6ad7b2ebfd03",
+  "source": "pft",
+  "fetched_at": "2027-01-02T12:13:21.327285+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 30,
+  "items": [
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+      "permalink": "",
+      "title": "Commanders play up or down to the level of their opponent like no other NFL team",
+      "body_text": "The Commanders have beaten the 11-5 Bengals, 10-5 Vikings, 10-5 Seahawks, and 8-6-1 Giants, and lost to the 3-12 Titans, 4-11 Falcons, 4-11 Eagles, 4-11 Colts, and 5-10 Cowboys.",
+      "author": "Michael David Smith",
+      "published_at": "2027-01-02T10:16:58+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-set-to-surpass-peyton-manning-for-most-passing-yards-in-first-10-years",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-set-to-surpass-peyton-manning-for-most-passing-yards-in-first-10-years",
+      "permalink": "",
+      "title": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+      "body_text": "Counting the playoffs, Mahomes has 45,499 passing yards in his 10-year career. Manning had 45,524 yards in his first 10 years.",
+      "author": "Michael David Smith",
+      "published_at": "2027-01-02T09:11:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Peyton Manning"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0010346"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end",
+      "permalink": "",
+      "title": "Travis Kelce goes for his eighth 1,000-yard season, twice as many as any tight end",
+      "body_text": "Chiefs tight end Travis Kelce has already cemented his first-ballot, no-brainer Hall of Fame enshrinement.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-02T04:13:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Travis Kelce"
+      ],
+      "resolved_player_ids": [
+        "00-0030506"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/heres-an-idea-for-making-week-18-more-relevant",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/heres-an-idea-for-making-week-18-more-relevant",
+      "permalink": "",
+      "title": "Here's an idea for making Week 18 more relevant",
+      "body_text": "It's the next level of flex scheduling.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-02T01:44:23+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-could-be-sixth-team-to-make-playoffs-after-one-win-in-first-six-weeks-of-season",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-could-be-sixth-team-to-make-playoffs-after-one-win-in-first-six-weeks-of-season",
+      "permalink": "",
+      "title": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
+      "body_text": "The Commanders remain very much alive in the race for the NFC East crown.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-02T01:12:45+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-byron-murphy-ii-pro-bowl-snub-hes-deserving",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-byron-murphy-ii-pro-bowl-snub-hes-deserving",
+      "permalink": "",
+      "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: \"He's deserving\"",
+      "body_text": "Seahawks defensive tackle Byron Murphy II was \"pissed off\" that he didn't make the NFC Pro Bowl roster.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-02T00:41:07+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Mike Macdonald",
+        "Byron Murphy II",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0039309"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-campbell-says-he-has-full-movement-and-mobility-in-all-extremities",
+      "permalink": "",
+      "title": "Jack Campbell says he has full movement and mobility in all extremities",
+      "body_text": "Campbell was hospitalized after being injured in November.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T22:56:19+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jack Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039018"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful",
+      "permalink": "",
+      "title": "Cowboys WR CeeDee Lamb officially doubtful",
+      "body_text": "Cowboys coach Brian Schottenheimer said earlier Friday that they don't expect wide receiver CeeDee Lamb to play in Sunday's game against the Giants.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T22:26:55+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-dbs-coach-derrick-ansley-headed-to-auburn",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-dbs-coach-derrick-ansley-headed-to-auburn",
+      "permalink": "",
+      "title": "Cowboys DBs coach Derrick Ansley headed to Auburn",
+      "body_text": "Cowboys coach Brian Schottenheimer confirmed defensive pass game coordinator/defensive backs coach Derrick Ansley has accepted a job with Auburn.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T21:24:32+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Derrick Ansley",
+        "Auburn Cowboys",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable",
+      "permalink": "",
+      "title": "49ers rule out five, list five as questionable",
+      "body_text": "The 49ers ruled out five players for Sunday's game against the Eagles.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T22:18:02+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+      "permalink": "",
+      "title": "James Pearce goes unclaimed on waivers",
+      "body_text": "James Pearce is now a free agent.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:50:46+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "James Pearce"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason",
+      "permalink": "",
+      "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+      "body_text": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-01T22:15:14+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Carson Wentz",
+        "Kirk Cousins"
+      ],
+      "resolved_player_ids": [
+        "00-0032950",
+        "00-0029604"
+      ],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-call-christian-mccaffrey-week-to-week-arent-considering-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-call-christian-mccaffrey-week-to-week-arent-considering-injured-reserve",
+      "permalink": "",
+      "title": "49ers call Christian McCaffrey week-to-week, aren't considering injured reserve",
+      "body_text": "McCaffrey is dealing with a kidney injury.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T22:07:58+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-cleared-to-play-but-josh-jobe-demarcus-lawrence-ruled-out",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-cleared-to-play-but-josh-jobe-demarcus-lawrence-ruled-out",
+      "permalink": "",
+      "title": "Zach Charbonnet cleared to play, but Josh Jobe, DeMarcus Lawrence ruled out",
+      "body_text": "Seahawks running back Zach Charbonnet has cleared concussion protocol.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T21:59:10+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zach Charbonnet",
+        "Josh Jobe"
+      ],
+      "resolved_player_ids": [
+        "00-0039165",
+        "00-0037137"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve",
+      "permalink": "",
+      "title": "Giants place J.J. McCarthy on injured reserve",
+      "body_text": "The Giants are going to have to go on an extended playoff run in order for J.J.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:56:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "The Giants"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-place-cb-taron-johnson-on-injured-reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-place-cb-taron-johnson-on-injured-reserve",
+      "permalink": "",
+      "title": "Raiders place CB Taron Johnson on injured reserve",
+      "body_text": "The Raiders will not have one of their veteran defensive players for the rest of the season.",
+      "author": "Myles Simmons",
+      "published_at": "2027-01-01T21:55:00+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Taron Johnson",
+        "The Raiders"
+      ],
+      "resolved_player_ids": [
+        "00-0034376"
+      ],
+      "team_hint": "LV"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-carson-wentz-off-waivers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-carson-wentz-off-waivers",
+      "permalink": "",
+      "title": "Giants add Carson Wentz off waivers",
+      "body_text": "Wentz will reunite with OC Matt Nagy, who coached him with the Chiefs in 2024.",
+      "author": "Myles Simmons",
+      "published_at": "2027-01-01T21:15:08+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Carson Wentz",
+        "Matt Nagy"
+      ],
+      "resolved_player_ids": [
+        "00-0032950"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-rule-out-darren-waller",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-rule-out-darren-waller",
+      "permalink": "",
+      "title": "Panthers rule out Darren Waller",
+      "body_text": "Panthers tight end Darren Waller was able to practice this week, but his return to game action will take a little longer.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:40:03+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Darren Waller"
+      ],
+      "resolved_player_ids": [
+        "00-0031610"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-list-deonte-banks-greg-newsome-as-questionable",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-list-deonte-banks-greg-newsome-as-questionable",
+      "permalink": "",
+      "title": "Giants list Deonte Banks, Greg Newsome as questionable",
+      "body_text": "The Giants are looking healthier at cornerback than they were in their Week 16 loss to the Lions.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:20:18+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Deonte Banks",
+        "Greg Newsome",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0039000",
+        "00-0036996"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rule-out-jordan-mailata-devonta-smith-quinyon-mitchell",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-rule-out-jordan-mailata-devonta-smith-quinyon-mitchell",
+      "permalink": "",
+      "title": "Eagles rule out Jordan Mailata, DeVonta Smith, Quinyon Mitchell",
+      "body_text": "The Eagles have seen their roster thinned by injuries over the course of their 4-11 season and three more players will miss this Sunday's game against the 49ers.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:09:22+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jordan Mailata",
+        "Quinyon Mitchell",
+        "The Eagles"
+      ],
+      "resolved_player_ids": [
+        "00-0034429",
+        "00-0039888"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-jahmyr-gibbs-as-questionable-rule-out-brian-branch-and-kerby-joseph",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-jahmyr-gibbs-as-questionable-rule-out-brian-branch-and-kerby-joseph",
+      "permalink": "",
+      "title": "Lions list Jahmyr Gibbs as questionable, rule out Brian Branch and Kerby Joseph",
+      "body_text": "Head coach Dan Campbell said on Friday that Gibbs will play against the Bears.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T21:01:41+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "Brian Branch",
+        "Kerby Joseph",
+        "Dan Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0039141",
+        "00-0037667",
+        "00-0002565"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-dt-tommy-togiai-kr-nikko-remigio",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-dt-tommy-togiai-kr-nikko-remigio",
+      "permalink": "",
+      "title": "Texans place DT Tommy Togiai, KR Nikko Remigio on IR",
+      "body_text": "The Texans placed two players on injured reserve Friday, the team announced.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T21:00:54+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tommy Togiai",
+        "Nikko Remigio",
+        "The Texans"
+      ],
+      "resolved_player_ids": [
+        "00-0036883",
+        "00-0038519"
+      ],
+      "team_hint": "HOU"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-drew-sample-had-gone-down-immediately-bengals-may-have-had-time-for-a-field-goal-try-to-end-regulation",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-drew-sample-had-gone-down-immediately-bengals-may-have-had-time-for-a-field-goal-try-to-end-regulation",
+      "permalink": "",
+      "title": "If Drew Sample had gone down immediately, Bengals may have had time for a field goal try to end regulation",
+      "body_text": "The fact that so many NFL coaches seem to be making questionable late-game decisions results in even more scrutiny being applied to those decisions.",
+      "author": "Mike Florio",
+      "published_at": "2027-01-01T19:55:43+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "If Drew"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyson-campbell-out-grant-delpit-questionable-for-sunday-vs-colts",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyson-campbell-out-grant-delpit-questionable-for-sunday-vs-colts",
+      "permalink": "",
+      "title": "Tyson Campbell out, Grant Delpit questionable for Sunday vs. Colts",
+      "body_text": "The Browns will be down one of their top defensive players and another may not be able to play in Week 17.",
+      "author": "Myles Simmons",
+      "published_at": "2027-01-01T19:47:35+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Tyson Campbell",
+        "Grant Delpit",
+        "Colts The"
+      ],
+      "resolved_player_ids": [
+        "00-0036974",
+        "00-0036282"
+      ],
+      "team_hint": "CLE"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-put-dt-omarr-norman-lott-on-ir-rule-out-harrison-butker-for-personal-reasons",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-put-dt-omarr-norman-lott-on-ir-rule-out-harrison-butker-for-personal-reasons",
+      "permalink": "",
+      "title": "Chiefs put DT Omarr Norman-Lott on IR, rule out Harrison Butker for personal reasons",
+      "body_text": "The Chiefs have announced a couple of roster moves and a couple of changes to their injury report for Saturday's game.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T19:40:56+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Omarr Norman",
+        "Harrison Butker",
+        "The Chiefs"
+      ],
+      "resolved_player_ids": [
+        "00-0033303"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-a-non-participant-in-practice",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-a-non-participant-in-practice",
+      "permalink": "",
+      "title": "Myles Garrett remains a non-participant in practice",
+      "body_text": "Rams outside linebacker Myles Garrett (knee) missed practice again Thursday.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T00:40:15+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-reveals-he-is-playing-through-two-broken-ribs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-reveals-he-is-playing-through-two-broken-ribs",
+      "permalink": "",
+      "title": "Amon-Ra St. Brown reveals he is playing through two broken ribs",
+      "body_text": "Lions wide receiver Amon-Ra St.",
+      "author": "Charean Williams",
+      "published_at": "2027-01-01T01:46:26+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ruled-out-for-week-17-vs-buccaneers",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ruled-out-for-week-17-vs-buccaneers",
+      "permalink": "",
+      "title": "Myles Garrett ruled out for Week 17 vs. Buccaneers",
+      "body_text": "With their slim postseason hopes still alive, the Rams will not have edge rusher Myles Garrett for Sunday's game against the Buccaneers.",
+      "author": "Myles Simmons",
+      "published_at": "2027-01-01T19:34:21+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Myles Garrett",
+        "Buccaneers With"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-will-list-geno-smith-as-questionable-for-sundays-game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-will-list-geno-smith-as-questionable-for-sundays-game",
+      "permalink": "",
+      "title": "Jets will list Geno Smith as questionable for Sunday's game",
+      "body_text": "The Jets won't be revealing their starting quarterback for Week 17 on Friday.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T15:55:01+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Geno Smith",
+        "The Jets"
+      ],
+      "resolved_player_ids": [
+        "00-0030565"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-list-rt-darnell-wright-as-questionable-rg-jonah-jackson-set-to-play",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-list-rt-darnell-wright-as-questionable-rg-jonah-jackson-set-to-play",
+      "permalink": "",
+      "title": "Bears list RT Darnell Wright as questionable, RG Jonah Jackson set to play",
+      "body_text": "The Bears got right guard Jonah Jackson back at practice on Friday, but another starting offensive lineman remained off the field.",
+      "author": "Josh Alper",
+      "published_at": "2027-01-01T19:32:45+00:00",
+      "source": "pft",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Darnell Wright",
+        "Jonah Jackson",
+        "The Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0038932",
+        "00-0036258"
+      ],
+      "team_hint": "CHI"
+    }
+  ]
+}

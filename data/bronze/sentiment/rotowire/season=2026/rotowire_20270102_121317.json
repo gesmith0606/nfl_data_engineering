@@ -1,0 +1,102 @@
+{
+  "fetch_run_id": "e09be657-77ef-4472-a5c9-d304a646da8c",
+  "source": "rotowire",
+  "fetched_at": "2027-01-02T12:13:17.415572+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 5,
+  "items": [
+    {
+      "external_id": "nfl656427",
+      "url": "https://www.rotowire.com//football/player/kaelon-black-19607",
+      "permalink": "",
+      "title": "Kaelon Black: San Francisco's RB1 for Week 17",
+      "body_text": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2027-01-01T06:42:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Kaelon Black",
+        "San Francisco",
+        "Adam Schefter"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "nfl656335",
+      "url": "https://www.rotowire.com//football/player/dezhaun-stribling-19330",
+      "permalink": "",
+      "title": "De'Zhaun Stribling: No activation in Week 17",
+      "body_text": "Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2027-01-01T02:15:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Zhaun Stribling",
+        "Cam Inman",
+        "The San",
+        "Jose Mercury"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "nfl656333",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "permalink": "",
+      "title": "Tommy DeVito: Listed as questionable for Week 17",
+      "body_text": "DeVito (chest) is listed as questionable for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2027-01-01T02:13:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "nfl656329",
+      "url": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
+      "permalink": "",
+      "title": "Christian McCaffrey: Ruled out for Sunday",
+      "body_text": "McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2027-01-01T02:06:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Cam Inman",
+        "The San",
+        "Jose Mercury"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "nfl656328",
+      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "permalink": "",
+      "title": "Rhamondre Stevenson: Listed as questionable for SNF",
+      "body_text": "Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday. Visit RotoWire.com for more analysis on this update.",
+      "author": "",
+      "published_at": "2027-01-01T02:05:00+00:00",
+      "source": "rotowire",
+      "score": 0,
+      "num_comments": 0,
+      "candidate_names": [
+        "Rhamondre Stevenson"
+      ],
+      "resolved_player_ids": [
+        "00-0036875"
+      ],
+      "team_hint": "DEN"
+    }
+  ]
+}

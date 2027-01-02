@@ -1,0 +1,798 @@
+{
+  "fetch_run_id": "2191ddfd-262d-4fdc-882f-1330bad1c312",
+  "source": "rss_yahoo_nfl",
+  "fetched_at": "2027-01-02T12:13:09.472530+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 50,
+  "items": [
+    {
+      "external_id": "3f032417-1df9-4429-849a-e1226a3e06bf",
+      "url": "https://sports.yahoo.com/nfl/article/washington-commanders-vs-jacksonville-jaguars-how-to-watch-the-nfl-saturday-game-today-120500007.html",
+      "title": "Washington Commanders vs. Jacksonville Jaguars: How to watch the NFL Saturday game today",
+      "body_text": "Here's how to tune into the Week 17 game between the Commanders and the Jaguars without cable.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2027-01-02T12:05:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Washington Commanders",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "1d82b288-1e3c-3b53-8d21-b6c2c9f2e7eb",
+      "url": "https://sports.yahoo.com/betting/articles/detroit-fans-pick-winner-lions-120000939.html",
+      "title": "Detroit fans pick winner of Lions at Bears Week 17 game",
+      "body_text": "﻿﻿Detroit Lions fans discuss their confidence level in the team and predict the winner of this week’s game.",
+      "author": "",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears Week",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "8f4e888b-bf2c-39f7-9908-cda797a5bf15",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-news-ceedee-lamb-unlikely-120000941.html",
+      "title": "Cowboys news: CeeDee Lamb unlikely to play vs Giants",
+      "body_text": "Here is today's Dallas Cowboys news.",
+      "author": "",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Giants Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c65b6874-e733-38c6-89e0-86f15b23c19c",
+      "url": "https://sports.yahoo.com/nfl/articles/york-jets-news-vikings-massive-120000756.html",
+      "title": "New York Jets News: Vikings Massive Injury Issues are Great News for NYJ",
+      "body_text": "Your daily links to the New York Jets",
+      "author": "",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "New York",
+        "Jets News",
+        "Vikings Massive",
+        "Injury Issues",
+        "Great News"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "cacfea5f-a56d-3aac-aed4-b0433b06bfe8",
+      "url": "https://sports.yahoo.com/nfl/articles/sonny-styles-taken-over-face-120000064.html",
+      "title": "Has Sonny Styles taken over as the face of the Commanders franchise? - Daily Slop",
+      "body_text": "A standout rookie season seems to have pushed Sonny Styles to the front of the line in D.C.",
+      "author": "",
+      "published_at": "2027-01-02T12:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Has Sonny",
+        "Daily Slop",
+        "Sonny Styles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "fab625d4-a5d2-3dac-b3c3-e688d8c5261b",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-playoff-picture-scenarios-chances-113030107.html",
+      "title": "Commanders playoff picture: Scenarios, chances for Washington to win NFC East",
+      "body_text": "The Commanders can still reach the postseason if things go their way. Here's a look at their playoff picture and chances of winning the NFC East.",
+      "author": "",
+      "published_at": "2027-01-02T11:30:30+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "East The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "bdeea9a8-0930-361b-a3d5-525f1d6829fa",
+      "url": "https://sports.yahoo.com/nfl/articles/3-point-stance-drake-maye-113000834.html",
+      "title": "3-Point Stance: Drake Maye won’t solve the Patriots’ deeper issues",
+      "body_text": "Inconsistency has plagued New England’s 2026 season.",
+      "author": "",
+      "published_at": "2027-01-02T11:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Point Stance",
+        "Drake Maye",
+        "New England"
+      ],
+      "resolved_player_ids": [
+        "00-0039851"
+      ],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "5e93b2b2-6d8e-30b0-aa49-6dff47826faa",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-jets-look-continue-111244506.html",
+      "title": "NFL predictions: Jets look to continue late season surge when they face the Vikings",
+      "body_text": "The Jets look for a win against the Vikings in their last home game of the 2026 season",
+      "author": "",
+      "published_at": "2027-01-02T11:12:44+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Vikings The"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "a0d59eb3-e22b-3ff4-9fa5-41f414c9970b",
+      "url": "https://sports.yahoo.com/nfl/articles/bengals-news-saturday-rooting-guide-111000107.html",
+      "title": "Bengals News: Saturday Rooting Guide for Cincinnati",
+      "body_text": "The Bengals could use some help for further shifting in the AFC Playoff Picture.",
+      "author": "",
+      "published_at": "2027-01-02T11:10:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bengals News",
+        "Saturday Rooting",
+        "Cincinnati The",
+        "Playoff Picture"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CIN"
+    },
+    {
+      "external_id": "ad2f9fa5-dccf-3863-8c06-42f96ff61184",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-playoffs-schedule-know-2026-110245068.html",
+      "title": "What is the NFL playoffs schedule? What to know for 2026",
+      "body_text": "See the NFL playoff bracket if the season ended today, which teams have clinched and when every round is played through Super Bowl 61.",
+      "author": "",
+      "published_at": "2027-01-02T11:02:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "fc421731-6261-35e5-8e83-431ac240ff5a",
+      "url": "https://sports.yahoo.com/nfl/articles/channel-chiefs-vs-chargers-watch-110239946.html",
+      "title": "What channel is Chiefs vs Chargers on? How to watch NFL Saturday game, time, live stream",
+      "body_text": "Patrick Mahomes and the Chiefs face the Chargers at 8 p.m. ET. See which cities get Saturday, Jan. 2 game on NBC and how everyone else can stream it.",
+      "author": "",
+      "published_at": "2027-01-02T11:02:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patrick Mahomes"
+      ],
+      "resolved_player_ids": [
+        "00-0033873"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "729af146-b419-3577-b78f-fbce89548c4a",
+      "url": "https://sports.yahoo.com/nfl/articles/ny-giants-news-carson-wentz-110000874.html",
+      "title": "NY Giants news: Carson Wentz in, J.J. McCarthy to IR",
+      "body_text": "New York Giants headlines for Saturday.",
+      "author": "",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Carson Wentz",
+        "New York"
+      ],
+      "resolved_player_ids": [
+        "00-0032950"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "8ada60d8-7c75-3c04-bddb-c65001928054",
+      "url": "https://sports.yahoo.com/nfl/articles/devon-key-seeing-defensive-snaps-110000508.html",
+      "title": "Devon Key seeing his defensive snaps ‘ticking up’",
+      "body_text": "With the Denver Broncos looking to close out their season with wins, there has been a slight change on defense over the last couple of games that is worth taking note of. Safety Brandon Jones has been splitting him with special teams ace Devon Key in some situations. Head Coach Sean Payton was asked about […]",
+      "author": "",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Devon Key",
+        "Denver Broncos",
+        "Safety Brandon",
+        "Head Coach",
+        "Sean Payton"
+      ],
+      "resolved_player_ids": [
+        "00-0036683"
+      ],
+      "team_hint": "DEN"
+    },
+    {
+      "external_id": "a00b47b9-1f2d-3c9e-98ea-67099c84c339",
+      "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-detroit-lions-biggest-110000049.html",
+      "title": "Are the Chicago Bears the Detroit Lions’ biggest rival now?",
+      "body_text": "Given each team’s success and the history, is the Detroit Lions’ biggest rival now the Chicago Bears?",
+      "author": "",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Chicago Bears",
+        "Detroit Lions"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "a1903336-cc59-3c46-9ace-4ade54f82c0e",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-defense-respond-against-broncos-110000254.html",
+      "title": "Patriots defense will respond against Broncos, coach confidently proclaims",
+      "body_text": "Coming off a lopsided loss, the unit is under pressure to turn the corner again.",
+      "author": "",
+      "published_at": "2027-01-02T11:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "cee16b82-3c93-3d0f-810e-d262d6621ecd",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-backup-linebackers-spotlight-slew-105656109.html",
+      "title": "Patriots backup linebackers in the spotlight after slew of injuries",
+      "body_text": "The Patriots are facing some questions at linebacker ahead of Week 17.",
+      "author": "",
+      "published_at": "2027-01-02T10:56:56+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Patriots"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "aac58632-ac02-3ea1-82e5-26c1d0efbb6b",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-games-today-week-17-103031619.html",
+      "title": "What NFL games are on today? Week 17 TV channels, Saturday schedule, results",
+      "body_text": "The NFL regular season is winding down. Here's how you can watch all of the Saturday action in Week 17.",
+      "author": "",
+      "published_at": "2027-01-02T10:30:31+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "f5c1a15d-d8c7-30fd-8599-9eebb1d22e4d",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-play-down-level-opponent-101658517.html",
+      "title": "Commanders play up or down to the level of their opponent like no other NFL team",
+      "body_text": "The Commanders have beaten the 11-5 Bengals, 10-5 Vikings, 10-5 Seahawks, and 8-6-1 Giants, and lost to the 3-12 Titans, 4-11 Falcons, 4-11 Eagles, 4-11 Colts, and 5-10 Cowboys.",
+      "author": "",
+      "published_at": "2027-01-02T10:16:58+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "add9d3f6-1be5-367e-9672-6d4f0df2ae83",
+      "url": "https://sports.yahoo.com/nfl/articles/golden-nuggets-happy-kaelon-black-100000875.html",
+      "title": "Golden Nuggets: Happy new year to Kaelon Black",
+      "body_text": "Your daily San Francisco 49ers news for Saturday, January 2nd, 2027",
+      "author": "",
+      "published_at": "2027-01-02T10:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Golden Nuggets",
+        "Kaelon Black",
+        "San Francisco"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "ce0f1c18-f518-3ed4-80b2-1c898db1a586",
+      "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-set-surpass-peyton-091126854.html",
+      "title": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+      "body_text": "Counting the playoffs, Mahomes has 45,499 passing yards in his 10-year career. Manning had 45,524 yards in his first 10 years.",
+      "author": "",
+      "published_at": "2027-01-02T09:11:26+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Patrick Mahomes",
+        "Peyton Manning"
+      ],
+      "resolved_player_ids": [
+        "00-0033873",
+        "00-0010346"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "41518702-c93b-3661-a173-26176c629cd8",
+      "url": "https://sports.yahoo.com/nfl/articles/eagles-notebook-braden-mann-reacts-070000464.html",
+      "title": "Eagles notebook: Braden Mann reacts to his Pro Bowl snub",
+      "body_text": "In the latest Eagles notebook: Braden Mann reacts to his Pro Bowl snub, catching passes from a lefty and more.",
+      "author": "",
+      "published_at": "2027-01-02T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Braden Mann",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0036313"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "f9eb4812-e182-31ae-b1f6-f35fbc0cedc0",
+      "url": "https://sports.yahoo.com/nfl/articles/roobs-observations-nick-sirianni-fastest-070000592.html",
+      "title": "Roob's Observations: Would Nick Sirianni be fastest Super Bowl winner fired?",
+      "body_text": "Doug Pederson was fired three years after the Eagles won Super Bowl LII, but if Sirianni goes after this season it will be even faster.",
+      "author": "",
+      "published_at": "2027-01-02T07:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Would Nick",
+        "Super Bowl",
+        "Doug Pederson"
+      ],
+      "resolved_player_ids": [
+        "00-0012726"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d7360ee9-79dc-3ced-a863-0a7df2841b4c",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-coach-remains-cagey-release-042352748.html",
+      "title": "Falcons coach remains cagey about release of James Pearce Jr. after reported fight",
+      "body_text": "James Pearce Jr.'s tumultuous time in Atlanta is over.",
+      "author": "",
+      "published_at": "2027-01-02T04:23:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "James Pearce Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "39dfdd5d-2f7d-379d-bf91-a2de51737a80",
+      "url": "https://sports.yahoo.com/nfl/articles/david-bailey-thrilled-pro-bowl-034913464.html",
+      "title": "David Bailey thrilled to get Pro Bowl ‘honor’ during rookie season",
+      "body_text": "Bailey has 13 sacks and needs two in the final two games, including Sunday against the Vikings, to set the NFL rookie record.",
+      "author": "",
+      "published_at": "2027-01-02T03:49:13+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "David Bailey",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "f01f7754-8099-3fd0-8891-f67a10d8bed7",
+      "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-wants-remain-cowboy-032548927.html",
+      "title": "Dak Prescott wants to remain a Cowboy",
+      "body_text": "Dallas Cowboys QB Dak Prescott plans to stick around for the long haul",
+      "author": "",
+      "published_at": "2027-01-02T03:25:48+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott",
+        "Cowboy Dallas"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "52270aa5-d8ed-3110-862b-fdbfefb943eb",
+      "url": "https://sports.yahoo.com/nfl/articles/josh-hines-allen-roll-024529011.html",
+      "title": "Josh Hines-Allen on a roll",
+      "body_text": "Jacksonville Jaguars LB Josh Hines-Allen terrorizing quarterbacks",
+      "author": "",
+      "published_at": "2027-01-02T02:45:29+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Josh Hines",
+        "Jacksonville Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "JAX"
+    },
+    {
+      "external_id": "f07fdee7-b63a-3526-8214-dc3ca30fe615",
+      "url": "https://sports.yahoo.com/nfl/articles/heres-idea-making-week-18-014423725.html",
+      "title": "Here's an idea for making Week 18 more relevant",
+      "body_text": "It's the next level of flex scheduling.",
+      "author": "",
+      "published_at": "2027-01-02T01:44:23+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "5d1a75cf-d65f-3b50-ac78-9394dc3d43f1",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-could-catch-huge-break-012543737.html",
+      "title": "Giants could catch huge break in NFC East title chase with Cowboys’ CeeDee Lamb doubtful",
+      "body_text": "Maybe it won’t be so difficult to contain Dak Prescott and the Cowboys’ third-ranked aerial attack after all.",
+      "author": "",
+      "published_at": "2027-01-02T01:25:43+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dak Prescott"
+      ],
+      "resolved_player_ids": [
+        "00-0033077"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "3784938d-6427-33ec-bfbc-b234acd91e79",
+      "url": "https://sports.yahoo.com/nfl/articles/commanders-could-sixth-team-playoffs-011245305.html",
+      "title": "Commanders could be sixth team to make playoffs after one win in first six weeks of season",
+      "body_text": "The Commanders remain very much alive in the race for the NFC East crown.",
+      "author": "",
+      "published_at": "2027-01-02T01:12:45+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "WAS"
+    },
+    {
+      "external_id": "12e38f63-3151-4119-a361-7b3895b27e31",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-week-17-173657749.html",
+      "title": "NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.",
+      "body_text": "Follow along with the latest NFL news and injury updates for Week 17.",
+      "author": "Yahoo Sports Staff",
+      "published_at": "2026-12-28T14:02:06+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jahmyr Gibbs",
+        "James Pearce Jr"
+      ],
+      "resolved_player_ids": [
+        "00-0039139",
+        "00-0040578"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "ab3e8c10-0fc6-3e43-87c9-13fac420c66b",
+      "url": "https://sports.yahoo.com/college-football/articles/dawgs-dispose-byu-010436419.html",
+      "title": "Dawgs Dispose Of BYU",
+      "body_text": "Regardless of how real Georgia’s alleged quarterfinal curse in the College Football Playoff has been for Georgia, it was eradicated on New Year’s afternoon in Atlanta. The Bulldogs dominated early, survived a tumultuous third quarter and put things away in the late going in a 31-15 win against BYU. Georgia now waits to find out […]",
+      "author": "",
+      "published_at": "2027-01-02T01:04:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dawgs Dispose",
+        "College Football",
+        "New Year",
+        "The Bulldogs"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "80811ffc-1f35-3f12-92d9-3fba7d287b2c",
+      "url": "https://sports.yahoo.com/nfl/articles/chicago-quick-game-beat-packers-010134204.html",
+      "title": "Chicago’s quick game beat the Packers’ pass rush",
+      "body_text": "Three sacks and a strip-sack fumble weren't enough against a Bears offense built to stay out of third-and-long.",
+      "author": "",
+      "published_at": "2027-01-02T01:01:34+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "c97f3f85-0d50-33e7-bdd2-9f1e059b7736",
+      "url": "https://sports.yahoo.com/nfl/articles/bears-vs-lions-watch-odds-010000870.html",
+      "title": "Bears vs. Lions: How to Watch, Odds, Previews, Milestones and More",
+      "body_text": "Here’s everything you need to know about the Bears-Lions game, including a few milestones the Bears could hit!",
+      "author": "",
+      "published_at": "2027-01-02T01:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "More Here"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "fa2d5d69-b26f-3296-b9ce-e17846c3b10f",
+      "url": "https://sports.yahoo.com/nfl/articles/lions-jack-campbell-full-movement-005839175.html",
+      "title": "Lions’ Jack Campbell has ‘full movement and mobility in all extremities’ in positive update",
+      "body_text": "Jack Campbell's road to recovery took a positive turn to start the new year.",
+      "author": "",
+      "published_at": "2027-01-02T00:58:39+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jack Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039018"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "9d3fe4ef-c12a-3313-80cd-451f2f707ca1",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-macdonald-byron-murphy-ii-004107929.html",
+      "title": "Mike Macdonald on Byron Murphy II Pro Bowl snub: &quot;He's deserving&quot;",
+      "body_text": "Seahawks defensive tackle Byron Murphy II was &quot;pissed off&quot; that he didn't make the NFC Pro Bowl roster.",
+      "author": "",
+      "published_at": "2027-01-02T00:41:07+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Mike Macdonald",
+        "Byron Murphy II",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0039309"
+      ],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "e691c990-86db-3e6b-afd6-12f726942607",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-lose-defensive-superstar-season-003552647.html",
+      "title": "Rams lose defensive superstar Myles Garrett with season on the line",
+      "body_text": "The Rams will have to save their season without their most prized offseason acquisition. Star pass rusher Myles Garrett has been ruled out for Sunday’s must-win matchup against the Buccaneers...",
+      "author": "",
+      "published_at": "2027-01-02T00:35:52+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Myles Garrett",
+        "The Rams"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "LA"
+    },
+    {
+      "external_id": "af8ca5d3-252e-3edb-8654-4f47c2685d3c",
+      "url": "https://sports.yahoo.com/college-football/articles/grading-game-arizona-state-002024364.html",
+      "title": "Grading the Game: Arizona State",
+      "body_text": "Better late than never, I suppose. To the grades! Passing Offenrse – 8/10 Quarterback – 8/10 Offensive line – 6.5/10 Pass catchers – 8/10 Demond Williams Jr. wasn’t quite as sharp as he was against Oregon, but I don’t think the caliber of opponent needed him to be. He finished 24-of-34 for 275 yards and […]",
+      "author": "",
+      "published_at": "2027-01-02T00:20:24+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Arizona State",
+        "Passing Offenrse",
+        "Demond Williams Jr"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "4e4bdafb-a785-3910-979d-e53444ffdae3",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-001622067.html",
+      "title": "Giants place J.J. McCarthy on injured reserve",
+      "body_text": "The Giants made room on the roster for Carson Wentz by placing J.J. McCarthy on injured reserve.",
+      "author": "",
+      "published_at": "2027-01-02T00:16:22+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "The Giants",
+        "Carson Wentz"
+      ],
+      "resolved_player_ids": [
+        "00-0032950"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "2a64a2b4-2aa7-4086-8662-af7b76252012",
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/lions-head-coach-dan-campbell-says-rb-jahmyr-gibbs-is-good-to-go-still-listed-as-questionable-on-injury-report-001257582.html",
+      "title": "Lions head coach Dan Campbell says RB Jahmyr Gibbs is 'good to go', still listed as 'questionable' on injury report",
+      "body_text": "Detroit Lions head coach Dan Campbell says running back Jahmyr Gibbs is &quot;good to go&quot; in the team's Week 17 match against the Chicago Bears.",
+      "author": "Gabriel Jackson",
+      "published_at": "2027-01-02T00:01:28+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Dan Campbell",
+        "Jahmyr Gibbs",
+        "Detroit Lions",
+        "Chicago Bears"
+      ],
+      "resolved_player_ids": [
+        "00-0002565",
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "963b27e2-c8bc-4a2c-9205-35d15e38de00",
+      "url": "https://sports.yahoo.com/nfl/article/kansas-city-chiefs-vs-los-angeles-chargers-how-to-watch-the-nfl-saturday-night-game-000100600.html",
+      "title": "Kansas City Chiefs vs. Los Angeles Chargers: How to watch the NFL Saturday night game",
+      "body_text": "Here's how to tune into the Week 17 game between the Chiefs and Chargers without cable.",
+      "author": "Danica Creahan,Liz Kocan",
+      "published_at": "2027-01-02T00:01:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "Los Angeles"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "3fe5a826-3b11-3453-a9b9-d0c9e190790b",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-qb-tommy-devito-seems-000000563.html",
+      "title": "Patriots QB Tommy DeVito seems to guarantee win over Broncos",
+      "body_text": "Hold up! Wait a minute. New England Patriots quarterback Tommy DeVito has apparently called his shot against the Denver Broncos guaranteeing victory to his teammates. Obviously our Denver local media made sure to ask a few of the players what they felt about that potential bulletin board material and they downplayed it… somewhat. I like […]",
+      "author": "",
+      "published_at": "2027-01-02T00:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Broncos Hold",
+        "New England",
+        "Denver Broncos"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NE"
+    },
+    {
+      "external_id": "e8136ab4-c905-3449-86ff-173462ee52c9",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-waive-pair-players-ahead-235036801.html",
+      "title": "Seahawks waive pair of players ahead of game vs. Panthers",
+      "body_text": "Seattle now has two open spots on the 53-man roster.",
+      "author": "",
+      "published_at": "2027-01-01T23:50:36+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Panthers Seattle"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "SEA"
+    },
+    {
+      "external_id": "74f0e676-58b6-345c-ab6e-7d83b1c4d0eb",
+      "url": "https://sports.yahoo.com/nfl/articles/indianapolis-colts-injury-report-week-234608771.html",
+      "title": "Indianapolis Colts Injury Report: Week 17 Who’s In and Who’s Out",
+      "body_text": "Indianapolis Colts injury report",
+      "author": "",
+      "published_at": "2027-01-01T23:46:08+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Indianapolis Colts",
+        "Injury Report",
+        "Out Indianapolis"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "IND"
+    },
+    {
+      "external_id": "56aed94f-66f8-3161-a978-d999508dcf0f",
+      "url": "https://sports.yahoo.com/nfl/articles/minnesota-vikings-york-jets-final-234600919.html",
+      "title": "Minnesota Vikings at New York Jets: Final Injury Reports",
+      "body_text": "Not a lot of positives for the purple",
+      "author": "",
+      "published_at": "2027-01-01T23:46:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Minnesota Vikings",
+        "New York",
+        "Final Injury",
+        "Reports Not"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIN"
+    },
+    {
+      "external_id": "17058e07-868e-3b62-a56c-a52d89bc0d9a",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-injuries-ceedee-lamb-not-233000770.html",
+      "title": "Cowboys injuries: CeeDee Lamb not expected to play Sunday",
+      "body_text": "Here is Friday's injury report for the Dallas Cowboys.",
+      "author": "",
+      "published_at": "2027-01-01T23:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Sunday Here",
+        "Dallas Cowboys"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "b8cff001-0a15-3547-9b54-9eaea737e9ce",
+      "url": "https://sports.yahoo.com/nfl/articles/friday-night-happy-hour-years-233000614.html",
+      "title": "Friday Night Happy Hour: New Years edition",
+      "body_text": "Welcome to the weekend… and the new year.",
+      "author": "",
+      "published_at": "2027-01-01T23:30:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Friday Night",
+        "Happy Hour",
+        "New Years"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "564f3495-eb42-3c22-b092-fd79b3e10015",
+      "url": "https://sports.yahoo.com/nfl/articles/las-vegas-raiders-arizona-cardinals-232700437.html",
+      "title": "Las Vegas Raiders-Arizona Cardinals FEED Topic: Can Fernando Mendoza, Klint Kubiak shake red zone woes?",
+      "body_text": "The offense has a great opportunity to show growth in one of its biggest areas of improvement for 2027.",
+      "author": "",
+      "published_at": "2027-01-01T23:27:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Las Vegas",
+        "Arizona Cardinals",
+        "Can Fernando",
+        "Klint Kubiak"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "ARI"
+    },
+    {
+      "external_id": "f36a6ac2-dd4c-36c8-861c-8d6a1971a183",
+      "url": "https://sports.yahoo.com/nfl/articles/jalen-hurts-spending-more-time-232042459.html",
+      "title": "Jalen Hurts spending more time around Eagles after blood thinners drama",
+      "body_text": "Quarterback Jalen Hurts is ramping up his activity at the Eagles facility as he recovers from blood clots in his leg and lungs.",
+      "author": "",
+      "published_at": "2027-01-01T23:20:42+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Jalen Hurts",
+        "Quarterback Jalen"
+      ],
+      "resolved_player_ids": [
+        "00-0036389"
+      ],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "d213606c-9d16-4579-bad7-809b56965fdc",
+      "url": "https://sports.yahoo.com/nfl/article/football-301-on-nfc-north-showdown-heres-what-will-ultimately-decide-lions-bears-231437692.html",
+      "title": "Football 301 on NFC North showdown: Here's what will ultimately decide Lions-Bears",
+      "body_text": "This showdown promises hard-nosed, playoff-caliber football — and could offer a preview of January's postseason atmosphere.",
+      "author": "Yahoo Sports",
+      "published_at": "2027-01-01T23:14:37+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Bears This"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "c3c9388b-8cf7-3d19-9eb5-22c8c56110c1",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-rookie-te-michael-trigg-230000425.html",
+      "title": "Cowboys’ rookie TE Michael Trigg has a big opportunity to close out the season",
+      "body_text": "What are you expecting from Michael Trigg to close out the season?",
+      "author": "",
+      "published_at": "2027-01-01T23:00:00+00:00",
+      "source": "rss_yahoo_nfl",
+      "candidate_names": [
+        "Michael Trigg"
+      ],
+      "resolved_player_ids": [
+        "00-0040939"
+      ],
+      "team_hint": "DAL"
+    }
+  ]
+}

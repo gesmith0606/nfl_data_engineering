@@ -1,0 +1,586 @@
+{
+  "fetch_run_id": "2191ddfd-262d-4fdc-882f-1330bad1c312",
+  "source": "rss_cbs_nfl",
+  "fetched_at": "2027-01-02T12:13:09.983865+00:00",
+  "season": 2026,
+  "week": null,
+  "item_count": 36,
+  "items": [
+    {
+      "external_id": "54793e79-ab7b-449d-b3dd-06d760a27a63",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+      "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+      "body_text": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
+      "author": "Garrett Podell",
+      "published_at": "2027-01-02T02:55:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Myles Garrett"
+      ],
+      "resolved_player_ids": [
+        "00-0033868"
+      ],
+      "team_hint": "SF"
+    },
+    {
+      "external_id": "4a3bc955-f686-447a-b5ff-92b8f397b583",
+      "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+      "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+      "body_text": "Campbell is two months removed from a scary in-game injury",
+      "author": "Garrett Podell",
+      "published_at": "2027-01-01T23:22:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jack Campbell"
+      ],
+      "resolved_player_ids": [
+        "00-0039018"
+      ],
+      "team_hint": "DET"
+    },
+    {
+      "external_id": "ad0c530e-67d9-4e99-975e-e14d84b9f3e6",
+      "url": "https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/",
+      "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
+      "body_text": "The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy",
+      "author": "Garrett Podell",
+      "published_at": "2027-01-01T21:35:05+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Carson Wentz",
+        "New York",
+        "Jameis Winston",
+        "The Giants",
+        "Aaron Rodgers",
+        "Jaxon Dart"
+      ],
+      "resolved_player_ids": [
+        "00-0032950",
+        "00-0031503",
+        "00-0023459"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "4c31535e-5a3e-4948-8057-4a098b615f52",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-picks-predictions-best-bets-today-week-17-2026/",
+      "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
+      "body_text": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "author": "Ross Kelly",
+      "published_at": "2027-01-01T21:16:39+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "5232db36-3e14-41b6-acc4-1de07777b5fa",
+      "url": "https://www.cbssports.com/nfl/news/jaguars-vs-commanders-prediction-how-to-watch-washington-chases-playoff-spot/",
+      "title": "Jaguars vs. Commanders prediction: Washington chases playoff spot, can they pull off upset?",
+      "body_text": "The Jaguars look to remain perfect at home while the Commanders hope to catch the Giants in the NFC East",
+      "author": "Zachary Pereles",
+      "published_at": "2027-01-01T21:05:38+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Jaguars"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "a2e584a1-18d3-48a5-bcce-28fcd96003c8",
+      "url": "https://www.cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve/",
+      "title": "Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve",
+      "body_text": "Chicago's rookie third-round tight end powered through a serious injury before being placed on injured reserve",
+      "author": "Garrett Podell",
+      "published_at": "2027-01-01T20:10:52+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Sam Roush"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "GB"
+    },
+    {
+      "external_id": "191ab462-8a23-4c0b-b512-6089aa213dae",
+      "url": "https://www.cbssports.com/nfl/news/lions-coach-dan-campbell-jahmyr-gibbs-good-to-go-nfc-north-bears/",
+      "title": "Lions coach Dan Campbell says Jahmyr Gibbs is 'good to go' for NFC North showdown vs. Bears",
+      "body_text": "Gibbs sat out Thursday's practice but Detroit's head coach said it was just precautionary",
+      "author": "Jared Dubin",
+      "published_at": "2027-01-01T19:13:22+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dan Campbell",
+        "Jahmyr Gibbs",
+        "Bears Gibbs"
+      ],
+      "resolved_player_ids": [
+        "00-0002565",
+        "00-0039139"
+      ],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "babf569b-1257-4d3e-ae06-311f911456cc",
+      "url": "https://www.cbssports.com/nfl/news/will-cowboys-ceedee-lamb-play-vs-giants-status-update/",
+      "title": "Will Cowboys' CeeDee Lamb play vs. Giants? An update on WR's status in concussion protocol",
+      "body_text": "On Friday, Cowboys head coach Brian Schottenheimer gave an update on Lamb",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2027-01-01T18:07:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Cowboys",
+        "On Friday",
+        "Brian Schottenheimer"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "0250313f-0aa8-429c-8998-b48135c7bda4",
+      "url": "https://www.cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start/",
+      "title": "Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?",
+      "body_text": "The Jets know Smith isn't their long-term answer at quarterback. They should get more information about how Klubnik factors into their plans at the position",
+      "author": "Jared Dubin",
+      "published_at": "2027-01-01T17:53:29+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Aaron Glenn",
+        "Geno Smith",
+        "Should Cade",
+        "The Jets"
+      ],
+      "resolved_player_ids": [
+        "00-0006034",
+        "00-0030565"
+      ],
+      "team_hint": "NYJ"
+    },
+    {
+      "external_id": "1a216e29-0648-486a-9d6a-705b5fad77dc",
+      "url": "https://www.cbssports.com/nfl/news/who-is-jake-haener-giants-backup-quarterback-jameis-winston/",
+      "title": "Who is Jake Haener? A look at the Giants backup quarterback behind Jameis Winston",
+      "body_text": "The Giants are in a tight NFC East race as their quarterback room continues to take hits.",
+      "author": "Shanna McCarriston-Zukswert",
+      "published_at": "2027-01-01T17:40:07+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jake Haener",
+        "Jameis Winston",
+        "The Giants"
+      ],
+      "resolved_player_ids": [
+        "00-0038998",
+        "00-0031503"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "580f37b5-2d11-4e89-b2b2-d013ff758fc4",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-17-best-bets-player-props-anytime-td-scorers-for-the-late-season-slate/",
+      "title": "NFL odds, picks: Brinson's Week 17 best bets, player props, anytime TD scorers for the late season slate",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 17",
+      "author": "Will Brinson",
+      "published_at": "2027-01-01T16:07:46+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "c8fee175-4930-4f61-96c2-7293fb1803bb",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-ashton-jeanty-low-scoring-titans-steelers/",
+      "title": "NFL Week 17 best bets: Ashton Jeanty keeps producing through the air, low-scoring end to Nissan Stadium",
+      "body_text": "These are Zach Pereles' five best bets as well as game picks for Week 17",
+      "author": "Zachary Pereles",
+      "published_at": "2027-01-01T15:38:33+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ashton Jeanty",
+        "Nissan Stadium",
+        "Zach Pereles"
+      ],
+      "resolved_player_ids": [
+        "00-0040122"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "27239e12-4eda-4961-9183-99fef1b9bd6f",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-bold-predictions-bryce-young-shreds-seahawks-cowboys-limit-giants/",
+      "title": "NFL Week 17 bold predictions: Bryce Young shreds Seahawks, Cowboys hold Giants to under 30 points",
+      "body_text": "Seattle has held four former Super Bowl starters under 200 yards passing, while Dallas enters Sunday trying to snap an NFL record-tying streak of six straight games allowing 30-plus points",
+      "author": "Garrett Podell",
+      "published_at": "2027-01-01T14:26:59+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Bryce Young",
+        "Super Bowl"
+      ],
+      "resolved_player_ids": [
+        "00-0039150"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "c260644c-c1b4-4578-bd36-27a4f79e367b",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-picks-odds-bears-clinch-nfc-north/",
+      "title": "NFL Week 17 best bets, picks, odds: Titans win final game in original stadium, Bears clinch NFC North",
+      "body_text": "Jordan Dajani gives his picks for Week 17 of the 2026 NFL season",
+      "author": "Jordan Dajani",
+      "published_at": "2027-01-01T13:39:20+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "North Jordan"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "ec42eb40-c923-408c-9d11-d3095fa4c7b8",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+      "title": "Prisco's Week 17 NFL picks: Jaguars over Commanders, Chiefs edge Chargers",
+      "body_text": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
+      "author": "Pete Prisco",
+      "published_at": "2027-01-01T13:32:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Chargers Pete"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "523946df-d5a9-4e6e-ad4d-9e5a7b4c2dd7",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-expert-picks-best-bets-odds-picks/",
+      "title": "NFL Week 17 expert picks, best bets, odds: Will Commanders upset Jaguars? Who wins Lions-Bears?",
+      "body_text": "CBSSports.com and SportsLine break down every single NFL game in Week 17",
+      "author": "Jordan Dajani",
+      "published_at": "2027-01-01T13:29:10+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Will Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "176417a7-f138-462b-bbb1-c30da2f3965c",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-ranking-dolphins-options-no-1-pick-jeremiah-smith/",
+      "title": "Ranking Dolphins' options with No. 1 pick in 2027 NFL Draft: Why Miami should take Jeremiah Smith",
+      "body_text": "Will Miami take the best player available, seek a franchise quarterback or package the top pick in a trade?",
+      "author": "Carter Bahns",
+      "published_at": "2027-01-01T13:13:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Ranking Dolphins",
+        "Why Miami",
+        "Jeremiah Smith",
+        "Will Miami"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "MIA"
+    },
+    {
+      "external_id": "c8a90347-cda0-458b-ac24-1cca31f5d5f7",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-17-parlays-for-favorites-underdogs-includes-chiefs-panthers/",
+      "title": "NFL odds, picks, predictions: Week 17 parlays for favorites, underdogs includes Chiefs, Panthers",
+      "body_text": "SportsLine football expert Mike Tierney gives out his top Week 17 NFL parlays",
+      "author": "Brandon Gustafson",
+      "published_at": "2027-01-01T13:00:19+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Mike Tierney"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "813b93d4-ec45-468a-a8bb-04f29f16f0be",
+      "url": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/",
+      "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
+      "body_text": "The numbers say that Henry stands among the greatest running backs of all time.",
+      "author": "Carter Bahns",
+      "published_at": "2027-01-01T05:31:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Derrick Henry"
+      ],
+      "resolved_player_ids": [
+        "00-0032764"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "f1438f9f-efa3-4aad-bada-b204a78fd950",
+      "url": "https://www.cbssports.com/betting/news/ravens-vs-bengals-odds-prediction-betting-preview-time-thursday-night-football-picks-best-bets-at-bet365/",
+      "title": "Ravens vs. Bengals odds, prediction, betting preview, time: Thursday Night Football picks, best bets at bet365",
+      "body_text": "Best bets and betting preview for Cincinnati Bengals vs. Baltimore Ravens for Thursday Night Football on New Year's Eve",
+      "author": "Matt Fitzgerald",
+      "published_at": "2027-01-01T00:00:21+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Cincinnati Bengals",
+        "Baltimore Ravens",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "5c2a3bdc-2198-495d-aa1f-55de9c96c370",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-ravens-vs-bengals-nfl-week-17-thursday-night-football/",
+      "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Ravens vs. Bengals, NFL Week 17 Thursday Night Football",
+      "body_text": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday Night Football in NFL Week 17",
+      "author": "James Holliman",
+      "published_at": "2026-12-31T23:56:31+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Best Kalshi",
+        "Thursday Night",
+        "Football New"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "fdecee77-2aec-4eb4-b906-08d94025e314",
+      "url": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+      "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+      "body_text": "McCaffrey did not practice on Thursday because of the kidney problem",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T23:38:32+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [],
+      "resolved_player_ids": [],
+      "team_hint": "PHI"
+    },
+    {
+      "external_id": "85944ee8-3514-4578-b92b-607f94da4db1",
+      "url": "https://www.cbssports.com/betting/news/bengals-vs-ravens-odds-nfl-week-17-picks-and-prediction-best-bets-player-props-for-thursday-night-football/",
+      "title": "Bengals vs. Ravens odds, NFL Week 17 picks and prediction: Best bets, player props for Thursday Night Football",
+      "body_text": "CBS Sports NFL expert Will Brinson shares his top picks and props for Thursday Night Football in NFL Week 17",
+      "author": "Will Brinson",
+      "published_at": "2026-12-31T23:30:18+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Thursday Night",
+        "Will Brinson"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "81934ce9-05c1-4044-9397-59ce323abc34",
+      "url": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
+      "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+      "body_text": "The Bengals starter is reportedly on the road to recovery after undergoing emergency surgery",
+      "author": "Carter Bahns",
+      "published_at": "2026-12-31T23:18:58+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Dalton Risner",
+        "Ravens The"
+      ],
+      "resolved_player_ids": [
+        "00-0035702"
+      ],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "e53ecd30-a99d-42c3-a5cd-bb029e3a728b",
+      "url": "https://www.cbssports.com/nfl/news/george-pickens-cowboys-future-2026-interview/",
+      "title": "George Pickens' Cowboys future remains murky after contentious interview about benchings, behavior",
+      "body_text": "After weeks of avoiding reporters, Pickens returned to the microphone with sharp responses, evasive answers and little interest in addressing the controversies surrounding him",
+      "author": "Garrett Podell",
+      "published_at": "2026-12-31T23:15:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "George Pickens"
+      ],
+      "resolved_player_ids": [
+        "00-0037247"
+      ],
+      "team_hint": "DAL"
+    },
+    {
+      "external_id": "5ab076bc-d804-44da-90dd-9f9972f5f7a5",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
+      "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
+      "body_text": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T22:33:36+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Can Baltimore",
+        "The Bengals",
+        "Thursday Night"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "PIT"
+    },
+    {
+      "external_id": "ffbc4e5f-0686-41b5-96b2-f3b672d96224",
+      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
+      "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
+      "body_text": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
+      "author": "Gene Menez",
+      "published_at": "2026-12-31T20:36:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Texas Bowl",
+        "Winter Classic",
+        "New Year",
+        "Projection Model"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "a260d33e-09ec-42b3-8372-9f8d6610f9dd",
+      "url": "https://www.cbssports.com/nfl/news/falcons-release-rusher-james-pearce-jr-after-altercation/",
+      "title": "Falcons release former first-round pick James Pearce Jr. after team altercation, per reports",
+      "body_text": "A fight at practice with Za'Darius Smith and an eight-game suspension to start the 2026 season abruptly ended the former first-round pick's tenure in Atlanta",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T19:00:13+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "James Pearce Jr",
+        "Darius Smith"
+      ],
+      "resolved_player_ids": [
+        "00-0040578"
+      ],
+      "team_hint": "ATL"
+    },
+    {
+      "external_id": "3cbf1a60-bdab-4984-91aa-7c55bb623ad5",
+      "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
+      "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
+      "body_text": "More than 34 million viewers tuned in to see Kansas City's defense shut down Brock Purdy, eclipsing a regular-season benchmark set by the Patriots and Cowboys in 2007",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T17:23:03+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Kansas City",
+        "Brock Purdy"
+      ],
+      "resolved_player_ids": [
+        "00-0037834"
+      ],
+      "team_hint": "KC"
+    },
+    {
+      "external_id": "ee446217-8528-4ac8-a8fc-6eacb2319983",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/",
+      "title": "What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters",
+      "body_text": "Here's everything you need to know about the NFL for Dec. 31",
+      "author": "John Breech",
+      "published_at": "2026-12-31T17:12:57+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "New Year",
+        "Pro Bowl"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "BAL"
+    },
+    {
+      "external_id": "4ce04b7b-55f2-4e79-9156-e957df4d3e67",
+      "url": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
+      "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
+      "body_text": "Carolina's high-powered trio got bypassed despite historic numbers, while passing leader Jordan Love was among several stars left off the revamped all-star celebration",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T17:06:53+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Pro Bowl",
+        "Jordan Love"
+      ],
+      "resolved_player_ids": [
+        "00-0036264"
+      ],
+      "team_hint": "CAR"
+    },
+    {
+      "external_id": "083f97f4-5290-4020-84cc-e19c61f822ab",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears/",
+      "title": "NFL Week 17 picks: Experts split on Ravens at Bengals on 'TNF' and big Lions vs. Bears matchup",
+      "body_text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "author": "Jordan Dajani",
+      "published_at": "2026-12-31T14:48:56+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jordan Dajani",
+        "Jared Dubin"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "CHI"
+    },
+    {
+      "external_id": "71d9fcbb-8631-4377-adae-7e0fb049e734",
+      "url": "https://www.cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury/",
+      "title": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
+      "body_text": "Jones was elevated to Atlanta's 53-man roster on Wednesday",
+      "author": "Jared Dubin",
+      "published_at": "2026-12-31T14:02:35+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Daniel Jones"
+      ],
+      "resolved_player_ids": [
+        "00-0035710"
+      ],
+      "team_hint": "NYG"
+    },
+    {
+      "external_id": "74598ef9-e905-4930-9c65-c782aa7dfe3d",
+      "url": "https://www.cbssports.com/college-football/news/utah-rallies-past-miami-in-fiesta-bowl-to-reach-cfp-semifinals-nfl-week-17-expert-picks/",
+      "title": "Utah rallies past Miami in Fiesta Bowl to reach CFP semifinals; NFL Week 17 expert picks",
+      "body_text": "Plus, we have CFP quarterfinal previews for New Year's Day",
+      "author": "Austin Nivison",
+      "published_at": "2026-12-31T13:42:17+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Fiesta Bowl",
+        "New Year"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": null
+    },
+    {
+      "external_id": "52761d18-37a7-41b8-9b3f-a6c25479d933",
+      "url": "https://www.cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award/",
+      "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
+      "body_text": "Josh Allen and five other quarterbacks dominate the betting board, but a deep look at the contenders shows why the race should break from tradition",
+      "author": "Bryan DeArdo",
+      "published_at": "2026-12-31T14:42:04+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "Jaxon Smith",
+        "Josh Allen"
+      ],
+      "resolved_player_ids": [
+        "00-0034857"
+      ],
+      "team_hint": null
+    },
+    {
+      "external_id": "2fcfc02f-389e-4708-9bd9-910cbe7914af",
+      "url": "https://www.cbssports.com/nfl/news/most-important-nfl-week-17-games-nfc-east-afc-wild-card/",
+      "title": "Most important NFL Week 17 games: NFC East, AFC wild card battles take center stage",
+      "body_text": "The Commanders can put pressure on the injured Giants with a win over the Jaguars on Saturday",
+      "author": "Zachary Pereles",
+      "published_at": "2026-12-31T12:49:43+00:00",
+      "source": "rss_cbs_nfl",
+      "candidate_names": [
+        "The Commanders"
+      ],
+      "resolved_player_ids": [],
+      "team_hint": "NYG"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "source": "sleeper",
-  "fetched_at": "2026-12-31T12:16:06.721396+00:00",
+  "fetched_at": "2027-01-02T12:14:05.618411+00:00",
   "players": [
     {
       "player_name": "Bijan Robinson",
@@ -2075,20 +2075,12 @@
       "rank": 259
     },
     {
-      "player_name": "J.J. McCarthy",
-      "position": "QB",
-      "team": "NYG",
-      "external_rank": 224,
-      "sleeper_id": "11565",
-      "rank": 260
-    },
-    {
       "player_name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
       "external_rank": 227,
       "sleeper_id": "12524",
-      "rank": 261
+      "rank": 260
     },
     {
       "player_name": "Pat Freiermuth",
@@ -2096,7 +2088,7 @@
       "team": "PIT",
       "external_rank": 230,
       "sleeper_id": "7600",
-      "rank": 262
+      "rank": 261
     },
     {
       "player_name": "Greg Dulcich",
@@ -2104,7 +2096,7 @@
       "team": "MIA",
       "external_rank": 230,
       "sleeper_id": "8172",
-      "rank": 263
+      "rank": 262
     },
     {
       "player_name": "Michael Thomas",
@@ -2112,7 +2104,7 @@
       "team": null,
       "external_rank": 230,
       "sleeper_id": "3199",
-      "rank": 264
+      "rank": 263
     },
     {
       "player_name": "Titus Swen",
@@ -2120,7 +2112,7 @@
       "team": null,
       "external_rank": 232,
       "sleeper_id": "9507",
-      "rank": 265
+      "rank": 264
     },
     {
       "player_name": "Le'Veon Bell",
@@ -2128,7 +2120,7 @@
       "team": null,
       "external_rank": 235,
       "sleeper_id": "1408",
-      "rank": 266
+      "rank": 265
     },
     {
       "player_name": "Tejhaun Palmer",
@@ -2136,7 +2128,7 @@
       "team": "LAC",
       "external_rank": 235,
       "sleeper_id": "11802",
-      "rank": 267
+      "rank": 266
     },
     {
       "player_name": "Leonard Fournette",
@@ -2144,7 +2136,7 @@
       "team": null,
       "external_rank": 235,
       "sleeper_id": "3969",
-      "rank": 268
+      "rank": 267
     },
     {
       "player_name": "Jerick McKinnon",
@@ -2152,7 +2144,7 @@
       "team": null,
       "external_rank": 236,
       "sleeper_id": "2161",
-      "rank": 269
+      "rank": 268
     },
     {
       "player_name": "Tua Tagovailoa",
@@ -2160,7 +2152,7 @@
       "team": null,
       "external_rank": 237,
       "sleeper_id": "6768",
-      "rank": 270
+      "rank": 269
     },
     {
       "player_name": "Matt Gay",
@@ -2168,7 +2160,7 @@
       "team": "LV",
       "external_rank": 239,
       "sleeper_id": "6083",
-      "rank": 271
+      "rank": 270
     },
     {
       "player_name": "Jamari Thrash",
@@ -2176,7 +2168,7 @@
       "team": "TEN",
       "external_rank": 240,
       "sleeper_id": "11633",
-      "rank": 272
+      "rank": 271
     },
     {
       "player_name": "Cam Miller",
@@ -2184,7 +2176,7 @@
       "team": "GB",
       "external_rank": 241,
       "sleeper_id": "12688",
-      "rank": 273
+      "rank": 272
     },
     {
       "player_name": "Riley Patterson",
@@ -2192,7 +2184,7 @@
       "team": "WAS",
       "external_rank": 241,
       "sleeper_id": "7922",
-      "rank": 274
+      "rank": 273
     },
     {
       "player_name": "Malachi Corley",
@@ -2200,7 +2192,7 @@
       "team": "CLE",
       "external_rank": 242,
       "sleeper_id": "11617",
-      "rank": 275
+      "rank": 274
     },
     {
       "player_name": "Ty Simpson",
@@ -2208,7 +2200,7 @@
       "team": "LAR",
       "external_rank": 242,
       "sleeper_id": "13275",
-      "rank": 276
+      "rank": 275
     },
     {
       "player_name": "Charlie Smyth",
@@ -2216,7 +2208,7 @@
       "team": "NO",
       "external_rank": 242,
       "sleeper_id": "11653",
-      "rank": 277
+      "rank": 276
     },
     {
       "player_name": "Kareem Hunt",
@@ -2224,7 +2216,7 @@
       "team": null,
       "external_rank": 242,
       "sleeper_id": "4098",
-      "rank": 278
+      "rank": 277
     },
     {
       "player_name": "Tyler Boyd",
@@ -2232,7 +2224,7 @@
       "team": null,
       "external_rank": 243,
       "sleeper_id": "3225",
-      "rank": 279
+      "rank": 278
     },
     {
       "player_name": "Jelani Woods",
@@ -2240,7 +2232,7 @@
       "team": "NYJ",
       "external_rank": 243,
       "sleeper_id": "8219",
-      "rank": 280
+      "rank": 279
     },
     {
       "player_name": "Nick Chubb",
@@ -2248,7 +2240,7 @@
       "team": null,
       "external_rank": 244,
       "sleeper_id": "4988",
-      "rank": 281
+      "rank": 280
     },
     {
       "player_name": "Coleman Owen",
@@ -2256,7 +2248,7 @@
       "team": "GB",
       "external_rank": 244,
       "sleeper_id": "12829",
-      "rank": 282
+      "rank": 281
     },
     {
       "player_name": "D'Onta Foreman",
@@ -2264,7 +2256,7 @@
       "team": null,
       "external_rank": 245,
       "sleeper_id": "4111",
-      "rank": 283
+      "rank": 282
     },
     {
       "player_name": "Mason Pline",
@@ -2272,7 +2264,7 @@
       "team": null,
       "external_rank": 247,
       "sleeper_id": "12068",
-      "rank": 284
+      "rank": 283
     },
     {
       "player_name": "Tanner Morgan",
@@ -2280,7 +2272,7 @@
       "team": null,
       "external_rank": 249,
       "sleeper_id": "11214",
-      "rank": 285
+      "rank": 284
     },
     {
       "player_name": "Nick Folk",
@@ -2288,7 +2280,7 @@
       "team": null,
       "external_rank": 249,
       "sleeper_id": "650",
-      "rank": 286
+      "rank": 285
     },
     {
       "player_name": "Diontae Johnson",
@@ -2296,7 +2288,7 @@
       "team": null,
       "external_rank": 250,
       "sleeper_id": "5937",
-      "rank": 287
+      "rank": 286
     },
     {
       "player_name": "Tyree Jackson",
@@ -2304,7 +2296,7 @@
       "team": null,
       "external_rank": 251,
       "sleeper_id": "6040",
-      "rank": 288
+      "rank": 287
     },
     {
       "player_name": "Dylan Drummond",
@@ -2312,7 +2304,7 @@
       "team": "ATL",
       "external_rank": 251,
       "sleeper_id": "11474",
-      "rank": 289
+      "rank": 288
     },
     {
       "player_name": "Jose Barbon",
@@ -2320,7 +2312,7 @@
       "team": null,
       "external_rank": 253,
       "sleeper_id": "11504",
-      "rank": 290
+      "rank": 289
     },
     {
       "player_name": "Chase Edmonds",
@@ -2328,7 +2320,7 @@
       "team": null,
       "external_rank": 253,
       "sleeper_id": "5000",
-      "rank": 291
+      "rank": 290
     },
     {
       "player_name": "Brett Hundley",
@@ -2336,7 +2328,7 @@
       "team": null,
       "external_rank": 254,
       "sleeper_id": "2450",
-      "rank": 292
+      "rank": 291
     },
     {
       "player_name": "Brian Cobbs",
@@ -2344,7 +2336,7 @@
       "team": null,
       "external_rank": 256,
       "sleeper_id": "11502",
-      "rank": 293
+      "rank": 292
     },
     {
       "player_name": "Scotty Washington",
@@ -2352,7 +2344,7 @@
       "team": null,
       "external_rank": 257,
       "sleeper_id": "7237",
-      "rank": 294
+      "rank": 293
     },
     {
       "player_name": "Kevin Hogan",
@@ -2360,7 +2352,7 @@
       "team": null,
       "external_rank": 259,
       "sleeper_id": "3318",
-      "rank": 295
+      "rank": 294
     },
     {
       "player_name": "Connor Davis",
@@ -2368,7 +2360,7 @@
       "team": null,
       "external_rank": 259,
       "sleeper_id": "7503",
-      "rank": 296
+      "rank": 295
     },
     {
       "player_name": "Jamaal Williams",
@@ -2376,7 +2368,7 @@
       "team": null,
       "external_rank": 259,
       "sleeper_id": "4149",
-      "rank": 297
+      "rank": 296
     },
     {
       "player_name": "Kirk Cousins",
@@ -2384,7 +2376,7 @@
       "team": "MIN",
       "external_rank": 260,
       "sleeper_id": "1166",
-      "rank": 298
+      "rank": 297
     },
     {
       "player_name": "Zack Moss",
@@ -2392,7 +2384,7 @@
       "team": null,
       "external_rank": 260,
       "sleeper_id": "6845",
-      "rank": 299
+      "rank": 298
     },
     {
       "player_name": "Quinn Nordin",
@@ -2400,6 +2392,14 @@
       "team": null,
       "external_rank": 265,
       "sleeper_id": "8040",
+      "rank": 299
+    },
+    {
+      "player_name": "Noah Gindorff",
+      "position": "TE",
+      "team": null,
+      "external_rank": 267,
+      "sleeper_id": "11225",
       "rank": 300
     }
   ]
