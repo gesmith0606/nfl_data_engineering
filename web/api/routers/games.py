@@ -62,6 +62,7 @@ def season_leaders(
         season=season,
         scoring_format=scoring,
         position=position,
+        through_week=leaders[0].get("through_week") if leaders else None,
         leaders=[SeasonLeader(**r) for r in leaders],
     )
 

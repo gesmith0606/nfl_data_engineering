@@ -12,7 +12,12 @@ import {
 import { Icons } from '@/components/icons';
 import { AlertsBell } from '@/features/alerts/components/alerts-bell';
 import { NavAuth } from '@/features/billing/components/nav-auth';
-import { ALL_DASHBOARD_LINKS, MORE, PRIMARY } from '@/components/layout/nav-items';
+import {
+  ALL_DASHBOARD_LINKS,
+  isActiveLink,
+  MORE,
+  PRIMARY
+} from '@/components/layout/nav-items';
 import { cn } from '@/lib/utils';
 
 /**
@@ -40,13 +45,11 @@ function SearchButton() {
 
 export function BroadcastNav() {
   const pathname = usePathname();
-  const moreActive = MORE.some((item) =>
-    item.href === '/dashboard' ? pathname === '/dashboard' : pathname.startsWith(item.href)
-  );
+  const moreActive = MORE.some((item) => isActiveLink(pathname, item.href));
 
   return (
     <nav
-      className='sticky top-0 z-50 flex h-[52px] items-center gap-2 border-b-2 md:gap-6 border-[var(--wc-mint,#91edd0)] bg-[var(--wc-bar,#05070d)] px-3 md:px-7'
+      className='sticky top-0 z-50 flex h-[52px] items-center gap-2 border-b-2 md:gap-4 xl:gap-6 border-[var(--wc-mint,#91edd0)] bg-[var(--wc-bar,#05070d)] px-3 md:px-7'
       aria-label='Primary navigation'
     >
       <Link
@@ -56,9 +59,9 @@ export function BroadcastNav() {
         G<span className='text-[var(--wc-mint,#91edd0)]'>IQ</span>
       </Link>
 
-      <div className='hidden items-center gap-6 overflow-x-auto md:flex'>
+      <div className='hidden items-center gap-4 overflow-x-auto md:flex xl:gap-6'>
         {PRIMARY.map((item) => {
-          const active = pathname.startsWith(item.href);
+          const active = isActiveLink(pathname, item.href);
           return (
             <Link
               key={item.href}

@@ -78,39 +78,54 @@ function TeamChip({ team }: { team: string | null }) {
 // Top stories
 // ---------------------------------------------------------------------------
 
-function StoryRow({ story }: { story: TopStory }) {
+/**
+ * One top story. ``showSignals`` adds the sentiment arrow and event badges;
+ * ``sourceLabel`` replaces the feed code shown as the source.
+ */
+export function StoryRow({
+  story,
+  showSignals = true,
+  sourceLabel
+}: {
+  story: TopStory;
+  showSignals?: boolean;
+  sourceLabel?: string;
+}) {
   const inner = (
     <div className='flex items-start gap-[var(--space-3)] rounded-lg border border-border/60 bg-card/50 px-[var(--space-3)] py-[var(--space-2)] transition-colors hover:bg-muted/50'>
       {/* Sentiment marker */}
-      <div
-        className={`mt-0.5 shrink-0 text-[length:var(--fs-lg)] leading-none font-black tabular-nums ${sentimentColor(story.sentiment)}`}
-      >
-        {story.sentiment === null
-          ? '·'
-          : story.sentiment >= 0.1
-            ? '▲'
-            : story.sentiment <= -0.1
-              ? '▼'
-              : '·'}
-      </div>
+      {showSignals && (
+        <div
+          className={`mt-0.5 shrink-0 text-[length:var(--fs-lg)] leading-none font-black tabular-nums ${sentimentColor(story.sentiment)}`}
+        >
+          {story.sentiment === null
+            ? '·'
+            : story.sentiment >= 0.1
+              ? '▲'
+              : story.sentiment <= -0.1
+                ? '▼'
+                : '·'}
+        </div>
+      )}
       <div className='min-w-0 flex-1'>
         <div className='line-clamp-2 text-[length:var(--fs-sm)] leading-[var(--lh-sm)] font-semibold'>
           {story.title ?? story.body_snippet ?? 'Untitled'}
         </div>
         <div className='mt-[var(--space-1)] flex flex-wrap items-center gap-[var(--space-2)] text-[length:var(--fs-micro)] leading-[var(--lh-micro)] text-muted-foreground'>
-          <span className='uppercase font-medium'>{story.source}</span>
+          <span className='uppercase font-medium'>{sourceLabel ?? story.source}</span>
           {story.published_at && <span>{formatRelativeTime(story.published_at)}</span>}
           {story.player_name && <span>{story.player_name}</span>}
           <TeamChip team={story.team} />
-          {itemBadges(story).map((f) => (
-            <Badge
-              key={f}
-              variant='outline'
-              className='h-4 px-[var(--space-1)] text-[length:var(--fs-micro)] leading-[var(--lh-micro)]'
-            >
-              {f}
-            </Badge>
-          ))}
+          {showSignals &&
+            itemBadges(story).map((f) => (
+              <Badge
+                key={f}
+                variant='outline'
+                className='h-4 px-[var(--space-1)] text-[length:var(--fs-micro)] leading-[var(--lh-micro)]'
+              >
+                {f}
+              </Badge>
+            ))}
         </div>
       </div>
     </div>

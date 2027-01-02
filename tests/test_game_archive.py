@@ -269,6 +269,12 @@ class TestGetGameDetail:
 class TestGetSeasonLeaders:
     """Tests for get_season_leaders()."""
 
+    @pytest.fixture(autouse=True)
+    def _no_schedule(self):
+        """The mock stats cover a few teams, so no real schedule may apply."""
+        with patch("game_archive._load_schedules", side_effect=FileNotFoundError):
+            yield
+
     @patch("game_archive._load_player_weekly")
     def test_basic_leaders(self, mock_pw):
         from game_archive import get_season_leaders
@@ -339,6 +345,67 @@ class TestGetSeasonLeaders:
         assert len(rows) == 1
         assert rows.iloc[0]["games_played"] == 2
         assert rows.iloc[0]["player_name"] == "Pa.Mahomes"
+
+    @patch("game_archive._load_player_weekly")
+    def test_through_week_is_latest_regular_week_for_any_position(self, mock_pw):
+        from game_archive import get_season_leaders
+
+        regular = _mock_player_weekly_multi_week()
+        # No RB has a week-2 row: the label still says the season is through 2.
+        regular = regular[~((regular["position"] == "RB") & (regular["week"] == 2))]
+        playoff = _mock_player_weekly_df()
+        playoff["week"] = 19
+        playoff["season_type"] = "POST"
+        mock_pw.return_value = pd.concat([regular, playoff], ignore_index=True)
+
+        result = get_season_leaders(2024, position="RB")
+
+        assert (result["through_week"] == 2).all()
+
+    @patch("game_archive._load_player_weekly")
+    def test_unfinished_week_is_left_out(self, mock_pw):
+        from game_archive import get_season_leaders
+
+        # Week 2 is scheduled for KC@BAL and OAK@SF; SF has no stats yet.
+        schedule = pd.DataFrame(
+            {
+                "week": [1, 2, 2],
+                "home_team": ["BAL", "BAL", "SF"],
+                "away_team": ["KC", "KC", "OAK"],
+            }
+        )
+
+        def stats(rows):
+            return pd.DataFrame(
+                [
+                    {
+                        "player_id": pid,
+                        "player_name": pid,
+                        "position": "RB",
+                        "recent_team": team,
+                        "week": week,
+                        "season_type": "REG",
+                        "rushing_yards": 100.0,
+                    }
+                    for pid, team, week in rows
+                ]
+            )
+
+        week1 = [("a", "KC", 1), ("b", "BAL", 1)]
+        partial = week1 + [("a", "KC", 2), ("b", "BAL", 2), ("c", "LV", 2)]
+        with patch("game_archive._load_schedules", return_value=schedule):
+            mock_pw.return_value = stats(partial)
+            result = get_season_leaders(2019)
+            assert (result["through_week"] == 1).all()
+            assert (result["games_played"] == 1).all()
+
+            # Every scheduled team in, the old Raiders code included.
+            mock_pw.return_value = stats(partial + [("d", "SF", 2)])
+            assert (get_season_leaders(2019)["through_week"] == 2).all()
+
+            # Nothing finished yet: no rows rather than part of a week.
+            mock_pw.return_value = stats([("a", "KC", 1)])
+            assert get_season_leaders(2019).empty
 
     def test_pre_2016_raises(self):
         from game_archive import get_season_leaders
@@ -556,6 +623,10 @@ class TestGameAPIEndpoints:
         data = resp.json()
         assert len(data["leaders"]) == 1
         assert data["leaders"][0]["ppg"] == 20.62
+        assert data["through_week"] is None
+
+        mock_fn.return_value[0]["through_week"] = 15
+        assert client.get("/api/games/leaders?season=2024").json()["through_week"] == 15
 
     @patch("web.api.services.game_service.season_leaders")
     def test_leaders_position_filter(self, mock_fn):

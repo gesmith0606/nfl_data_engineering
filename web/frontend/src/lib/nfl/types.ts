@@ -255,6 +255,47 @@ export interface TopStoriesResponse {
   stories: TopStory[];
 }
 
+/** One player from Sleeper's trending adds. */
+export interface TrendingAdd {
+  /** GSIS id; null when the name did not resolve (often a rookie). */
+  player_id: string | null;
+  player_name: string;
+  team: string | null;
+  position: string | null;
+  adds: number;
+}
+
+/** Response envelope for GET /api/news/most-added (a partial list). */
+export interface MostAddedResponse {
+  source: 'sleeper';
+  lookback_hours: number;
+  /** When the snapshot was taken; null when none exists. */
+  fetched_at: string | null;
+  players: TrendingAdd[];
+}
+
+/** One row of GET /api/games/leaders. */
+export interface SeasonLeader {
+  player_id: string;
+  player_name: string;
+  team: string;
+  position: string;
+  total_fantasy_points: number;
+  games_played: number;
+  ppg: number;
+  best_week: number;
+  worst_week: number;
+}
+
+export interface SeasonLeadersResponse {
+  season: number;
+  scoring_format: ScoringFormat;
+  position: string | null;
+  /** Latest regular-season week with any stats; null when there are no rows. */
+  through_week: number | null;
+  leaders: SeasonLeader[];
+}
+
 /** One player's aggregated sentiment over a trailing window. */
 export interface SentimentRankingEntry {
   player_id: string | null;

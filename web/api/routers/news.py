@@ -13,6 +13,7 @@ from fastapi import APIRouter, HTTPException, Query
 
 from ..models.schemas import (
     Alert,
+    MostAddedResponse,
     NewsItem,
     PlayerEventBadges,
     PlayerSentiment,
@@ -43,6 +44,18 @@ def get_top_stories(
     offseason stories that straddle season directories are included.
     """
     return TopStoriesResponse(**news_service.get_top_stories(window, limit))
+
+
+@router.get("/most-added", response_model=MostAddedResponse)
+def get_most_added(
+    limit: int = Query(25, ge=1, le=50, description="Max players to return"),
+) -> MostAddedResponse:
+    """Most-added players on Sleeper over the 24 hours before the snapshot.
+
+    Served from the newest stored snapshot; ``fetched_at`` says how old it is.
+    Team defenses and defensive players are not captured.
+    """
+    return MostAddedResponse(**news_service.get_most_added(limit))
 
 
 @router.get("/sentiment-rankings", response_model=SentimentRankingsResponse)

@@ -618,6 +618,7 @@ class SeasonLeadersResponse(BaseModel):
     season: int
     scoring_format: str
     position: Optional[str] = None
+    through_week: Optional[int] = None
     leaders: List[SeasonLeader]
 
 
@@ -779,6 +780,28 @@ class TopStoriesResponse(BaseModel):
     as_of: str
     story_count: int
     stories: List[TopStory]
+
+
+class TrendingAdd(BaseModel):
+    """One player from Sleeper's trending adds."""
+
+    player_id: Optional[str] = None  # GSIS; None when the name did not resolve
+    player_name: str
+    team: Optional[str] = None
+    position: Optional[str] = None
+    adds: int
+
+
+class MostAddedResponse(BaseModel):
+    """Response envelope for GET /api/news/most-added.
+
+    The list is partial: ingestion keeps skill players and kickers only.
+    """
+
+    source: Literal["sleeper"] = "sleeper"
+    lookback_hours: int = 24
+    fetched_at: Optional[str] = None
+    players: List[TrendingAdd]
 
 
 class SentimentRankingEntry(BaseModel):

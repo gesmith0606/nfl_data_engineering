@@ -9,7 +9,7 @@ import { Icons } from '@/components/icons';
 import { FadeIn } from '@/lib/motion-primitives';
 import { isNotFoundError } from '@/lib/nfl/api';
 import { nflSeasonYear, toolSeason } from '@/lib/nfl/season';
-import type { RosPlayer } from '@/lib/nfl/types';
+import type { RosPlayer, ScoringFormat } from '@/lib/nfl/types';
 import {
   currentWeekQueryOptions,
   gameSeasonsQueryOptions,
@@ -30,9 +30,8 @@ import { buildPercentileMetrics } from './percentile';
 
 export interface PlayerProfileProps {
   playerId: string;
+  scoring?: ScoringFormat;
 }
-
-const SCORING = 'half_ppr' as const;
 
 /**
  * Player profile — the flagship surface for two research-backed patterns:
@@ -42,7 +41,7 @@ const SCORING = 'half_ppr' as const;
  * player with no current-week projection (injured, or on bye) keeps
  * their history, news and game log; only an unknown player gets the empty state.
  */
-export function PlayerProfile({ playerId }: PlayerProfileProps) {
+export function PlayerProfile({ playerId, scoring = 'half_ppr' }: PlayerProfileProps) {
   const { data: cw } = useQuery(currentWeekQueryOptions());
   const season = cw?.season ?? nflSeasonYear();
   const week = cw?.week ?? 1;
@@ -52,13 +51,13 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
     isLoading: playerLoading,
     error: playerError,
     refetch
-  } = useQuery(playerDetailQueryOptions(playerId, season, week, SCORING));
+  } = useQuery(playerDetailQueryOptions(playerId, season, week, scoring));
 
   // Position pool for this week — backs both the percentile bars and the
   // Bottom Line's "vs position median" comparison. Disabled until the
   // player's position is known so we never fetch the unfiltered full slate.
   const { data: weeklyPoolResp, isLoading: poolLoading } = useQuery({
-    ...projectionsQueryOptions(season, week, SCORING, player?.position),
+    ...projectionsQueryOptions(season, week, scoring, player?.position),
     enabled: !!player?.position
   });
 
@@ -83,7 +82,7 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
   }, [gameSeasons, season]);
 
   const { data: gameLogResp, isLoading: gameLogLoading } = useQuery(
-    playerGameLogQueryOptions(playerId, gameLogSeason, SCORING)
+    playerGameLogQueryOptions(playerId, gameLogSeason, scoring)
   );
 
   // No projection this week: the season's history still names the player.
@@ -197,7 +196,7 @@ export function PlayerProfile({ playerId }: PlayerProfileProps) {
        *  Log below (gameLogSeason: current season if it has played games,
        *  else the most recent season that does) so the two sections never
        *  disagree about which season they're showing. */}
-      <ProjectionHistoryChart playerId={playerId} season={gameLogSeason} scoring={SCORING} />
+      <ProjectionHistoryChart playerId={playerId} season={gameLogSeason} scoring={scoring} />
 
       {/* Correlated players (UC3) and recent news — ported from the retired
        *  PlayerDetail page. Each section owns its own query/loading/empty
